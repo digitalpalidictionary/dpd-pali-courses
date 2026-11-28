@@ -1,6 +1,6 @@
 # Project Rules
 
-Apply these in addition to your baseline global instructions `~/.claude/CLAUDE.md`.
+Apply these in addition to your global instructions.
 
 ## Project: DPD Pāḷi Courses
 
@@ -43,12 +43,13 @@ All files placed in `scripts/cl/` MUST be made executable with `chmod +x` immedi
 ## Course Audits (`kamma/audit/`)
 - Read-only audits of course folders (findings lists, never edit `docs/`). Follow `kamma/audit/audit-guide.md` (process, row format, categories, limits). Output: `kamma/audit/<course>-audit.md`; work in progress and handoff state in `kamma/audit/scratch/STATE.md`.
 - Check every suspicious Pāli form, grammar tag, root or gloss in DPD with `uv run python kamma/edits/scripts/dpd_lookup.py <lemma> …` before reporting it.
-- SBS sync rules (backup and re-check after a write, "not in SBS" search) live in `kamma/edits/guide.md`.
+- SBS sync rules (backup and re-check after a write, "not in SBS" search) live in `kamma/edits/common.md`.
 - Translation brackets: words added for English that are not in the Pāli go in brackets. Exception: the copula in "this is that" sentences (implied `hoti`) takes none.
 
 ## Course Edits
 - Any owner-requested change to course material (key, exercise, translation, lesson page, main ↔ Extra move, SBS sync of a change) or applying approved audit fixes: use the `edit-all` skill, i.e. follow `kamma/edits/guide.md`.
 - The guide links to rules in this file by name and section (guide → Rules in AGENTS.md): data preservation, clean Markdown, reserved ` / ` and `— `, no line numbers, key verification, translation brackets, sutta links. When you rename, move, add or remove one of these rules, update those links.
+- Shared files: `kamma/edits/common.md` (rules and steps for both repos), `learnings.md` and `improvements.md` live here and are symlinked into study-tools (`../sasanarakkha/study-tools`); edit them here. `kamma/edits/guide.md` and the `edit-all` skill are local to each repo. When you improve this skill, check whether the sibling skill in study-tools needs the same change (see `common.md`).
 
 ## Sutta Links
 - Every sutta/Vinaya reference must use `https://s.dhamma.gift/...`; the old `find.dhamma.gift/bw/` host is dead (GitHub #9). Never hand-write a URL shape — the mapping rules (mn/dn page-per-sutta, sn/an `#<id>`, `/kn/...` for snp/ud/kp/dhp/thag/thig/iti, and the Vinaya renames sn→ss, an→as, `bu-pt` → `pm3..pm9`) live in `kamma/tech.md` → Sutta links and in `scripts/rewrite_sutta_links.py`. Re-verify with `uv run python scripts/check_sutta_links.py` (network; cached in `temp/`).
@@ -67,6 +68,5 @@ All files placed in `scripts/cl/` MUST be made executable with `chmod +x` immedi
 5. `uv run pytest tests/test_<feature>.py -v` (for affected tests)
 
 **Do NOT report completion until all checks pass.** This is non-negotiable. Do not skip or defer these. Pyrefly warnings count as failures unless explicitly approved by the user. Type safety is mandatory, not optional.
-- **Verification:** Write tests for accurate data output (not UI components). Readme MUST be updated.
-- **Research:** Always perform Google Search for framework/OS quirks.
-- **Sync Tracking:** Only track and update exporters in the sync registry that contain localized data (Russian, SBS, or DPS-specific).
+- **Verification:** Write tests for accurate data output (not UI components). Update the README when a regularly run script is added or changed (see Script Registry).
+- **Research:** Search the web for framework/OS quirks.

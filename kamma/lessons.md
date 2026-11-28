@@ -43,3 +43,5 @@
 - 2026-11-26 [WORKFLOW] moving scripts across folders (git mv) changes repo-root detection (`parents[N]`) and cross-repo symlinks; grep every old path and run the script from another cwd before declaring done
 - 2026-11-27 [WORKFLOW] a byte-identical output proof cannot show a weakened check when the real data has zero cases of it (0 brace cells hid that the shared `strip_annotations` stopped flagging braces); add a synthetic-input test for each gate when merging two forks
 - 2026-11-27 [POSITIVE] the fresh-session review plus CodeRabbit found 3 real regressions (reflx prefix, brace gate, unparenthesised `where`); each got a test that fails with the fix stashed and passes with it
+- 2026-11-28 [POSITIVE] splitting a guide into a shared repo-neutral file plus local guides worked with a coverage table (every old rule sentence mapped to exactly one new file) and a backtick-path and `--help` flag check in both repos
+- 2026-11-28 [WORKFLOW] a fresh-session review found numbered steps 1, 2, 3, 5, 6 that Markdown renders as 1–5; label steps "Step N" when a list skips numbers
