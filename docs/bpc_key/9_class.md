@@ -484,9 +484,9 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | bhante | noun | masc.voc.sg | venerable sir | √bhū･1 a (be, become) |
 | rājagahaṃ | noun | nt.acc.sg | Rājagaha | |
 | gantuṃ | verb | inf | to go [to] | √gam･1 a (go) |
-| tassa | pron | masc.gen.sg | of that | |
+| tassa | pron | masc.dat.sg | to that | |
 | me | pron | 1st.dat.sg | to me | |
-| rājagahassa | noun | nt.gen.sg | to Rājagaha | |
+| rājagahassa | noun | nt.dat.sg | to Rājagaha | |
 | maggaṃ | noun | masc.acc.sg | the way; the path | √magg･1 a (seek, search) |
 | upadisā'ti | verb | imp.2nd.sg + end quote | show; point out | √dis･1 a (point out, explain) |
 
