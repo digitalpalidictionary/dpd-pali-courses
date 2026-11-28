@@ -33,7 +33,7 @@ If a script is intended to be run regularly (e.g., generators, verifiers, cleanu
 All files placed in `scripts/cl/` MUST be made executable with `chmod +x` immediately after creation.
 
 ## Output & Debugging
-- Use `tools/printer.py` for all script output: `pr.green_tmr("task")` → `pr.yes("ok")` on success (`green_tmr` keeps "ok" and the timing on the same line; plain `pr.green` adds a newline and never starts the timer), `pr.no(f"{n} files")` + `pr.amber(f)` per item on failure. Collect per-item warnings during the step and print them after `pr.yes`/`pr.no`, never between `green_tmr` and the result. No bare `print()`. Shell scripts have no `echo` step labels.
+- Use `tools/printer.py` for all script output: `pr.green_tmr("task")` → `pr.yes("ok")` on success (`green_tmr` keeps "ok" and the timing on the same line; plain `pr.green` adds a newline and never starts the timer), `pr.no(f"{n} files")` + `pr.amber(f)` per item on failure. Collect per-item warnings during the step and print them after `pr.yes`/`pr.no`, never between `green_tmr` and the result. No bare `print()`. Shell scripts have no `echo` step labels. (Same rule in `../sasanarakkha/study-tools/AGENTS.md` → Python Coding Standards and `../dpd-db/AGENTS.md` → Tools/printer.py; change all three.)
 - Use `icecream` (`from icecream import ic`) for debug output, not `print()`.
 
 ## Key Verification
