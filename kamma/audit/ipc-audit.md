@@ -15,7 +15,7 @@ Markup note (2026-11-29): the six course folders were converted to plain Markdow
 | Check | How | Result |
 | --- | --- | --- |
 | Freeze of the old audit | `git show HEAD:kamma/audit/ipc-audit.md` into `kamma/audit/scratch/ipc/old-audit.md`, each row of sections A–H numbered | 492 ids: A 72, B 61, C 60, D 82, E 41, F 121, G 0, H 55 |
-| Mechanical checks | `uv run python kamma/audit/scripts/mech_checks.py docs/ipc --folder-footnotes --links-out kamma/audit/scratch/ipc/links.txt` | 2 table column mismatches, 24 index/H1 differences (0 after the 2026-11-29 H1 cleanup), footnotes 23 refs / 23 defs, 5 "raw HTML" lines (false positives), 1 file without a final newline (Mechanical detail, M1–M4) |
+| Mechanical checks | `uv run python kamma/audit/scripts/mech_checks.py docs/ipc --folder-footnotes --links-out kamma/audit/scratch/ipc/links.txt` | 2 table column mismatches, 0 index/H1 differences, footnotes 23 refs / 23 defs, 5 "raw HTML" lines (false positives), 1 file without a final newline (Mechanical detail, M1–M4) |
 | Non-sutta links | `curl -s -o /dev/null -w '%{http_code}' -L --max-time 15 <url>` for each link not on `s.dhamma.gift` | 2 links: 1 returns 404 (row in G), 1 Google Form skipped (M5) |
 | Sutta links | `uv run python scripts/check_sutta_links.py docs/ipc` | 37 links / 23 pages, all pass |
 | Full read of every file | Line by line, by the main session, 10 class slices and 1 cross-file slice; the guide's "What to look for" list and categories A–I applied to each | Done; every slice file ends with its checklist note. 727 rows before the DPD round |
@@ -242,7 +242,7 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_24/6_app.md:50, 51, 52 | `dass**āvito**` / `dass**āvissa**` / `dass**āvini**` | The masculine and neuter columns should match in the oblique cases, but each lists a different set (`-āvito` only nt. abl., `-āvissa` only nt. gen., `-āvini` only masc. loc.); no voc. row (the class 18 tables have `8.voc`) (old B37) | Align the two columns. DPD 2026-11-25: the `ī adj` pattern has the same masc/nt gaps, so the course matches DPD; only the missing voc row remains (masc -ī/-ino, fem -inī/-iniyo, nt -i/-iṃ/-ini) | 8 |
 | class_24/2_irreg_pass.md:25, 27 | `\| √ci \| to gather \| (ī)ya \|` / `\| √lu \| to reap \| (i)ya \|` | The same lengthening in two notations; `√su` appears again on lines 51–52 with plain `ya` (old B38) | One notation | 7 |
 | class_24/2_irreg_pass.md:93, 94 | `\| √**ph**ar \| to pervade \| pp \| **phu**ṭa \|` / `\| √**bha**r \| to support \| adj \| pa**bhu**ti \|` | Listed under `va \> vu`, but they are `pha > phu` and `bha > bhu` (old B41) | A separate heading, or a note | 6 |
-| class_25/5_taddh_2.md:1 | `# *a (dyed with)` | The page that holds all the taddhita suffixes has the first suffix as its H1, so the indexes list the page as `*a (dyed with)` (index.md:121, class_25/index.md:7) (old B44). 2026-11-29: the escaped asterisk was removed from the H1, and the index generator now keeps a leading single asterisk | Give the page a title; make the suffix an H2 | 9 |
+| class_25/5_taddh_2.md:1 | `# *a (dyed with)` | The page that holds all the taddhita suffixes has the first suffix as its H1, so the indexes list the page as `*a (dyed with)` (index.md:121, class_25/index.md:7) (old B44) | Give the page a title; make the suffix an H2 | 9 |
 | class_25/1_deriv.md:7 | `These suffixes are called **Derivatives,**` | Derivatives are the resulting words, not the suffixes (line 9 uses the word that way; 4_taddh.md:19 again says "Secondary derivatives are suffixes") (old B45) | Reword | 6 |
 | class_24/1_pass.md:53 | `\| √dhar+ \*e \| to carry \| iya \| dh**ā**riya \| dhāriyati[^21] \| is carried \|` | A causative passive in the plain `Root + iya` table, before causative passives are taught (5_caus_pass.md) | Move it, or add a note | 6 |
 | class_26/1_having.md:27, 31 | `### ila (having, possessing)` / `kumbh**īla**` | Suffix `ila`, result `īla` (old B48) | A note, or a separate suffix | 7 |
@@ -376,7 +376,7 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_23/1_prefix.md:25 | `e.g. √raj 3 ya (desire)` | The notation differs from lines 13 and 37 (`√bhā (to shine)`) (old F86) | `√raj (to desire)` | 7 |
 | class_23/21_nipata.md:34 | `**in full view, in sight, in view, manifestly, visibly.**` | The only meaning line with a full stop; in files 2–19 only the main meanings are bold, here every line is fully bold (old F88) | Align. Done 2026-11-25: full stop removed; left: which senses to bold | 8 |
 | class_23/1_prefix.md:7, 19 | `**1. dhātv’atth’ānuvattaka**` / `**2. dhātv’atthabādhaka**` | Elision apostrophe before `ānuvattaka`, none before `bādhaka` / `visesaka` (correct as sandhi marks, but the three names look unlike) | Accept, or write all three without apostrophes | 5 |
-| class_23/1_prefix.md:1; class_23/21_nipata.md:1; class_21/4_pres.md:1 | `# Prefixes (upasagga)` / `# Some Adverbs (nipāta) used as Prefixes` / `# Present Tense (vattamānā)` | The Pāli term in the H1 was plain in classes 18 and 23, italic in classes 16, 17, 19, 21, 22; `used as` in lower case. Done 2026-11-29: every H1 is plain, so only `used as` remains | None for the italics; `used as` is still lower case | 6 |
+| class_23/21_nipata.md:1 | `# Some Adverbs (nipāta) used as Prefixes` | `used as` is lower case | `Used as`, or accept | 6 |
 | class_23/8_abhi.md:9; class_23/2_aa.md:7 | `offers; presents` / `plucks out, uproots` | Synonyms are separated by `;` in some rows and `,` in others (all files 2–20) | One separator | 6 |
 | class_23/15_pati.md:14; class_23/19_sam.md:11; class_23/22_dur_su_nir.md:14 | `practices` / `recognizes` / `discolored` | US spellings (UK elsewhere: class_18/2_as_ya.md:64 `analysing`) (old F91) | owner decision | 6 |
 | class_23/3_ati.md:3; class_23/18_vi.md:3 | `**beyond**, across, **over**` / `apart, away, without, separately` | Files 2–19 bold the commonest meanings; 18_vi.md (and 7_api.md apart from one word) has no bold | Bold the main meanings of `vi-` | 6 |
@@ -490,7 +490,7 @@ Counts from `mech_checks.py docs/ipc --folder-footnotes`, the link checks and th
 
 ### M2. Index link text vs page H1
 
-No difference: every index link text equals its page H1. At the audit the script reported 24 (12 pages, each counted twice) — three H1s had broken italics and nine only dropped the italics in the index; making every H1 plain closed them all on 2026-11-29.
+No difference: every index link text equals its page H1.
 
 ### M3. Footnotes
 
