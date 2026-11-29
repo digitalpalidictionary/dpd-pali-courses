@@ -51,6 +51,7 @@ Final file: one table per category, `| Location | Current | Problem | Suggested 
 - **Current:** verbatim from the source, in backticks, so it can be grep-checked. Never paraphrase inside backticks. Use `…` to skip text. A table pipe is written `¦` in slice files and converted to `\|` by the merge.
 - **Suggested:** the exact replacement text or value, so the owner can accept it without further research. Pointing at a problem is not enough: a finding without a concrete suggestion (`(?)`, "check this", "unclear") cannot be approved or applied. Use `DPD lookup` / `verify` / `owner decision` only when the fix really cannot be known from the sources, and say what must be looked up or decided. If no clear suggestion can be made, put the row under category H, not A–F.
 - **Conf.:** 1–10. Below 8 means "check before changing".
+- **Resolved findings are deleted, not marked.** A row that is fixed leaves the file, so the audit lists only what is still open. Keep a resolution note inside the row only while part of the finding is open (`Done <date> …; left: …`), and delete the row once nothing is left.
 
 ## Categories
 
