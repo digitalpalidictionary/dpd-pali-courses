@@ -19,8 +19,8 @@ This guide and `kamma/audit/scripts/` are shared by several projects. They live 
    - table column counts
    - headings (missing, late or multiple H1, level jumps)
    - footnote references vs definitions (per file; add `--folder-footnotes` where ids are numbered across the whole folder)
-   - stray characters (tabs, NBSP, zero-width, Cyrillic, non-NFC), odd `**`, trailing spaces, raw HTML other than `<br>`
-   - counts for conventions: arrows, straight vs curly quotes, `ṁ` vs `ṃ`, `Pāli` vs `Pāḷi`, `<br>`, `{: … }` attribute markup
+   - stray characters (tabs, NBSP, zero-width, Cyrillic, non-NFC), odd `**`, trailing spaces, raw HTML
+   - counts for conventions: arrows, straight vs curly quotes, `ṁ` vs `ṃ`, `Pāli` vs `Pāḷi`, spaced ` / ` (a line break in a stacked table cell), `{: … }` attribute markup
 
    Add the project's own checks where they exist (see Scripts → Project-specific checks).
 2. **Line-by-line read, one slice at a time.** A slice is one or two files, about 500–1 000 lines. Print the files with line numbers and blank lines dropped (`grep -n "" file | grep -v "^[0-9]*:$"`).
@@ -80,7 +80,7 @@ Content:
 
 Format:
 - Italic or bold closing on the wrong side of a bracket: `(*term)*`.
-- Bold that cuts a consonant cluster (`phuṭ**ṭha**`), covers a neighbouring letter, or spans a `<br>`, a quote mark or a full stop.
+- Bold that cuts a consonant cluster (`phuṭ**ṭha**`), covers a neighbouring letter, or spans a ` / ` line break, a quote mark or a full stop.
 - A table whose first data row is the header row; header labels not above their columns.
 - Numbered lists: `1.` after a blank line continues the previous list; `1,1,1,2,3` renders flat.
 - Straight apostrophes and quotes among curly ones; `ṁ` among `ṃ`; `-` vs `–`; `...` vs `…`.
@@ -91,7 +91,7 @@ Format:
 
 ## Recurring owner decisions (do not decide these in the audit)
 
-- `<br>` in table cells and `{: .align-right }` versus the "no raw HTML in sources" rule.
+- Raw HTML used for layout (a line-break tag in a table cell, `{: .align-right }`) against the project's plain-Markdown rule: settled for the six English course folders — a stacked cell uses ` / `, an attribution starts with `— ` (`kamma/tech.md` → Clean markup conventions) — and still open in sources that have not been converted.
 - `Pāli` or `Pāḷi` in running text.
 - Kaccāyana citation style.
 - UK or US spelling.

@@ -39,7 +39,7 @@ Key table format (what edits touch): row `| word | pos | grammar | gloss | root 
 - Split cells on `|` (not ` | `): rows with an empty root cell end `| |`.
 - Root cells use DPD style `√kar 7 \\*e (do, make)` (the `･`/`×` mark is removed in BPC and IPC), not bare `√kar`.
 - Causatives: POS `verb.caus`, grammar without "caus" (e.g. `opt.3rd.sg`).
-- Keep `<br>` and backslash escapes verbatim; do not lose the trailing `|`.
+- Keep backslash escapes (`\\#`, `\\*`, `\\|`) and a table cell's spaced ` / ` (a line break) verbatim; do not lose the trailing `|`.
 """
 
 import argparse

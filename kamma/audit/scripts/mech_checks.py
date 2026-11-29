@@ -15,7 +15,7 @@ from pathlib import Path
 
 PAT = {
     "ṁ": "ṁ", "straight '": "'", "curly ’": "’", "curly ‘": "‘", 'straight "': '"',
-    "curly “”": "[“”]", "<br>": "<br>", "...": r"\.\.\.", "…": "…", " - ": " - ",
+    "curly “”": "[“”]", " / ": r" / ", "...": r"\.\.\.", "…": "…", " - ": " - ",
     "–": "–", "—": "—", "Pāli": r"Pāli\b", "Pāḷi": "Pāḷi", "{:": r"\{:", "→": "→", ">": r"\\>",
     "lit:": r"lit:", "lit.": r"lit\.", "･": "･", "×": "×",
 }  # fmt: skip
@@ -169,8 +169,8 @@ for f in files:
             print(f"HEADING JUMP {rel(f)}:{i} h{prev}->h{n}")
         prev = n
     for i, line in enumerate(txt.splitlines(), 1):
-        if re.search(r"<(?!br>)(?!http)[a-zA-Z/][^>]*>", line):
-            print(f"RAW HTML (not br) {rel(f)}:{i}: {line[:70]!r}")
+        if re.search(r"<(?!http)[a-zA-Z/][^>]*>", line):
+            print(f"RAW HTML {rel(f)}:{i}: {line[:70]!r}")
         if re.search("&\\w+;| ", line):
             print(f"ENTITY/NBSP {rel(f)}:{i}")
         if "\t" in line:

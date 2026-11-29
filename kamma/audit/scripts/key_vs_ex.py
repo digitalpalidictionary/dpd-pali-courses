@@ -51,7 +51,7 @@ def flat(d: dict[tuple[str, int, int], tuple[int, str]]) -> list[tuple[int, int,
     return [(k[1], v[0], v[1]) for k, v in sorted(d.items(), key=lambda kv: kv[1][0])]
 
 
-BREAK = r"<br>|\s+/\s+|\n"
+BREAK = r"\s+/\s+|\n"
 
 
 def norm(t: str) -> str:
@@ -89,7 +89,7 @@ for f in files:
 print(
     "items compared",
     tot,
-    "different after normalising quotes, bold, <br> spacing, ṁ:",
+    "different after normalising quotes, bold, line-break spacing, ṁ:",
     diff,
 )
-print("label / <br>-spacing differences:", len(fmt), " ".join(fmt))
+print("label / line-break differences:", len(fmt), " ".join(fmt))

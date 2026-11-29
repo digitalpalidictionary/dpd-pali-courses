@@ -6,7 +6,9 @@ No file in `docs/` was modified. This is a findings list only.
 
 This file replaces the audit of 2026-11-12 (started 2026-11-10), which was written before `kamma/audit/audit-guide.md` existed and without any DPD lookup. It is the result of two passes over every slice: a fresh read by the guide's full checklist, and a re-check of every row of the old audit. A row that comes from the old audit ends its `Problem` with `(old <id>)`; the ids were given to the old rows by category and order (`A1`, `A2`, …) when the old file was frozen.
 
-Related to #6 Course enhancement with AI
+Related to #6 Course enhancement with AI when commit add refference to that issue!
+
+Markup note (2026-11-29): the six course folders were converted to plain Markdown on 2026-11-14 — a stacked table cell uses ` / `, the sentence of a numbered item sits on an indented line under its header, an attribution starts with `— `, and attribute lists are gone (`kamma/tech.md` → Clean markup conventions). Rows that quoted the old markup are re-anchored to the current text; the rest of the file records the audit of 2026-11-13.
 
 ## Method and limits
 
@@ -24,7 +26,7 @@ Related to #6 Course enhancement with AI
 | Excerpt check | `uv run python kamma/audit/scripts/verify_rows.py docs/ipc …` on every slice file and on this file: each backtick excerpt in `Current` searched in the cited file within 2 lines of the cited line | OK 1037, FAIL 0 (slices and final); 0 rows with no source file |
 | Merge | `uv run python kamma/audit/scripts/merge_audit.py kamma/audit/scratch/ipc/merge.toml` | This file |
 
-Fresh-pass checklist (items the old audit had not applied): root spelling against DPD; `pati`/`paṭi` in analysis vs result; examples that do not illustrate their own heading; summary and reference tables against the lesson tables; paradigm cells; quoted verses (spelling, label vs link anchor); number statements against a count of the items; one word glossed in different ways; bold cutting a cluster or spanning `<br>`, quotes or full stops; `(*term)*`; list numbering; heading drift; hard wraps; lower-case sentence starts; the new mechanical items (footnotes, NBSP, zero-width and non-NFC characters, heading levels, convention counts); category I.
+Fresh-pass checklist (items the old audit had not applied): root spelling against DPD; `pati`/`paṭi` in analysis vs result; examples that do not illustrate their own heading; summary and reference tables against the lesson tables; paradigm cells; quoted verses (spelling, label vs link anchor); number statements against a count of the items; one word glossed in different ways; bold cutting a cluster or spanning a ` / ` line break, quotes or full stops; `(*term)*`; list numbering; heading drift; hard wraps; lower-case sentence starts; the new mechanical items (footnotes, NBSP, zero-width and non-NFC characters, heading levels, convention counts); category I.
 
 Not verified:
 
@@ -46,7 +48,6 @@ Overall confidence: 9/10 that the quoted text is where the row says (scripted). 
 These are not decided in the audit; the rows say `owner decision`, or give both options:
 
 - `# Homeless work` as the title of all 13 home-work pages: intended or not.
-- `<br>` in table cells (136 occurrences) and `{: .align-right }` (4, in `class_20/6_ex.md`) versus the "no raw HTML in sources" rule.
 - `Pāli` (53 times) or `Pāḷi` (once, class 18) in running text.
 - One term for the `-tvā` / `-ya` form: `ger.` / gerund or `abs.` / absolutive. The key has the same drift (`ipc-key-audit.md`), so one decision serves both.
 - Kaccāyana citation style (three styles; counts in the F row of the cross slice).
@@ -55,6 +56,8 @@ These are not decided in the audit; the rows say `owner decision`, or give both 
 - The right address for the dead link in `class_28/3_home_work.md:17`.
 - The two numbering series in `class_17/index.md`.
 - One fixed English rendering per sense for the terms that recur with several (`āsava`, `hirottappa`, `domanassa`, `bhagavā`, `tathāgata`); a short course glossary would hold them. The key audit asks the same for `bhagavā` and `tathāgata`.
+
+Settled since the audit: stacked table cells and right-aligned attributions — a spaced ` / ` in a table cell is a line break and an attribution starts with `— ` (`AGENTS.md` → Project Principles; `kamma/tech.md` → Clean markup conventions). The six course folders were converted on 2026-11-14; no raw layout markup is left in `docs/`.
 
 ## What the DPD round changed
 
@@ -322,11 +325,11 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | Location | Current | Problem | Suggested | Conf. |
 | --- | --- | --- | --- | --- |
 | class_16/10_vowel_8.md:34 | `kālass’ev**a v**uṭṭhahanto` | Bold spans a space, and the sandhi result is written as two words | `kālass’eva**v**uṭṭhahanto`. Checked 2026-11-25: CST has only `kālasseva uṭṭhahantova`; the v-form cannot be confirmed | 7 |
-| class_17/15_nig_8.md:18 | `ariya-<br>saccāna**ṃ**` | `<br>` and a hyphen inside a word (old E6) | owner decision (`<br>` in cells) | 7 |
+| class_17/15_nig_8.md:18 | `ariya- / saccāna**ṃ**` | The cell stacks a compound across two lines with ` / ` and keeps the hyphen, so the word is split mid-word (old E6) | Keep the word whole on one line, or drop the hyphen; owner decision | 7 |
 | class_17/9_nig_2.md:25 | `\| **k** \| **kh** \| **g** \| **gh** \| **ṅ** \|` | The letter row is a data row of five cells above rows whose cells mean something else (word, word, result, gloss); the same in the four tables below (lines 36, 49, 58, 69) | Put the letters in the heading line, e.g. `**ṃ + k kh g gh ṅ \> ṅ**` | 6 |
 | class_18/1_phonetic.md:17 | `1.  **Assimilation** happens` | Follows the list of lines 5–15 with only blank lines between, so Markdown continues that list and renders it as item 7 (old E7) | Separate it with a paragraph or heading, or drop the numbers | 8 |
 | class_18/11_ex.md:11, 24 | `\| \|` | A lone one-cell row after each table (mech-output: cols 1 != 4) (old E14) | Remove, or accept as a spacer | 7 |
-| class_20/6_ex.md:8, 13, 18, 23 | `{: .align-right }` | attr_list markup in the source; the only file in `docs/ipc` that has it (project rule: clean Markdown) (old E20) | owner decision | 7 |
+| class_20/6_ex.md:7, 11, 15, 19 | `— [AN3.79](https://s.dhamma.gift/an/an3/index.html#an3.78)` | Resolved 2026-11-14: the four attribute-list markers became `— ` attribution lines; neither this file nor `docs/ipc` holds attribute markup now (project rule: clean Markdown) (old E20) | None | 9 |
 | class_23/23_home_work.md:5, 12 | `3.  In the exercises, break up every verb and participle into` / `e.g. viññāṇaṃ : vi + √ñā + aṇa vi + √ñā 5 nā (know) + aṇa + aṃ` | The continuation lines (6–14) are not indented under item 3; line 12 runs two analyses together; space before the colon (old E25) | Restructure | 8 |
 | class_23/23_home_work.md:14 | `*object(s)* and \*predicate\*` | The escaped asterisks print literally; the intended styling is unclear (old E26) | verify the intent | 7 |
 | class_25/5_taddh_2.md:129 | `\| \| \| \| belonging to the ... \|` | The only table in the file with text in the header row; `...` | Move the phrase to the heading on line 127 | 6 |
@@ -409,10 +412,10 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_24/3_caus.md:53; class_18/1_phonetic.md:47 | `\| abs \| **bhāve**tvā \| having developed \|` / `(ger. descending)` | The `-tvā` / `-ya` form has two names across the course: `ger.` 11 times (class 18: 10, class 17: 1) and `gerund` 4 times; `abs.` twice (classes 17, 18), `abs` once (class 24), `absolutive` once (class 18) | owner decision (one term) | 8 |
 | class_17/3_cons_1.md:21; class_24/2_irreg_pass.md:81; class_28/1_kita_1.md:45 | `masc. impurity` / `\| f \| **vu**ddhi \|` / `\| **masc** \| 77 \|` | Gender labels across the course: `masc.` 16 and `m.` 11, `fem.` 8 and `f.` 13 (class 17), bare `m` / `f` / `nt` (class 24), `masc` / `fem` / `nt` (class 28), `m.n.s` (class 16 homework) | One set of abbreviations | 7 |
 | class_20/2_bahub.md:135; class_25/5_taddh_2.md:79; class_27/3_kita.md:78; class_17/8_nig_1.md:35 | `(a traveller)` / `traveler` / `trained, practised` / `often practiced in this way` | UK and US spellings side by side. US: `practiced` (2), `practices` (verb), `recognize(s)` (5), `analyze`, `discolored`, `traveler`, `realized`, `memorizer`. UK: `practised` (4), `recognise`, `analysing`, `traveller` (2), `realised`, `criticises`, `organised`, `honour`, `flavour`, `skilful` | owner decision (UK or US) | 8 |
-| class_21/10_sum.md:44; class_17/15_nig_8.md:18 | `ante<br>re` / `ariya-<br>saccāna**ṃ**` | `<br>` occurs 136 times in classes 17, 18, 20, 21, 22 and 24 (mech_checks), against the "no raw HTML in sources" rule; `{: .align-right }` 4 times in class_20/6_ex.md | owner decision (`<br>` and `{: }` in sources) | 7 |
+| class_21/10_sum.md:44; class_17/15_nig_8.md:18 | `ante / re` / `ariya- / saccāna**ṃ**` | Resolved 2026-11-14: the line-break markup was converted to the stacked-cell ` / ` convention, so the same break now reads the same way everywhere and `docs/ipc` holds no raw layout markup | None | 9 |
 | class_16/1_sandhi.md:13; class_21/2_voices.md:85; class_25/3_anub.md:15 | `**euphonic combination** — sounds merging` / `reflexive meaning - sometimes` / `Please note - when` | Sentence dashes are `—` in classes 16–18 (60 with the index titles), ` - ` in 37 places (classes 16–25) and `–` in 27 (classes 20, 21, 23) | One dash for each use | 7 |
 | index.md:69; class_21/4_pres.md:1 | `- [Present Tense (vattamānā)](class_21/4_pres.md)` / `# Present Tense (vattamānā)` | mech_checks listed 24 index links whose text differed from the page H1. Three H1s had a markup defect (rows on class_16/2_vowel.md:1, class_17/2_cons.md:1, class_19/1_comp.md:1); in the other 9 pages (classes 21, 22, 28; root and class index each) the index dropped the italics. Done 2026-11-29: every H1 is plain, so all 24 now match | None | 5 |
-| class_23/23_home_work.md:24; class_24/7_home_work.md:19; class_16/13_home_work.md:40 | `Verbal Prefixes 514 - 522 (p118-122)` / `Passive Voice (481-490)<br>Causative Verbs (491-497)` / `Vowel Sandhi p6-12` | The Extra Reading tables give references seven ways (page, paragraph, chapter; `p6-12`, `p12 - 14`, `(para 405 - 438)`, `(481-490)`, `Chapter 12`); the Perniola and Māgadhabhāsā rows stop after classes 22 and 18 | One reference style; state page or paragraph | 6 |
+| class_23/23_home_work.md:24; class_24/7_home_work.md:19; class_16/13_home_work.md:40 | `Verbal Prefixes 514 - 522 (p118-122)` / `Passive Voice (481-490) / Causative Verbs (491-497)` / `Vowel Sandhi p6-12` | The Extra Reading tables give references seven ways (page, paragraph, chapter; `p6-12`, `p12 - 14`, `(para 405 - 438)`, `(481-490)`, `Chapter 12`); the Perniola and Māgadhabhāsā rows stop after classes 22 and 18 | One reference style; state page or paragraph | 6 |
 
 ## G. Links
 
@@ -481,7 +484,7 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_17/5_cons_3.md:23; class_20/2_bahub.md:77; class_21/2_voices.md:73 | `([SNP43](https://s.dhamma.gift/kn/snp/index.html#snp4.5))` / `([TH261](https://s.dhamma.gift/kn/thag/index.html#thag18.1))` / `[DHP131](https://s.dhamma.gift/kn/dhp/index.html#dhp129)` | The labels use running numbers (`SNP43`, `TH261`, verse `DHP131`) and the anchors chapter numbers; this follows the link rules in `kamma/tech.md` and all 37 links pass `check_sutta_links.py`. A reader cannot tell from `SNP43` that Snp 4.5 is meant | None, or labels like `Snp 4.5` | 5 |
 | index.md:135; class_28/index.md:5 | `- [Less Frequent kita](class_28/2_kita_less.md)` / `- [Homeless work](3_home_work.md)` | The root index leaves out the homework page of all 13 classes, so that is by design; the one page missing by mistake is `class_21/1_review_verbs.md` (p01) | None for the homework pages | 7 |
 | class_16/12_vowel_ref_table.md:6 | `a\<i` | mech_checks reports "RAW HTML" on lines 6, 7, 10, 13, 14 of this file; these are escaped `\<` arrows, not HTML (false positive) | None | 9 |
-| class_16/7_vowel_5.md:67; class_17/1_alphabet_analys.md:51 | `udak**o**mi[^1]` / `Nasals[^3]<br>(*nāsika*)` | Footnote ids run across the whole course (1–23, 23 references and 23 definitions, checked with `--folder-footnotes`), so a file that starts at `[^3]` is by design | None | 9 |
+| class_16/7_vowel_5.md:67; class_17/1_alphabet_analys.md:51 | `udak**o**mi[^1]` / `Nasals[^3] / (*nāsika*)` | Footnote ids run across the whole course (1–23, 23 references and 23 definitions, checked with `--folder-footnotes`), so a file that starts at `[^3]` is by design | None | 9 |
 
 ## Resolved by #7 (2026-11-17)
 
@@ -530,22 +533,22 @@ Counts from `mech_checks.py docs/ipc --folder-footnotes`, the link checks and th
 - 436 lemmas looked up in one run; output in 837 lines.
 - 18 are not DPD headwords: `ajjaṇhe`, `ajjhabhāsatha`, `antaṭṭha`, `āpo`, `bhuvādigaṇa`, `daṇḍapāṇi`, `duppativijjha`, `iddhika`, `jānipati`, `kāmāni`, `koti`, `mātāpitu`, `nvajja`, `samādhīyati`, `sañchavi`, `thāma`, `tiṭṭhāti`, `vimuccita`. Most are inflected forms or the variant that was being compared with a headword; those that are course spellings (`bhuvādigaṇa`, `duppativijjha`, `koti`, `tiṭṭhāti`, `vimuccita`, `nvajja`, `jānipatī`, `antaṭṭha`) have rows.
 
-### M7. Convention counts
+### M7. Convention counts (re-measured 2026-11-29)
 
 | Item | Total | Where |
 | --- | --- | --- |
-| `ṁ` | 6 | class 16 (5), class 20 (1) |
-| straight `'` | 11 | classes 17–20, 22, 24, 25 |
-| curly `’` | 100 | classes 16–26 |
-| straight `"` | 4 | class 24 |
-| curly `“”` | 195 | all classes and the index |
-| `<br>` | 136 | classes 17 (27), 18 (54), 20 (1), 21 (22), 22 (5), 24 (27) |
-| `{:` | 4 | class 20 |
-| `...` / `…` | 7 / 13 | `...` classes 16, 20, 21, 25; `…` classes 20, 21, 24 |
-| ` - ` / `–` / `—` | 37 / 27 / 60 | ` - ` classes 16–23, 25; `–` classes 20, 21, 23; `—` classes 16–18 and the index |
-| `Pāli` / `Pāḷi` | 53 / 1 | `Pāḷi` once, class 18 |
-| `\>` | 525 | classes 16–27; no `→` |
-| `lit.` / `lit:` | 39 / 0 | |
+| `ṁ` | 5 | class 16 |
+| straight `'` | 1 | class 20 |
+| curly `’` | 110 | classes 16–26 |
+| straight `"` | 0 | none |
+| curly `“”` | 206 | all classes and the index |
+| ` / ` | 145 | 120 inside a table cell (a line break in a stacked cell), in every class but 16 and 26, and the index; the rest is prose punctuation |
+| `{:` | 0 | none |
+| `...` / `…` | 0 / 20 | `…` classes 16, 20, 21, 24, 25 |
+| ` - ` / `–` / `—` | 13 / 51 / 64 | ` - ` classes 16, 18–20, 23, 25; `–` classes 17, 20–23; `—` classes 16–18, 20 and the index |
+| `Pāli` / `Pāḷi` | 54 / 1 | `Pāḷi` once, class 18 |
+| `\>` | 532 | classes 16–27; no `→` |
+| `lit.` / `lit:` | 41 / 0 | |
 
 The Kaccāyana citation styles, the `ger.` / `abs.` terms, the gender abbreviations and the UK / US spellings are counted in the F rows of the cross slice.
 
