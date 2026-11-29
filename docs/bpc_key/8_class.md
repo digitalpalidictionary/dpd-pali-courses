@@ -143,7 +143,7 @@
 | --- | --- | --- | --- | --- |
 | vineyya | verb | abs | having removed, removing | √nī 1 a (lead, carry) |
 | loke | noun | masc.loc.sg | in the world | √lok 8 \*e (look) |
-| abhijjhādomanassaṃ | noun | nt.acc.sg | craving and mental suffering | |
+| abhijjhādomanassaṃ | noun | masc.acc.sg | craving and mental suffering | |
 
 **Removing craving and mental suffering towards the world.**
 

@@ -24,7 +24,7 @@
 | daṇḍassa | | | |
 | |
 
-**√tas 1 a (shake, be fearful) ; tas + a \> tasa ; tasa + nti \> tasanti**
+**√tas 1 a (tremble, fear) ; tas + a \> tasa ; tasa + nti \> tasanti**
 
 3. [MN27](https://s.dhamma.gift/mn/mn27/index.html)
    tathāgate saddhaṃ **paṭilabhati**
@@ -51,7 +51,7 @@
 | pāpuṇāti | | | |
 | |
 
-**√ap 4 uṇā (reach) ; √ap + uṇā \> apuṇā ; pa + apuṇā + ti \> pāpuṇāti**
+**√ap 4 uṇā (reach, attain) ; √ap + uṇā \> apuṇā ; pa + apuṇā + ti \> pāpuṇāti**
 
 5. [DHP354](https://s.dhamma.gift/kn/dhp/index.html#dhp334)
    sabbarasaṃ dhammaraso **jināti**
@@ -63,7 +63,7 @@
 | jināti | | | |
 | |
 
-**ji 5 nā (conquer) ; √ji + nā \> jinā ; jinā + ti \> jināti**
+**√ji 5 nā (conquer) ; √ji + nā \> jinā ; jinā + ti \> jināti**
 
 6. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
    so ‘idaṃ dukkhan’ti yathābhūtaṃ **pajānāti**
@@ -105,7 +105,7 @@
 | āmantayati | | | |
 | |
 
-**√mant 8 aya (counsel, talk privately) ; mant + aya \> mantaya ; ā + mantaya + ti \> āmantayati**
+**√mant 8 aya (counsel, invite) ; mant + aya \> mantaya ; ā + mantaya + ti \> āmantayati**
 
 9. [MN39](https://s.dhamma.gift/mn/mn39/index.html) (simpl)
    so kāyaṃ vivekajena pītisukhena **paripūreti**
@@ -119,7 +119,7 @@
 | paripūreti | | | |
 | |
 
-**√pūr 8 e,aya (fill) ; pūr + e \> pūre ; pari + pūre + ti \> paripūreti**
+**√pūr 8 e,aya (fill, fulfil) ; pūr + e \> pūre ; pari + pūre + ti \> paripūreti**
 
 10. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
     sukhaṃ ca kāyena **paṭisaṃvedeti**
@@ -132,7 +132,7 @@
 | paṭisaṃvedeti | | | |
 | |
 
-**√vid 8 e (know, sense, feel) ; √vid + \*e \> vede ; pati + saṃ + vede + ti**
+**√vid 8 \*e (know, sense, feel) ; √vid + \*e \> vede ; pati + saṃ + vede + ti**
 
 11. [SNP22](https://s.dhamma.gift/kn/snp/index.html#snp2.10)
     devā manussā ca sitā tiṭṭhanti

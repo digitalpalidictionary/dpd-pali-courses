@@ -232,7 +232,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | nu kho | ind | interr | does? is? were? | |
 | mayaṃ | pron | 1st.nom.pl | we | |
 | atītam'addhānaṃ | ind | adv | in the past; previously | |
-| nanu | ind | neg+emph | is it not? wouldn't it? | |
+| nanu | ind | interr | is it not? wouldn't it? | |
 | kho | ind | emph | indeed; surely | |
 | ahesumha | verb | aor.1st.pl | we were | √hū 1 a (be) |
 | atītam'addhānaṃ | ind | adv | in the past; previously | |
@@ -283,7 +283,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| seyyathidaṃ | ind | idiom | i.e.; as follows; lit. (like) that like this | |
+| seyyathidaṃ | sandhi | pron+adv+pron | i.e.; as follows; lit. (like) that like this | |
 | cattāro | card | masc.nom.pl | four | |
 | satipaṭṭhānā | noun | masc.nom.pl | foundations of mindfulness | |
 | cattāro | card | masc.nom.pl | four | |

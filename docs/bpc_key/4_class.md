@@ -109,7 +109,7 @@
 **I went from my own village to such and such a village.**
 
 9. [AN5.57](https://s.dhamma.gift/an/an5/index.html#an5.57)
-   byādhi dhammo amhi[^2]
+   byādhi-dhammo amhi[^2]
 
 | | | | |
 | --- | --- | --- | --- |

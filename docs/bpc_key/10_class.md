@@ -231,7 +231,7 @@
 **Just as, monks, a monkey wandering around in a forest, in a woodland…**
 
 12. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
-    puriso passeyya macchagumbaṃ carantaṃ tiṭṭhantaṃ
+    puriso passeyya maccha-gumbaṃ carantaṃ tiṭṭhantaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -502,7 +502,7 @@
 | āyasmā | noun | masc.nom.sg | the venerable | √i 1 a (come, go) |
 | saṅghena | noun | masc.instr.sg | with the community of monks | √ghaṭ 1 a (join together) |
 | samaggo | adj | masc.nom.sg | unified; in concord | |
-| hi | ind | - | for; because / or / indeed; certainly | |
+| hi | ind | conj | for; because | |
 | saṅgho | noun | masc.nom.sg | the community of monks | √ghaṭ 1 a (join together) |
 | sammodamāno | prp | masc.nom.sg | being friendly; on friendly terms | √mud 1 \*a (be soft, be happy) |
 | avivadamāno | prp | masc.nom.sg | not disputing; not quarrelling | √vad 1 a (say, speak) |

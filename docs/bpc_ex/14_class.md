@@ -11,8 +11,8 @@
 | imaṃ | | | | |
 | eva | | | | |
 | kāyaṃ | | | | |
-| viveka-jena | | | | |
-| pīti-sukhena | | | | |
+| vivekajena | | | | |
+| pītisukhena | | | | |
 | abhisandeti | | | | |
 | parisandeti | | | | |
 | paripūreti | | | | |
@@ -63,7 +63,7 @@
 | |
 
 5. [MN152](https://s.dhamma.gift/mn/mn152/index.html)
-   divasaṃ santatte ayokaṭāhe dve vā tīṇi vā udaka-phusitāni **nipāteyya**
+   divasaṃ santatte ayokaṭāhe dve vā tīṇi vā udakaphusitāni **nipāteyya**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -74,7 +74,7 @@
 | vā | | | | |
 | tīṇi | | | | |
 | vā | | | | |
-| udaka-phusitāni | | | | |
+| udakaphusitāni | | | | |
 | nipāteyya | | | | |
 | |
 
@@ -135,7 +135,7 @@
 | abhinanditabbaṃ | | | | |
 | abhivaditabbaṃ | | | | |
 | ajjhositabbaṃ | | | | |
-| eso-eva-anto | | | | |
+| eso + eva + anto | | | | |
 | paṭigha- | | | | |
 | anusayānaṃ | | | | |
 | |

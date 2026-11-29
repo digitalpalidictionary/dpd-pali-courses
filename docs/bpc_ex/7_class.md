@@ -210,7 +210,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | siyā | | | | |
-| kho pana | ind | idiom | | |
+| kho pana | idiom | ind + ind | | |
 | ānanda | | | | (name) |
 | tumhākaṃ | | | | |
 | evaṃ | ind | adv | | |

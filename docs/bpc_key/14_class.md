@@ -227,7 +227,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| adhicittaṃ- | noun | nt.acc.sg | meditation, higher mind | |
+| adhicittaṃ- | noun | nt | meditation, higher mind | |
 | anuyuttena | pp | masc.instr.sg | by devoted to | √yuj 2 ṃa (yoke, join) |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | bhikkhunā | noun | masc.instr.sg | by a monk | √bhikkh 1 a (beg) |

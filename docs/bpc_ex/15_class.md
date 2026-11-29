@@ -224,7 +224,7 @@ imehi kho, bhikkhave, pañcahi aṅgehi samannāgatā vācā subhāsitā hoti, n
 
 
 
-“dvayanissito khvāyaṃ (kho + ayaṃ), kaccāna, loko yebhuyyena — atthitañceva (atthitaṃ + ca + eva) natthitañca (n’atthitaṃ + ca). lokasamudayaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke n’atthitā sā na hoti. lokanirodhaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke atthitā sā na hoti. upaya-upādāna-abhinivesa-vinibandho kho ayaṃ, kaccāna, loko yebhuyyena. taṃ ce ayaṃ upayupādānaṃ cetaso adhiṭṭhānaṃ abhinivesa-anusayaṃ na upeti na upādiyati na adhiṭṭhāti — ‘attā me’ti. ‘dukkhameva (dukkhaṃ + eva) uppajjamānaṃ uppajjati, dukkhaṃ nirujjhamānaṃ nirujjhatī’ti na kaṅkhati na vicikicchati aparapaccayā ñāṇamevassa (ñāṇaṃ + eva + assa) ettha hoti. ettāvatā kho, kaccāna, sammādiṭṭhi hoti.
+“dvayanissito khvāyaṃ (kho + ayaṃ), kaccāna, loko yebhuyyena — atthitañceva (atthitaṃ + ca + eva) natthitañca (n’atthitaṃ + ca). lokasamudayaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke n’atthitā sā na hoti. lokanirodhaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke atthitā sā na hoti. upayupādānābhinivesavinibandho khvāyaṃ (kho + ayaṃ), kaccāna, loko yebhuyyena. tañcāyaṃ (taṃ + ca + ayaṃ) upayupādānaṃ cetaso adhiṭṭhānaṃ abhinivesānusayaṃ (abhinivesa + anusayaṃ) na upeti na upādiyati nādhiṭṭhāti (na + adhiṭṭhāti) — ‘attā me’ti. ‘dukkhameva (dukkhaṃ + eva) uppajjamānaṃ uppajjati, dukkhaṃ nirujjhamānaṃ nirujjhatī’ti na kaṅkhati na vicikicchati aparapaccayā ñāṇamevassa (ñāṇaṃ + eva + assa) ettha hoti. ettāvatā kho, kaccāna, sammādiṭṭhi hoti.
 
 
 
@@ -301,7 +301,7 @@ lokanirodhaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke 
 | hoti | | | | |
 | |
 
-upaya-upādāna-abhinivesa-vinibandho kho ayaṃ, kaccāna, loko yebhuyyena.
+upayupādānābhinivesavinibandho kho ayaṃ, kaccāna, loko yebhuyyena.
 
 
 
@@ -319,12 +319,12 @@ vinibandho
 | yebhuyyena | | | | |
 | |
 
-taṃ ce ayaṃ upayupādānaṃ cetaso adhiṭṭhānaṃ abhinivesa-anusayaṃ na upeti na upādiyati na adhiṭṭhāti — ‘attā me’ti.
+taṃ ca ayaṃ upayupādānaṃ cetaso adhiṭṭhānaṃ abhinives’ānusayaṃ na upeti na upādiyati n’ādhiṭṭhāti — ‘attā me’ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | taṃ | | | | |
-| ce | | | | |
+| ca | | | | |
 | ayaṃ | | | | |
 | upayupādānaṃ | | | | |
 | cetaso | | | | |

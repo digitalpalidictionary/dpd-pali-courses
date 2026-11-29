@@ -221,7 +221,7 @@ kālena ca bhāsitā hoti, saccā ca bhāsitā hoti, saṇhā ca bhāsitā hoti,
 | ca | ind | conj | and | |
 | bhāsitā | pp | fem.nom.sg | said; spoken | √bhās 1 a (speak) |
 | hoti | verb | pr.3rd.sg | it is | √hū 1 a (be) |
-| metta- | adj | masc | friendly, benevolent, kind | √mitt 1 a (be friendly) |
+| metta- | adj | nt | friendly, benevolent, kind | √mitt 1 a (be friendly) |
 | cittena | noun | nt.instr.sg | with mind | √cit 8 \*e (think, intend) |
 | ca | ind | conj | and | |
 | bhāsitā | pp | fem.nom.sg | said; spoken | √bhās 1 a (speak) |
@@ -365,7 +365,7 @@ taṃ ca ayaṃ upayupādānaṃ cetaso adhiṭṭhānaṃ abhinives'ānusayaṃ
 | attā | noun | masc.nom.sg | self | |
 | me'ti | pron | 1st.gen.sg | my" | |
 
-**But this [person] does not get involved with, does not grasp that engagement and grasping, mental standpoint, adherence and underlying tendency; he does not take a stand: "(this is) my self."**
+**But this [person] does not get involved with, does not grasp that engagement and grasping, mental standpoint, adherence and underlying tendency; he does not take a stand: "this is my self."**
 
 'dukkhaṃ eva uppajjamānaṃ uppajjati, dukkhaṃ nirujjhamānaṃ nirujjhatī'ti na kaṅkhati na vicikicchati aparapaccayā ñāṇaṃ eva assa ettha hoti.
 

@@ -37,11 +37,11 @@
 | --- | --- | --- | --- | --- |
 | assutavā | adj | | | |
 | puthujjano | | | | |
-| na-alaṃ | | | | |
+| n'ālaṃ | | | | |
 | nibbindituṃ | | | | |
-| na-alaṃ | | | | |
+| n'ālaṃ | | | | |
 | virajjituṃ | | | | |
-| na-alaṃ | | | | |
+| n'ālaṃ | | | | |
 | vimuccituṃ | | | | |
 | |
 
@@ -241,7 +241,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| seyyathidaṃ | ind | idiom | i.e.; as follows; lit. (like) that like this | |
+| seyyathidaṃ | sandhi | pron+adv+pron | i.e.; as follows; lit. (like) that like this | |
 | cattāro | card | masc.nom.pl | | |
 | satipaṭṭhānā | | | | |
 | cattāro | card | nt.nom.pl | | |

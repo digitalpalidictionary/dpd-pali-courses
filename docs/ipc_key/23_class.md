@@ -278,7 +278,7 @@
 | yadi | ind | - | if | |
 | saṅghassa | noun | masc.dat.sg | for the community | |
 | pattakallaṃ | noun | nt.nom.sg | suitable time, appropriate | dutiyā tappurisa |
-| \#patta | pp | nt | reached | √ap･4 uṇā (reach, attain) |
+| \#patta | pp | nt | reached | √ap 4 uṇā (reach, attain) |
 | \#kallaṃ | noun | nt.nom.sg | time | |
 | saṅgho | noun | masc.nom.sg | the community | |
 | imaṃ | pron | nt.acc.sg | this | |
@@ -286,12 +286,12 @@
 | tiṇavatthārakena | noun | masc.instr.sg | by covering with grass | tatiyā tappurisa |
 | \#tiṇena | noun | nt.instr.sg | with grass | |
 | \#avatthārakena | noun | masc.instr.sg | by covering over | |
-| vūpasameyya | verb | opt.3rd.sg | it could settle | √sam･3 \*e (be calm, be tired) |
-| ṭhapetvā | verb | abs | having set aside, apart from | √ṭhā･1 \*āpe (stand) |
+| vūpasameyya | verb | opt.3rd.sg | it could settle | √sam 3 \*e (be calm, be tired) |
+| ṭhapetvā | verb | abs | having set aside, apart from | √ṭhā 1 \*āpe (stand) |
 | thullavajjaṃ | noun | nt.acc.sg | serious offences | kammadhāraya |
 | \#thulla | adj | nt. | coarse, gross; strong | |
 | \#vajjaṃ | noun | nt.acc.sg | offence | |
-| ṭhapetvā | verb | abs | having set aside, apart from | √ṭhā･1 \*āpe (stand) |
+| ṭhapetvā | verb | abs | having set aside, apart from | √ṭhā 1 \*āpe (stand) |
 | gihippaṭisaṃyuttan'ti | sandhi | | (offences) concerning lay people | |
 | \#gihippaṭisaṃyuttaṃ | adj | nt.acc.sg | (offences) concerning lay people | tatiyā tappurisa |
 | \#\#gihīhi | noun | masc.instr.pl | householders | |

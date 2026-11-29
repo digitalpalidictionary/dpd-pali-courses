@@ -37,7 +37,7 @@
 | --- | --- | --- | --- | --- |
 | tato | ind | | therefore (com: tasmā) | |
 | pāsādikaṃ | adj | nt.nom.sg | pleasing; inspiring confidence | pa + √sad + \*e + a + ika |
-| āsi | verb | aor.3rd.sg | was | √as･1 a (be) |
+| āsi | verb | aor.3rd.sg | was | √as 1 a (be) |
 | gataṃ | pp (as noun) | nt.nom.sg | going; walking | |
 | bhuttaṃ | pp (as noun) | nt.nom.sg | eating | |
 | nisevitaṃ | pp (as noun) | nt.nom.sg | resorting to; practice | |
@@ -47,7 +47,7 @@
 | \#\#telassa | noun | nt.gen.sg | of oil | *tila* + \*a |
 | \#\#dhārā | noun | fem.nom.sg | stream; flow | |
 | \#iva | ind | | like, as | |
-| ahosi | verb | aor.3rd.sg | was | √hū･1 a (be) + a \> ho |
+| ahosi | verb | aor.3rd.sg | was | √hū 1 a (be) + a \> ho |
 | iriyāpatho | noun | masc.nom.sg | movement; mode of behaviour, deportment | chaṭṭhī tappurisa |
 | \#iriyāya | noun | fem.gen.sg | conduct, deportment | |
 | \#patho | noun | masc.nom.sg | way | |

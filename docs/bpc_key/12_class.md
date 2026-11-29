@@ -8,7 +8,7 @@
 | anekavihitaṃ | adj | masc.acc.sg | many different | |
 | pubbenivāsaṃ | noun | masc.acc.sg | previous lives, former existence | |
 | anussarāmi | verb | pr.1st.sg | I remember | √sar 1 a (remember) |
-| seyyathidaṃ | ind | adv | like this, e.g. | |
+| seyyathidaṃ | sandhi | pron+adv+pron | like this, e.g. | |
 | ekam'pi | card | fem.acc.sg | even one | |
 | jātiṃ | noun | fem.acc.sg | birth | √jan 3 ya (be born, produce) |
 | dve'pi | card | x.acc.pl | even two | |
@@ -304,7 +304,7 @@
 | --- | --- | --- | --- | --- |
 | tassa | pron | masc.gen.sg | of that | |
 | eva | ind | emph | just; only | |
-| kho pana | ind | ind | and now; but; and next | |
+| kho pana | idiom | ind + ind | and now; but; and next | |
 | bhikkhussa | noun | masc.gen.sg | of monk | √bhikkh 1 a (beg) |
 | bhikkhū | noun | masc.nom.pl | monks | √bhikkh 1 a (beg) |
 | honti | verb | pr.3rd.pl | there are | √hū 1 a (be) |
@@ -532,7 +532,7 @@
 | satta | card | x.nom.pl | seven | |
 | ratanāni | noun | nt.nom.pl | jewels; treasures | |
 | bhavanti | verb | pr.3rd.pl | there are | √bhū 1 a (be, become) |
-| seyyathidaṃ | ind | pron+adv+pron | namely; that is | |
+| seyyathidaṃ | sandhi | pron+adv+pron | namely; that is | |
 | cakkaratanaṃ | noun | nt.nom.sg | jewelled-wheel; wheel treasure | |
 | hatthiratanaṃ | noun | nt.nom.sg | elephant treasure | |
 | assaratanaṃ | noun | nt.nom.sg | horse treasure | |

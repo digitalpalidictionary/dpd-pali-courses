@@ -131,7 +131,7 @@
 | loko | noun | masc.nom.sg | the world | √lok 8 \*e (look) |
 | nīyati | verb.pass | pr.3rd.sg | is led | √nī 1 ya (lead, carry) |
 
-**Venerable Sir, by what is the world lead?**
+**Venerable Sir, by what is the world led?**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -405,14 +405,14 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| mettaṃ | adj | nt.acc.sg | friendly; benevolent; kind | √mitt 1 a (be friendly) |
+| mettaṃ | noun | fem.acc.sg | goodwill (towards); friendliness (to); benevolence (for) | √mitt 1 a (be friendly) |
 | ca | ind | conj | and | |
 | sabbalokasmiṃ | noun | masc.loc.sg | in the entire world | |
 | mānasaṃ | noun | nt.acc.sg | mind/heart | √man 3 ya (think) |
 | bhāvaye | verb | opt.3rd.sg | should cultivate | √bhū 1 \*aya (be, become) |
 | aparimāṇaṃ | adj | nt.acc.sg | measureless; boundless | √mā 5 nā (measure) |
 
-**One should cultivate a measureless and friendly mind for the entire world.**
+**And one should cultivate goodwill for the entire world, a measureless mind.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |

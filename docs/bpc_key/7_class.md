@@ -229,7 +229,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | siyā | verb | opt.3rd.sg | there could be | √as 1 a (be) |
-| kho pana | ind | idiom | and now | |
+| kho pana | idiom | ind + ind | and now | |
 | ānanda | noun | masc.voc.sg | Ānanda | √nand 1 a (delight, enjoy) |
 | tumhākaṃ | pron | 2nd.dat.pl | for you | |
 | evaṃ | ind | adv | thus; in this way | |

@@ -4,7 +4,7 @@
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| namo | ind | ind | homage; reverence |
+| namo | ind | excl | homage; reverence |
 | tassa | pron | masc.dat.sg | to him |
 | bhagavato | noun | masc.dat.sg | to the Blessed One; to the Fortunate One |
 | arahato | noun | masc.dat.sg | to the Worthy One |

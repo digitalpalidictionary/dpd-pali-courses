@@ -315,7 +315,7 @@
 | tathā | ind | adv | like that | |
 | tathā | ind | adv | like that | |
 | taṃ | pron | nt.acc.sg | that | |
-| paṭisaṃvediyatī'ti | verb | pr.3rd.sg | he experiences | √vid･8 \*aya (know, sense, feel) |
+| paṭisaṃvediyatī'ti | verb | pr.3rd.sg | he experiences | √vid 8 \*aya (know, sense, feel) |
 
 **In whatever way a person performs a deed, in exactly that way he experiences that (result).**
 
@@ -418,8 +418,8 @@
 | anabhinanditvā | verb | abs | having not approved of | na \> an + abhi + √nand + itvā |
 | appaṭikkositvā | verb | abs | having not rejected | na \> a + pati + kosa + itvā |
 | uṭṭhāyāsanā | sandhi | | having risen from the seat | |
-| \#uṭṭhāya | ind | abs | having arisen | √ṭhā･1 a (stand) |
-| \#āsanā | noun | nt.abl.sg | from the seat | √ās･1 a (sit) |
+| \#uṭṭhāya | ind | abs | having arisen | √ṭhā 1 a (stand) |
+| \#āsanā | noun | nt.abl.sg | from the seat | √ās 1 a (sit) |
 | pakkamiṃsu | verb | aor.3rd.pl | they left | pa + √kam + iṃsu |
 
 **Having neither approved of nor rejected, they got up from their seats and left.**

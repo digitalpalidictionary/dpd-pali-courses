@@ -153,12 +153,12 @@
 | ānanda | noun | masc.voc.sg | Ānanda | √nand 1 a (delight, enjoy) |
 | bhikkhū | noun | masc.nom.pl | monks | √bhikkh 1 a (beg) |
 | navā | adj | masc.nom.pl | fresh, newcomers | |
-| acira- | ind | adv | recently | |
+| acira- | adj | masc | recent; not long | |
 | pabbajitā | pp | masc.nom.pl | ordained | √vaj 1 a (go on) |
 | adhunā- | ind | adv | recently, just now | |
 | āgatā | pp | masc.nom.pl | come, arrived | √gam 1 a (go) |
 | imaṃ | pron | masc.acc.sg | this | |
-| dhammavinayaṃ | noun | masc.acc.sg | doctrine and discipline | |
+| dhammavinayaṃ | noun | masc.acc.sg | Doctrine and Discipline | |
 
 **Ānanda, those monks who [are] recently ordained, [who have] recently come to this teaching and discipline.**
 
@@ -632,7 +632,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| nanu | ind | emph | is it true? but wouldn't? | |
+| nanu | ind | interr | is it true? but wouldn't? | |
 | ayaṃ | pron | masc.nom.sg | this | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | kevalo | adj | masc.nom.sg | total; complete; entire | |

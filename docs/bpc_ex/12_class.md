@@ -11,20 +11,20 @@
 | seyyathidaṃ | | | | |
 | ekam'pi | | | | |
 | jātiṃ | | | | |
-| dve-api | | | | |
+| dve'pi | | | | |
 | jātiyo | | | | |
-| tisso-api | | | | |
+| tisso'pi | | | | |
 | jātiyo | | | | |
-| catasso-api | | | | |
-| pañca-api | | | | |
-| dasa-api | | | | |
-| vīsaṃ-api | | | | |
-| tiṃsaṃ-api | | | | |
-| cattālīsaṃ-api | | | | |
-| paññāsaṃ-api | | | | |
-| jāti-sataṃ-api | | | | |
-| jāti-sahassaṃ-api | | | | |
-| jāti-sata-sahassaṃ-api | | | | |
+| catasso'pi | | | | |
+| pañca'pi | | | | |
+| dasa'pi | | | | |
+| vīsam'pi | | | | |
+| tiṃsam'pi | | | | |
+| cattālīsam'pi | | | | |
+| paññāsam'pi | | | | |
+| jātisatam'pi | | | | |
+| jātisahassam'pi | | | | |
+| jātisatasahassam'pi | | | | |
 | |
 
 2.  [MN16](https://s.dhamma.gift/mn/mn16/index.html)
