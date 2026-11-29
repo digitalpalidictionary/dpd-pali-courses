@@ -27,6 +27,8 @@ Edits come in large numbers. Never read past edits; read only the files named in
 
 **Not in SBS.** SBS may card a word of the text with a different inflected form, in a different sentence, under the word's DPD headword. A search for the text's exact form then finds nothing although the word is carded. So before calling a word "not in SBS", search the SBS example and source fields of every SBS group of the text for its other forms (`sbs_sync.py find "<stem>" --group <group>`) and look up its headword (`sbs_sync.py show "<headword>" --group <group>`), not only the exact bold form. Example of the principle (courses): the key form `abhinanduṃ` (`docs/bpc_key/4_class.md`) gives 0 rows with `find abhinanduṃ`, but the word is carded under the headword `abhinandi 1` with the form `abhinandi` ("āyasmā rāhulo bhagavato bhāsitaṃ abhinandi", class 4).
 
+**Removed sentence (owner rule).** When an edit removes a whole sentence from the text, every word carded with that sentence would lose its example. Before clearing such a word's SBS row, search the rest of the text for another sentence with the word (any inflected form, as in Not in SBS) and re-card the word with it (`set`). Clear the row (`clear`) only when no other sentence in the text has the word. List both outcomes per word in the proposal table.
+
 **Analysis and translation tell one story.** The table gloss follows DPD (the meaning of the chosen headword) and always carries the word's declension or conjugation (e.g. gen "of you; your"). The bold translation may be freer (synonyms, figurative wording). What must agree is the reading: the chosen headword and meaning, and the grammar (case, number, tense, person, construction).
 - When an edit changes the reading in the table (another headword or meaning, or other grammar, e.g. dat → gen), change the gloss to carry it and change the translation to match.
 - When an edit changes the translation so that it implies a different reading, change the table rows to match, using the DPD gloss of the new headword in the new grammar.
@@ -37,6 +39,14 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 **DPD example (owner rule).** If a DPD headword quotes the text sentence (or a near-identical one) in `example_1`/`example_2`, that is strong evidence for the text's reading of the word under that headword (POS, grammar, gloss). Change that reading only for a real grammatical error, not for a different but valid interpretation; at most suggest a change to DPD. Check with `uv run python kamma/edits/scripts/dpd_lookup.py <word> --sentence "<text sentence>"`: matching headwords are prefixed `EXAMPLE`.
 
 **Quotative `ti` (owner rule).** `ti` is always the sandhi `iti > ti`, written `X'ti` (`paramatāyā'ti`), never `X ti` or `X' ti`. A table never has its own `| ti |` row: `'ti` joins the cell of the word before it (`| paramatāyā'ti |`, as `| phāsuvihāro cā'ti |`). Merging deletes the `ti` row, so a fix is an owner-approved edit. SBS examples follow the same rule.
+
+**AN3 sutta link shift (owner rule).** `s.dhamma.gift` follows SuttaCentral numbering, which is one lower than DPD/CST from AN3.48 onward. For AN3 links:
+- `AN3.1`–`AN3.47`: use the same number.
+- `AN3.48`–`AN3.184`: use `AN3.(n−1)`; e.g. `AN3.49` → `an3.48`, `AN3.50` → `an3.49`, `AN3.156` → `an3.155`.
+- `AN3.48` itself has no separate SC page: link it to `#an3.47`, the second sutta on that page.
+- Tail groups: `AN3.157-163` → `an3.156-162`, `AN3.164-183` → `an3.163-182`, `AN3.184` → `an3.183-352`.
+- Never compute this number from the last part of `cst_code` (local vagga numbering); use `dpd_code` or `cst_paranum`.
+- Verify with `uv run python scripts/check_sutta_links.py`.
 
 ## Owner gate
 
