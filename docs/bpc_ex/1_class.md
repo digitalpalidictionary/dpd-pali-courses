@@ -8,6 +8,6 @@
 | tassa | | | | |
 | bhagavato | | | | |
 | arahato | | | | |
-| sammā - | | | | |
+| sammā- | | | | |
 | sambuddhassa | | | | |
 | |

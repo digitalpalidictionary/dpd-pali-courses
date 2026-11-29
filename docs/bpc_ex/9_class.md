@@ -104,7 +104,7 @@
 | |
 
 8. [MN13](https://s.dhamma.gift/mn/mn13/index.html)
-   atha kho tesaṃ bhikkhūnaṃ etadahosi, atippago sāvatthiyaṃ **piṇḍāya** **carituṃ**, yaṃ nūna mayaṃ yena paribbājakānaṃ ārāmo tena upasaṅkameyyāmā'ti
+   atha kho tesaṃ bhikkhūnaṃ etadahosi, atippago sāvatthiyaṃ **piṇḍāya** **carituṃ**, yaṃnūna mayaṃ yena paribbājakānaṃ ārāmo tena upasaṅkameyyāmā'ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -117,7 +117,7 @@
 | sāvatthiyaṃ | | | | (name) |
 | piṇḍāya | | | | |
 | carituṃ | | | | |
-| yaṃ nūna | | | | |
+| yaṃnūna | | | | |
 | mayaṃ | | | | |
 | yena | | | | |
 | paribbājakānaṃ | | | | |
@@ -143,7 +143,7 @@
 | assa | | | | |
 | |
 
-10. [DN5.2](https://s.dhamma.gift/dn/dn5/index.html)
+10. [DN5](https://s.dhamma.gift/dn/dn5/index.html)
     samaṇo gotamo arahati bhavantaṃ kūṭadantaṃ dassanāya upasaṅkamituṃ
 
 | | | | | |
@@ -202,7 +202,7 @@
 | atītam'addhānaṃ | ind | adv | | |
 | |
 
-14. [DN16.21](https://s.dhamma.gift/dn/dn16/index.html)
+14. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
     taṃ assa bahujanahitāya bahujanasukhāya lok’ānukampāya atthāya hitāya sukhāya devamanussānaṃ
 
 | | | | | |
@@ -229,14 +229,14 @@
 | gotama | | | | |
 | imasmiṃ | pron | | | |
 | dhammavinaye | | | | |
-| evam’eva | idiom | ind | | |
+| evam’eva | idiom | adv+ind | | |
 | anupubbasikkhā | | | | |
 | anupubbakiriyā | | | | |
 | anupubbapaṭipadā | | | | |
 | paññapetuṃ | | | | |
 | |
 
-16. [DN16.21](https://s.dhamma.gift/dn/dn16/index.html)
+16. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
     seyyathidaṃ — cattāro satipaṭṭhānā cattāro sammappadhānā cattāro iddhipādā pañc’indriyāni pañca balāni satta bojjh'aṅgā ariyo aṭṭh’aṅgiko maggo.
 
 | | | | | |
@@ -361,7 +361,7 @@
 | tumhākaṃ | | | | |
 | |
 
-22. [MN2.2](https://s.dhamma.gift/mn/mn2/index.html)
+22. [MN2](https://s.dhamma.gift/mn/mn2/index.html)
     ‘ahaṃ nu kho asmi? no nu kho asmi? kiṃ nu kho asmi? kathaṃ nu kho asmi? ayaṃ nu kho satto kuto āgato? so kuhiṃ gāmī bhavissati iti?
 
 | | | | | |
@@ -509,7 +509,7 @@
 | sāsanaṃ | | | | |
 | |
 
-2. [TH251](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
+2. [TH251](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (simpl)
    tasmā hi paññā eva dhanena seyyā, yāya vosānaṃ idha adhigacchati. abyositattā hi bhav’ābhavesu, pāpāni kammāni karoti mohā.
 
 | | | | | |
@@ -568,7 +568,7 @@
 | vaḍḍhati | | | | |
 | |
 
-5. [VIN PAT SA 6](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4)
+5. [VIN PAT SA 6](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4) (simpl)
    sārambhe ce bhikkhu vatthusmiṃ aparikkamane saññācikāya kuṭiṃ kāreyya bhikkhū vā anabhineyya vatthuṃ desanāya pamāṇaṃ vā atikkāmeyya, saṅghādiseso.
 
 | | | | | |
@@ -604,7 +604,7 @@
 | analasā | adj | | | |
 | tatr'upāyāya | adj | | | |
 | vīmaṃsāya | | | | |
-| samannāgatā | adj | | | |
+| samannāgatā | pp | | | |
 | alaṃ | | | | |
 | kātuṃ | | | | |
 | alaṃ | | | | |

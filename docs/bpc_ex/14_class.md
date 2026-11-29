@@ -19,7 +19,7 @@
 | parippharati | | | | |
 | |
 
-2. [DN23.20](https://s.dhamma.gift/dn/dn23/index.html)
+2. [DN23](https://s.dhamma.gift/dn/dn23/index.html)
    atha kho pāyāsi rājañño uttaraṃ māṇavaṃ **āmantāpetvā** etadavoca
 
 | | | | | |
@@ -47,7 +47,7 @@
 | bhāvetuṃ | | | | |
 | |
 
-4. [DN14.4](https://s.dhamma.gift/dn/dn14/index.html)
+4. [DN14](https://s.dhamma.gift/dn/dn14/index.html)
    atha kho, bhikkhave, bandhumā rājā vipassissa kumārassa tayo pāsāde **kārāpesi**
 
 | | | | | |
@@ -85,8 +85,7 @@
 | --- | --- | --- | --- | --- |
 | so | | | | |
 | paṭisaṃharati | | | | |
-| ca | | | | |
-| eva | | | | |
+| c'eva | | | | |
 | na | | | | |
 | ca | | | | |
 | vitakketi | | | | |
@@ -113,7 +112,7 @@
 
 **Potential Participles**
 
-8. [AN4.73](https://s.dhamma.gift/an/an4/index.html#an4.73)
+8. [AN3.83](https://s.dhamma.gift/an/an3/index.html#an3.82)
    tasmā’t’iha, bhikkhave, evaṃ **sikkhitabbaṃ**
 
 | | | | | |
@@ -125,7 +124,7 @@
 | |
 
 9. [MN18](https://s.dhamma.gift/mn/mn18/index.html)
-   ettha ce natthi **abhinanditabbaṃ** **abhivaditabbaṃ** **ajjhositabbaṃ**, esevanto paṭighānusayānaṃ,
+   ettha ce natthi **abhinanditabbaṃ** **abhivaditabbaṃ** **ajjhositabbaṃ**, … esevanto paṭighānusayānaṃ,
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -192,7 +191,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| adhicittam- | | | | |
+| adhicittaṃ- | | | | |
 | anuyuttena | | | | |
 | bhikkhave | | | | |
 | bhikkhunā | | | | |
@@ -255,7 +254,9 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| yo pana bhikkhu | | | | |
+| yo | | | | |
+| pana | | | | |
+| bhikkhu | | | | |
 | jānaṃ | | | | |
 | sappāṇakaṃ | | | | |
 | udakaṃ | | | | |
@@ -369,7 +370,7 @@
 | pakāseti | | | | |
 | |
 
-23.  [DN16.21](https://s.dhamma.gift/dn/dn16/index.html)
+23.  [DN16](https://s.dhamma.gift/dn/dn16/index.html)
     bhikkhave, ye te mayā dhammā abhiññā desitā, te vo sādhukaṃ uggahetvā āsevitabbā bhāvetabbā bahulīkātabbā
 
 | | | | | |
@@ -411,7 +412,7 @@
 | |
 
 25.  [AN7.49](https://s.dhamma.gift/an/an7/index.html#an7.49)
-    āhāre paṭikūlasaññāya paricitena, bhikkhave, bhikkhuno cetasā bahulaṃ viharato, rasataṇhāya cittaṃ patilīyati patikuṭati pativattati, na sampasāriyati, upekkhā vā pāṭikulyatā vā saṇṭhāti.
+    āhāre paṭikūlasaññāya paricitena[^16], bhikkhave, bhikkhuno cetasā bahulaṃ viharato, rasataṇhāya cittaṃ patilīyati patikuṭati pativattati, na sampasāriyati, upekkhā vā pāṭikulyatā vā saṇṭhāti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -536,7 +537,7 @@
 | jānāti | | | | |
 | |
 
-31.  [MN2.2](https://s.dhamma.gift/mn/mn2/index.html)
+31.  [MN2](https://s.dhamma.gift/mn/mn2/index.html)
     tassa amanasikaraṇīyānaṃ dhammānaṃ amanasikārā manasikaraṇīyānaṃ dhammānaṃ manasikārā anuppannā c'eva āsavā na uppajjanti, uppannā ca āsavā pahīyanti
 
 | | | | | |
@@ -608,8 +609,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| atha | | | | |
-| kho | | | | |
+| atha kho | | | | |
 | bhagavā | | | | |
 | bhikkhū | | | | |
 | āmantesi | | | | |
@@ -683,7 +683,7 @@
 | sāmīci | | | | |
 | |
 
-3. [MN2.8](https://s.dhamma.gift/mn/mn2/index.html)
+3. [MN2](https://s.dhamma.gift/mn/mn2/index.html)
    ayaṃ vuccati, bhikkhave, bhikkhu sabb'āsavasaṃvarasaṃvuto viharati, acchejji taṇhaṃ, vivattayi saṃyojanaṃ, sammā mān'ābhisamayā antam'akāsi dukkhassā'ti
 
 | | | | | |
@@ -731,3 +731,4 @@
 | aññehi | | | | |
 | saṃvesiyamānaṃ | | | | |
 | |
+[^16]: Originally āhāre paṭikūlasaññāparicitena

@@ -1,4 +1,5 @@
 # Class 3 Key to Exercises
+
 1. [MN4](https://s.dhamma.gift/mn/mn4/index.html)
    ahaṃ bhavantaṃ gotamaṃ saraṇaṃ gacchāmi
 
@@ -10,7 +11,7 @@
 | saraṇaṃ | noun | nt.acc.sg | refuge |
 | gacchāmi | verb | pr.1st.sg | I go |
 
-**I go for refuge to the master Gotama**
+**I go for refuge to the master Gotama.**
 
 2. [DHP130](https://s.dhamma.gift/kn/dhp/index.html#dhp129)
    sabbe tasanti daṇḍassa.
@@ -18,7 +19,7 @@
 | | | | |
 | --- | --- | --- | --- |
 | sabbe | pron | masc.nom.pl | all |
-| tasanti | verb | pr.3rd.pl [+gen] | are fearful |
+| tasanti | verb | pr.3rd.pl (+gen) | are fearful |
 | daṇḍassa | noun | masc.gen.sg | of a club; stick |
 
 **All are fearful of a stick.**
@@ -30,7 +31,7 @@
 | --- | --- | --- | --- |
 | tathāgate | noun | masc.loc.sg | in the Tathāgata |
 | saddhaṃ | noun | fem.acc.sg | faith; confidence |
-| paṭilabhati | verb | pr.3rd.sg [+acc] | obtains; receives |
+| paṭilabhati | verb | pr.3rd.sg (+acc) | obtains; receives |
 
 **He obtains faith in the Tathāgata.**
 
@@ -53,8 +54,8 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| sabba-rasaṃ | noun | masc.acc.sg | every flavour |
-| dhamma-raso | noun | masc.nom.sg | dhamma flavour |
+| sabbarasaṃ | noun | masc.acc.sg | every flavour |
+| dhammaraso | noun | masc.nom.sg | dhamma flavour |
 | jināti | verb | pr.3rd.sg | it conquers; surpasses |
 
 **The flavour of the Dhamma surpasses every flavour.**
@@ -65,7 +66,7 @@
 | | | | |
 | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he |
-| 'idaṃ dukkhan'ti | pron+noun+ind | nt.nom.sg + nt.nom.sg + quote | "this is suffering"; "this is dissatisfaction" |
+| 'idaṃ dukkhan'ti | pron+noun+ind | nt.nom.sg + nt.nom.sg | "this is suffering"; "this is dissatisfaction" |
 | yathābhūtaṃ | ind | adv | as it truly is |
 | pajānāti | verb | pr.3rd.sg | knows clearly; understands |
 
@@ -82,17 +83,17 @@
 
 **Let the venerable receive the robe-fund.**
 
-8. [DN19.7](https://s.dhamma.gift/dn/dn19/index.html) (simpl)
+8. [DN19](https://s.dhamma.gift/dn/dn19/index.html) (simpl)
    rājā jotipālaṃ māṇavaṃ āmantayati
 
 | | | | |
 | --- | --- | --- | --- |
 | rājā | noun | masc.nom.sg | king |
-| joti-pālaṃ | noun | masc.acc.sg | Protector of the Light |
-| māṇavaṃ | noun | masc.acc.sg | young gentleman, Brahman |
+| jotipālaṃ | noun | masc.acc.sg | Protector of the Light |
+| māṇavaṃ | noun | masc.acc.sg | young brahmin |
 | āmantayati | verb | pr.3rd.sg | he addresses |
 
-**The king addresses the young gentleman (brahmin), Protector of the Light (Jotipāla).**
+**The king addresses the young brahmin, Protector of the Light (Jotipāla).**
 
 9. [MN39](https://s.dhamma.gift/mn/mn39/index.html) (simpl)
    so kāyaṃ vivekajena pītisukhena paripūreti
@@ -107,7 +108,7 @@
 
 **He completely fills up the body with joy and happiness produced by seclusion.**
 
-10. [DN22.18](https://s.dhamma.gift/dn/dn22/index.html)
+10. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
     sukhaṃ ca kāyena paṭisaṃvedeti
 
 | | | | |
@@ -117,7 +118,7 @@
 | kāyena | noun | masc.instr.sg | by means of the body; with the body |
 | paṭisaṃvedeti | verb | pr.3rd.sg | he experiences; feels |
 
-**He experiences pleasure by means of the body.**
+**And he experiences pleasure with the body.**
 
 11. [SNP22](https://s.dhamma.gift/kn/snp/index.html#snp2.10)
     devā manussā ca sitā tiṭṭhanti
@@ -178,15 +179,15 @@
 
 **The elders dwell in the residence.**
 
-16. [MN2.4](https://s.dhamma.gift/mn/mn2/index.html)
-    parikkhāraṃ paṭisevāmi
+16. [MN2](https://s.dhamma.gift/mn/mn2/index.html)
+    parikkhāraṃ paṭisevati
 
 | | | | |
 | --- | --- | --- | --- |
 | parikkhāraṃ | noun | masc.acc.sg | the requisite (object) |
-| paṭisevāmi | verb | pr.1st.sg | I make use of |
+| paṭisevati | verb | pr.3rd.sg | he makes use of |
 
-**I make use of the requisite.**
+**He makes use of the requisite.**
 
 17. [AN3.79](https://s.dhamma.gift/an/an3/index.html#an3.78)
     kusalā dhammā abhivaḍḍhanti
@@ -222,7 +223,7 @@
 | vacanassa | noun | nt.gen.sg | of speech |
 | pathaṃ | noun | masc.acc.sg | a course |
 
-**You see, Ānanda, a course of speech**
+**You see, Ānanda, a course of speech.**
 
 20. [SN55.6](https://s.dhamma.gift/sn/sn55/index.html#sn55.6) (simpl)
     suṇāma: kosalehi mallesu pakkamati
@@ -231,10 +232,10 @@
 | --- | --- | --- | --- |
 | suṇāma | verb | pr.1st.pl | we hear |
 | kosalehi | noun | masc.abl.pl | from the Kosalans |
-| mallesu | noun | masc.loc.pl | in/among the Mallans |
+| mallesu | noun | masc.loc.pl | to/among the Mallas |
 | pakkamati | verb | pr.3rd.sg | he goes away/sets out |
 
-**We hear: (the Blessed One) sets out from the Kosalans (on tour) in the Mallans.**
+**We hear: [the Blessed One] sets out from the Kosalans to the Mallas (on tour).**
 
 21. [MN133](https://s.dhamma.gift/mn/mn133/index.html) (simpl)
     dhārehi, bhikkhu, uddesaṃ ca vibhaṅgaṃ ca
@@ -301,7 +302,7 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| handa | ind | excl | come on!; come now! let's! |
+| handa | ind | excl | come on; come now; let's |
 | bhikkhu | noun | masc.voc.sg | Bhikkhu |
 | khāda | verb | imp.2nd.sg | chew; eat |
 | vā | ind | conj | or |
@@ -320,7 +321,7 @@
 | evaṃ | ind | adv | thus; like this |
 | ājānāma | verb | pr.1st.pl | we understand |
 
-**We understand the statement of venerable Sāriputta thus.**
+**We understand the statement of Venerable Sāriputta thus.**
 
 28. [MN48](https://s.dhamma.gift/mn/mn48/index.html)
     labhāmi paccattaṃ samathaṃ
@@ -333,18 +334,7 @@
 
 **I obtain serenity individually.**
 
-29. VIN
-    passasi taṃ āpattiṃ
-
-| | | | |
-| --- | --- | --- | --- |
-| passasi | verb | pr.2nd.sg | you see |
-| taṃ | pron | fem.acc.sg | that |
-| āpattiṃ | noun | fem.acc.sg | offence |
-
-**You see that offence.**
-
-30. [SN41.3](https://s.dhamma.gift/sn/sn41/index.html#sn41.3)
+29. [SN41.3](https://s.dhamma.gift/sn/sn41/index.html#sn41.3)
     gahapati, pucchasi — "… diṭṭhiyo loke uppajjanti…"
 
 | | | | |
@@ -368,7 +358,7 @@
 | puggalaṃ | noun | masc.acc.sg | a person/individual |
 | vadāmi | verb | pr.1st.sg | I speak |
 
-**O brahmin, I speak (about) a person.**
+**O brahmin, I speak [about] a person.**
 
 2. [SN22.1](https://s.dhamma.gift/sn/sn22/index.html#sn22.1) (simpl)
    sādhu āyasmantaṃ sāriputtaṃ paṭibhātu etassa bhāsitassa attho
@@ -378,10 +368,10 @@
 | sādhu | ind | ind | it would be good (if) |
 | āyasmantaṃ | noun | masc.acc.sg | venerable (object) |
 | sāriputtaṃ | noun | masc.acc.sg | Sāriputta |
-| paṭibhātu | verb | imp.3rd.sg | may occur (to), become evident (to), lit. may shine back |
+| paṭibhātu | verb | imp.3rd.sg | may occur (to), become evident (to) (lit. may shine back) |
 | etassa | pron | nt.gen.sg | of this |
-| bhāsitassa | noun | nt.gen.sg | statement |
+| bhāsitassa | noun | nt.gen.sg | of the statement |
 | attho | noun | masc.nom.sg | the meaning |
 
 **It would be good if the meaning of this statement may become evident to Venerable Sāriputta. (so that he could explain it to us)**
-**fig: It would be good if Ven. Sāriputta would explain the meaning of this statement.**
+**fig: It would be good if Venerable Sāriputta would explain the meaning of this statement.**

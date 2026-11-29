@@ -37,7 +37,7 @@ Report columns (TSV):
 Key table format (what edits touch): row `| word | pos | grammar | gloss | root |`. Gotchas:
 - Word cell may be `\\#word` or `**word**`; compare after stripping `\\#` and `*`.
 - Split cells on `|` (not ` | `): rows with an empty root cell end `| |`.
-- Root cells use DPD style `√kar･7 \\*e (do, make)`, not bare `√kar`.
+- Root cells use DPD style `√kar 7 \\*e (do, make)` (BPC; IPC still has the `･`/`×` mark), not bare `√kar`.
 - Causatives: POS `verb.caus`, grammar without "caus" (e.g. `opt.3rd.sg`).
 - Keep `<br>` and backslash escapes verbatim; do not lose the trailing `|`.
 """
@@ -102,8 +102,8 @@ INFLECTION = re.compile(
 )
 VERB = re.compile(rf"^(?:{_M}\.)*{_T}\.(?:{_M}\.)*{_P}(?:/{_P})*\.{_N}(?:/{_N})*$")
 STEM = re.compile(r"^(?:masc|fem|nt|x)\.?$")
-ROOT_FORMAT = re.compile(r"^[^\s√]*√\S+[･×]\d+ [^()]+ \([^()]+\).*$")
-ROOT_APPLIES = re.compile(r"[･×]\d")
+ROOT_FORMAT = re.compile(r"^[^\s√]*√[^\s･×]+(?:[･×]| )\d+ [^()]+ \([^()]+\).*$")
+ROOT_APPLIES = re.compile(r"[･×]\d|√[^\s･×]+ \d")
 
 # ---------------------------------------------------------------- data model
 
@@ -497,7 +497,7 @@ REPORT_COLUMNS = [
     "grammar", "root", "gloss", "sentence", "translation", "check", "bucket",
     "dpd_readings",
 ]  # fmt: skip
-ROOT_CELL = re.compile(r"√([^\s･×]+)[･×](\d+)")
+ROOT_CELL = re.compile(r"√([^\s･×]+)(?:[･×]| )(\d+)")
 
 
 def row_key(row: Row) -> str:

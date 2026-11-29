@@ -1,7 +1,7 @@
 # Class 6 Exercises
 
 1. [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
-   **bhagavā** **bhikkhū** āmantesi - “**bhikkhavo**’ti. “bhadante”ti
+   **bhagavā** **bhikkhū** āmantesi, **bhikkhavo**’ti.
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -9,10 +9,9 @@
 | bhikkhū | | | | |
 | āmantesi | | | | |
 | bhikkhavo | | | | |
-| bhadante | | | | |
 | |
 
-2. [MN2.2](https://s.dhamma.gift/mn/mn2/index.html)
+2. [MN2](https://s.dhamma.gift/mn/mn2/index.html)
    **bhikkhave**, **assutavā** puthujjano na parimuccati jātiyā
 
 | | | | | |
@@ -25,18 +24,18 @@
 | jātiyā | noun | fem.abl.sg | | |
 | |
 
-3. [DN11.6](https://s.dhamma.gift/dn/dn11/index.html)
+3. [SN12.41](https://s.dhamma.gift/sn/sn12/index.html#sn12.41)
    esa **bhagavato** sāvakasaṅgho āhuneyyo
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | esa | pron | masc.nom.sg | | |
 | bhagavato | | | | |
-| sāvaka-saṅgho | | | | |
+| sāvakasaṅgho | | | | |
 | āhuneyyo | | | | |
 | |
 
-4. [DN16.17](https://s.dhamma.gift/dn/dn16/index.html)
+4. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
    atha kho **āyasmato** ānandassa etad’ahosi[^10]
 
 | | | | | |
@@ -97,7 +96,7 @@ ye keci pāṇabhūtā atthi, tasā **vā** thāvarā **vā** anavasesā
 | anavasesā | adj | | | |
 | |
 
-8. [DN16.26](https://s.dhamma.gift/dn/dn16/index.html)
+8. [DN16](https://s.dhamma.gift/dn/dn16/index.html) (simpl)
 
 dve kassakā **bhātaro** hatā cattāro **ca** balibaddā
 
@@ -155,7 +154,7 @@ sā devatā bhagavantaṃ etad’avoca
 | avoca | | | | |
 | |
 
-12. [DN3.15](https://s.dhamma.gift/dn/dn3/index.html)
+12. [DN3](https://s.dhamma.gift/dn/dn3/index.html)
 
 cakkhumanto rūpāni dakkhanti
 
@@ -195,7 +194,7 @@ yasmiṃ, bhikkhave, samaye corā balavanto honti..
 | honti | | | | |
 | |
 
-15. [DN22.18](https://s.dhamma.gift/dn/dn22/index.html)
+15. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
 
 upekkhako satimā sukhavihārī’ti
 
@@ -318,7 +317,9 @@ taco ca nahāru ca aṭṭhi ca avasissatu, sarīre upasussatu maṃsalohitaṃ
 | taco | | | | |
 | ca | | | | |
 | nahāru | | | | |
+| ca | | | | |
 | aṭṭhi | noun | nt. | | |
+| ca | | | | |
 | avasissatu | | | | |
 | sarīre | noun | nt. | | |
 | upasussatu | | | | |
@@ -381,7 +382,7 @@ sukhino vā khemino hontu, sabbe sattā bhavantu sukhit'attā
 | sabbe | pron | masc.nom.pl | | |
 | sattā | | | | |
 | bhavantu | | | | |
-| sukhitattā | adj | | | |
+| sukhit'attā | adj | | | |
 | |
 
 27. [AN8.79](https://s.dhamma.gift/an/an8/index.html#an8.79)
@@ -461,8 +462,8 @@ sabbābhibhuṃ sabbaviduṃ sumedhaṃ, taṃ naraṃ ekavihārī iti ahaṃ br
 
 ## Class 6 Extra
 
-1. [SNP16](https://s.dhamma.gift/kn/snp/index.html#snp2.4)
-   mātāpitu upaṭṭhānaṃ, puttassa ca dārassa saṅgaho
+1. [SNP16](https://s.dhamma.gift/kn/snp/index.html#snp2.4) (simpl)
+   mātāpitu upaṭṭhānaṃ, puttassa ca dārassa saṅgaho[^11]
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -483,7 +484,7 @@ sabbābhibhuṃ sabbaviduṃ sumedhaṃ, taṃ naraṃ ekavihārī iti ahaṃ br
 | eva | ind | emph | only; just | |
 | ātappaṃ | noun | nt. | | |
 | karohi | | | | |
-| ko | pron, interr | masc nom sg | who?; what?; which? | |
+| ko | pron | masc nom sg, interr | who?; what?; which? | |
 | jānāti | | | | |
 | maraṇaṃ | noun | nt. | | |
 | suve | | | | |
@@ -569,6 +570,7 @@ sabbābhibhuṃ sabbaviduṃ sumedhaṃ, taṃ naraṃ ekavihārī iti ahaṃ br
 | jeṭṭhamhi | adj | | | |
 | bhātari | | | | |
 | ācariye | | | | |
+| ca | | | | |
 | tesu | pron | masc.loc.pl | | |
 | na | | | | |
 | mānaṃ | | | | |
@@ -597,3 +599,4 @@ sabbābhibhuṃ sabbaviduṃ sumedhaṃ, taṃ naraṃ ekavihārī iti ahaṃ br
 | na | | | | |
 | hoti | | | | |
 | |
+[^11]: Originally puttadārassa saṅgaho

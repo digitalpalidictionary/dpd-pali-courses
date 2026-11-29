@@ -2,7 +2,7 @@
 
 **adverbs**
 
-1.  [DN30.2](https://s.dhamma.gift/dn/dn30/index.html)
+1.  [DN30](https://s.dhamma.gift/dn/dn30/index.html)
    **samaṃ** pādaṃ bhūmiyaṃ nikkhipati, **samaṃ** uddharati, **samaṃ** sabbāvantehi pādatalehi bhūmiṃ phusati.
 
 | Pāli | POS | Grammar | English | Root |
@@ -15,7 +15,7 @@
 | uddharati | | | | |
 | samaṃ | | | | |
 | sabbāvantehi | | | | |
-| pāda-talehi | | | | |
+| pādatalehi | | | | |
 | bhūmiṃ | | | | |
 | phusati | | | | |
 | |
@@ -110,7 +110,7 @@
 | parikassati | | | | |
 | |
 
-7.  [MN2.2](https://s.dhamma.gift/mn/mn2/index.html)
+7.  [MN2](https://s.dhamma.gift/mn/mn2/index.html)
    assutavā puthujjano na **parimuccati** jātiyā …, na **parimuccati** dukkhasmā’ti vadāmi
 
 | | | | | |
@@ -152,10 +152,11 @@
 | |
 
 10.  [VIN PAT PC 73](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
-    ce bhikkhuṃ aññe bhikkhū jāneyyuṃ nisinnapubbaṃ iminā bhikkhunā dvattikkhattuṃ pātimokkhe uddissamāne, ko pana vādo bhiyyo’ti
+    taṃ ce bhikkhuṃ aññe bhikkhū jāneyyuṃ nisinnapubbaṃ iminā bhikkhunā dvattikkhattuṃ pātimokkhe uddissamāne, ko pana vādo bhiyyo’ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
+| taṃ | | | | |
 | ce | | | | |
 | bhikkhuṃ | | | | |
 | aññe | | | | |
@@ -229,7 +230,7 @@
 | paṭisevante | | | | |
 | |
 
-14.  [MN10.18](https://s.dhamma.gift/mn/mn10/index.html)
+14.  [DN22](https://s.dhamma.gift/dn/dn22/index.html)
     yaṃ loke piyarūpaṃ sātarūpaṃ, ettha esā taṇhā pahīyamānā pahīyati, ettha nirujjhamānā nirujjhati.
 
 | | | | | |
@@ -248,7 +249,7 @@
 | nirujjhati | | | | |
 | |
 
-15.  [MN22](https://s.dhamma.gift/mn/mn22/index.html)
+15.  [MN22](https://s.dhamma.gift/mn/mn22/index.html) (simpl)
     evam'pi kho bhikkhu tehi bhikkhūhi samanuyuñjiyamāno samanugāhiyamāno samanubhāsiyamāno taṃ eva pāpakaṃ diṭṭhigataṃ thāmasā parāmāsā abhinivissa voharati
 
 | | | | | |
@@ -406,8 +407,8 @@
 | upakappati | | | | |
 | |
 
-6. [VIN PAT NP 10](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm6)
-   catukkhattuṃ pañcakkhattuṃ chakkhattuṃ paramaṃ tuṇhībhūto uddissa tiṭṭhamāno taṃ cīvaraṃ abhinipphādeyya, iccetaṃ kusalaṃ
+6. [VIN PAT NP 10](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm6) (simpl)
+   catukkhattuṃ pañcakkhattuṃ chakkhattuṃ[^15] paramaṃ tuṇhībhūto uddissa tiṭṭhamāno taṃ cīvaraṃ abhinipphādeyya, iccetaṃ kusalaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -525,7 +526,7 @@
 | |
 
 12. [UD10](https://s.dhamma.gift/kn/ud/index.html#ud1.10)
-    tato tvaṃ, bāhiya, na tena; yato tvaṃ, bāhiya, na tena tato tvaṃ, bāhiya, na tattha; yato tvaṃ, bāhiya, na tattha, tato tvaṃ, bāhiya, n'eva idha na huraṃ na ubhayam'antarena. es'ev'anto dukkhassā”ti.
+    tato tvaṃ, bāhiya, na tena; yato tvaṃ, bāhiya, na tena, tato tvaṃ, bāhiya, na tattha; yato tvaṃ, bāhiya, na tattha, tato tvaṃ, bāhiya, n'eva idha na huraṃ na ubhayam'antarena. es'ev'anto dukkhassā”ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -561,3 +562,4 @@
 | es'ev'anto | | | | |
 | dukkhassā”ti | | | | |
 | |
+[^15]: Originally chakkhattuparamaṃ

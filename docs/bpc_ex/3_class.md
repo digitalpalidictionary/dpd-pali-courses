@@ -58,8 +58,8 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| sabba-rasaṃ | | | |
-| dhamma-raso | | | |
+| sabbarasaṃ | | | |
+| dhammaraso | | | |
 | jināti | | | |
 | |
 
@@ -71,12 +71,12 @@
 | | | | |
 | --- | --- | --- | --- |
 | so | pron | | |
-| ‘idaṃ dukkhan’ti | | nt.nom.sg + nt.nom.sg + quote | |
+| ‘idaṃ dukkhan’ti | | nt.nom.sg + nt.nom.sg | |
 | yathābhūtaṃ | ind | adv | |
 | pajānāti | | | |
 | |
 
-**√ñā･5 nā (know) ; √ñā + nā \> jānā ; pa + jānā + ti**
+**√ñā 5 nā (know) ; √ñā + nā \> jānā ; pa + jānā + ti**
 
 7. [VIN PAT NP 10](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm6)
    **paṭiggaṇhātu** āyasmā cīvaracetāpannaṃ
@@ -94,7 +94,7 @@
 | cīvaracetāpannaṃ | | | |
 | |
 
-8. [DN19.7](https://s.dhamma.gift/dn/dn19/index.html) (simpl)
+8. [DN19](https://s.dhamma.gift/dn/dn19/index.html) (simpl)
    rājā jotipālaṃ māṇavaṃ **āmantayati**
 
 | | | | |
@@ -121,7 +121,7 @@
 
 **√pūr 8 e,aya (fill) ; pūr + e \> pūre ; pari + pūre + ti \> paripūreti**
 
-10. [DN22.18](https://s.dhamma.gift/dn/dn22/index.html)
+10. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
     sukhaṃ ca kāyena **paṭisaṃvedeti**
 
 | | | | |
@@ -188,13 +188,13 @@
 | viharanti | | | |
 | |
 
-16. [MN2.4](https://s.dhamma.gift/mn/mn2/index.html)
-    parikkhāraṃ paṭisevāmi
+16. [MN2](https://s.dhamma.gift/mn/mn2/index.html)
+    parikkhāraṃ paṭisevati
 
 | | | | |
 | --- | --- | --- | --- |
 | parikkhāraṃ | | | |
-| paṭisevāmi | | | |
+| paṭisevati | | | |
 | |
 
 17. [AN3.79](https://s.dhamma.gift/an/an3/index.html#an3.78)
@@ -329,17 +329,7 @@
 | samathaṃ | | | |
 | |
 
-29. VIN
-    passasi taṃ āpattiṃ
-
-| | | | |
-| --- | --- | --- | --- |
-| passasi | | | |
-| taṃ | pron | fem.acc.sg | |
-| āpattiṃ | noun | fem.acc.sg | |
-| |
-
-30. [SN41.3](https://s.dhamma.gift/sn/sn41/index.html#sn41.3)
+29. [SN41.3](https://s.dhamma.gift/sn/sn41/index.html#sn41.3)
     gahapati, pucchasi — “… diṭṭhiyo loke uppajjanti…”
 
 | | | | |

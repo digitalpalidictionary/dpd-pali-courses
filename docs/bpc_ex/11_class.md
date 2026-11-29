@@ -87,7 +87,7 @@
 | pīte | | | | |
 | khāyite | | | | |
 | sāyite | | | | |
-| sampajāna-kārī | | | | |
+| sampajānakārī | | | | |
 | |
 
 7. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
@@ -189,12 +189,12 @@
 | hutaṃ | | | | |
 | |
 
-13. [DN14.14](https://s.dhamma.gift/dn/dn14/index.html)
+13. [DN14](https://s.dhamma.gift/dn/dn14/index.html)
     seyyathā’pi suddhaṃ vatthaṃ apagataṃ kāḷakā …
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| seyyathāpi | | | | |
+| seyyathā'pi | | | | |
 | suddhaṃ | | | | |
 | vatthaṃ | | | | |
 | apagataṃ | | | | |
@@ -221,7 +221,7 @@
 | pāṭikaṅkhā | | | | |
 | |
 
-15. [AN4.61](https://s.dhamma.gift/an/an4/index.html#an4.61)(simpl)
+15. [AN4.61](https://s.dhamma.gift/an/an4/index.html#an4.61) (simpl)
     ariyasāvako uṭṭhānavīriyena adhigatehi bhogehi bāhābalena paricitehi seda-avakkhittehi dhammikehi dhammena laddhehi imāni cattāri pattakammāni kattā hoti.
 
 | | | | | |
@@ -341,8 +341,8 @@
 | samanupassati | | | | |
 | |
 
-20. [MN137](https://s.dhamma.gift/mn/mn137/index.html)
-    cakkhuviññeyyānaṃ rūpānaṃ iṭṭhānaṃ kantānaṃ manāpānaṃ manoramānaṃ lok’āmisena paṭisaṃyuttānaṃ paṭilābhaṃ paṭilābhato samanupassato …
+20. [MN137](https://s.dhamma.gift/mn/mn137/index.html) (simpl)
+    cakkhuviññeyyānaṃ rūpānaṃ iṭṭhānaṃ kantānaṃ manāpānaṃ manoramānaṃ lok’āmisena[^13] paṭisaṃyuttānaṃ paṭilābhaṃ paṭilābhato samanupassato …
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -398,13 +398,13 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| evaṃ | ind | emph | | |
+| evaṃ | ind | adv | | |
 | samāhite | | | | |
 | citte | | | | |
 | parisuddhe | | | | |
 | pariyodāte | | | | |
 | anaṅgaṇe | | | | |
-| vigatūpakkilese | | | | |
+| vigat'ūpakkilese | | | | |
 | mudubhūte | | | | |
 | kammaniye | | | | |
 | ṭhite | | | | |
@@ -415,7 +415,7 @@
 | |
 
 24. [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
-    nibbindaṃ virajjati; virāgā vimuccati. vimuttasmiṃ vimuttam’iti ñāṇaṃ hoti. 'khīṇā jāti vusitaṃ brahmacariyaṃ
+    nibbindaṃ virajjati; virāgā vimuccati. vimuttasmiṃ vimuttam’iti ñāṇaṃ hoti. khīṇā jāti vusitaṃ brahmacariyaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -427,7 +427,7 @@
 | vimuttam’iti | | | | |
 | ñāṇaṃ | | | | |
 | hoti | | | | |
-| 'khīṇā | | | | |
+| khīṇā | | | | |
 | jāti | | | | |
 | vusitaṃ | | | | |
 | brahmacariyaṃ | | | | |
@@ -451,8 +451,8 @@
 
 ## Class 11 Extra
 
-1. [DHP012](https://s.dhamma.gift/kn/dhp/index.html#dhp1) (simpl)
-   sāraṃ ca sārato ñatvā, asāraṃ ca asārato, te sāraṃ adhigacchanti, sammāsaṅkappe gocarā.
+1. [DHP12](https://s.dhamma.gift/kn/dhp/index.html#dhp1) (simpl)
+   sāraṃ ca sārato ñatvā, asāraṃ ca asārato, te sāraṃ adhigacchanti, sammāsaṅkappe gocarā.[^14]
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -498,7 +498,7 @@
 | |
 
 3. [MN22](https://s.dhamma.gift/mn/mn22/index.html)
-   attani ca, bhikkhave, attaniye ca saccato thetato anupalabbhamāne, yaṃ api taṃ diṭṭhiṭṭhānaṃ, — so loko so attā, so pecca bhavissāmi nicco dhuvo sassato avipariṇāmadhammo, sassatisamaṃ tath'eva ṭhassāmī'ti, — nanu ayaṃ, bhikkhave, kevalo paripūro bāladhammo'ti?
+   attani ca, bhikkhave, attaniye ca saccato thetato anupalabbhamāne, yaṃ api taṃ diṭṭhiṭṭhānaṃ — 'so loko so attā, so pecca bhavissāmi nicco dhuvo sassato avipariṇāmadhammo, sassatisamaṃ tath'eva ṭhassāmī'ti — nanu ayaṃ, bhikkhave, kevalo paripūro bāladhammo'ti?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -557,7 +557,7 @@
 | sokanāsano | | | | |
 | |
 
-5. [DHP086](https://s.dhamma.gift/kn/dhp/index.html#dhp76) (simpl)
+5. [DHP86](https://s.dhamma.gift/kn/dhp/index.html#dhp76) (simpl)
    ye ca kho sammā-akkhāte dhamme dhammaṃ anuvattino, te janā pāraṃ essanti, maccuno dheyyaṃ suduttaraṃ.
 
 | | | | | |
@@ -594,7 +594,7 @@
 | virajaṃ | | | | |
 | khemaṃ | | | | |
 | etaṃ | | | | |
-| maṅgalam | | | | |
+| maṅgalaṃ | | | | |
 | uttamaṃ | | | | |
 | |
 
@@ -613,3 +613,5 @@
 | mudu | | | | |
 | anatimānī | | | | |
 | |
+[^13]: Originally lokāmisapaṭisaṃyuttānaṃ
+[^14]: Originally sammāsaṅkappagocarā

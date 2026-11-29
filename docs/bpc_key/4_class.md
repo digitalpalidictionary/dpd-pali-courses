@@ -1,6 +1,6 @@
 # Class 4 Key to Exercises
 
-1. [DHP026](https://s.dhamma.gift/kn/dhp/index.html#dhp21) (simpl)
+1. [DHP26](https://s.dhamma.gift/kn/dhp/index.html#dhp21) (simpl)
    bālā pamādaṃ anuyuñjanti
 
 | Pāli | POS | Grammar | English |
@@ -21,21 +21,21 @@
 | lokaṃ | noun | masc.acc.sg | world; plane of existence |
 | upapajjāmi | verb | pr.1st.sg | I am reborn; I go towards |
 
-**I go towards a good destination, a heavenly plane of existence.**
+**I am reborn in a good destination, a heavenly world.**
 
-3. [AN3.70](https://s.dhamma.gift/an/an3/index.html#an3.69)
-   abhisaṅkharoti kāyena kusalaṃ.
+3. [AN3.70](https://s.dhamma.gift/an/an3/index.html#an3.69) (simpl)
+   kāyena kusalaṃ abhisaṅkharoti.
 
 | | | | |
 | --- | --- | --- | --- |
-| abhisaṅkharoti | verb | pr.3rd.sg | he does; performs |
 | kāyena | noun | masc.instr.sg | by means of the body |
 | kusalaṃ | noun | nt.acc.sg | good deed; merit; benefit |
+| abhisaṅkharoti | verb | pr.3rd.sg | he does; performs |
 
-**He does good deeds by means of the body.**
+**He does a good deed by means of the body.**
 
-4. [DN22.5](https://s.dhamma.gift/dn/dn22/index.html)
-   ime sālī ime vīhī ime muggā ime māsā ime tilā ime taṇḍulā'ti
+4. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
+   ime sālī ime vīhī ime muggā ime māsā ime tilā ime taṇḍulā (honti)
 
 | | | | |
 | --- | --- | --- | --- |
@@ -50,17 +50,17 @@
 | ime | pron | masc.nom.pl | these |
 | tilā | noun | nt.nom.pl | sesame |
 | ime | pron | masc.nom.pl | these |
-| taṇḍulā'ti | noun | masc.nom.pl | dehusked rice |
+| taṇḍulā | noun | masc.nom.pl | dehusked rice |
 | (honti) | verb | pr.3rd.pl | (these are) |
 
-**"These are fine rices, these are paddy, these are mung beans, these are speckled beans, these are sesame, these are dehusked rice."**
+**These are fine rices, these are paddy, these are mung beans, these are speckled beans, these are sesame, these are dehusked rice.**
 
 5. [UD45](https://s.dhamma.gift/kn/ud/index.html#ud5.5)
    atha kho bhagavā bhikkhū āmantesi
 
 | | | | |
 | --- | --- | --- | --- |
-| atha kho | idiom | ind | and then |
+| atha kho | ind | adv | and then |
 | bhagavā | noun | masc.nom.sg | Blessed One |
 | bhikkhū | noun | masc.acc.pl | monks |
 | āmantesi | verb | aor.3rd.sg | he spoke to, addressed |
@@ -72,7 +72,7 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| atha kho | idiom | ind | and then |
+| atha kho | ind | adv | and then |
 | āyasmā | noun | masc.nom.sg | venerable |
 | tisso | noun | masc.nom.sg | Tissa |
 | upasaṅkami | verb | aor.3rd.sg | he approached |
@@ -124,9 +124,8 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| samaṇā | noun | masc.nom.pl | renunciants; ascetics |
-| amha- | verb | pr.1st.pl | we are |
-| iti | ind | quote | " " |
+| samaṇā | noun | masc.nom.pl | ascetics |
+| amhā'ti | verb | pr.1st.pl | we are |
 | paṭijānātha | verb | pr.2nd.pl | you all claim, agree |
 
 **You all claim, "We are ascetics."**
@@ -154,9 +153,9 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| chinda | verb | imp.2nd.sg | cross, lit. cut |
+| chinda | verb | imp.2nd.sg | cross (lit. cut) |
 | sotaṃ | noun | masc.acc.sg | the stream |
-| parakkama | verb | imp.2nd.sg | strive; endeavor |
+| parakkama | verb | imp.2nd.sg | strive; endeavour |
 | kāme | noun | masc.acc.pl | sensual pleasures |
 | panūda | verb | imp.2nd.sg | dispel |
 | brāhmaṇa | noun | masc.voc.sg | O brahmin, holy man |
@@ -197,7 +196,7 @@
 | bhikkhū | noun | masc.nom.pl | the monks |
 | bhagavato | noun | masc.gen.sg | of the Blessed One |
 | bhāsitaṃ | noun | nt.acc.sg | the utterance; the speech |
-| abhinanduṃ | verb | aor.3rd.pl | they were pleased with (+acc) |
+| abhinanduṃ | verb | aor.3rd.pl (+acc) | they were pleased with |
 
 **The monks were pleased with the utterance of the Blessed One.**
 
@@ -231,8 +230,7 @@
 | | | | |
 | --- | --- | --- | --- |
 | atthi | verb | pr.3rd.sg | there is |
-| kāyo | noun | masc.nom.sg | a body |
-| iti | ind | quote | " " |
+| kāyo'ti | noun | masc.nom.sg | a body |
 | sati | noun | fem.nom.sg | mindfulness |
 | hoti | verb | pr.3rd.sg | there is |
 
@@ -248,8 +246,7 @@
 | ekacce | pron | masc.nom.pl | some; a few; certain |
 | khattiyā | noun | masc.nom.pl | noblemen |
 | ca | ind | conj | and |
-| brāhmaṇā | noun | masc.nom.pl | brahmins |
-| iti | ind | quote | " " |
+| brāhmaṇā"ti | noun | masc.nom.pl | brahmins |
 | bhaṇati | verb | pr.3rd.sg | he says |
 
 **He says, "There are here some noblemen and brahmins."**
@@ -302,7 +299,7 @@
 | gotamo | noun | masc.nom.sg | Gotama |
 | byākāsi | verb | aor.3rd.sg | explained; answered |
 
-**We asked master Gotama (about) the truth, master Gotama explained the truth.**
+**We asked master Gotama [about] the truth, master Gotama explained the truth.**
 
 24. [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
     bhikkhū bhagavato paccassosuṃ
@@ -324,7 +321,7 @@
 | sukhitā | pp | masc.nom.pl | happy, at ease |
 | hotha | verb | imp.2nd.pl | may you all be |
 
-**May you all be happy (and) free from disease.**
+**May you all be healthy and happy.**
 
 26. [MN86](https://s.dhamma.gift/mn/mn86/index.html) (simpl)
     coro ahaṃ pure āsiṃ, aṅgulimālo vissuto … buddhaṃ saraṇaṃ āgamiṃ.
@@ -335,28 +332,28 @@
 | ahaṃ | pron | 1st.nom.sg | I |
 | pure | ind | adv | formerly; previously; in the past |
 | āsiṃ | verb | aor.1st.sg | I was |
-| aṅgulimālo | noun | masc.nom.sg | Aṅgulimāla; lit. garland of fingers |
+| aṅgulimālo | noun | masc.nom.sg | Aṅgulimāla (lit. garland of fingers) |
 | vissuto | pp | masc.nom.sg | famous, renowned |
 | buddhaṃ | noun | masc.acc.sg | the Buddha |
 | saraṇaṃ | noun | nt.acc.sg | refuge |
 | āgamiṃ | verb | aor.1st.sg | I came to |
 
-**I was formerly a thief, the famous Aṅgulimāla… I came to the Buddha (for) refuge.**
+**I was formerly a thief, the famous Aṅgulimāla… I came to the Buddha [for] refuge.**
 
 27. [AN5.28](https://s.dhamma.gift/an/an5/index.html#an5.28) (simpl)
     ariyassa samādhissa bhāvanaṃ desesiṃ
 
 | | | | |
 | --- | --- | --- | --- |
-| ariyassa | adj | masc.gen.sg | of noble |
-| samādhissa | noun | masc.gen.sg | stillness, composure |
+| ariyassa | adj | masc.gen.sg | of the noble |
+| samādhissa | noun | masc.gen.sg | of stillness, composure |
 | bhāvanaṃ | noun | fem.acc.sg | the cultivation; the development |
 | desesiṃ | verb | aor.1st.sg | I taught; preached |
 
 **I taught the cultivation of noble composure.**
 
-28. [DN16.39](https://s.dhamma.gift/dn/dn16/index.html)
-    upaddutā homa — "idaṃ kappati, idaṃ na kappati" iti
+28. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
+    upaddutā homa — "idaṃ kappati, idaṃ na kappatī"ti
 
 | | | | |
 | --- | --- | --- | --- |
@@ -366,10 +363,9 @@
 | kappati | verb | pr.3rd.sg | is suitable |
 | idaṃ | pron | nt.nom.sg | this |
 | na | ind | neg | not |
-| kappati | verb | pr.3rd.sg | is suitable |
-| iti | ind | quote | " " |
+| kappatī"ti | verb | pr.3rd.sg | is suitable |
 
-**We are troubled – "this is suitable, this is not suitable"**
+**We are troubled – "this is suitable, this is not suitable."**
 
 ## Class 4 Extra
 
@@ -392,7 +388,7 @@
 | hoti | verb | pr.3rd.sg | he is |
 | kammunā | noun | nt.instr.sg | by action |
 
-**By one's actions, one is a farmer, a craftsman, a trader, a messenger**
+**By one's actions, one is a farmer, a craftsman, a merchant, a messenger.**
 
 2. [DHP277](https://s.dhamma.gift/kn/dhp/index.html#dhp273)
    nibbindati dukkhe esa maggo visuddhiyā
@@ -405,7 +401,7 @@
 | maggo | noun | masc.nom.sg | path |
 | visuddhiyā | noun | fem.dat.sg | for purification |
 
-**One is disenchanted in suffering, this [is] the path for purification.**
+**One becomes disenchanted with suffering; this is the path to purification.**
 
 3. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (simpl)
    evaṃ gāme muni cari
@@ -426,15 +422,14 @@
 | --- | --- | --- | --- |
 | kāyassa | noun | masc.gen.sg | of the body |
 | saṃvarāya | noun | masc.dat.sg | for the restraint |
-| paṭipajjāhi | verb | imp.2nd.sg | practice |
+| paṭipajjāhi | verb | imp.2nd.sg | practise |
 | rakkhāhi | verb | imp.2nd.sg | guard |
 | kāyaṃ | noun | masc.acc.sg | the body |
 | kāye | noun | masc.loc.sg | in regard to the body |
 | saṃvaraṃ | noun | masc.acc.sg | restraint |
 | āpajjāhi | verb | imp.2nd.sg | arouse |
 
-**Practice for restraint of the body (faculty), guard the body (faculty),**
-**arouse restraint in regard to the body (faculty).**
+**Practise for restraint of the body (faculty), guard the body (faculty), arouse restraint in regard to the body (faculty).**
 
 5. [SN35.28](https://s.dhamma.gift/sn/sn35/index.html#sn35.28)
    ādittaṃ rāga-agginā, dosa-agginā, moha-agginā
@@ -442,11 +437,11 @@
 | | | | |
 | --- | --- | --- | --- |
 | ādittaṃ | pp | nt.nom.sg | blazing; burning |
-| rāga- | noun | | (of) lust |
+| rāga- | noun | masc | (of) lust |
 | agginā | noun | masc.instr.sg | with the fire |
-| dosa- | noun | | (of) hatred |
+| dosa- | noun | masc | (of) hatred |
 | agginā | noun | masc.instr.sg | with the fire |
-| moha- | noun | | (of) delusion |
+| moha- | noun | masc | (of) delusion |
 | agginā | noun | masc.instr.sg | with the fire |
 
 **It is burning with the fire of lust, with the fire of hatred, with the fire of delusion.**
@@ -456,10 +451,10 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| samaṇassa | noun | masc.gen.sg | of the recluse |
+| samaṇassa | noun | masc.gen.sg | of the ascetic |
 | ahu | verb | aor.3rd.sg | it was |
 | vitakko | noun | masc.nom.sg | a thought |
 
-**It was a thought of the recluse.**
+**It was a thought of the ascetic.**
 
 [^2]: Originally byādhidhammomhi

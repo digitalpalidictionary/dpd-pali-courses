@@ -24,7 +24,7 @@
 | ca | ind | conj | | |
 | |
 
-3. [DN22.1](https://s.dhamma.gift/dn/dn22/index.html) (simpl)
+3. [DN22](https://s.dhamma.gift/dn/dn22/index.html) (simpl)
    **maggo** hoti **sokaparidevānaṃ** **samatikkamāya**, **ñāyassa** **adhigamāya**, **nibbānassa** **sacchikiriyāya**.
 
 | | | | | |
@@ -65,7 +65,7 @@
 | paṭiggahessāmi | verb | fut.1st.sg | | |
 | |
 
-6. VIN PAT NID nidānuddeso
+6. [VIN PAT NID](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm2)
    **saṅgho** **uposathaṃ** kareyya, **pātimokkhaṃ** uddiseyya
 
 | | | | | |
@@ -78,7 +78,7 @@
 | |
 
 7. [SN55.7](https://s.dhamma.gift/sn/sn55/index.html#sn55.7)
-   itipi so bhagavā arahaṃ **sammāsambuddho** vijjācaraṇasampanno **sugato** lokavidū anuttaro purisadammasārathi satthā **devamanussānaṃ** **buddho** bhagavā’ti
+   iti’pi so bhagavā arahaṃ **sammāsambuddho** vijjācaraṇasampanno **sugato** lokavidū anuttaro purisadammasārathi satthā **devamanussānaṃ** **buddho** bhagavā’ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -166,7 +166,7 @@
 | pādaṃ | | | | |
 | **[he places]** |
 
-16. [DN22.18](https://s.dhamma.gift/dn/dn22/index.html)
+16. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
     dhammānaṃ uppādāya chandaṃ
 
 | | | | | |
@@ -223,7 +223,7 @@
 | vinayo | | | | |
 | |
 
-22. [SN12.41](https://s.dhamma.gift/sn/sn12/index.html#sn12.41)
+22. [SN12.70](https://s.dhamma.gift/sn/sn12/index.html#sn12.70)
     vinipātaṃ nirayaṃ
 
 | | | | | |
@@ -235,13 +235,13 @@
 
 
 23. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
-    aparena samayena buddho
+    aparena samayena ābādhā
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | aparena | adj | masc.instr.sg | with other; another | |
 | samayena | | | | |
-| buddho | | | | |
+| ābādhā | | | | |
 | |
 
 24. gabbhe cīvaraṃ
@@ -324,7 +324,7 @@
 | --- | --- | --- | --- | --- |
 | avijjāya | | | | |
 | tv'eva | tu + eva | ind + ind | but thus; however | |
-| asesa- | adj | - | complete | |
+| asesa- | adj | masc | complete | |
 | virāga- | | | | |
 | nirodhā | | | | |
 | saṅkhāra- | | | | |

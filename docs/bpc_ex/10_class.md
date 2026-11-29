@@ -30,8 +30,8 @@
 | iti | | | | |
 | |
 
-2. [AN5.23](https://s.dhamma.gift/an/an5/index.html#an5.23)
-   **so** sace ākaṅkhati, dibbena cakkhunā satte passeyyaṃ **cavamāne** **upapajjamāne**
+2. [AN5.23](https://s.dhamma.gift/an/an5/index.html#an5.23) (simpl)
+   **so** sace ākaṅkhati, dibbena cakkhunā satte passeyyāmi **cavamāne** **upapajjamāne**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -41,7 +41,7 @@
 | dibbena | | | | |
 | cakkhunā | | | | |
 | satte | | | | |
-| passeyyaṃ | | | | |
+| passeyyāmi | | | | |
 | cavamāne | | | | |
 | upapajjamāne | | | | |
 | |
@@ -101,7 +101,7 @@ yena bhagavā tena-upasaṅkami
 | imaṃ | | | | |
 | eva | | | | |
 | kāyaṃ | | | | |
-| viveka-jena | | | | |
+| vivekajena | | | | |
 | pītisukhena | | | | |
 | abhisandeti | | | | |
 | |
@@ -118,7 +118,7 @@ yena bhagavā tena-upasaṅkami
 | |
 
 8.  [SN35.234](https://s.dhamma.gift/sn/sn35/index.html#sn35.234)
-   **so** evaṃ **asamanupassanto** na kiñci loke upādiyati, **anupādiyaṃ** na paritassati, **aparitassaṃ** paccattaññ’eva parinibbāyati
+   **so** evaṃ **asamanupassanto** na ca kiñci loke upādiyati, **anupādiyaṃ** na paritassati, **aparitassaṃ** paccattaññ’eva parinibbāyati
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -126,6 +126,7 @@ yena bhagavā tena-upasaṅkami
 | evaṃ | | | | |
 | asamanupassanto | | | | |
 | na | | | | |
+| ca | | | | |
 | kiñci | | | | |
 | loke | | | | |
 | upādiyati | | | | |
@@ -139,14 +140,14 @@ yena bhagavā tena-upasaṅkami
 | |
 
 9.  [VIN PAT PC 22](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
-   sammato api ce bhikkhu **atthaṅ'gate** **suriye** bhikkhuniyo ovadeyya, pācittiyaṃ.
+   sammato api ce bhikkhu **atthaṅgate** **suriye** bhikkhuniyo ovadeyya, pācittiyaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | sammato | pp | | | |
 | api ce | ind | | | |
 | bhikkhu | | | | |
-| atthaṅ'gate | pp | | | |
+| atthaṅgate | pp | | | |
 | suriye | | | | |
 | bhikkhuniyo | | | | |
 | ovadeyya | | | | |
@@ -291,7 +292,7 @@ yena bhagavā tena-upasaṅkami
 | anussaraṃ | | | | |
 | |
 
-19.  [SN12.22](https://s.dhamma.gift/sn/sn12/index.html#sn12.22)
+19.  [SN12.22](https://s.dhamma.gift/sn/sn12/index.html#sn12.22) (simpl)
     paresaṃ atthaṃ vā hi bhikkhave sampassamānena alaṃ eva appamādena sampādetuṃ
 
 | | | | | |
@@ -590,7 +591,7 @@ yena bhagavā tena-upasaṅkami
 
 ## Class 10 Extra
 
-1. [MN10.11](https://s.dhamma.gift/mn/mn10/index.html)
+1. [MN10](https://s.dhamma.gift/mn/mn10/index.html)
    idha, bhikkhave, bhikkhu **santaṃ** vā ajjhattaṃ kāmacchandaṃ, atthi me ajjhattaṃ kāmacchando’ti pajānāti
 
 | Pāli | POS | Grammar | English | Root |
@@ -627,7 +628,7 @@ yena bhagavā tena-upasaṅkami
 | |
 
 3. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
-   **tiṭṭhaṃ** **caraṃ** nisinno vā **sayāno** vā yāvat’āssa vigatamiddho
+   **tiṭṭhaṃ** **caraṃ** nisinno vā **sayāno** vā yāvatā’ssa vigatamiddho
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -637,7 +638,7 @@ yena bhagavā tena-upasaṅkami
 | vā | | | | |
 | sayāno | | | | |
 | vā | | | | |
-| yāvatā- | | | | |
+| yāvatā | | | | |
 | assa | | | | |
 | vigatamiddho | | | | |
 | |
@@ -683,7 +684,7 @@ yena bhagavā tena-upasaṅkami
 | parisujjhati | | | | |
 | |
 
-6. [DHP085](https://s.dhamma.gift/kn/dhp/index.html#dhp76)
+6. [DHP85](https://s.dhamma.gift/kn/dhp/index.html#dhp76)
    appakā te manussesu, ye janā pāragāmino.
    atha ayaṃ itarā pajā, tīraṃ eva anudhāvati.
 
@@ -705,7 +706,7 @@ yena bhagavā tena-upasaṅkami
 | |
 
 7. [DHP153](https://s.dhamma.gift/kn/dhp/index.html#dhp146)
-   anekajāti saṃsāraṃ, sandhāvissaṃ anibbisaṃ, gahakāraṃ gavesanto, dukkhā jāti punappunaṃ.
+   anekajāti saṃsāraṃ[^12], sandhāvissaṃ anibbisaṃ, gahakāraṃ gavesanto, dukkhā jāti punappunaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -719,3 +720,4 @@ yena bhagavā tena-upasaṅkami
 | jāti | | | | |
 | punappunaṃ | ind | adv | | |
 | |
+[^12]: Originally a comp anekajātisaṃsāraṃ - transmigration through many births; cyclical existence having multiple rebirths; lit. many births wandering on

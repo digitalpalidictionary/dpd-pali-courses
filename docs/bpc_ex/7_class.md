@@ -12,7 +12,7 @@
 | manāpaṃ | noun | nt.nom.sg | the agreable | |
 | |
 
-2. [DN16.27](https://s.dhamma.gift/dn/dn16/index.html)
+2. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
    so tathāgataṃ pūjeti **paramāya** **pūjāya**
 
 | | | | | |
@@ -24,7 +24,7 @@
 | pūjāya | n | f.instr.s / f.dat.s | with h / for h | |
 | |
 
-3. [DN16.14](https://s.dhamma.gift/dn/dn16/index.html)
+3. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
    assosuṃ mallā, bhagavā **kusinārāyaṃ** parinibbuto
 
 | | | | | |
@@ -49,13 +49,13 @@
 | kūṭāgāra-sālāyaṃ | | | | (name) |
 | |
 
-5. [DN22.7](https://s.dhamma.gift/dn/dn22/index.html)
+5. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
    bhikkhu seyyathāpi **passeyya** sarīraṃ **sivathikāya** chaḍḍitaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | bhikkhu | n | m,n,s | m | |
-| seyyathāpi | idiom | ind | **just like; as if; imagine if** | |
+| seyyathāpi | ind | - | **just like; as if; imagine if** | |
 | passeyya | v | opt.3.s | could see | dis |
 | sarīraṃ | n | nt.ac.s | body (corps) | |
 | sivathikāya | n | f.l.s / f.d.s | on the **charnel ground** / to the | |
@@ -63,11 +63,11 @@
 | |
 
 6. [MN14](https://s.dhamma.gift/mn/mn14/index.html)
-   kinti me bhoge na corā **hareyyuṃ**
+   kin'ti me bhoge na corā **hareyyuṃ**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| kinti | ind | interr | **how then?; what then?; in what way?** | |
+| kin'ti | ind | interr | **how then?; what then?; in what way?** | |
 | me | pn | 1.gen.s | mine, my | |
 | bhoge | n | m.ac.pl | **riches** | |
 | na | ind | neg | not | |
@@ -88,7 +88,7 @@
 | ullokeyyāsi | | | | |
 | |
 
-8. [DN2.19](https://s.dhamma.gift/dn/dn2/index.html)
+8. [DN2](https://s.dhamma.gift/dn/dn2/index.html)
    so aparena samayena tamhā ābādhā mucc**eyya**
 
 | | | | | |
@@ -105,7 +105,9 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| yo pana bhikkhu | idiom | | | |
+| yo | pron | | | |
+| pana | ind | | | |
+| bhikkhu | noun | | | |
 | oren’addhamāsaṃ | ind | adv | | |
 | nahāyeyya | | | | |
 | pācittiyaṃ | | nt.nom.sg | | |
@@ -137,16 +139,16 @@
 | |
 
 12. [SN22.3](https://s.dhamma.gift/sn/sn22/index.html#sn22.3)
-    evaṃrūpo siyaṃ anāgatamaddhānaṃ
+    evaṃrūpo siyaṃ anāgatam'addhānaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | evaṃrūpo | | | | |
 | siyaṃ | | | | |
-| anāgatam’ / addhānaṃ | | | | |
+| anāgatam'addhānaṃ | | | | |
 | |
 
-13. [MN10.16](https://s.dhamma.gift/mn/mn10/index.html)
+13. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
     aho vata mayaṃ na maraṇadhammā assāma
 
 | | | | | |
@@ -202,7 +204,7 @@
 | parisodheyyuṃ | | | | |
 | |
 
-17. [DN16.36](https://s.dhamma.gift/dn/dn16/index.html) (simpl)
+17. [DN16](https://s.dhamma.gift/dn/dn16/index.html) (simpl)
     siyā kho pana ānanda, tumhākaṃ evaṃ assa — "n'atthi no satthā" iti.
 
 | | | | | |
@@ -283,7 +285,7 @@
 | assaṃ | | | | |
 | |
 
-23. [DN1.1](https://s.dhamma.gift/dn/dn1/index.html)
+23. [DN1](https://s.dhamma.gift/dn/dn1/index.html)
     ce tumhe assatha kupitā vā anattamanā vā, tumhaṃ tena antarāyo.
 
 | | | | | |
@@ -314,6 +316,7 @@
 | siyaṃ | | | | |
 | anāgatam'addhānaṃ | ind | adv | | |
 | evaṃvedano | adj | | | |
+| siyaṃ | | | | |
 | anāgatam'addhānaṃ | | | | |
 | |
 
@@ -337,7 +340,9 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| yo pana bhikkhu | idiom | | | |
+| yo | pron | | | |
+| pana | ind | | | |
+| bhikkhu | noun | | | |
 | mātugāmaṃ | | | | |
 | duṭṭhullāhi | adj | | | |
 | vācāhi | | | | |
@@ -360,12 +365,12 @@
 | upāsikāyo | | | | |
 | |
 
-28. [MN2.4](https://s.dhamma.gift/mn/mn2/index.html)
-    yāva’d’eva uppannānaṃ veyyābādhikānaṃ vedanānaṃ paṭighātāya abyāpajjhaparamatāya
+28. [MN2](https://s.dhamma.gift/mn/mn2/index.html)
+    yāvadeva uppannānaṃ veyyābādhikānaṃ vedanānaṃ paṭighātāya abyāpajjhaparamatāya
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| yāva’d’eva | ind | | | |
+| yāvadeva | ind | | | |
 | uppannānaṃ | pp | | | |
 | veyyābādhikānaṃ | adj | | | |
 | vedanānaṃ | | | | |
@@ -410,12 +415,12 @@
 | satiṃ | | | | |
 | upaṭṭhāpessanti | | | | |
 | kin’ti | ind | interr | how then? | |
-| anāgatā | adj | | | |
+| anāgatā | pp | | | |
 | ca | | | | |
 | pesalā | adj | | | |
 | sabrahmacārī | | | | |
 | āgaccheyyuṃ | | | | |
-| āgatā | adj | | | |
+| āgatā | pp | | | |
 | phāsuṃ | ind | adv | | |
 | vihareyyuṃ | | | | |
 | iti | | | | |
@@ -452,7 +457,7 @@
 | taṇhāya | | | | |
 | mūlato | noun | nt. | | |
 | chetvā | verb | abs | having cut off; having severed | |
-| kissa | pron. / interr | masc.dat.sg | for what reason?; why? | |
+| kissa | pron | masc.dat.sg, interr | for what reason?; why? | |
 | pariyesanaṃ | ind | adv | | |
 | care | | | | |
 | |

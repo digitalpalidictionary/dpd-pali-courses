@@ -1,14 +1,12 @@
 # Class 5 Exercises
 
 1. [SN22.33](https://s.dhamma.gift/sn/sn22/index.html#sn22.33)
-   viññāṇaṃ, bhikkhave, **na** (hoti) **tumhākaṃ**, taṃ pajahatha.
+   viññāṇaṃ **na** **tumhākaṃ**, taṃ pajahatha.
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | viññāṇaṃ | | nt.nom.sg | | |
-| bhikkhave | | | | |
 | na | | | | |
-| (hoti) | | | | |
 | tumhākaṃ | | | | |
 | taṃ | | | | |
 | pajahatha | | | | |
@@ -32,7 +30,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| parisuddho | adj | | | |
+| parisuddho | pp | | | |
 | no | | | | |
 | ājīvo | | | | |
 | bhavissati | | | | |
@@ -60,7 +58,7 @@
 | dassāmi | | | | |
 | |
 
-6. [MN2.4](https://s.dhamma.gift/mn/mn2/index.html)
+6. [MN2](https://s.dhamma.gift/mn/mn2/index.html)
    **n’eva** davāya, **na** madāya, **na** maṇḍanāya, **na** vibhūsanāya
 
 | | | | | |
@@ -75,7 +73,7 @@
 | vibhūsanāya | | | | |
 | |
 
-7. [DN16.32](https://s.dhamma.gift/dn/dn16/index.html)
+7. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
    alaṃ ānanda **mā** soci **mā** paridevi
 
 | | | | | |
@@ -170,7 +168,7 @@
 | bhavissanti | | | | |
 | |
 
-15. [DN16.36](https://s.dhamma.gift/dn/dn16/index.html) (simpl)
+15. [DN16](https://s.dhamma.gift/dn/dn16/index.html) (simpl)
     vo mayā dhammo ca vinayo ca desito vo mama accayena satthā bhavissati
 
 | | | | | |
@@ -267,7 +265,7 @@
 | saddhiṃ | | | | |
 | kathāsallāpo | | | | |
 | taṃ | pron | masc.acc.sg | | |
-| sabbaṃ | adj | masc.acc.sg | | |
+| sabbaṃ | pron | masc.acc.sg | | |
 | bhagavato | noun | masc.dat.sg | | |
 | ārocesi | | | | |
 | |
@@ -285,7 +283,7 @@
 | |
 
 22. [SN42.2](https://s.dhamma.gift/sn/sn42/index.html#sn42.2) (simpl)
-    “alaṃ, gāmaṇi. mā maṃ etaṃ pucchi
+    alaṃ, gāmaṇi. mā maṃ etaṃ pucchi
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -332,7 +330,7 @@
 | vo | | | | |
 | ñātīnaṃ | | | | |
 | hotu | | | | |
-| sukhitā | adj | | | |
+| sukhitā | pp | | | |
 | hontu | | | | |
 | ñātayo | | | | |
 | |
@@ -342,7 +340,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| parisuddho | adj | | | |
+| parisuddho | pp | | | |
 | no | | | | |
 | kāyasamācāro | | | | |
 | bhavissati | | | | |
@@ -371,7 +369,7 @@
 | khaṇati | | | | |
 | |
 
-29. [DN31.13](https://s.dhamma.gift/dn/dn31/index.html) (simpl)
+29. [DN31](https://s.dhamma.gift/dn/dn31/index.html) (simpl)
     mitto saggassa maggaṃ ācikkhati
 
 | | | | | |
@@ -382,7 +380,7 @@
 | ācikkhati | | | | |
 | |
 
-30. [DN14.13](https://s.dhamma.gift/dn/dn14/index.html) (simpl)
+30. [DN14](https://s.dhamma.gift/dn/dn14/index.html) (simpl)
     bhagavā migadāye pāturahosi
 
 | | | | | |
@@ -468,7 +466,7 @@
 | |
 
 37. [MN82](https://s.dhamma.gift/mn/mn82/index.html)
-    āyasmā raṭṭhapālo n'eva dānaṃ alattha na paccakkhānaṃ, añña'd'atthu akkosaṃ eva alattha!
+    āyasmā raṭṭhapālo n'eva dānaṃ alattha na paccakkhānaṃ, aññadatthu akkosaṃ eva alattha!
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -479,7 +477,7 @@
 | alattha | | | | |
 | na | | | | |
 | paccakkhānaṃ | | nt. | | |
-| añña'd'atthu | ind | adv | | |
+| aññadatthu | ind | adv | | |
 | akkosaṃ | | | | |
 | eva | ind | emph | | |
 | alattha | | | | |

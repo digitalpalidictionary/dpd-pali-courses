@@ -38,7 +38,7 @@
 | patvā | | | | |
 | jahanti | | | | |
 | purimāni | adj | nt.acc.pl | | |
-| nāma-gottāni | noun | nt.acc.pl | | |
+| nāmagottāni | noun | nt.acc.pl | | |
 | |
 
 4. [UD45](https://s.dhamma.gift/kn/ud/index.html#ud5.5)
@@ -113,7 +113,7 @@
 | aṭṭhāsi | | | | |
 | |
 
-8. [DN22.1](https://s.dhamma.gift/dn/dn22/index.html)
+8. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
    dhammesu dhammānupassī viharati ātāpī sampajāno satimā **vineyya** loke abhijjhādomanassaṃ
 
 | | | | | |
@@ -126,7 +126,7 @@
 | satimā | adj | m.n.s | m | |
 | vineyya | v | ger | removing / having removed | nii |
 | loke | n | [m.ac.pl](http://m.ac.pl) / m.l.s | worlds / in the world | |
-| abhijjhā- / domanassaṃ | n | m.ac.s | **wanting and unhappiness** | |
+| abhijjhādomanassaṃ | n | m.ac.s | **wanting and unhappiness** | |
 | |
 
 9. [UD45](https://s.dhamma.gift/kn/ud/index.html#ud5.5)
@@ -156,7 +156,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| atha kho | ind | idiom | | |
+| atha kho | ind | adv | | |
 | bhagavā | | | | |
 | tassa | pron | | | |
 | brahmuno | | | | |
@@ -168,7 +168,7 @@
 | samāpajjitvā | | | | |
 | |
 
-11. [VIN PAT PA 1](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm3)
+11. [VIN PAT PA 1](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm3) (simpl)
     yo pana bhikkhu sikkhaṃ **apaccakkhāya** dubbalyaṃ **anāvikatvā** methunaṃ dhammaṃ paṭiseveyya pārājiko hoti asaṃvāso
 
 | | | | | |
@@ -203,7 +203,7 @@
 | sammodi | | | | |
 | |
 
-13. [DHP087](https://s.dhamma.gift/kn/dhp/index.html#dhp76) (simpl)
+13. [DHP87](https://s.dhamma.gift/kn/dhp/index.html#dhp76) (simpl)
     kaṇhaṃ dhammaṃ vippahāya, sukkaṃ bhāve paṇḍito,
     okā anokaṃ āgamma, viveke yattha dūramaṃ.
 
@@ -397,7 +397,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | dve | card | x.nom.pl | | |
-| kho | ind | adv | | |
+| kho | ind | emph | | |
 | āvuso | ind | | | |
 | paccayā | | | | |
 | animittāya | adj | | | |
@@ -482,7 +482,7 @@
 
 ## Class 8 Extra
 
-1. [DHP088](https://s.dhamma.gift/kn/dhp/index.html#dhp76)
+1. [DHP88](https://s.dhamma.gift/kn/dhp/index.html#dhp76)
    tatra abhiratiṃ iccheyya, hitvā kāme akiñcano, pariyodapeyya attānaṃ, cittaklesehi paṇḍito.
 
 | Pāli | POS | Grammar | English | Root |
@@ -499,7 +499,7 @@
 | paṇḍito | | | | |
 | |
 
-2. [DN22.18](https://s.dhamma.gift/dn/dn22/index.html)
+2. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
    uppannānaṃ kusalānaṃ dhammānaṃ ṭhitiyā asammosāya bhiyyobhāvāya vepullāya bhāvanāya pāripūriyā chandaṃ janeti vāyamati vīriyaṃ ārabhati cittaṃ paggaṇhāti padahati
 
 | | | | | |
@@ -599,19 +599,19 @@
 | |
 
 7. [DHP284](https://s.dhamma.gift/kn/dhp/index.html#dhp273)
-   yāva hi vanatho na chijjati, aṇumatto api narassa nārīsu, paṭibaddhamano eva tāva so, vaccho khīrapako va mātari.
+   yāva hi vanatho na chijjati, aṇumatto api narassa nārisu, paṭibaddhamano eva tāva so, vaccho khīrapako va mātari.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yāva | ind | adv | | |
-| hi | ind | adv | | |
+| hi | ind | emph | | |
 | vanatho | | | | |
 | na | | | | |
 | chijjati | | | | |
 | aṇumatto | adj | | | |
-| api | ind | adv | even | |
+| api | ind | ind | even | |
 | narassa | | | | |
-| nārīsu | | | | |
+| nārisu | | | | |
 | paṭibaddhamano | adj | | | |
 | eva | ind | emph | | |
 | tāva | ind | adv | | |

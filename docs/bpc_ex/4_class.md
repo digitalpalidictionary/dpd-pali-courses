@@ -1,6 +1,6 @@
 # Class 4 Exercises
 
-1. [DHP026](https://s.dhamma.gift/kn/dhp/index.html#dhp21) (simpl)
+1. [DHP26](https://s.dhamma.gift/kn/dhp/index.html#dhp21) (simpl)
    bālā pamādaṃ **anuyuñjanti**
 
 | Pāli | POS | Grammar | English |
@@ -37,7 +37,7 @@
 
 **√kar 7 o (do, make) ; √kar + o \> karo \> kharo ; abhi + saṃ + kharo + ti**
 
-4. [DN22.5](https://s.dhamma.gift/dn/dn22/index.html)
+4. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
    ime **sālī** ime **vīhī** ime muggā ime māsā ime tilā ime taṇḍulā (honti)
 
 | | | | |
@@ -62,7 +62,7 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| atha kho | idiom | ind | |
+| atha kho | ind | adv | |
 | bhagavā | noun | masc.nom.sg | |
 | bhikkhū | noun | masc.acc.pl | |
 | āmantesi | | | |
@@ -73,7 +73,7 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| atha kho | idiom | ind | |
+| atha kho | ind | adv | |
 | āyasmā | | | |
 | tisso | | | |
 | upasaṅkami | | | |
@@ -273,12 +273,11 @@
 | |
 
 23. [MN95](https://s.dhamma.gift/mn/mn95/index.html) (simpl)
-    saccaṃ mayaṃ bhavantaṃ gotamaṃ apucchimha, saccaṃ bhavaṃ gotamo byākāsi
+    saccaṃ bhavantaṃ gotamaṃ apucchimha, saccaṃ bhavaṃ gotamo byākāsi
 
 | | | | |
 | --- | --- | --- | --- |
 | saccaṃ | noun | nt.acc.sg | |
-| mayaṃ | pron | 1st.nom.pl | |
 | bhavantaṃ | noun | masc.acc.sg | |
 | gotamaṃ | | | |
 | apucchimha | | | |
@@ -308,7 +307,7 @@
 | hotha | | | |
 | |
 
-26. [MN86](https://s.dhamma.gift/mn/mn86/index.html)
+26. [MN86](https://s.dhamma.gift/mn/mn86/index.html) (simpl)
     coro ahaṃ pure āsiṃ, aṅgulimālo vissuto … buddhaṃ saraṇaṃ āgamiṃ.
 
 | | | | |
@@ -335,7 +334,7 @@
 | desesiṃ | | | |
 | |
 
-28. [DN16.39](https://s.dhamma.gift/dn/dn16/index.html)
+28. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
     upaddutā homa — "idaṃ kappati, idaṃ na kappati" iti
 
 | | | | |
@@ -419,11 +418,11 @@
 | | | | |
 | --- | --- | --- | --- |
 | ādittaṃ | pp | nt.nom.sg | |
-| rāga- | | in comp | |
+| rāga- | | masc | |
 | agginā | | | |
-| dosa- | | in comp | |
+| dosa- | | masc | |
 | agginā | | | |
-| moha- | | in comp | |
+| moha- | | masc | |
 | agginā | | | |
 | |
 

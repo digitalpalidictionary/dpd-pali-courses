@@ -9,8 +9,7 @@
 | pubbenivāsaṃ | | | | |
 | anussarāmi | | | | |
 | seyyathidaṃ | | | | |
-| ekaṃ | | | | |
-| api | | | | |
+| ekam'pi | | | | |
 | jātiṃ | | | | |
 | dve-api | | | | |
 | jātiyo | | | | |
@@ -83,7 +82,7 @@
 | |
 
 5.  [AN1.12](https://s.dhamma.gift/an/an1/index.html#an1.12)
-   nāhaṃ, bhikkhave, aññaṃ **eka**dhammam’pi samanupassāmi yena anuppanno byāpādo uppajjati, yatha’y’idaṃ, bhikkhave, paṭighanimittaṃ
+   nāhaṃ, bhikkhave, aññaṃ **eka**dhammam’pi samanupassāmi yena anuppanno vā byāpādo uppajjati uppanno vā …, yatha’y’idaṃ, bhikkhave, paṭighanimittaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -96,13 +95,16 @@
 | ‘pi | | | | |
 | samanupassāmi | | | | |
 | yena | | | | |
-| an-uppanno | | | | |
+| anuppanno | | | | |
+| vā | | | | |
 | byāpādo | | | | |
 | uppajjati | | | | |
+| uppanno | | | | |
+| vā | | | | |
 | yathā | | | | |
 | idaṃ | | | | |
 | bhikkhave | | | | |
-| paṭigha-nimittaṃ | | | | |
+| paṭighanimittaṃ | | | | |
 | |
 
 6.  [SN56.14](https://s.dhamma.gift/sn/sn56/index.html#sn56.14)
@@ -113,7 +115,7 @@
 | cattāri | | | | |
 | imāni | | | | |
 | bhikkhave | | | | |
-| ariya-saccāni | | | | |
+| ariyasaccāni | | | | |
 | katamāni | | | | |
 | cattāri | | | | |
 | |
@@ -153,7 +155,7 @@
 | dhammo | | | | |
 | |
 
-9.  [DN13.8](https://s.dhamma.gift/dn/dn13/index.html)
+9.  [DN13](https://s.dhamma.gift/dn/dn13/index.html)
    so mettāsahagatena cetasā ekaṃ disaṃ pharitvā viharati, tathā **dutiyaṃ**, tathā **tatiyaṃ**, tathā **catutthaṃ**
 
 | | | | | |
@@ -174,7 +176,7 @@
 | catutthaṃ | | | | |
 | |
 
-10.  [DN9.6](https://s.dhamma.gift/dn/dn9/index.html)
+10.  [DN9](https://s.dhamma.gift/dn/dn9/index.html)
     eke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino
 
 | | | | | |
@@ -290,14 +292,14 @@
 | sāvakasaṅgho | | | | |
 | |
 
-16.  [DN14.14](https://s.dhamma.gift/dn/dn14/index.html)
-    evam'eva tesaṃ caturāsītīnaṃ pāṇānaṃ sahassānaṃ tasmiṃ eva āsane virajaṃ vītamalaṃ dhammacakkhuṃ udapādi
+16.  [DN14](https://s.dhamma.gift/dn/dn14/index.html)
+    evam'eva tesaṃ caturāsītiyā pāṇānaṃ sahassānaṃ tasmiṃ eva āsane virajaṃ vītamalaṃ dhammacakkhuṃ udapādi
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | evam'eva | | | | |
 | tesaṃ | | | | |
-| caturāsītīnaṃ | | | | |
+| caturāsītiyā | | | | |
 | pāṇānaṃ | | | | |
 | sahassānaṃ | | | | |
 | tasmiṃ | | | | |
@@ -310,7 +312,7 @@
 | |
 
 17.  [AN10.8](https://s.dhamma.gift/an/an10/index.html#an10.8)
-    imehi kho, bhikkhave, dasahi dhammehi samannāgato bhikkhu samanta'pāsādiko ca hoti sabb'ākāraparipūro ca
+    imehi kho, bhikkhave, dasahi dhammehi samannāgato bhikkhu samantapāsādiko ca hoti sabb'ākāraparipūro ca
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -321,7 +323,7 @@
 | dhammehi | | | | |
 | samannāgato | | | | |
 | bhikkhu | | | | |
-| samanta'pāsādiko | | | | |
+| samantapāsādiko | | | | |
 | ca | | | | |
 | hoti | | | | |
 | sabb'ākāraparipūro | | | | |
@@ -329,12 +331,13 @@
 | |
 
 18.  [AN10.61](https://s.dhamma.gift/an/an10/index.html#an10.61)
-    pañca ahaṃ nīvaraṇe sāhāre vadāmi, no anāhāre. ko ca āhāro pañcannaṃ nīvaraṇānaṃ? tīṇi duccaritāni
+    pañca'pi ahaṃ, bhikkhave, nīvaraṇe sāhāre vadāmi, no anāhāre. ko ca āhāro pañcannaṃ nīvaraṇānaṃ? tīṇi duccaritāni
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| pañca | | | | |
+| pañca'pi | | | | |
 | ahaṃ | | | | |
+| bhikkhave | | | | |
 | nīvaraṇe | | | | |
 | sāhāre | | | | |
 | vadāmi | | | | |
@@ -384,7 +387,7 @@
 | |
 
 21.  [SN12.61](https://s.dhamma.gift/sn/sn12/index.html#sn12.61)
-    dissati ayaṃ, bhikkhave, cātumahābhūtiko kāyo ekaṃ api vassaṃ tiṭṭhamāno dve api vassāni tiṭṭhamāno tīṇi ... cattāri ... pañca ... dasa ... vīsati ... tiṃsaṃ ... cattārīsaṃ api vassāni tiṭṭhamāno paññāsaṃ api vassāni tiṭṭhamāno vassasataṃ api tiṭṭhamāno, bhiyyo api tiṭṭhamāno.
+    dissati ayaṃ, bhikkhave, cātumahābhūtiko kāyo ekaṃ api vassaṃ tiṭṭhamāno dve api vassāni tiṭṭhamāno tīṇi ... cattāri ... pañca ... dasa ... vīsatiṃ ... tiṃsaṃ ... cattārīsaṃ api vassāni tiṭṭhamāno paññāsaṃ api vassāni tiṭṭhamāno vassasataṃ api tiṭṭhamāno, bhiyyo api tiṭṭhamāno.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -405,7 +408,7 @@
 | cattāri | | | | |
 | pañca | | | | |
 | dasa | | | | |
-| vīsati | | | | |
+| vīsatiṃ | | | | |
 | tiṃsaṃ | | | | |
 | cattārīsaṃ | | | | |
 | api | | | | |
@@ -444,7 +447,7 @@
 | |
 
 23.  [MN91](https://s.dhamma.gift/mn/mn91/index.html)
-    tassa imāni satta ratanāni bhavanti, seyyath'idaṃ, cakkaratanaṃ, hatthiratanaṃ, assaratanaṃ, maṇiratanaṃ, itthiratanaṃ, gahapatiratanaṃ, pariṇāyakaratanaṃ eva sattamaṃ.
+    tassa imāni satta ratanāni bhavanti, seyyathidaṃ, cakkaratanaṃ, hatthiratanaṃ, assaratanaṃ, maṇiratanaṃ, itthiratanaṃ, gahapatiratanaṃ, pariṇāyakaratanaṃ eva sattamaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -453,7 +456,7 @@
 | satta | | | | |
 | ratanāni | | | | |
 | bhavanti | | | | |
-| seyyath'idaṃ | | | | |
+| seyyathidaṃ | | | | |
 | cakkaratanaṃ | | | | |
 | hatthiratanaṃ | | | | |
 | assaratanaṃ | | | | |
