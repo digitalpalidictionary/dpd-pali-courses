@@ -2,6 +2,7 @@
 website_example/
 .gemini/
 .claude/
+.opencode/
 GEMINI.md
 CLAUDE.md
 __pycache__
