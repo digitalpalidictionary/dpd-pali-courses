@@ -1,4 +1,4 @@
-# Optative (*sattamī*)
+# Optative (sattamī)
 
 Kaccāyana 416. anumati-parikapp’atthesu sattamī.
 

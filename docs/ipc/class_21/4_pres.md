@@ -1,4 +1,4 @@
-# Present Tense (*vattamānā*)
+# Present Tense (vattamānā)
 
 Kaccāyana 414. vattamānā paccuppanne.
 

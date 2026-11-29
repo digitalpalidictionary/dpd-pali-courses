@@ -1,4 +1,4 @@
-# Future Tense (*bhavissantī*)
+# Future Tense (bhavissantī)
 
 Kaccāyana 421. **anāgate bhavissantī.**
 

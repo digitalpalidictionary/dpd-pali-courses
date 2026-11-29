@@ -1,4 +1,4 @@
-# Possibility \#3 — Metri Causa Lengthening & Shortening
+# Possibility #3 — Metri Causa Lengthening & Shortening
 
 A **vowel** before a **consonant**
 

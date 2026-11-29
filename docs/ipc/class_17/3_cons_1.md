@@ -1,4 +1,4 @@
-# Possibility \#1 — Consonant Reduplication
+# Possibility #1 — Consonant Reduplication
 
 When a word or particle **ends** in a **vowel**,
 

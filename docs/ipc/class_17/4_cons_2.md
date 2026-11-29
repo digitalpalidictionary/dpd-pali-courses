@@ -1,4 +1,4 @@
-# Possibility \#2 — Vowel Shortening + Reduplication
+# Possibility #2 — Vowel Shortening + Reduplication
 
 When a word or particle ends in a **long vowel**,
 

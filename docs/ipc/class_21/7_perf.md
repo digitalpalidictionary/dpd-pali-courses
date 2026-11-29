@@ -1,4 +1,4 @@
-# Perfect Past Tense (*parokkhā*)
+# Perfect Past Tense (parokkhā)
 
 Kaccāyana 417. apaccakkhe parokkhā’tīte.
 

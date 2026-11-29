@@ -1,4 +1,4 @@
-# Conditional Tense (*kālātipatti*)
+# Conditional Tense (kālātipatti)
 
 Kaccāyana 422. kriy’ātipanne’tīte kālātipatti.
 

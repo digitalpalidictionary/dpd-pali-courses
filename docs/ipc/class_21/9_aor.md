@@ -1,4 +1,4 @@
-# Aorist (*ajjatanī*)
+# Aorist (ajjatanī)
 
 Kaccāyana 419. samīpe’jjatanī.
 

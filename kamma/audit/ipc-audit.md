@@ -13,7 +13,7 @@ Related to #6 Course enhancement with AI
 | Check | How | Result |
 | --- | --- | --- |
 | Freeze of the old audit | `git show HEAD:kamma/audit/ipc-audit.md` into `kamma/audit/scratch/ipc/old-audit.md`, each row of sections A–H numbered | 492 ids: A 72, B 61, C 60, D 82, E 41, F 121, G 0, H 55 |
-| Mechanical checks | `uv run python kamma/audit/scripts/mech_checks.py docs/ipc --folder-footnotes --links-out kamma/audit/scratch/ipc/links.txt` | 2 table column mismatches, 24 index/H1 differences, footnotes 23 refs / 23 defs, 5 "raw HTML" lines (false positives), 1 file without a final newline (Mechanical detail, M1–M4) |
+| Mechanical checks | `uv run python kamma/audit/scripts/mech_checks.py docs/ipc --folder-footnotes --links-out kamma/audit/scratch/ipc/links.txt` | 2 table column mismatches, 24 index/H1 differences (0 after the 2026-11-29 H1 cleanup), footnotes 23 refs / 23 defs, 5 "raw HTML" lines (false positives), 1 file without a final newline (Mechanical detail, M1–M4) |
 | Non-sutta links | `curl -s -o /dev/null -w '%{http_code}' -L --max-time 15 <url>` for each link not on `s.dhamma.gift` | 2 links: 1 returns 404 (row in G), 1 Google Form skipped (M5) |
 | Sutta links | `uv run python scripts/check_sutta_links.py docs/ipc` | 37 links / 23 pages, all pass |
 | Full read of every file | Line by line, by the main session, 10 class slices and 1 cross-file slice; the guide's "What to look for" list and categories A–I applied to each | Done; every slice file ends with its checklist note. 727 rows before the DPD round |
@@ -51,7 +51,7 @@ These are not decided in the audit; the rows say `owner decision`, or give both 
 - One term for the `-tvā` / `-ya` form: `ger.` / gerund or `abs.` / absolutive. The key has the same drift (`ipc-key-audit.md`), so one decision serves both.
 - Kaccāyana citation style (three styles; counts in the F row of the cross slice).
 - UK or US spelling.
-- The Pāli term in an H1: italic (classes 16, 17, 19, 21, 22) or plain (classes 18, 23).
+- The Pāli term in an H1 was italic (classes 16, 17, 19, 21, 22) or plain (classes 18, 23); resolved 2026-11-29 by making every H1 plain.
 - The right address for the dead link in `class_28/3_home_work.md:17`.
 - The two numbering series in `class_17/index.md`.
 - One fixed English rendering per sense for the terms that recur with several (`āsava`, `hirottappa`, `domanassa`, `bhagavā`, `tathāgata`); a short course glossary would hold them. The key audit asks the same for `bhagavā` and `tathāgata`.
@@ -240,7 +240,7 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_24/6_app.md:50, 51, 52 | `dass**āvito**` / `dass**āvissa**` / `dass**āvini**` | The masculine and neuter columns should match in the oblique cases, but each lists a different set (`-āvito` only nt. abl., `-āvissa` only nt. gen., `-āvini` only masc. loc.); no voc. row (the class 18 tables have `8.voc`) (old B37) | Align the two columns. DPD 2026-11-25: the `ī adj` pattern has the same masc/nt gaps, so the course matches DPD; only the missing voc row remains (masc -ī/-ino, fem -inī/-iniyo, nt -i/-iṃ/-ini) | 8 |
 | class_24/2_irreg_pass.md:25, 27 | `\| √ci \| to gather \| (ī)ya \|` / `\| √lu \| to reap \| (i)ya \|` | The same lengthening in two notations; `√su` appears again on lines 51–52 with plain `ya` (old B38) | One notation | 7 |
 | class_24/2_irreg_pass.md:93, 94 | `\| √**ph**ar \| to pervade \| pp \| **phu**ṭa \|` / `\| √**bha**r \| to support \| adj \| pa**bhu**ti \|` | Listed under `va \> vu`, but they are `pha > phu` and `bha > bhu` (old B41) | A separate heading, or a note | 6 |
-| class_25/5_taddh_2.md:1 | `# \*a (dyed with)` | The page that holds all the taddhita suffixes has the first suffix as its H1, so the indexes list the page as `\*a (dyed with)` (index.md:120, class_25/index.md:7) (old B44) | Give the page a title; make the suffix an H2 | 9 |
+| class_25/5_taddh_2.md:1 | `# *a (dyed with)` | The page that holds all the taddhita suffixes has the first suffix as its H1, so the indexes list the page as `*a (dyed with)` (index.md:121, class_25/index.md:7) (old B44). 2026-11-29: the escaped asterisk was removed from the H1, and the index generator now keeps a leading single asterisk | Give the page a title; make the suffix an H2 | 9 |
 | class_25/1_deriv.md:7 | `These suffixes are called **Derivatives,**` | Derivatives are the resulting words, not the suffixes (line 9 uses the word that way; 4_taddh.md:19 again says "Secondary derivatives are suffixes") (old B45) | Reword | 6 |
 | class_24/1_pass.md:53 | `\| √dhar+ \*e \| to carry \| iya \| dh**ā**riya \| dhāriyati[^21] \| is carried \|` | A causative passive in the plain `Root + iya` table, before causative passives are taught (5_caus_pass.md) | Move it, or add a note | 6 |
 | class_26/1_having.md:27, 31 | `### ila (having, possessing)` / `kumbh**īla**` | Suffix `ila`, result `īla` (old B48) | A note, or a separate suffix | 7 |
@@ -337,7 +337,7 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | --- | --- | --- | --- | --- |
 | class_16/1_sandhi.md:13 | `this is called **euphonic combination**` | Repeats line 5 (old F4) | Merge the two | 6 |
 | class_16/3_vowel_1.md:248; class_16/4_vowel_2.md:132; class_16/5_vowel_3.md:122; class_16/10_vowel_8.md:110 | `**Possibility \#1** ?` / `**Possibility \#2**?` / `**Possibility \#3 ?**` / `**what is Possibility \#8 ?**` | Four stylings of the recap question (old F7) | One form | 9 |
-| class_16/3_vowel_1.md:1, 9; class_16/4_vowel_2.md:1 | `# Elision of a Vowel` / `## Possibility \#1` / `# Possibility \#2 — Elision of the Following Vowel` | Possibilities 1, 3, 5, 8 are H2 under a topic H1; 2, 4, 6, 7, 9 are H1 (old F9) | One scheme | 8 |
+| class_16/3_vowel_1.md:1, 9; class_16/4_vowel_2.md:1 | `# Elision of a Vowel` / `## Possibility \#1` / `# Possibility #2 — Elision of the Following Vowel` | Possibilities 1, 3, 5, 8 are H2 under a topic H1; 2, 4, 6, 7, 9 are H1 (old F9) | One scheme | 8 |
 | class_16/11_vowel_9.md:23 | `*sara-sandhi-niṭṭhitaṃ*` | The file ends without a "what is Possibility #9?" recap, unlike files 3–10 (old F13) | Add it, or accept | 6 |
 | class_16/13_home_work.md:3, 11 | `1.  Please` / `1\. Find` | A real list and an escaped pseudo-list in one file (old F15) | One form | 7 |
 | index.md:18; class_16/3_vowel_1.md:7; class_16/13_home_work.md:5, 42 | `Pāli Alphabet Analysis` / `very common in Pāli` / `“Grammar Pāli Class”` / `Māgadhabhāsā (pāḷi)` | `Pāli` in running text; the project name has `Pāḷi` (old F17) | owner decision | 6 |
@@ -352,7 +352,7 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_17/19_home_work.md:5; class_16/13_home_work.md:3 | `3.  Reread this class` / `1.  Please re-read this lesson` | `Reread` / `re-read`, `class` / `lesson`, and a different order of the same homework items | One wording and order | 6 |
 | class_18/1_phonetic.md:47, 61 | `(ger. descending)` / `(abs. having given up)` | `ger.` and `abs.` in one file; class 18 otherwise has `ger.` / gerund (2_as_ya.md:13) and `absolutive` once (3_as_ta.md:5), class 17 `abs.` (old F36) | One term course-wide | 9 |
 | class_18/2_as_ya.md:5, 9 | `verbs of the **3rd** **conjugation**` / `**group 3 & passive verbs**` | Two names for the same thing; split bold (old F37) | One name | 7 |
-| class_18/7_mix_san.md:1 | `(vomissaka-sandhi)` | Not italic; the class 16 and 17 H1s italicise the Pāli term (old F39) | owner decision | 6 |
+| class_18/7_mix_san.md:1 | `(vomissaka-sandhi)` | Not italic; the class 16 and 17 H1s italicised the Pāli term (old F39). Done 2026-11-29: every H1 is plain, so all three now match | None | 6 |
 | class_18/10_irreg_masc.md:69, 76, 71, 72 | `g**avo**` / `gav**o**` / `go**hi**` / `gun**naṃ**` | The stem/ending split differs between cells of one paradigm (old F43) | One split | 9 |
 | class_18/10_irreg_masc.md:65, 78 | `**Declension of go (masc) cow, cattle**` / `**Declension of atta (masc) - self**` | Dash drift (also line 93) (old F44) | One form | 8 |
 | class_18/10_irreg_masc.md:22, 91 | `Similarly` / `similarly:` | Case and punctuation (old F46) | One form | 7 |
@@ -376,7 +376,7 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_23/1_prefix.md:25 | `e.g. √raj 3 ya (desire)` | The notation differs from lines 13 and 37 (`√bhā (to shine)`) (old F86) | `√raj (to desire)` | 7 |
 | class_23/21_nipata.md:34 | `**in full view, in sight, in view, manifestly, visibly.**` | The only meaning line with a full stop; in files 2–19 only the main meanings are bold, here every line is fully bold (old F88) | Align. Done 2026-11-25: full stop removed; left: which senses to bold | 8 |
 | class_23/1_prefix.md:7, 19 | `**1. dhātv’atth’ānuvattaka**` / `**2. dhātv’atthabādhaka**` | Elision apostrophe before `ānuvattaka`, none before `bādhaka` / `visesaka` (correct as sandhi marks, but the three names look unlike) | Accept, or write all three without apostrophes | 5 |
-| class_23/1_prefix.md:1; class_23/21_nipata.md:1; class_21/4_pres.md:1 | `# Prefixes (upasagga)` / `# Some Adverbs (nipāta) used as Prefixes` / `# Present Tense (*vattamānā*)` | The Pāli term in the H1 is plain in classes 18 and 23, italic in classes 16, 17, 19, 21, 22; `used as` in lower case | owner decision (see the p03 row on 7_mix_san.md:1) | 6 |
+| class_23/1_prefix.md:1; class_23/21_nipata.md:1; class_21/4_pres.md:1 | `# Prefixes (upasagga)` / `# Some Adverbs (nipāta) used as Prefixes` / `# Present Tense (vattamānā)` | The Pāli term in the H1 was plain in classes 18 and 23, italic in classes 16, 17, 19, 21, 22; `used as` in lower case. Done 2026-11-29: every H1 is plain, so only `used as` remains | None for the italics; `used as` is still lower case | 6 |
 | class_23/8_abhi.md:9; class_23/2_aa.md:7 | `offers; presents` / `plucks out, uproots` | Synonyms are separated by `;` in some rows and `,` in others (all files 2–20) | One separator | 6 |
 | class_23/15_pati.md:14; class_23/19_sam.md:11; class_23/22_dur_su_nir.md:14 | `practices` / `recognizes` / `discolored` | US spellings (UK elsewhere: class_18/2_as_ya.md:64 `analysing`) (old F91) | owner decision | 6 |
 | class_23/3_ati.md:3; class_23/18_vi.md:3 | `**beyond**, across, **over**` / `apart, away, without, separately` | Files 2–19 bold the commonest meanings; 18_vi.md (and 7_api.md apart from one word) has no bold | Bold the main meanings of `vi-` | 6 |
@@ -403,7 +403,7 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_28/1_kita_1.md:713; class_28/2_kita_less.md:171 | `\| **total** \| **94** \|` / `suffix **ikā** is used to form feminine nouns and feminine agent nouns` | File 2 has the POS table per suffix (since #7) but a description for three suffixes only; no intro paragraph (file 1: see p09) (old F119) | Accept as design, or level up | 6 |
 | class_28/2_kita_less.md:178, 321 | `fly (smearer)` / `bank; shore` | A literal meaning in brackets (elsewhere `; lit. …`); `;` beside `,` as gloss separator (file 1: see p09) (old F121) | Uniform | 6 |
 | class_28/2_kita_less.md:540; class_24/6_app.md:38 | `has realised` / `has realized` | The same gloss of `abhisametāvī` in UK and US spelling (also line 98 `memorizer`) | owner decision | 7 |
-| class_28/2_kita_less.md:1; class_28/1_kita_1.md:1 | `# Less Frequent *kita*` / `# More Primary Derivatives` | Italic Pāli term in this H1 only (mech-output: the index link has no italics) | Accept, or `# Less Frequent Kita` | 6 |
+| class_28/2_kita_less.md:1; class_28/1_kita_1.md:1 | `# Less Frequent kita` / `# More Primary Derivatives` | The Pāli term was italic in this H1 only (mech-output: the index link has no italics). Done 2026-11-29: the H1 is plain and now matches the index | None | 6 |
 | class_28/3_home_work.md:15; class_16/13_home_work.md:9 | `## How to progress with Pāli from here` / `## How to do the Homeless work` | Sentence-case headings beside `## Extra Reading` | Title Case | 6 |
 | class_16/3_vowel_1.md:27; class_21/4_pres.md:3; class_24/3_caus.md:3 | `In Kaccāyana this is called (12) **sarā sare lopaṃ**` / `Kaccāyana 414. vattamānā paccuppanne.` / `Kacc 438, 540.` | Kaccāyana is cited three ways across the course: `In Kaccāyana this is called (n)` 23 times (classes 16–17), `Kaccāyana n.` 13 times (classes 19–22, in italic, bold and plain variants), `Kacc n, n.` 3 times (class 24). Classes 18, 23, 25–28 cite no sutta | owner decision (Kaccāyana citation style) | 8 |
 | class_24/3_caus.md:53; class_18/1_phonetic.md:47 | `\| abs \| **bhāve**tvā \| having developed \|` / `(ger. descending)` | The `-tvā` / `-ya` form has two names across the course: `ger.` 11 times (class 18: 10, class 17: 1) and `gerund` 4 times; `abs.` twice (classes 17, 18), `abs` once (class 24), `absolutive` once (class 18) | owner decision (one term) | 8 |
@@ -411,7 +411,7 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_20/2_bahub.md:135; class_25/5_taddh_2.md:79; class_27/3_kita.md:78; class_17/8_nig_1.md:35 | `(a traveller)` / `traveler` / `trained, practised` / `often practiced in this way` | UK and US spellings side by side. US: `practiced` (2), `practices` (verb), `recognize(s)` (5), `analyze`, `discolored`, `traveler`, `realized`, `memorizer`. UK: `practised` (4), `recognise`, `analysing`, `traveller` (2), `realised`, `criticises`, `organised`, `honour`, `flavour`, `skilful` | owner decision (UK or US) | 8 |
 | class_21/10_sum.md:44; class_17/15_nig_8.md:18 | `ante<br>re` / `ariya-<br>saccāna**ṃ**` | `<br>` occurs 136 times in classes 17, 18, 20, 21, 22 and 24 (mech_checks), against the "no raw HTML in sources" rule; `{: .align-right }` 4 times in class_20/6_ex.md | owner decision (`<br>` and `{: }` in sources) | 7 |
 | class_16/1_sandhi.md:13; class_21/2_voices.md:85; class_25/3_anub.md:15 | `**euphonic combination** — sounds merging` / `reflexive meaning - sometimes` / `Please note - when` | Sentence dashes are `—` in classes 16–18 (60 with the index titles), ` - ` in 37 places (classes 16–25) and `–` in 27 (classes 20, 21, 23) | One dash for each use | 7 |
-| index.md:69; class_21/4_pres.md:1 | `- [Present Tense (vattamānā)](class_21/4_pres.md)` / `# Present Tense (*vattamānā*)` | mech_checks lists 24 index links whose text differs from the page H1. Three H1s have real markup defects (rows on class_16/2_vowel.md:1, class_17/2_cons.md:1, class_19/1_comp.md:1); in the other 9 pages (classes 21, 22, 28; root and class index each) the index only drops the italics | Accept, or add the italics to the link text | 5 |
+| index.md:69; class_21/4_pres.md:1 | `- [Present Tense (vattamānā)](class_21/4_pres.md)` / `# Present Tense (vattamānā)` | mech_checks listed 24 index links whose text differed from the page H1. Three H1s had a markup defect (rows on class_16/2_vowel.md:1, class_17/2_cons.md:1, class_19/1_comp.md:1); in the other 9 pages (classes 21, 22, 28; root and class index each) the index dropped the italics. Done 2026-11-29: every H1 is plain, so all 24 now match | None | 5 |
 | class_23/23_home_work.md:24; class_24/7_home_work.md:19; class_16/13_home_work.md:40 | `Verbal Prefixes 514 - 522 (p118-122)` / `Passive Voice (481-490)<br>Causative Verbs (491-497)` / `Vowel Sandhi p6-12` | The Extra Reading tables give references seven ways (page, paragraph, chapter; `p6-12`, `p12 - 14`, `(para 405 - 438)`, `(481-490)`, `Chapter 12`); the Perniola and Māgadhabhāsā rows stop after classes 22 and 18 | One reference style; state page or paragraph | 6 |
 
 ## G. Links
@@ -503,10 +503,10 @@ Counts from `mech_checks.py docs/ipc --folder-footnotes`, the link checks and th
 
 ### M2. Index link text vs page H1
 
-24 differences, 12 pages, each reported twice (from the class index and from `index.md`):
+24 differences, 12 pages, each reported twice (from the class index and from `index.md`). All were resolved on 2026-11-29 by making every H1 plain:
 
-- Three H1s have a markup defect in the italics (rows above): `class_16/2_vowel.md` (`*(sara-sandhi)*`), `class_17/2_cons.md` (`(*vyañjana-sandhi)*`), `class_19/1_comp.md` (`(*samāsa)*`).
-- In the other 9 pages the index link only leaves out the italics of the Pāli term: `class_21/4_pres.md`, `5_imp.md`, `6_opt.md`, `7_perf.md`, `8_imperf.md`, `9_aor.md`; `class_22/1_fut.md`, `2_cond.md`; `class_28/2_kita_less.md`. One F row covers them.
+- The three H1s that had a markup defect in the italics were `class_16/2_vowel.md` (`*(sara-sandhi)*`), `class_17/2_cons.md` (`(*vyañjana-sandhi)*`) and `class_19/1_comp.md` (`(*samāsa)*`).
+- The other 9 pages (`class_21/4_pres.md`, `5_imp.md`, `6_opt.md`, `7_perf.md`, `8_imperf.md`, `9_aor.md`; `class_22/1_fut.md`, `2_cond.md`; `class_28/2_kita_less.md`) had only dropped the italics in the index; the H1 no longer has them.
 
 ### M3. Footnotes
 

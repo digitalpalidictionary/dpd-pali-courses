@@ -1,4 +1,4 @@
-# Imperfect Past Tense (*hiyyattanī*)
+# Imperfect Past Tense (hiyyattanī)
 
 Kaccāyana 418. hiyyopabhuti paccakkhe hiyyattanī.
 

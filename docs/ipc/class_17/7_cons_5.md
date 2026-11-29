@@ -1,4 +1,4 @@
-# Possibility \#5 — ti Becomes cc
+# Possibility #5 — ti Becomes cc
 
 When **ti** is followed by a vowel, it becomes **cc**
 

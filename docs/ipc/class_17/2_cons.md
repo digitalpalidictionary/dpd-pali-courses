@@ -1,4 +1,4 @@
-# Consonant Sandhi (*vyañjana-sandhi*)
+# Consonant Sandhi (vyañjana-sandhi)
 
 Consonant Sandhi occurs when a word **ending in a vowel** is followed by a word **beginning with a consonant** (or parts of a word).
 

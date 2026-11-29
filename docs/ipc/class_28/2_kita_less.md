@@ -1,4 +1,4 @@
-# Less Frequent *kita*
+# Less Frequent kita
 
 All counts on this page are from DPD.[^25]
 

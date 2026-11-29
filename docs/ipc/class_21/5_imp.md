@@ -1,4 +1,4 @@
-# Imperative (*pañcamī*)
+# Imperative (pañcamī)
 
 Kaccāyana 415. āṇaty’āsiṭṭhe’nuttakāle pañcamī.
 

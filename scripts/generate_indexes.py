@@ -21,7 +21,7 @@ def clean_title(title):
     title = re.sub(r"\[(.*?)\]\(.*?\)", r"\1", title)
     title = re.sub(r"\*\*(.*?)\*\*", r"\1", title)
     title = re.sub(r"\*(.*?)\*", r"\1", title)
-    title = re.sub(r"^\*+\s*", "", title)
+    title = re.sub(r"^\*{2,}\s*", "", title)
     title = re.sub(r"\s*\*+$", "", title)
     title = title.replace("***", "").strip()
     return title
