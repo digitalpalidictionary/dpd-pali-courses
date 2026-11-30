@@ -18,6 +18,7 @@ Check every place for every edit.
 | `docs/ipc_ex/` | no grammar prefills, but tables and sentences that must match the key |
 | `docs/bpc/`, `docs/ipc/` (lesson pages) | a fix made there: check the matching ex and key. Key sentences are not quoted verbatim in lesson pages (verified 0/409 BPC, 0/258 IPC), so for a key edit change lesson pages only if the request names them. |
 | SBS table in dpd-db | `class_*` fields (sentence, translation, the headword the example sits on), `class_anki` = class number, `class_extra` (Extra flag) |
+| Grammar TSVs in dpd-db (`../dpd-db/shared_data/pali_class/grammar/*.tsv`) | source of the Anki grammar deck for the lesson pages in `docs/bpc/` and `docs/ipc/`: one file per grammar topic (e.g. `a_masc.tsv`, `pr.tsv`, `v_sandhi.tsv`); form, grammar tag, gloss, related forms, sandhi details |
 | `docs/generated/` | never edit by hand: exporter output |
 
 ## Rules
@@ -27,6 +28,8 @@ Check every place for every edit.
 - IPC: the exercise has no grammatical analysis, but it still has tables, and something from the change may be relevant there.
 
 **SBS sync, courses.** Every key sentence is stored in the SBS table as `class_*` fields (`class_anki` = class number). The translation column is `class_example_translation`, the Pāli text `class_example`. `uv run python kamma/edits/scripts/sbs_sync.py check <key file> --since <rev>` lists what the edit put out of sync.
+
+**Grammar TSV sync, lesson pages.** The grammar tables of the lesson pages (`docs/bpc/`, `docs/ipc/`) and the grammar TSVs in `../dpd-db/shared_data/pali_class/grammar/` (the Anki grammar deck) must agree. When an edit changes a grammar fact in a lesson page (an ending, a form, a grammar tag, a gloss, a sandhi rule), check the TSV of that topic (lesson page ↔ TSV: `grammar-tsv-map.md`) and propose the matching TSV change in the same proposal; when it changes a TSV row, check the lesson page. The TSVs live in dpd-db: edit them only after approval, keep the column layout, existing `id`s and row order of the file, and do not touch `sheet_order.txt` unless a file is added. An `eng` change comes with the matching Russian `native` change. A new row is appended with an `id` unique across all grammar TSVs; its card lands in the parent deck, so give the owner its id to move it into the subdeck by hand. Open work: `kamma/drafts/grammar-tsv-sync.md`.
 
 **Moving an item between main and Extra.** When an approved edit moves an exercise item from the main list to `## Class N Extra` or back (e.g. it turns out to be an irregular case):
 
