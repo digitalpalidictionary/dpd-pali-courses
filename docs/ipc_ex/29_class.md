@@ -2,7 +2,7 @@
 
 **Translation assignment**
 
-**Please pay attention to the syntax: underline the subject, object(s), and predicate of the sentences**
+**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
 
 **Translate line by line, resolve every sandhi and compound (naming the compound type), and give the construction of verbs and participles in the last column.**
 

@@ -2,16 +2,13 @@
 
 1.  Please re-read this lesson
 2.  Complete exercises for class 23
-3.  In the exercises, break up every verb and participle into
-prefix + root + root sign + verbal ending / suffix.
+3.  In the exercises, break up every verb, participle other words with prefixes into **prefix + root + root sign + verbal ending / suffix**.
 e.g. paṭiggaṇhāmi: pati + √gah + ṇhā + mi
-or the classic way: √gah 6 (to grasp) + ṇhā \> gaṇhā;
+or the classic way: 
+√gah 6 (to grasp) + ṇhā \> gaṇhā;
 pati + gaṇhā + mi
 
-And other words with prefixes or the classic way:
-e.g. viññāṇaṃ : vi + √ñā + aṇa vi + √ñā 5 nā (know) + aṇa + aṃ
-
-extra task: underline the subject, *object(s)* and \*predicate\* of the sentences
+- extra task: identify the *subject*, *object(s)* and *predicate* of the sentences
 
 4.  Learn the vocabulary from the exercises using Anki Deck “Vocab Pāli Class”
 5.  Learn the prefixes using Anki Deck “Grammar Pāli Class”

@@ -6,7 +6,7 @@
 
 **pati + √gah + ṇhā + mi**
 
-**Please pay attention to the syntax: underline the subject, object(s), and predicate of the sentences**
+**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
 
 1. [MN140](https://s.dhamma.gift/mn/mn140/index.html)
    tañhissa, bhikkhu, natthi yena **jāyetha**, **ajāyamāno** kiṃ **jīyissati**, **ajīyamāno** kiṃ **mīyissati**, **amīyamāno** kiṃ **kuppissati**, **akuppamāno** kissa **pihessati**?
@@ -382,7 +382,7 @@
 
 **pati + √gah + ṇhā + mi**
 
-**Please pay attention to the syntax: underline the subject, object(s), and predicate of the sentences**
+**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
 
 1. [SN22.93](https://s.dhamma.gift/sn/sn22/index.html#sn22.93)
    tassā puriso sotena **vuyhamāno** kāse cepi gaṇheyya, te **palujjeyyuṃ**. so tatonidānaṃ anayabyasanaṃ āpajjeyya.

@@ -1,6 +1,6 @@
 # Future Tense (bhavissantī)
 
-Kaccāyana 421. **anāgate bhavissantī.**
+**Kaccāyana (421, 473)**: anāgate bhavissantī.
 
 “When not arrived, future tense”
 

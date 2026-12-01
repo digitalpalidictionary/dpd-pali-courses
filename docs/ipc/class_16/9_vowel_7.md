@@ -14,7 +14,7 @@ and the next word starts with **a**,
 
 together they become **vā**
 
-In Kaccāyana this is called (18) **vam’od’ud’antānaṃ.**
+In Kaccāyana this is called (18, 20) **vam’od’ud’antānaṃ.**
 
 **o![](../../assets/images/arrow.png)a \> va**
 

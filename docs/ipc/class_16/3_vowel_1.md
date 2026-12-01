@@ -24,7 +24,7 @@ the **a** can be elided,
 
 and only the **u** will remain.
 
-In Kaccāyana this is called (12) **sarā sare lopaṃ.**
+In Kaccāyana this is called (12, 13) **sarā sare lopaṃ.**
 
 **a![](../../assets/images/pacman-backwards.png)a \> a**
 

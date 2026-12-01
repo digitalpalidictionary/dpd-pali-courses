@@ -1,6 +1,6 @@
 # Imperative (pañcamī)
 
-Kaccāyana 415. āṇaty’āsiṭṭhe’nuttakāle pañcamī.
+**Kaccāyana (415, 451)**: āṇaty’āsiṭṭhe’nuttakāle pañcamī.
 
 “When a command, a wish, an unspecified time, imperative”
 

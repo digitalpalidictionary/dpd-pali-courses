@@ -4,7 +4,7 @@
 
 (object / bearer)
 
-*Kaccāyana 324.* dvipade tuly’ādhikaraṇe kammadhārayo.
+**Kaccāyana (324, 339)**: dvipade tuly’ādhikaraṇe kammadhārayo.
 
 Kammadhāraya compounds normally consist of two members in the **same case** which modify the meaning of each other. The resulting samāsa can be a **noun**, an **adjective** or an **adverb**.
 

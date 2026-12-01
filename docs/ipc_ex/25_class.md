@@ -6,7 +6,7 @@
 
 **ta + [d] + hita**
 
-**Please pay attention to the syntax: underline the subject, object(s), and predicate of the sentences**
+**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
 
 1. [SN56.11](https://s.dhamma.gift/sn/sn56/index.html#sn56.11)
    cātummahārājikānaṃ devānaṃ saddaṃ sutvā tāvatiṃsā devā saddamanussāvesuṃ
@@ -269,7 +269,7 @@
 
 **ta + [d] + hita**
 
-**Please pay attention to the syntax: underline the subject, object(s), and predicate of the sentences**
+**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
 
 1. [VIN PAT PC 59](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
    yo pana bhikkhu bhikkhussa vā bhikkhuniyā vā sikkhamānāya vā sāmaṇerassa vā sāmaṇeriyā vā sāmaṃ cīvaraṃ vikappetvā appaccuddhāraṇaṃ paribhuñjeyya, pācittiyaṃ.

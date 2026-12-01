@@ -18,6 +18,6 @@ and the next word starts with **e**,
 
 and **e** becomes **ri**
 
-In Kaccāyana this is called (22) **ev’ādissa ri pubbo ca rasso.**
+In Kaccāyana this is called (22, 28) **ev’ādissa ri pubbo ca rasso.**
 
 *sara-sandhi-niṭṭhitaṃ*

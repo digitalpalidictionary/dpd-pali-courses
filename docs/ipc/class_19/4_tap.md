@@ -2,7 +2,7 @@
 
 “madhouse”
 
-Kaccāyana 326. ubhe tappurisā.
+**Kaccāyana (326, 341)**: ubhe tappurisā.
 
 327\. am’ādayo parapadebhi.
 

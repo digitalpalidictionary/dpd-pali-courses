@@ -262,9 +262,9 @@ Please refer to Extra Reading if you would like the full story.
 
 The most important thing to remember with bahubbīhi compounds is that often the **missing subject has to be understood**.
 
-Perhaps you can understand what Kaccāyana means now:
+Perhaps you can understand what **Kaccāyana (328, 352)** means now:
 
-**328. aññapad’atthesu bahubbīhi.**
+aññapad’atthesu bahubbīhi.
 
 when the meaning is another word - bahubbīhi
 

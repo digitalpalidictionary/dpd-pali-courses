@@ -6,7 +6,7 @@
 
 **pati + √gah + ṇhā + mi**
 
-**Please pay attention to the syntax: underline the subject, object(s), and predicate of the sentences**
+**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
 
 1. [MN140](https://s.dhamma.gift/mn/mn140/index.html)
    tañ'hi'ssa, bhikkhu, n'atthi yena **jāyetha**, **ajāyamāno** kiṃ **jīyissati**, **ajīyamāno** kiṃ **mīyissati**, **amīyamāno** kiṃ **kuppissati**, **akuppamāno** kissa **pihessati**?

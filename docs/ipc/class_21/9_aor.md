@@ -1,6 +1,6 @@
 # Aorist (ajjatanī)
 
-Kaccāyana 419. samīpe’jjatanī.
+**Kaccāyana (419, 469)**: samīpe’jjatanī.
 
 “when recent, aorist.”
 

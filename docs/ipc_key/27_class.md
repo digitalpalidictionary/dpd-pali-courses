@@ -8,7 +8,7 @@
 
 **kita + ka**
 
-**Please pay attention to the syntax: underline the subject, object(s), and predicate of the sentences**
+**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
 
 1. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1)
    yath'indakhīlo pathaviṃ **sito** siyā, catubbhi vātehi **asampakampiyo**.

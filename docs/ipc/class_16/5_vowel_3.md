@@ -18,7 +18,7 @@ the first **a** can be elided,
 
 and the second **a** can be lengthened.
 
-In Kaccāyana this is called (15) **dīghaṃ.**
+In Kaccāyana this is called (15, 17) **dīghaṃ.**
 
 **a![](../../assets/images/pacman-backwards.png)![](../../assets/images/arrow.png)a \> ā**
 

@@ -1,6 +1,6 @@
 # Optative (sattamī)
 
-Kaccāyana 416. anumati-parikapp’atthesu sattamī.
+**Kaccāyana (416, 454)**: anumati-parikapp’atthesu sattamī.
 
 “When the meaning is consent or possibility, optative”
 

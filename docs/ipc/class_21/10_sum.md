@@ -1,8 +1,8 @@
 # Summary of Parassapada & Attanopada Conjugations
 
-From Kaccāyana:
+From **Kaccāyana (423, 426)**:
 
-423, 426. **Vattamānā** ti anti, si tha, mi ma, te ante, se vhe, e mhe.
+**Vattamānā** ti anti, si tha, mi ma, te ante, se vhe, e mhe.
 
 424, 450. **Pañcamī** tu antu, hi tha, mi ma, taṃ antaṃ, ssu vho, e āmase.
 

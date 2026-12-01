@@ -1,6 +1,6 @@
 # Imperfect Past Tense (hiyyattanī)
 
-Kaccāyana 418. hiyyopabhuti paccakkhe hiyyattanī.
+**Kaccāyana (418, 456)**: hiyyopabhuti paccakkhe hiyyattanī.
 
 “starting from yesterday, when seen, is imperfect past tense”
 

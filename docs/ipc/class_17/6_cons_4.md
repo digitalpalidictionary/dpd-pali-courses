@@ -6,7 +6,7 @@ when followed by a consonant
 
 for the sake of meter in verse.
 
-In Kaccāyana this is called (27) **lopañ’ca tatr’ākāro.**
+In Kaccāyana this is called (27, 39) **lopañ’ca tatr’ākāro.**
 
 e.g. atha nibbindati dukkhe, **esa m**aggo visuddhiyā.
 

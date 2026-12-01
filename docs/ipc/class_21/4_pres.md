@@ -1,6 +1,6 @@
 # Present Tense (vattamānā)
 
-Kaccāyana 414. vattamānā paccuppanne.
+**Kaccāyana (414, 428)**: vattamānā paccuppanne.
 
 “present tense when present-time”
 

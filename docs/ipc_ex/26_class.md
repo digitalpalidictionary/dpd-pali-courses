@@ -6,7 +6,7 @@
 
 **ta + [d] + hita**
 
-**Please pay attention to the syntax: underline the subject, object(s), and predicate of the sentences**
+**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
 
 1. [SNP48](https://s.dhamma.gift/kn/snp/index.html#snp4.10)
    patilīno akuhako, apihālu amaccharī,
@@ -343,7 +343,7 @@
 
 **ta + [d] + hita**
 
-**Please pay attention to the syntax: underline the subject, object(s), and predicate of the sentences**
+**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
 
 1. [SN47.8](https://s.dhamma.gift/sn/sn47/index.html#sn47.8)
    ambilaggehipi, tittakaggehipi, kaṭukaggehipi, madhuraggehipi, khārikehipi, akhārikehipi, loṇikehipi, aloṇikehipi.

@@ -1,6 +1,6 @@
 # Conditional Tense (kālātipatti)
 
-Kaccāyana 422. kriy’ātipanne’tīte kālātipatti.
+**Kaccāyana (422, 475)**: kriy’ātipanne’tīte kālātipatti.
 
 “when action has expired in the past, conditional”
 

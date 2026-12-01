@@ -14,7 +14,7 @@ and the next word starts with **a**,
 
 together they become **ya**
 
-In Kaccāyana this is called (21) **ivaṇṇo yaṃ navā.**
+In Kaccāyana this is called (21, 22) **ivaṇṇo yaṃ navā.**
 
 and (17) **yam’edantass’ādeso.**
 

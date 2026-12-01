@@ -8,7 +8,7 @@ There are thousands of such examples.
 
 e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 
-In Kaccāyana this is called (28) **para dvebhāvo ṭhāne** and
+In Kaccāyana this is called (28, 40) **para dvebhāvo ṭhāne** and
 
 (29) **vagge ghosāghosānaṃ tatiyapaṭhamā**.
 

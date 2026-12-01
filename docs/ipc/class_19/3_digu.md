@@ -1,6 +1,6 @@
 # Digu-samāsa or Numerical Compounds
 
-**Kaccāyana 325. saṅkhyāpubbo digu.**
+**Kaccāyana (325, 348)**: saṅkhyāpubbo digu.
 
 These are similar to adjectival compounds, but their first member is a **number**.
 

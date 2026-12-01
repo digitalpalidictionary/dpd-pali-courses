@@ -8,7 +8,7 @@
 
 **kita + ka**
 
-**Please pay attention to the syntax: underline the subject, object(s), and predicate of the sentences**
+**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
 
 1. [KHP5](https://s.dhamma.gift/kn/kp/index.html#kp5)
    gāravo ca nivāto ca,

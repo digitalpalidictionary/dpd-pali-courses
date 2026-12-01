@@ -2,7 +2,7 @@
 
 “twin compounds” or “copulative compounds”
 
-Kaccāyana 329. nāmānaṃ samuccayo dvando.
+**Kaccāyana (329, 357)**: nāmānaṃ samuccayo dvando.
 
 This is the easiest type of compound, where two or more nouns, adjectives or adverbs are joined by **ca** and become one word.
 

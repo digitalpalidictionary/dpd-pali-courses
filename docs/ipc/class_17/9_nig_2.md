@@ -6,7 +6,7 @@ the **ṃ** may be **transformed** into the nasal of the vagga to which that con
 
 e.g. kāla**ṃ** + **k**ata \> kāla**ṅ**kata
 
-In Kaccāyana this is called (31) **vagg’antaṃ vā vagge.**
+In Kaccāyana this is called (31, 49) **vagg’antaṃ vā vagge.**
 
 Please take note of the nasal of each group:
 

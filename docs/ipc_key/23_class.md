@@ -44,7 +44,7 @@
 
 **vi + √ñā 5 nā (know) + aṇa + aṃ**
 
-**Please pay attention to the syntax: underline the subject, object(s), and predicate of the sentences**
+**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
 
 1. [AN4.198](https://s.dhamma.gift/an/an4/index.html#an4.198)
    so navaṃ santh'āgāraṃ **pavisati**, saddhiṃ mahesiyā brāhmaṇena ca **purohitena**.

@@ -2,7 +2,7 @@
 
 (indeclinable-nature-compounds)
 
-**Kaccāyana 319. upasagga-nipāta-pubbako abyayībhāvo.**
+**Kaccāyana (319, 330)**: upasagga-nipāta-pubbako abyayībhāvo.
 
 preposition or indeclinable particle in front (is an) indeclinable-nature (compound)
 

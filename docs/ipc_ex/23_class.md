@@ -46,7 +46,7 @@
 
 **vi + √ñā 5 nā (know) + aṇa + aṃ**
 
-**extra task: underline the subject, *object(s),* and \*predicate\* of the sentences**
+**extra task: identify the subject, *object(s),* and \*predicate\* of the sentences**
 
 1. [AN4.198](https://s.dhamma.gift/an/an4/index.html#an4.198)
    so puratthimena nagarassa navaṃ santhāgāraṃ kārāpetvā kesamassuṃ **ohāretvā** kharājinaṃ **nivāsetvā** sappitelena kāyaṃ **abbhañjitvā** magavisāṇena piṭṭhiṃ kaṇḍuvamāno navaṃ santhāgāraṃ **pavisati**, saddhiṃ mahesiyā brāhmaṇena ca **purohitena**.
@@ -377,7 +377,7 @@
 
 **vi + √ñā 5 nā (know) + aṇa + aṃ**
 
-**extra task: underline the subject, object(s), and predicate of the sentences**
+**extra task: identify the subject, object(s), and predicate of the sentences**
 
 1. [MN20](https://s.dhamma.gift/mn/mn20/index.html)
    seyyathāpi, bhikkhave, balavā puriso **dubbalataraṃ** purisaṃ sīse vā gale vā khandhe vā gahetvā **abhiniggaṇheyya** **abhinippīḷeyya** **abhisantāpeyya**

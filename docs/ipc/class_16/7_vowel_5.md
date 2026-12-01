@@ -24,7 +24,7 @@ and the next word starts with **i**,
 
 together they become **e**
 
-In Kaccāyana this is called (14) **kvac’āsavaṇṇaṃ lutte.**
+In Kaccāyana this is called (14, 16) **kvac’āsavaṇṇaṃ lutte.**
 
 **a![](../../assets/images/arrow.png)i \> e**
 

@@ -8,7 +8,7 @@ When **ṃ** is followed by a **consonant**, it may remain **unchanged**.
 
 e.g. eva**ṃ v**utte \> eva**ṃ v**utte
 
-In Kaccāyana this is called (30) **aṃ byañjane niggahitaṃ**.
+In Kaccāyana this is called (30, 58) **aṃ byañjane niggahitaṃ**.
 
 **ṃ + consonant**
 

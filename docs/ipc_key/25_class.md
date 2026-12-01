@@ -6,7 +6,7 @@
 
 **ta + [d] + hita**
 
-**Please pay attention to the syntax: underline the subject, object(s), and predicate of the sentences**
+**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
 
 1. [SN56.11](https://s.dhamma.gift/sn/sn56/index.html#sn56.11)
    **cātummahārājikānaṃ** devānaṃ saddaṃ sutvā **tāvatiṃsā** devā saddam'anussāvesuṃ
