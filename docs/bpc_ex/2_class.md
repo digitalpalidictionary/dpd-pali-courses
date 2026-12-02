@@ -12,7 +12,8 @@
 | |
 
 2. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (simpl)[^2]
-   **araññe** **rukkhānaṃ** **mūlesu[^3]**, **kandarāsu** **guhāsu** ca
+   **araññe** **rukkhānaṃ** **mūlesu[^3]**,
+   **kandarāsu** **guhāsu** ca
 
 | | | | | |
 | --- | --- | --- | --- | --- |

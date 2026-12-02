@@ -13,7 +13,8 @@
 **It is said that a Buddha has arisen in the world.**
 
 2. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (simpl)
-   araññ**e** rukkh**ānaṃ** mūl**esu**, kandarā**su** guhā**su** ca
+   araññ**e** rukkh**ānaṃ** mūl**esu**,
+   kandarā**su** guhā**su** ca
 
 | | | | |
 | --- | --- | --- | --- |
@@ -40,7 +41,7 @@
 | nibbānassa | noun | nt.gen.sg | of total emancipation; complete quenching |
 | sacchikiriyāya | noun | fem.dat.sg | for personal experience |
 
-**It is the path for the overcoming of sorrow and lamentation, for the attainment of the (right) method, for personal experience of total emancipation.**
+**It is the path for the overcoming of sorrow and lamentation, for the attainment of the [right] method, for personal experience of total emancipation.**
 
 4. [AN10.48](https://s.dhamma.gift/an/an10/index.html#an10.48)
    uttari manuss**assa** dhamm**o** alam'ariy**o** ñāṇadassan**assa** vises**o**[^1]

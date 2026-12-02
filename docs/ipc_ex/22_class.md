@@ -3,8 +3,8 @@
 **Break up every verb and participle into root, group and sign / prefix, base and verbal termination.**
 
 1. [SNP54](https://s.dhamma.gift/kn/snp/index.html#snp4.16)
-   kiṃsū asissāmi kuvaṃ vā asissaṃ,
-   dukkhaṃ vata settha kvajja sessaṃ,
+   kiṃsū **asissāmi** kuvaṃ vā **asissaṃ**,
+   dukkhaṃ vata settha kvajja **sessaṃ**,
    ete vitakke paridevaneyye,
    vinayetha sekho aniketacārī.
 
@@ -29,7 +29,7 @@
 | |
 
 2. [SN35.248](https://s.dhamma.gift/sn/sn35/index.html#sn35.248)
-   asmīti, bhikkhave, maññitametaṁ, ayamahamasmīti maññitametaṁ, bhavissanti maññitametaṁ, na bhavissanti maññitametaṁ
+   asmīti, bhikkhave, maññitametaṁ, ayamahamasmīti maññitametaṁ, **bhavissan**ti maññitametaṁ, na **bhavissan**ti maññitametaṁ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -45,8 +45,10 @@
 | |
 
 3. [SNP37](https://s.dhamma.gift/kn/snp/index.html#snp3.11)
-   moneyyaṃ te upaññissaṃ, dukkaraṃ durabhisambhavaṃ,
-   handa te naṃ pavakkhāmi, santhambhassu daḷho bhava.
+   moneyyaṃ te **upaññissaṃ**,
+   dukkaraṃ durabhisambhavaṃ,
+   handa te naṃ **pavakkhāmi**,
+   santhambhassu daḷho bhava.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -66,7 +68,7 @@
 
 4. [TH262](https://s.dhamma.gift/kn/thag/index.html#thag19.1)
    ādittatohaṃ samathehi yutto,
-   paññāya dacchaṃ tadidaṃ kadā me.
+   paññāya **dacchaṃ** tadidaṃ kadā me.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -81,7 +83,12 @@
 | |
 
 5. [AN4.49](https://s.dhamma.gift/an/an4/index.html#an4.49)
-   aniccaṃ aniccato dakkhuṃ, dukkhamaddakkhu dukkhato. anattani anattāti, asubhaṃ asubhataddasuṃ. sammādiṭṭhisamādānā, sabbaṃ dukkhaṃ upaccagunti
+   aniccaṃ aniccato dakkhuṃ,
+   dukkhamaddakkhu dukkhato.
+   anattani anattāti,
+   asubhaṃ asubhataddasuṃ.
+   sammādiṭṭhisamādānā,
+   sabbaṃ dukkhaṃ upaccagunti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -101,7 +108,10 @@
 | |
 
 6. [DHP143](https://s.dhamma.gift/kn/dhp/index.html#dhp129)
-   hirīnisedho puriso, koci lokasmiṃ vijjati, yo nindaṃ apabodhati, asso bhadro kasāmiva.
+   hirīnisedho puriso,
+   koci lokasmiṃ vijjati,
+   yo nindaṃ apabodheti,
+   asso bhadro kasāmiva.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -119,7 +129,10 @@
 | |
 
 7. [MN131](https://s.dhamma.gift/mn/mn131/index.html)
-   paccuppannañca yaṃ dhammaṃ, tattha tattha vipassati. asaṃhiraṃ asaṅkuppaṃ, taṃ vidvā manubrūhaye.
+   paccuppannañca yaṃ dhammaṃ,
+   tattha tattha vipassati.
+   asaṃhiraṃ asaṅkuppaṃ,
+   taṃ vidvā manubrūhaye.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -136,9 +149,9 @@
 | manubrūhaye | | | | |
 | |
 
-8. [TH206](https://s.dhamma.gift/kn/thag/index.html#thag5.1)
-   satiyā taṃ nibandhissaṃ,
-   payutto te damessāmi,
+8. [TH206](https://s.dhamma.gift/kn/thag/index.html#thag5.9)
+   satiyā taṃ **nibandhissaṃ**,
+   payutto te **damessāmi**,
    vīriyadhuraniggahito,
    na yito dūraṃ **gamissase** cittāti.
 
@@ -155,7 +168,7 @@
 | yito | | | | |
 | dūraṃ | | | | |
 | gamissase | | | | |
-| cittāti. | | | | |
+| cittāti | | | | |
 | |
 
 9. [MN56](https://s.dhamma.gift/mn/mn56/index.html)
@@ -178,7 +191,7 @@
 | |
 
 10. [SN22.96](https://s.dhamma.gift/sn/sn22/index.html#sn22.96)
-    ettako cepi, bhikkhu, attabhāvapaṭilābho abhavissa nicco dhuvo sassato avipariṇāmadhammo, nayidaṃ brahmacariyavāso paññāyetha sammā dukkhakkhayāya.
+    ettako cepi, bhikkhu, attabhāvapaṭilābho **abhavissa** nicco dhuvo sassato avipariṇāmadhammo, nayidaṃ brahmacariyavāso paññāyetha sammā dukkhakkhayāya.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -292,8 +305,8 @@
 | ca | | | | |
 | na | | | | |
 | kālena | | | | |
-| kālaṃsammā | | | | |
-| dhāraṃ | | | | |
+| kālaṃ | | | | |
+| sammādhāraṃ | | | | |
 | anuppaveccheyya | | | | |
 | |
 
@@ -340,8 +353,10 @@
 | |
 
 3. [KHP7](https://s.dhamma.gift/kn/kp/index.html#kp7)
-   adāsi me akāsi me, ñātimittā sakhā ca me.
-   petānaṃ dakkhiṇaṃ dajjā, pubbe katamanussaraṃ.
+   adāsi me akāsi me,
+   ñātimittā sakhā ca me.
+   petānaṃ dakkhiṇaṃ dajjā,
+   pubbe katamanussaraṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -436,7 +451,9 @@
 | ime | | | | |
 | kho | | | | |
 | bhikkhave | | | | |
-| mā | | | | |
+| dve | | | | |
+| sukkā | | | | |
+| dhammā | | | | |
 | lokaṃ | | | | |
 | na | | | | |
 | pāleyyuṃ | | | | |

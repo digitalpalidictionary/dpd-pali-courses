@@ -21,17 +21,19 @@
 | devānaṃ | noun | masc.gen.pl | of deities | |
 | saddaṃ | noun | masc.acc.sg | sound, noise | |
 | sutvā | verb | abs | having heard | |
-| tāvatiṃsā | adj | masc.nom.pl | belonging to the (Heaven of the) Thirty Three | *tayo \> tāva + tiṃsa + \*a* |
+| tāvatiṃsā | adj | masc.nom.pl | belonging to the (Heaven of the) Thirty Three | *tayo > tāva + tiṃsa + \*a* |
 | devā | noun | masc.nom.pl | deities | |
 | saddam'anussāvesuṃ | sandhi | | proclaimed aloud | |
 | \#saddaṃ | noun | masc.acc.sg | sound, noise | |
 | \#anussāvesuṃ | verb | aor.3rd.pl | announced (to); proclaimed (to) | |
 
-**Having heard the sound of the deities belonging to the Four Great Kings the deities belonging to the (Heaven of the) Thirty Three proclaimed aloud.**
+**Having heard the sound of the deities belonging to the Four Great Kings the deities belonging to the [Heaven of the] Thirty Three proclaimed aloud.**
 
 2. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
-   tato **pāsādikaṃ** āsi, gataṃ bhuttaṃ nisevitaṃ.
-   siniddhā **tela**dhārā'va, ahosi iriyāpatho.
+   tato **pāsādikaṃ** āsi,
+   gataṃ bhuttaṃ nisevitaṃ.
+   siniddhā **tela**dhārā'va,
+   ahosi iriyāpatho.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -47,12 +49,12 @@
 | \#\#telassa | noun | nt.gen.sg | of oil | *tila* + \*a |
 | \#\#dhārā | noun | fem.nom.sg | stream; flow | |
 | \#iva | ind | | like, as | |
-| ahosi | verb | aor.3rd.sg | was | √hū 1 a (be) + a \> ho |
+| ahosi | verb | aor.3rd.sg | was | √hū 1 a (be) + a > ho |
 | iriyāpatho | noun | masc.nom.sg | movement; mode of behaviour, deportment | chaṭṭhī tappurisa |
 | \#iriyāya | noun | fem.gen.sg | conduct, deportment | |
 | \#patho | noun | masc.nom.sg | way | |
 
-**Therefore (their) walking, eating and practice was inspiring confidence, (their) deportment was as smooth as a stream of oil.**
+**Therefore [their] walking, eating and practice was inspiring confidence, [their] deportment was as smooth as a stream of oil.**
 
 3. [MN51](https://s.dhamma.gift/mn/mn51/index.html)
    yā sā vācā nelā kaṇṇasukhā **pemanīyā** **hadayaṅ**'gamā **porī** bahujanakantā bahujanamanāpā tathārūpiṃ vācaṃ bhāsitā hoti
@@ -81,7 +83,7 @@
 | \#\#bahu | adj | masc. | many | |
 | \#\#janassa | noun | masc.dat.sg | to/for the people | |
 | \#manāpā | adj | fem.nom.sg | pleasant; likeable | |
-| tathārūpiṃ | adj | fem.acc.sg | such; such kind | kammadhāraya \> bahubbīhi |
+| tathārūpiṃ | adj | fem.acc.sg | such; such kind | kammadhāraya > bahubbīhi |
 | \#tathā | ind | adv | so; thus; in such a way | |
 | \#rūpiṃ | adj | fem.acc.sg | of type; of kind; having the quality of | |
 | vācaṃ | noun | fem.acc.sg | speech | √vac + \*ā |
@@ -95,7 +97,7 @@
 **He is a speaker of such words that are gentle, pleasing to the ear, and lovable, that go to the heart, are courteous, desired by many and agreeable to many.**
 
 4. [AN10.48](https://s.dhamma.gift/an/an10/index.html#an10.48)
-   **vevaṇṇiy**'amhi ajjhupagato'ti, pabbajitena abhiṇhaṃ paccavekkhitabbaṃ[^36].
+   **vevaṇṇiy**'amhi ajjhupagato'ti, pabbajitena abhiṇhaṃ paccavekkhitabbaṃ[^66].
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -116,9 +118,9 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| tathārūpānaṃ | adj | masc.gen.pl | of such quality; such kind of | kammadhāraya \> bahubbīhi |
+| tathārūpānaṃ | adj | masc.gen.pl | of such quality; such kind of | kammadhāraya > bahubbīhi |
 | \#tathā | ind | adv | thus; in such a way | |
-| \#rūpānaṃ | adj[^37] | masc.gen.pl | having the quality of; of kind | |
+| \#rūpānaṃ | adj[^67] | masc.gen.pl | having the quality of; of kind | |
 | bhikkhave | noun | masc.voc.pl | monks | |
 | bhikkhūnaṃ | noun | masc.gen.pl | of monks (from monks) | |
 | dhammaṃ | noun | masc.acc.sg | the doctrine | |
@@ -136,10 +138,10 @@
 | \#vūpakāsena | noun | masc.instr.sg (+gen) | isolation; withdrawal | |
 | ca | ind | conj | and | |
 
-**Monks, [when] one has heard the doctrine from (lit: of) monks of such quality, he dwells in seclusion, withdrawn by means of two ways: bodily seclusion and mental seclusion.**
+**Monks, [when] one has heard the doctrine from (lit. of) monks of such quality, he dwells in seclusion, withdrawn by means of two ways: bodily seclusion and mental seclusion.**
 
-[^36]: The syntax of the sentence is a little tricky. The (content of the) ti-clause is the grammatical subject for the ptp, which stands in the position of the predicate. The logical subject or agent is pabbajita in the instr. Cf. Māgadhabhāsā, p. 128: "The future passive participle can also function as a verb, with the same syntactical function as a finite verb (Oberlies, 2019: 571, f.n. 1); in fact, as "a rule it is employed as a sentence verb," perhaps there being "a tendency to use tabba with the gerundive [i.e. future passive participle] functioning as sentence verb and anīya in other cases" (Hendriksen, 1944: 11–2)."
-[^37]: The DPD understands an adj. rūpa, which I have not seen elsewhere. PED and MW take rūpa here ifc. Cf. PED and MW s.v. The adjectival function of the compound is due to the bahubbīhi. MW: "rūpa n. (perhaps connected with varpa, varpas; ifc. f.(ā), rarely (ī)) any outward appearance or phenomenon or colour (often pl.), form, shape, figure, RV. \&c. \&c. (rūpeṇa ifc. in the form of ; rūpam-√kṛ or √bhū, to assume a form; often ifc. = 'having the form or appearance or colour of', 'formed or composed of', 'consisting of', 'like to'; sometimes used after an adj. or p.p. to emphasize its meaning or almost redundantly cf. ghora-r°; or connected with a verb, e.g. pacati-rūpam, he cooks very well cf. Pāṇ. viii, 1, 57)"
+[^66]: The syntax of the sentence is a little tricky. The (content of the) ti-clause is the grammatical subject for the ptp, which stands in the position of the predicate. The logical subject or agent is pabbajita in the instr. Cf. Māgadhabhāsā, p. 128: "The future passive participle can also function as a verb, with the same syntactical function as a finite verb (Oberlies, 2019: 571, f.n. 1); in fact, as "a rule it is employed as a sentence verb," perhaps there being "a tendency to use tabba with the gerundive [i.e. future passive participle] functioning as sentence verb and anīya in other cases" (Hendriksen, 1944: 11–2)."
+[^67]: The DPD understands an adj. rūpa, which has not been seen elsewhere. PED and MW take rūpa here ifc. Cf. PED and MW s.v. The adjectival function of the compound is due to the bahubbīhi. MW: "rūpa n. (perhaps connected with varpa, varpas; ifc. f.(ā), rarely (ī)) any outward appearance or phenomenon or colour (often pl.), form, shape, figure, RV. \&c. \&c. (rūpeṇa ifc. in the form of ; rūpam-√kṛ or √bhū, to assume a form; often ifc. = 'having the form or appearance or colour of', 'formed or composed of', 'consisting of', 'like to'; sometimes used after an adj. or p.p. to emphasise its meaning or almost redundantly cf. ghora-r°; or connected with a verb, e.g. pacati-rūpam, he cooks very well cf. Pāṇ. viii, 1, 57)".
 
 6. [DN17](https://s.dhamma.gift/dn/dn17/index.html)
    kusāvatiyā, ānanda, rājadhāniyā catunnaṃ vaṇṇānaṃ dvārāni ahesuṃ. ekaṃ dvāraṃ sovaṇṇamayaṃ, ekaṃ rūpiyamayaṃ, ekaṃ veḷuriyamayaṃ, ekaṃ phalikamayaṃ.
@@ -197,9 +199,9 @@
 | opanayiko | adj | masc.nom.sg | pragmatic; applicable; relevant | |
 | paccattaṃ | ind | adv | internally, personally | |
 | veditabbo | ptp | masc.nom.sg | to be experienced | |
-| viññūhī'ti | sandhi | masc.instr.pl | by wise people | |
+| viññūhī'ti | sandhi | | by wise people | |
 | \#viññūhi | noun | masc.instr.pl | by the wise | |
-| \#iti | ind | - | "" | |
+| \#iti | ind | quotation mark | "" | |
 
 **sandiṭṭhi + ka**
 
@@ -216,7 +218,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| samitāssa | sandhi | | calmed his | |
+| samit'āssa | sandhi | | calmed his | |
 | \#samitā | pp | masc.nom.pl | calmed, settled | |
 | \#assa | pron | masc.gen.sg | his | |
 | honti | verb | pr.3rd.pl | they are | |
@@ -228,7 +230,7 @@
 | \#puna | ind | adv | again | |
 | \#bhava | noun | masc. | existence; becoming | |
 | sadarā | adj | masc.nom.pl | troublesome | |
-| dukkhavipākā | adj | masc.nom.pl | with painful results | kammadhāraya \> bahubbīhi |
+| dukkhavipākā | adj | masc.nom.pl | with painful results | kammadhāraya > bahubbīhi |
 | \#dukkha | noun | nt. | suffering | |
 | \#vipākā | noun | masc.nom.pl | results | |
 | āyatiṃ | ind | adv | in future | |
@@ -245,7 +247,7 @@
 
 **jātijarāmaraṇa + iya**
 
-**His evil unwholesome mental states are settled, (mental states which are) defiling, leading to rebirth, troublesome, having painful consequences and leading to birth, old age and death in the future.**
+**His evil unwholesome mental states are settled, [mental states which are] defiling, leading to rebirth, troublesome, having painful consequences and leading to birth, old age and death in the future.**
 
 9. [AN10.44](https://s.dhamma.gift/an/an10/index.html#an10.44)
    tassa bhavanti vattāro, iṅgha tāva āyasmā vācasikaṃ sikkhassū'ti, iti'ssa bhavanti vattāro.
@@ -255,7 +257,7 @@
 | tassa | pron | masc.dat.sg | to him | |
 | bhavanti | verb | pr.3rd.pl | there are | |
 | vattāro | noun | masc.nom.pl | those who say, speakers | |
-| iṅgha | ind | - | come now! please! | |
+| iṅgha | ind | | come now! please! | |
 | tāva | ind | adv | at least | |
 | āyasmā | noun | masc.voc.sg | Venerable | |
 | vācasikaṃ | noun | nt.acc.sg | verbal conduct | |
@@ -263,7 +265,7 @@
 | \#sikkhassu | verb | imp.reflx.2nd.sg | you should train yourself in | |
 | \#iti | ind | quotation mark | "" | |
 | iti'ssa | sandhi | | thus to him | |
-| \#iti | ind | - | "" | |
+| \#iti | ind | quotation mark | "" | |
 | \#assa | pron | masc.dat.sg | to him | |
 | bhavanti | verb | pr.3rd.pl | there are, there will be | |
 | vattāro | noun | masc.nom.pl | those who say, speakers | |
@@ -295,7 +297,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| atha kho | ind | - | and then | |
+| atha kho | ind | | and then | |
 | āyasmā | noun | masc.nom.sg | venerable | |
 | mahākassapo | noun | masc.nom.sg | great Kassapa | |
 | āyasmantaṃ | noun | masc.acc.sg | venerable | |
@@ -304,7 +306,7 @@
 | \#etaṃ | pron | nt.acc.sg | this | |
 | \#avoca | verb | aor.3rd.sg | he said | |
 | kiṃ nu kho | idiom | interr | how indeed!?; which!? | |
-| āvuso | noun | masc.voc.sg | brother | |
+| āvuso | ind | voc.sg | brother | |
 | ānanda | noun | masc.voc.sg | Ānanda | |
 | ahaṃ | pron | 1st.nom.sg | I | |
 | sūcivāṇijako | noun | masc.nom.sg | needle peddler | chaṭṭhī tappurisa |
@@ -314,7 +316,7 @@
 | sūcikāro | noun | masc.nom.sg | needle maker | dutiyā tappurisa |
 | \#sūciṃ | noun | fem.acc.sg | needle | |
 | \#kāro | noun | masc.nom.sg | maker | |
-| udāhu | ind | - | or | |
+| udāhu | ind | | or | |
 | ahaṃ | pron | 1st.nom.sg | I | |
 | sūcikāro | noun | masc.nom.sg | needle maker | |
 | tvaṃ | pron | 2nd.nom.sg | you | |
@@ -367,7 +369,7 @@
 | \#evaṃ | ind | | thus | |
 | \#eva | ind | | just | |
 | bhikkhave | noun | masc.voc.pl | monks | |
-| sace | ind | - | if | |
+| sace | ind | | if | |
 | tumhe'pi | sandhi | | you all too | |
 | \#tumhe | pron | 2nd.nom.pl | you all | |
 | \#api | ind | | too | |
@@ -419,7 +421,7 @@
 | paribhuñjeyya | verb | opt.3rd.sg | should/would use, make use of | |
 | pācittiyaṃ | noun | nt.nom.sg | an offence requiring confession | |
 
-**Whatever monk, having himself assigned a robe to a monk, a nun, a female probationer, a male novice or a female novice, should use (it) without withdrawing (the assignment), there is an offence requiring confession.**
+**Whatever monk, having himself assigned a robe to a monk, a nun, a female probationer, a male novice or a female novice, should use [it] without withdrawing [the assignment], there is an offence requiring confession.**
 
 2. [AN6.17](https://s.dhamma.gift/an/an6/index.html#an6.17)
    **indriyesu** guttadvārā bhavissāma, bhojane mattaññuno, jāgariyaṃ anuyuttā, vipassakā kusalānaṃ dhammānaṃ, pubbaratt'āpararattaṃ **bodhipakkhiyānaṃ** dhammānaṃ, bhāvanā'nuyogam'anuyuttā viharissāmā'ti.
@@ -427,7 +429,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | indriyesu | noun | nt.loc.pl | regarding the senses | *indra + iya* |
-| guttadvārā | adj | masc.nom.pl | with the doors guarded, protected | kammadhāraya \> bahubbīhi |
+| guttadvārā | adj | masc.nom.pl | with the doors guarded, protected | kammadhāraya > bahubbīhi |
 | \#gutta | pp | nt. | guarded; protected | |
 | \#dvārāni | noun | nt.nom.pl | doors; entrances; gates | |
 | bhavissāma | verb | fut.1st.pl | we will be | |
@@ -440,7 +442,7 @@
 | vipassakā | adj (as noun) | masc.nom.pl | who have clear insight; who perceive distinctly | |
 | kusalānaṃ | adj | masc.gen.pl | wholesome | |
 | dhammānaṃ | noun | masc.gen.pl | qualities | |
-| pubbaratt'āpararattaṃ | sandhi | adv | in the first and last part of the night; in the late evening and early morning | |
+| pubbaratt'āpararattaṃ | sandhi | | in the first and last part of the night; in the late evening and early morning | |
 | \#pubbarattaṃ | ind | adv | earlier part of the night; first third of the night; 6pm to 10pm | kammadhāraya |
 | \#\#pubbaṃ | adj | nt.acc.sg | previous | |
 | \#\#rattaṃ | noun | nt.acc.sg | night | |
@@ -452,7 +454,7 @@
 | \#pakkhiyānaṃ | adj | masc. | associated with; connected to | |
 | dhammānaṃ | noun | masc.gen.pl | qualities | |
 | bhāvanā'nuyogam'anuyuttā | sandhi | | engaged in mental cultivation; devoted to meditation practice | alutta dutiyā tappurisa |
-| \#bhāvanā'nuyogam | noun | masc.acc.sg | meditation practice (lit: devotion to development) | chaṭṭhī tappurisa |
+| \#bhāvanā'nuyogam | noun | masc.acc.sg | meditation practice (lit. devotion to development) | chaṭṭhī tappurisa |
 | \#\#bhāvanāya | noun | fem.gen.sg | developing; cultivating | |
 | \#\#anuyogaṃ | noun | masc.acc.sg (+gen) | pursuit of; devotion to | |
 | \#anuyuttā | pp | masc.nom.pl | engaged in; applied oneself to | anu + √yuj + ta |
@@ -469,8 +471,8 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| bhūtapubbāhaṃ | sandhi | | formerly I; in the past I | |
-| \#bhūtapubbaṃ | ind | adv | formerly; previously | bhūta + pubba + aṃ[^38] |
+| bhūtapubb'āhaṃ | sandhi | | formerly I; in the past I | |
+| \#bhūtapubbaṃ | ind | adv | formerly; previously | bhūta + pubba + aṃ[^68] |
 | \#ahaṃ | pron | 1st.nom.sg | I | |
 | pāpima | adj (as noun) | masc.voc.sg | evil one; wicked one | |
 | dūsī | noun | masc.nom.sg | a corrupter | √dus + \*e + ī |
@@ -518,7 +520,7 @@
 
 **After that, Pessa, the son of an elephant rider, and Kandaraka, a wandering ascetic, approached the Blessed One.**
 
-[^38]: kammadhāraya
+[^68]: Kammadhāraya.
 
 5. [DN3.13](https://s.dhamma.gift/dn/dn3/index.html)
    aho vata re amhākaṃ paṇḍitaka, aho vata re amhākaṃ bahussutaka, aho vata re amhākaṃ tevijjaka
@@ -526,7 +528,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | aho | ind | excl | I say! Oh! | |
-| vata | ind | - | indeed | |
+| vata | ind | | indeed | |
 | re | ind | excl | (expressing contempt) | |
 | amhākaṃ | pron | 1st.gen.pl | our | |
 | paṇḍitaka | noun | masc.voc.sg | wise man | |
@@ -538,7 +540,7 @@
 | aho vata re | ind | excl | oh! | |
 | amhākaṃ | pron | 1st.gen.pl | our | |
 | tevijjaka | noun | masc.voc.sg | master of three vedas | |
-| \#te | card | - | three | |
+| \#te | card | | three | |
 | \#vijjā | noun | fem. | knowledge | |
 
 **paṇḍita + ka**
@@ -577,6 +579,6 @@
 **vyaggha + \*a**
 
 **Having killed mother and father,**
-**two learned kings,**
-**and a tiger as the fifth,**
-**the Brahman wanders untroubled.**
+**Two learned kings,**
+**And a tiger as the fifth,**
+**The Brahman wanders untroubled.**

@@ -83,7 +83,8 @@
 **What should be done by a teacher for [his] disciples, that has been done by me for you.**
 
 7. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
-   ye keci pāṇabhūtā atthi, tasā vā thāvarā vā anavasesā
+   ye keci pāṇabhūtā atthi,
+   tasā vā thāvarā vā anavasesā
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -114,7 +115,9 @@
 **Two farmers, [who are] brothers, and four oxen were killed.**
 
 9. [SN1.47](https://s.dhamma.gift/sn/sn1/index.html#sn1.47)
-   ye dadanti upassayaṃ, tesaṃ divā ca ratto ca, sadā puññaṃ pavaḍḍhati
+   ye dadanti upassayaṃ,
+   tesaṃ divā ca ratto ca,
+   sadā puññaṃ pavaḍḍhati
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -290,7 +293,10 @@
 **Monks will honour, respect, revere, [and] venerate the elders.**
 
 21. [DHP279](https://s.dhamma.gift/kn/dhp/index.html#dhp273)
-    sabbe dhammā anattā'ti, yadā paññāya passati, atha nibbindati dukkhe – esa maggo visuddhiyā
+    sabbe dhammā anattā'ti,
+    yadā paññāya passati,
+    atha nibbindati dukkhe –
+    esa maggo visuddhiyā
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -373,7 +379,8 @@
 **Monks should be conscientious, they should be feeling shame, they should be mindful, they should be wise.**
 
 26. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
-    sukhino vā khemino hontu, sabbe sattā bhavantu sukhit'attā
+    sukhino vā khemino hontu,
+    sabbe sattā bhavantu sukhit'attā
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -446,7 +453,8 @@
 **I will not sit in an inhabited area swinging [my] arms.**
 
 31. [SN21.10](https://s.dhamma.gift/sn/sn21/index.html#sn21.10) (simpl)
-    sabbābhibhuṃ sabbaviduṃ sumedhaṃ, taṃ naraṃ ekavihārī'ti ahaṃ brūmi
+    sabbābhibhuṃ sabbaviduṃ sumedhaṃ,
+    taṃ naraṃ ekavihārī'ti ahaṃ brūmi
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -464,7 +472,8 @@
 ## Class 6 Extra
 
 1. [SNP16](https://s.dhamma.gift/kn/snp/index.html#snp2.4) (simpl)
-   mātāpitu upaṭṭhānaṃ, puttassa ca dārassa saṅgaho[^4]
+   mātāpitu upaṭṭhānaṃ,
+   puttassa ca dārassa saṅgaho[^4]
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -478,7 +487,8 @@
 **Looking after mother and father, supporting son and wife.**
 
 2. [MN131](https://s.dhamma.gift/mn/mn131/index.html) (simpl)
-   ajja eva ātappaṃ karohi, ko jānāti maraṇaṃ suve
+   ajja eva ātappaṃ karohi,
+   ko jānāti maraṇaṃ suve
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -550,7 +560,10 @@
 **[If any] monk expounds Dhamma to a woman by means of more than five or six sentences, except [together] with a knowledgeable male, [it is] an offence requiring confession.**
 
 6. [DHP76](https://s.dhamma.gift/kn/dhp/index.html#dhp76) (simpl)
-   nidhīnaṃ va pavattāraṃ, vajjadassinaṃ niggayhavādiṃ medhāviṃ paṇḍitaṃ bhajāhi
+   nidhīnaṃ va pavattāraṃ,
+   vajjadassinaṃ
+   niggayhavādiṃ medhāviṃ
+   paṇḍitaṃ bhajāhi
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -566,7 +579,10 @@
 **Associate with an intelligent person, a wise man, one who reproves, who sees faults, like one who points out treasures.**
 
 7. [SN7.15](https://s.dhamma.gift/sn/sn7/index.html#sn7.15) (simpl)
-   mātari pitari ca, atho jeṭṭhamhi bhātari. ācariye ca, tesu na mānaṃ karohi.
+   mātari pitari ca,
+   atho jeṭṭhamhi bhātari.
+   ācariye ca,
+   tesu na mānaṃ karohi.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

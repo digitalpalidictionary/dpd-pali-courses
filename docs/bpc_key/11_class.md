@@ -63,7 +63,10 @@
 **Monks, just as [a man whose] clothes were on fire or [whose] head was burning…**
 
 5. [ITI111](https://s.dhamma.gift/kn/iti/index.html)
-   āraddhaṃ hoti vīriyaṃ asallīnaṃ, upaṭṭhitā sati asammuṭṭhā, passaddho kāyo asāraddho, samāhitaṃ cittaṃ ekaggaṃ
+   āraddhaṃ hoti vīriyaṃ asallīnaṃ,
+   upaṭṭhitā sati asammuṭṭhā,
+   passaddho kāyo asāraddho,
+   samāhitaṃ cittaṃ ekaggaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -541,7 +544,10 @@
 ## Class 11 Extra
 
 1. [DHP12](https://s.dhamma.gift/kn/dhp/index.html#dhp1) (simpl)
-   sāraṃ ca sārato ñatvā, asāraṃ ca asārato, te sāraṃ adhigacchanti, sammāsaṅkappe gocarā.[^7]
+   sāraṃ ca sārato ñatvā,
+   asāraṃ ca asārato,
+   te sāraṃ adhigacchanti,
+   sammāsaṅkappe gocarā.[^7]
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -642,8 +648,10 @@
 **Wouldn't this, monks, [be] a totally complete doctrine of fools?"**
 
 4. [SN6.2](https://s.dhamma.gift/sn/sn6/index.html#sn6.2)
-   ye ca atītā sambuddhā, ye ca buddhā anāgatā.
-   yo ca eta'r'ahi sambuddho, bahunnaṃ sokanāsano.
+   ye ca atītā sambuddhā,
+   ye ca buddhā anāgatā.
+   yo ca eta'r'ahi sambuddho,
+   bahunnaṃ sokanāsano.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -665,7 +673,10 @@
 **The Awakened Ones who are past, and the Buddhas not yet come and the present Awakened One [are] dispeller[s] of sorrow for many.**
 
 5. [DHP86](https://s.dhamma.gift/kn/dhp/index.html#dhp76) (simpl)
-   ye ca kho sammā-akkhāte dhamme dhammaṃ anuvattino, te janā pāraṃ essanti, maccuno dheyyaṃ suduttaraṃ.
+   ye ca kho sammā-akkhāte
+   dhamme dhammaṃ anuvattino,
+   te janā pāraṃ essanti,
+   maccuno dheyyaṃ suduttaraṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -688,7 +699,10 @@
 **Indeed, whoever acts according to the teaching in the perfectly declared teaching, those people will go to the far shore; the realm of death, extremely difficult to cross.**
 
 6. [SNP16](https://s.dhamma.gift/kn/snp/index.html#snp2.4)
-   phuṭṭhassa lokadhammehi, cittaṃ yassa na kampati. asokaṃ virajaṃ khemaṃ, etaṃ maṅgalam'uttamaṃ.
+   phuṭṭhassa lokadhammehi,
+   cittaṃ yassa na kampati.
+   asokaṃ virajaṃ khemaṃ,
+   etaṃ maṅgalam'uttamaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -708,7 +722,8 @@
 **A mind of [a person] who, touched by worldly matters, is not disturbed, [but rather] free from sadness, untainted, at peace – this [is] the ultimate blessing.**
 
 7. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
-    sakko ujū ca suhujū ca suvaco cassa mudu anatimānī
+    sakko ujū ca suhujū ca
+    suvaco cassa mudu anatimānī
 
 | | | | | |
 | --- | --- | --- | --- | --- |

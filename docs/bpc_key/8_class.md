@@ -229,7 +229,10 @@
 **After that, a certain brahmin approached the Blessed One. Having approached, he exchanged pleasantries with the Blessed One.**
 
 13. [DHP87](https://s.dhamma.gift/kn/dhp/index.html#dhp76) (simpl)
-    kaṇhaṃ dhammaṃ vippahāya, sukkaṃ bhāve paṇḍito, okā anokaṃ āgamma, viveke yattha dūramaṃ.
+    kaṇhaṃ dhammaṃ vippahāya,
+    sukkaṃ bhāve paṇḍito,
+    okā anokaṃ āgamma,
+    viveke yattha dūramaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -523,7 +526,10 @@
 ## Class 8 Extra
 
 1. [DHP88](https://s.dhamma.gift/kn/dhp/index.html#dhp76)
-   tatra abhiratiṃ iccheyya, hitvā kāme akiñcano, pariyodapeyya attānaṃ, cittaklesehi paṇḍito.
+   tatra abhiratiṃ iccheyya,
+   hitvā kāme akiñcano,
+   pariyodapeyya attānaṃ,
+   cittaklesehi paṇḍito.
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -589,8 +595,10 @@
 **If it [i.e. the robe-cloth] should not be [enough] for completion, that monk could set it aside for a month at the most if there should be the expectation for the completion of the deficiency…**
 
 4. [SNP56](https://s.dhamma.gift/kn/snp/index.html#snp5.2)
-   yattha nāmaṃ ca rūpaṃ ca asesaṃ uparujjhati,
-   viññāṇassa nirodhena, ettha etaṃ uparujjhati.
+   yattha nāmaṃ ca rūpaṃ ca
+   asesaṃ uparujjhati,
+   viññāṇassa nirodhena,
+   ettha etaṃ uparujjhati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -610,7 +618,9 @@
 **Wherever name and form is completely ended, with the cessation of consciousness, here this is ended.**
 
 5. [SNP16](https://s.dhamma.gift/kn/snp/index.html#snp2.4)
-   etādisāni katvāna, sabbattha aparājitā, sabbattha sotthiṃ gacchanti
+   etādisāni katvāna,
+   sabbattha aparājitā,
+   sabbattha sotthiṃ gacchanti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -645,7 +655,10 @@
 **Here, Venerable Sir, some matter (dispute) could arise, the Blessed One might be on one side and the community of monks on one [i.e. the other] side.**
 
 7. [DHP284](https://s.dhamma.gift/kn/dhp/index.html#dhp273)
-   yāva hi vanatho na chijjati, aṇumatto api narassa nārisu, paṭibaddhamano eva tāva so, vaccho khīrapako va mātari.
+   yāva hi vanatho na chijjati,
+   aṇumatto api narassa nārisu,
+   paṭibaddhamano eva tāva so,
+   vaccho khīrapako va mātari.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

@@ -344,8 +344,10 @@
 | |
 
 3. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
-   mettaṃ ca sabbalokasmiṃ, mānasaṃ bhāvaye aparimāṇaṃ;
-   uddhaṃ adho ca tiriyaṃ ca, asambādhaṃ, averaṃ, asapattaṃ.
+   mettaṃ ca sabbalokasmiṃ,
+   mānasaṃ bhāvaye aparimāṇaṃ;
+   uddhaṃ adho ca tiriyaṃ ca,
+   asambādhaṃ, averaṃ, asapattaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -366,7 +368,8 @@
 | |
 
 4. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8) (simpl)
-   diṭṭhā vā ye ca adiṭṭhā, ye ca dūre vasanti avidūre,
+   diṭṭhā vā ye ca adiṭṭhā,
+   ye ca dūre vasanti avidūre,
    bhūtā vā sambhavaṃ esī vā
 
 | | | | | |
@@ -389,7 +392,10 @@
 | |
 
 5. [KHP7](https://s.dhamma.gift/kn/kp/index.html#kp7)
-   ayaṃ ca kho dakkhiṇā dinnā, saṅghamhi supatiṭṭhitā. dīgharattaṃ hitāya assa, ṭhānaso upakappati.
+   ayaṃ ca kho dakkhiṇā dinnā,
+   saṅghamhi supatiṭṭhitā.
+   dīgharattaṃ hitāya assa,
+   ṭhānaso upakappati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -427,8 +433,10 @@
 | |
 
 7. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (simpl)
-   aññathā lokanāthamhi, tiṭṭhante puris'uttame.
-   iriyā āsi bhikkhūnaṃ, aññathā dāni dissati.
+   aññathā lokanāthamhi,
+   tiṭṭhante puris'uttame.
+   iriyā āsi bhikkhūnaṃ,
+   aññathā dāni dissati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -445,7 +453,10 @@
 | |
 
 8. [DHP265](https://s.dhamma.gift/kn/dhp/index.html#dhp256)
-   yo ca sameti pāpāni, aṇuṃ thūlāni sabbaso, samitattā hi pāpānaṃ, samaṇo'ti pavuccati.
+   yo ca sameti pāpāni,
+   aṇuṃ thūlāni sabbaso,
+   samitattā hi pāpānaṃ,
+   samaṇo'ti pavuccati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -464,8 +475,10 @@
 | |
 
 9. [SNP22](https://s.dhamma.gift/kn/snp/index.html#snp2.10)
-   uṭṭhahatha nisīdatha, ko attho supitena vo,
-   āturānaṃ hi kā niddā, sallaviddhānaṃ ruppataṃ.
+   uṭṭhahatha nisīdatha,
+   ko attho supitena vo,
+   āturānaṃ hi kā niddā,
+   sallaviddhānaṃ ruppataṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -507,8 +520,10 @@
 | |
 
 11. [DHP201](https://s.dhamma.gift/kn/dhp/index.html#dhp197)
-    jayaṃ veraṃ pasavati, dukkhaṃ seti parājito,
-    upasanto sukhaṃ seti, hitvā jayaparājayaṃ.
+    jayaṃ veraṃ pasavati,
+    dukkhaṃ seti parājito,
+    upasanto sukhaṃ seti,
+    hitvā jayaparājayaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

@@ -491,7 +491,10 @@
 ## Class 9 Extra
 
 1. [DHP185](https://s.dhamma.gift/kn/dhp/index.html#dhp179)
-   mattaññutā ca bhattasmiṃ, pantaṃ ca sayan’āsanaṃ, adhicitte ca āyogo, etaṃ buddhānaṃ sāsanaṃ.
+   mattaññutā ca bhattasmiṃ,
+   pantaṃ ca sayan’āsanaṃ,
+   adhicitte ca āyogo,
+   etaṃ buddhānaṃ sāsanaṃ.
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -510,7 +513,10 @@
 | |
 
 2. [TH251](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (simpl)
-   tasmā hi paññā eva dhanena seyyā, yāya vosānaṃ idha adhigacchati. abyositattā hi bhav’ābhavesu, pāpāni kammāni karoti mohā.
+   tasmā hi paññā eva dhanena seyyā,
+   yāya vosānaṃ idha adhigacchati.
+   abyositattā hi bhav’ābhavesu,
+   pāpāni kammāni karoti mohā.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -534,7 +540,9 @@
 | |
 
 3. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
-   jīvitānaṃ parikkhāre, bhesajje atha paccaye, na bāḷhaṃ ussukā āsuṃ.
+   jīvitānaṃ parikkhāre,
+   bhesajje atha paccaye,
+   na bāḷhaṃ ussukā āsuṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -550,7 +558,10 @@
 | |
 
 4. [DHP152](https://s.dhamma.gift/kn/dhp/index.html#dhp146) (simpl)
-   appassuto puriso, balibaddho va jīrati, maṃsāni tassa vaḍḍhanti, paññā tassa na vaḍḍhati.
+   appassuto puriso,
+   balibaddho va jīrati,
+   maṃsāni tassa vaḍḍhanti,
+   paññā tassa na vaḍḍhati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -650,7 +661,8 @@
 | |
 
 9. [SNP61](https://s.dhamma.gift/kn/snp/index.html#snp5.7)
-   eko ahaṃ sakka mahantaṃ oghaṃ, anissito no visahāmi tārituṃ
+   eko ahaṃ sakka mahantaṃ oghaṃ,
+   anissito no visahāmi tārituṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -666,7 +678,8 @@
 | |
 
 10. [SNP46](https://s.dhamma.gift/kn/snp/index.html#snp4.8) (simpl)
-    yesu idha n'atthi paramaṃ uggahītaṃ, tesu tvaṃ kiṃ labhe pasūra?
+    yesu idha n'atthi paramaṃ uggahītaṃ,
+    tesu tvaṃ kiṃ labhe pasūra?
 
 | | | | | |
 | --- | --- | --- | --- | --- |

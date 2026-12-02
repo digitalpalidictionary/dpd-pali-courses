@@ -3,7 +3,8 @@
 **Break up every verb and participle into root, group and sign / prefix, base and verbal termination.**
 
 1. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1)
-   yaṃ buddhaseṭṭho parivaṇṇayī suciṃ, samādhimānantarikaññamāhu.
+   yaṃ buddhaseṭṭho parivaṇṇayī suciṃ,
+   samādhimānantarikaññamāhu.
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -15,7 +16,8 @@
 | |
 
 2. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1)
-   khayaṃ virāgaṃ amataṃ paṇītaṃ, yadajjhagā sakyamunī samāhito.
+   khayaṃ virāgaṃ amataṃ paṇītaṃ,
+   yadajjhagā sakyamunī samāhito.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -29,7 +31,9 @@
 | |
 
 3. [SNP22](https://s.dhamma.gift/kn/snp/index.html#snp2.10)
-   khaṇo vo mā upaccagā, khaṇātītā hi socanti, nirayamhi samappitā.
+   khaṇo vo mā upaccagā,
+   khaṇātītā hi socanti,
+   nirayamhi samappitā.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -45,8 +49,10 @@
 | |
 
 4. [AN4.67](https://s.dhamma.gift/an/an4/index.html#an4.67)
-   sabbe sattā sabbe pāṇā, sabbe bhūtā ca kevalā.
-   sabbe bhadrāni passantu, mā kiñci pāpamāgamā.
+   sabbe sattā sabbe pāṇā,
+   sabbe bhūtā ca kevalā.
+   sabbe bhadrāni passantu,
+   mā kiñci pāpamāgamā.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -67,7 +73,10 @@
 | |
 
 5. [SNP41](https://s.dhamma.gift/kn/snp/index.html#snp4.3)
-   yo attano sīlavatāni jantu, anānupuṭṭhova paresa pāva, anariyadhammaṃ kusalā tamāhu, yo ātumānaṃ sayameva pāva.
+   yo attano sīlavatāni jantu,
+   anānupuṭṭhova paresa pāva,
+   anariyadhammaṃ kusalā tamāhu,
+   yo ātumānaṃ sayameva pāva.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -99,7 +108,8 @@
 | paññāyethāti | | | | |
 | |
 
-7. iṅgha tāva āyasmā kāyikaṃ sikkhassūti, itissa bhavanti vattāro. [AN10.44](https://s.dhamma.gift/an/an10/index.html#an10.44)
+7. [AN10.44](https://s.dhamma.gift/an/an10/index.html#an10.44)
+   iṅgha tāva āyasmā kāyikaṃ sikkhassūti, itissa bhavanti vattāro.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -114,8 +124,10 @@
 | |
 
 8. [SNP70](https://s.dhamma.gift/kn/snp/index.html#snp5.16)
-   evaṃ abhikkantadassāviṃ, atthi pañhena āgamaṃ,
-   kathaṃ lokaṃ avekkhantaṃ, maccurājā na passati.
+   evaṃ abhikkantadassāviṃ,
+   atthi pañhena āgamaṃ,
+   kathaṃ lokaṃ avekkhantaṃ,
+   maccurājā na passati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -260,7 +272,7 @@
 | |
 
 14. [UD50](https://s.dhamma.gift/kn/ud/index.html#ud5.10)
-    **addasā** kho bhagavā āyasmantaṃ cūḷapanthakaṃ avidūre nisinnaṃ pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya parimukhaṃ satiṃ upaṭṭhapetvā
+    **addasā** kho bhagavā āyasmantaṃ cūḷapanthakaṃ avidūre nisinnaṃ pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya parimukhaṃ satiṃ upaṭṭhapetvā.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -287,7 +299,7 @@
     sa ve vitakkāni vicāritāni,
     sameti vuṭṭhīva rajaṃ samūhataṃ,
     sa ve vitakkūpasamena cetasā,
-    idheva so santipadaṃ **samajjhagā**ti
+    idheva so santipadaṃ **samajjhagā**ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -351,8 +363,10 @@
 **Break up every verb and participle into root, group and sign / prefix, base and verbal termination.**
 
 1. [SN2.8](https://s.dhamma.gift/sn/sn2/index.html#sn2.8) (Dhp 313)
-   kayirā ce, kayirāthenaṃ, daḷhamenaṃ parakkame.
-   sithilo hi paribbājo, bhiyyo ākirate rajaṃ.
+   kayirā ce, kayirāthenaṃ,
+   daḷhamenaṃ parakkame.
+   sithilo hi paribbājo,
+   bhiyyo ākirate rajaṃ.
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -370,7 +384,10 @@
 | |
 
 2. [TH251](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
-   na dīghamāyuṃ labhate dhanena, na cāpi vittena jaraṃ vihanti. appaṃ hidaṃ jīvitamāhu dhīrā, asassataṃ vippariṇāmadhammaṃ.
+   na dīghamāyuṃ labhate dhanena,
+   na cāpi vittena jaraṃ vihanti.
+   appaṃ hidaṃ jīvitamāhu dhīrā,
+   asassataṃ vippariṇāmadhammaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

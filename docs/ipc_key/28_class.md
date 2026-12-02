@@ -20,7 +20,7 @@
 | --- | --- | --- | --- | --- |
 | **gāravo** | noun | masc.nom.sg | reverence | √gar + u + \*a |
 | ca | ind | conj | and | |
-| **nivāto** | noun | masc.nom.sg | humility; gentleness (lit: wind down) | ni + √vā + ta |
+| **nivāto** | noun | masc.nom.sg | humility; gentleness (lit. wind down) | ni + √vā + ta |
 | ca | ind | conj | and | |
 | **santuṭṭhi** | noun | fem.nom.sg | satisfaction | saṃ + √tus + ti |
 | ca | ind | conj | and | |
@@ -37,7 +37,7 @@
 **Reverence and humility, satisfaction and gratitude, hearing the teaching at the right time; this is the highest blessing.**
 
 2. [SN1.51](https://s.dhamma.gift/sn/sn1/index.html#sn1.51)
-   **sīlaṃ**[^51] yāva **jarā** **sādhu**,
+   **sīlaṃ**[^83] yāva **jarā** **sādhu**,
    **saddhā** sādhu **patiṭṭhitā**,
    **paññā** narānaṃ ratanaṃ,
    puññaṃ **corehi** **dūharan**'ti.
@@ -48,7 +48,7 @@
 | yāva | ind | prep (+abl) | as long as; up to | |
 | **jarā** | noun | fem.abl.sg | from old age | √jar + ā |
 | **sādhu** | adj | nt.nom.sg | good | √sādh + u |
-| **saddhā** | noun | fem.nom.sg | faith; confidence (lit: putting heart) | sad + √dhā + ā |
+| **saddhā** | noun | fem.nom.sg | faith; confidence (lit. putting heart) | sad + √dhā + ā |
 | sādhu | adj | fem.nom.sg | good | |
 | **patiṭṭhitā** | pp | fem.nom.sg | established | pati + √ṭhā + ita |
 | **paññā** | noun | fem.nom.sg | wisdom | pa + √ñā + ā |
@@ -71,21 +71,21 @@
 | bhikkhave | noun | masc.voc.pl | monks | |
 | **ekacce** | pron | masc.nom.pl | certain | eka + tya |
 | **mogha**purisā | noun | masc.nom.pl | foolish persons; stupid persons | kammadhāraya |
-| \#mogha | adj | masc. | stupid; foolish (lit: empty) | √muh + \*gha |
+| \#mogha | adj | masc. | stupid; foolish (lit. empty) | √muh + \*gha |
 | \#purisā | noun | masc.nom.pl | persons | |
 | dhammaṃ | noun | masc.acc.sg | the teaching | |
-| pariyāpuṇanti | verb | pr.3rd.pl | study well; learn thoroughly (lit: reach) | pari + ā + √ap + uṇā + nti |
-| **suttaṃ** | noun | nt.acc.sg | discourse (lit: thread) | √siv + ta |
-| **geyyaṃ** | noun (ptp) | nt.acc.sg | mixed verse (lit: to be sung) | √gā + eyya |
+| pariyāpuṇanti | verb | pr.3rd.pl | study well; learn thoroughly (lit. reach) | pari + ā + √ap + uṇā + nti |
+| **suttaṃ** | noun | nt.acc.sg | discourse (lit. thread) | √siv + ta |
+| **geyyaṃ** | noun (ptp) | nt.acc.sg | mixed verse (lit. to be sung) | √gā + eyya |
 | **veyyākaraṇaṃ** | noun | nt.acc.sg | a detailed exposition | vi + ā + √kar + aṇa + \*a |
-| **gāthaṃ** | noun | fem.acc.sg | verse; poem (lit: song) | √gā + thā |
+| **gāthaṃ** | noun | fem.acc.sg | verse; poem (lit. song) | √gā + thā |
 | **udānaṃ** | noun | masc.acc.sg | inspired saying; exclamation | ud + √an + \*a |
 | **itivuttakaṃ** | noun | nt.acc.sg | thus said; quotations | iti + vutta + ka |
-| **jātakaṃ** | noun | nt.acc.sg | stories of previous lives; birth stories (lit: about born) | √jan + ta + ka |
+| **jātakaṃ** | noun | nt.acc.sg | stories of previous lives; birth stories (lit. about born) | √jan + ta + ka |
 | **abbhuta**dhammaṃ | noun | nt.acc.sg | marvellous accounts | kammadhāraya |
 | \#abbhuta | adj | masc. | marvellous | abbhu + ta |
 | \#dhammaṃ | noun | masc.acc.sg | things | |
-| **vedallaṃ** | noun (ptp) | nt.acc.sg | questions-and-answers; catechism (lit: to be split) | vi + √dal + \*ya |
+| **vedallaṃ** | noun (ptp) | nt.acc.sg | questions-and-answers; catechism (lit. to be split) | vi + √dal + \*ya |
 
 **Here, monks, some foolish persons study well the teaching – discourses, mixed verses, detailed expositions, poems, inspired sayings, quotations, birth stories, marvellous accounts, questions-and-answers…**
 
@@ -140,7 +140,7 @@
 **One gives to a newcomer, one gives to a traveller, one gives to one who is ill, one gives during a famine.**
 
 6. [SN2.23](https://s.dhamma.gift/sn/sn2/index.html#sn2.23)
-   tassa mayhaṃ, **bhante**, catūsu **dvāresu** dānaṃ dīyittha **samaṇabrāhmaṇakapaṇ'addhika**vanibbaka**yācakānaṃ**.
+   tassa mayhaṃ, **bhante**, catūsu **dvāresu** dānaṃ dīyittha **samaṇabrāhmaṇakapaṇaddhika**vanibbaka**yācakānaṃ**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -152,12 +152,12 @@
 | dānaṃ | noun | nt.nom.sg | an offering; giving | |
 | dīyittha | verb | aor.pass.reflx.3rd.sg | was offered | √dā + īya + ittha |
 | samaṇabrāhmaṇakapaṇaddhikavanibbakayācakānaṃ | noun | masc.dat.pl | to ascetics, brahmins, tramps and travellers, mendicants and beggars | dvanda |
-| **\#samaṇa** (ca) | noun | masc. | ascetics | √sam + aṇa |
-| **\#brāhmaṇa** (ca) | noun | masc. | brahmins | √brah + ma + \*aṇa |
-| \#kapaṇa (ca) | noun | masc. | tramps; beggars; paupers | √kap + aṇa |
-| \#addhika (ca) | noun | masc. | travellers | addha + ika |
-| \#vanibbaka (ca) | noun | masc. | mendicants | |
-| \#**yācakānaṃ** (ca) | noun | masc.dat.pl | to beggars | √yāc + aka |
+| **\#samaṇa** [ca] | noun | masc. | ascetics | √sam + aṇa |
+| **\#brāhmaṇa** [ca] | noun | masc. | brahmins | √brah + ma + \*aṇa |
+| \#kapaṇa [ca] | noun | masc. | tramps; beggars; paupers | √kap + aṇa |
+| \#addhika [ca] | noun | masc. | travellers | addha + ika |
+| \#vanibbaka [ca] | noun | masc. | mendicants | |
+| \#**yācakānaṃ** [ca] | noun | masc.dat.pl | to beggars | √yāc + aka |
 
 **Thus, my gifts were offered at the four gates to ascetics, brahmins, tramps and travellers, mendicants and beggars.**
 
@@ -173,14 +173,14 @@
 | mahābrahmā | noun | masc.nom.sg | great God almighty; supreme spirit | kammadhāraya |
 | \#mahanta | adj | masc. | great | |
 | \#brahmā | noun | masc.nom.sg | god | |
-| **abhibhū** | noun | masc.nom.sg | overlord; supreme being[^52] | abhi + √bhū + ū |
+| **abhibhū** | noun | masc.nom.sg | overlord; supreme being[^84] | abhi + √bhū + ū |
 | anabhibhūto | pp | masc.nom.sg | unconquered; unvanquished | na + abhi + √bhū + ta |
 | añña'd'atthu**daso** | adj | masc.nom.sg | all seeing | kammadhāraya |
-| \#añña'd'atthu | ind | adv | only, exclusively, absolutely | |
+| \#añña'd'atthu | ind | adv | only, exclusively, absolutely[^85] | |
 | \#\#añña | pron | | something more | |
 | \#\#atthu | verb | imp.3rd.sg | may it be!; may there be! | |
 | **\#daso** | adj | masc.nom.sg | seeing | √dis + a + a |
-| **vasavattī** | adj | masc.nom.sg | wielding power; having authority (lit: following over) | dutiyā tappurisa |
+| **vasavattī** | adj | masc.nom.sg | wielding power; having authority (lit. following over) | dutiyā tappurisa |
 | **\#vasaṃ** | noun | masc.acc.sg | control (over); authority (over) | √vas + a |
 | \#**vattī** | adj | masc.nom.sg | living; continuing | √vatt + ī |
 | **issaro** | noun | masc.nom.sg | god; creator | √īs + ara |
@@ -191,8 +191,8 @@
 | **vasī** | noun | masc.nom.sg | master; controller | √vas + a + ī |
 | pitā | noun | masc.nom.sg | father | |
 | **bhūtabhabyānaṃ** | adj | masc.gen.pl | of [those] who are and who will be | dvanda |
-| **\#bhūta** (ca) | adj | masc. | existing | √bhū + ta |
-| **\#bhabyānaṃ** (ca) | adj | masc.dat/gen.pl | who will be | √bhū + \*ya |
+| **\#bhūta** [ca] | adj | masc. | existing | √bhū + ta |
+| **\#bhabyānaṃ** [ca] | adj | masc.dat/gen.pl | who will be | √bhū + \*ya |
 
 **Indeed, monk, this is Brahmā, great god almighty, supreme being, unvanquished, all seeing, wielding power, god, creator, designer, foremost assigner, master [and] father for those who are and who will be.**
 
@@ -246,7 +246,7 @@
 | \#āsīno | pp | masc.nom.sg | seated | √ās + na |
 | **esanāpasuto** | adj | masc.nom.sg | engaged in seeking; devoted to the quest | sattamī tappurisa |
 | \#**esanāyaṃ** | noun | fem.loc.sg | searching; seeking; quest | √es + anā |
-| \#**pasuto** | pp (adj) | masc.nom.sg (+loc) | engaged (in); pursuing; looking for | pa + √si + ta |
+| \#**pasuto** | pp (as adj) | masc.nom.sg (+loc) | engaged (in); pursuing; looking for | pa + √si + ta |
 | munī'ti | sandhi | | "... the sage" | |
 | \#muni | noun | masc.nom.sg | the sage | √mun + i |
 | \#iti | ind | quotation mark | "" | |
@@ -263,8 +263,8 @@
 | --- | --- | --- | --- | --- |
 | accayanti | verb | pr.3rd.pl | pass; fly past | ati + √i + a + nti |
 | aho**rattā** | noun | nt.nom.pl | days and nights | dvanda |
-| \#aha (ca) | noun | nt. | days and | |
-| \#**rattā (ca)** | noun | nt.nom.pl | nights and | ratti + a |
+| \#aha [ca] | noun | nt. | days [and] | |
+| \#**rattā [ca]** | noun | nt.nom.pl | nights [and] | ratti + a |
 | **jīvitaṃ** | noun | nt.nom.sg | life; existence | √jīv + ita |
 | uparujjhati | verb | pr.pass.3rd.sg | is ended; is finished | upa + √rudh + ya + ti |
 | **āyu** | noun | nt.nom.sg | the life | ā + √i + \*u |
@@ -278,8 +278,10 @@
 **Days and nights fly past, life is finished. The life of mortal men is exhausted like the water of small streams.**
 
 11. [MN131](https://s.dhamma.gift/mn/mn131/index.html)
-    evaṃ **vihārim'ātāpiṃ**, ahorattam'**atanditaṃ**.
-    taṃ ve **bhadd**'ekaratto'ti, **santo** ācikkhate **muni**.
+    evaṃ **vihārim'ātāpiṃ**,
+    ahorattam'**atanditaṃ**.
+    taṃ ve **bhadd**'ekaratto'ti,
+    **santo** ācikkhate **muni**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -291,11 +293,11 @@
 | \#ahorattaṃ | ind | adv | day and night | dvanda |
 | \#\#aha | noun | nt. | day | |
 | \#\#rattaṃ | noun | nt.acc.sg | night | |
-| \#**atanditaṃ** | adj | masc.acc.sg | energetic; active (lit: not lazy) | na + √tand + ita |
+| \#**atanditaṃ** | adj | masc.acc.sg | energetic; active (lit. not lazy) | na + √tand + ita |
 | taṃ | pron | masc.acc.sg | him (he) | |
 | ve | ind | emph | indeed; truly | |
 | **bhadd**'ekaratto'ti | sandhi | | "...having a single auspicious night" | |
-| \#**bhadd**'ekaratto | adj | masc.nom.sg | having a single auspicious night (or) having an auspicious night alone | kammadhāraya \> bahubbīhi |
+| \#**bhadd**'ekaratto | adj | masc.nom.sg | having a single auspicious night (or) having an auspicious night alone | kammadhāraya > bahubbīhi |
 | \#\#bhadda | adj | masc. | excellent | √bhad + ra |
 | \#\#ekaratto | noun (as adj) | masc.nom.sg | one night (or) night alone | digu |
 | \#\#\#eka | adj | | one (or) alone | |
@@ -352,7 +354,7 @@
 | tvaṃ | pron | 2nd.nom.sg | you | |
 | **moggallāna** | noun | masc.voc.sg | Moggallāna | muggala + \*yāna |
 | ubho | pron | nt.acc.dual | both | |
-| kaṇṇa**sotāni** | noun | nt.acc.pl | ear holes (lit: ear streams) or ear passage | chaṭṭhī tappurisa |
+| kaṇṇa**sotāni** | noun | nt.acc.pl | ear holes (lit. ear streams) or ear passage | chaṭṭhī tappurisa |
 | \#kaṇṇa | noun | masc. | ear | |
 | \#**sotāni** | noun | nt.acc.pl | passage, aperture | √su + \*ta |
 | āviñjeyyāsi | verb | opt.2nd.sg | you should pull | ā + vi + √iñj + a + eyyāsi |
@@ -375,7 +377,7 @@
 | \#sabba | pron | masc. | all | |
 | \#dhammesu | noun | masc.loc.pl | (regarding) things; mental phenomena | |
 | visenibhūto | adj | masc.nom.sg (+loc) | disassociated; not opposing | kammadhāraya |
-| \#viseniṃ | noun | fem. | not opposing; disarming (lit: without association) | |
+| \#viseniṃ | noun | fem. | not opposing; disarming (lit. without association) | |
 | \#bhūto | pp | masc.nom.sg | he has become | √bhū + ta |
 | yaṃ | pron | nt.nom.sg | whichever | |
 | kiñci | ind | | something; anything | |
@@ -385,7 +387,7 @@
 | **mutaṃ** | pp | nt.nom.sg | sensed; perceived | √mun + ta |
 | vā | ind | conj | or | |
 | sa | pron | masc.nom.sg | he; the | |
-| **pannabhāro** | adj | masc.nom.sg | who has laid down the load | kammadhāraya \> bahubbīhi |
+| **pannabhāro** | adj | masc.nom.sg | who has laid down the load | kammadhāraya > bahubbīhi |
 | **\#panna** | adj (pp) | masc. | lowered; put down | √pat + na |
 | **\#bhāro** | noun | masc.nom.sg | the load | √bhar + \*a |
 | muni | noun | masc.nom.sg | sage | |
@@ -480,20 +482,22 @@
 | \#ajja | ind | adv | today; now | |
 | \#ahaṃ | pron | 1st.nom.sg | I | |
 | niggahessāmi | verb | fut.1st.sg | will restrain; will hold back | ni + √gah + e + ssa + mi |
-| **yoniso** | ind | adv | thoroughly; carefully; intelligently (lit: from the source) | √yu + \*ni + so |
+| **yoniso** | ind | adv | thoroughly; carefully; intelligently (lit. from the source) | √yu + \*ni + so |
 | **hatthippabhinnaṃ** | adj | masc.acc.sg | elephant in rut | kammadhāraya |
 | **\#hatthī** | noun | masc. | an elephant | hattha + ī |
 | **\#pabhinnaṃ** | adj | masc.acc.sg | with juices flowing | pa + √bhid + na |
 | viya | ind | | like; as | |
-| **aṅkusaggaho** | noun | masc.nom.sg | elephant driver (lit: holding a hooked pole) | dutiyā tappurisa |
+| **aṅkusaggaho** | noun | masc.nom.sg | elephant driver (lit. holding a hooked pole) | dutiyā tappurisa |
 | \#**aṅkusaṃ** | noun | masc.acc.sg | hooked pole | √añc + usa |
 | \#**gaho** | noun | masc.nom.sg | holding | √gah + a |
 
 **Formerly this mind wandered around on a walking tour wherever it wanted, wherever it liked, according to its pleasure; now I will restrain that thoroughly like an elephant driver holding a hooked pole to an elephant in rut (i.e. with juices flowing).**
 
 18. [TH251](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
-    aṭṭha**padakatā** kesā, **nettā** **añjanamakkhitā**.
-    alaṃ bālassa **mohāya**, no ca pāra**gavesino**.
+    aṭṭha**padakatā** kesā,
+    **nettā** **añjanamakkhitā**.
+    alaṃ bālassa **mohāya**,
+    no ca pāra**gavesino**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -503,8 +507,8 @@
 | \#\#**pada** | noun | nt. | way | √pad + a |
 | \#**katā** | pp | masc.nom.pl | done (made) | √kar + ta |
 | kesā | noun | masc.nom.pl | [head] hair(s) | |
-| **nettā** | noun | nt.nom.pl | eyes (lit: guides) | √nī + \*tta |
-| **añjanamakkhitā** | adj | nt.nom.pl | with eyeliner (lit. smeared with collyrium) | tatiyā tappurisa \> bahubbīhi |
+| **nettā** | noun | nt.nom.pl | eyes (lit. guides) | √nī + \*tta |
+| **añjanamakkhitā** | adj | nt.nom.pl | with eyeliner (lit. smeared with collyrium) | tatiyā tappurisa > bahubbīhi |
 | **\#añjanena** | noun | nt.instr.sg | with eye ointment | √añj + ana |
 | **\#makkhitā** | pp | nt.nom.pl | smeared [with] | √makkh + ita |
 | alaṃ | ind | (+dat) | enough; it is enough (for) | |
@@ -518,5 +522,6 @@
 
 **Head hair plaited eightfold, eyes with eyeliner. It is enough for the delusion of a fool, but not for those seeking the far shore.**
 
-[^51]: These are simple predicative sentences with the copula hoti being understood. The remaining part of each line is the predicate.
-[^52]: In connection with the following attribute, "conqueror, vanquisher" seems the more likely sense here.
+[^83]: These are simple predicative sentences with the copula hoti being understood. The remaining part of each line is the predicate.
+[^84]: In connection with the following attribute, "conqueror, vanquisher" seems the more likely sense here.
+[^85]: añña + [d] + atthu.

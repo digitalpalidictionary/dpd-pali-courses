@@ -137,7 +137,8 @@
 | yācakānaṃ | | | | |
 | |
 
-7. eso hi, bhikkhu, brahmā mahābrahmā abhibhū anabhibhūto aññadatthudaso vasavattī issaro kattā nimmātā seṭṭho sajitā vasī pitā bhūtabhabyānaṃ. [MN49](https://s.dhamma.gift/mn/mn49/index.html)
+7. [MN49](https://s.dhamma.gift/mn/mn49/index.html)
+   eso hi, bhikkhu, brahmā mahābrahmā abhibhū anabhibhūto aññadatthudaso vasavattī issaro kattā nimmātā seṭṭho sajitā vasī pitā bhūtabhabyānaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -224,8 +225,10 @@
 | |
 
 11. [MN131](https://s.dhamma.gift/mn/mn131/index.html)
-    evaṃ vihārimātāpiṃ, ahorattamatanditaṃ.
-    taṃ ve bhaddekarattoti, santo ācikkhate muni.
+    evaṃ vihārimātāpiṃ,
+    ahorattamatanditaṃ.
+    taṃ ve bhaddekarattoti,
+    santo ācikkhate muni.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -380,8 +383,10 @@
 | |
 
 18. [TH251](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
-    aṭṭhapadakatā kesā, nettā añjanamakkhitā.
-    alaṃ bālassa mohāya, no ca pāragavesino.
+    aṭṭhapadakatā kesā,
+    nettā añjanamakkhitā.
+    alaṃ bālassa mohāya,
+    no ca pāragavesino.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

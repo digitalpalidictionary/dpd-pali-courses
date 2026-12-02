@@ -9,26 +9,33 @@
 **Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
 
 1. [SNP48](https://s.dhamma.gift/kn/snp/index.html#snp4.10)
-   patilīno akuhako, **apihālu** **amaccharī**,
-   appagabbho **ajeguccho**, **pesuṇeyye** ca no yuto.
+   patilīno akuhako,
+   **apihālu** **amaccharī**,
+   appagabbho **ajeguccho**,
+   **pesuṇeyye** ca no yuto.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | patilīno | pp | masc.nom.sg | withdrawn; secluded | pati + √lī + na |
-| akuhako | (agent) noun | masc.nom.sg | who is honest; not deceitful | na + √kuh + aka |
+| akuhako | agent noun | masc.nom.sg | who is honest; not deceitful | na + √kuh + aka |
 | **apihālu** | adj | masc.nom.sg | not covetous; not envious | na + √pih + ā + ālu |
 | **amaccharī** | adj | masc.nom.sg | free from avarice; not selfish | na + macchara + ī |
 | appagabbho | adj | masc.nom.sg | not cheeky; not bold; courteous; modest | |
-| **ajeguccho** | adj | masc.nom.sg | honorable; respectable; likeable | na + √gup + cha + ā + \*a |
+| **ajeguccho** | adj | masc.nom.sg | honourable; respectable; likeable | na + √gup + cha + ā + \*a |
 | **pesuṇeyye** | noun | nt.loc.sg | divisive speech; slander | √pis + \*uṇa + eyya |
 | ca | ind | conj | and | |
 | no | ind | neg | not | |
 | yuto | adj | masc.nom.sg (+loc) | engaged in | |
 
-**Withdrawn, not deceitful, not envious, not selfish, courteous, honorable, and he is not engaged in slander.**
+**Withdrawn, not deceitful, not envious, not selfish, courteous, honourable, and he is not engaged in slander.**
 
 2. [AN5.37](https://s.dhamma.gift/an/an5/index.html#an5.37)
-   sukhassa dātā **medhāvī**, sukhaṃ so adhigacchati. āyuṃ datvā balaṃ vaṇṇaṃ, sukhañ'ca **paṭibhānakaṃ**, dīgh'āyu **yasavā** hoti, **yattha** yatth'ūpapajjatī'ti.
+   sukhassa dātā **medhāvī**,
+   sukhaṃ so adhigacchati.
+   āyuṃ datvā balaṃ vaṇṇaṃ,
+   sukhañ'ca **paṭibhānakaṃ**,
+   dīgh'āyu **yasavā** hoti,
+   **yattha** yatth'ūpapajjatī'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -46,10 +53,10 @@
 | \#sukhaṃ | noun | nt.acc.sg | happiness; pleasure | |
 | \#ca | ind | conj | and | |
 | **paṭibhānakaṃ** | noun | nt.acc.sg | understanding; intelligence | pati + √bhaṇ + \*a + ka |
-| dīgh'āyu | adj | masc.nom.sg | with long life | kammadhāraya \> bahubbīhi |
+| dīgh'āyu | adj | masc.nom.sg | with long life | kammadhāraya > bahubbīhi |
 | \#dīgha | adj | | long | |
 | \#āyu | noun | nt.nom.sg | life | |
-| **yasavā** | adj | masc.nom.sg | famous; renowned (lit: having fame quality) | yasas + vant |
+| **yasavā** | adj | masc.nom.sg | famous; renowned (lit. having fame quality) | yasas + vant |
 | hoti | verb | pr.3rd.sg | he is; he becomes | |
 | **yattha** | ind | adv | wherever | ya + ttha |
 | yatth'ūpapajjatī'ti | sandhi | | wherever he is reborn | |
@@ -82,7 +89,7 @@
 | pavedhamānaṃ | prp | masc.acc.sg | trembling; quivering | pa + √vedh + a + māna |
 | gacchantaṃ | prp | masc.acc.sg | going; walking | √gam + a + nta |
 
-**[Didn't you ever see among human beings a man or woman] eighty or ninety or one hundred years old (lit: from birth), worn out, crooked as a rafter, bent, walking along trembling, supported by a staff…?**
+**[Didn't you ever see among human beings a man or woman] eighty or ninety or one hundred years old (lit. from birth), worn out, crooked as a rafter, bent, walking along trembling, supported by a staff…?**
 
 4. [SN56.11](https://s.dhamma.gift/sn/sn56/index.html#sn56.11)
    yo c'āyaṃ atta**kilamath**'ānuyogo dukkho anariyo anatthasañhito.
@@ -177,7 +184,7 @@
 | verena | noun | nt.instr.sg | by ill-will; by hatred | |
 | verāni | noun | nt.nom.pl | ill-will(s); hatred(s); animosities | |
 | sammant'īdha | sandhi | | are calmed here | |
-| \#sammanti | verb | pr.pass.3rd.pl | is (lit: are) calmed; is (are) appeased | √sam + ya + nti |
+| \#sammanti | verb | pr.pass.3rd.pl | is (lit. are) calmed; is (are) appeased | √sam + ya + nti |
 | \#idha | ind | adv | here; in this world; now | |
 | **kudācanaṃ** | ind | adv | at some time; at any time; ever | ka + dā + canaṃ |
 | averena | noun | nt.instr.sg | by not hatred; by non-ill-will | |
@@ -200,7 +207,7 @@
 | saddhādhanaṃ | noun | nt.nom.sg | wealth of faith; value of confidence | kammadhāraya |
 | \#saddhā (eva) | noun | fem. | faith; trust | |
 | \#dhanaṃ | noun | nt.nom.sg | wealth; value | |
-| sīladhanaṃ | noun | nt.nom.sg | value of good behavior; treasure of conduct | kammadhāraya |
+| sīladhanaṃ | noun | nt.nom.sg | value of good behaviour; treasure of conduct | kammadhāraya |
 | \#sīla (eva) | noun | nt. | ethical conduct | |
 | \#dhanaṃ | noun | nt.nom.sg | wealth; value | |
 | hirī | noun | fem.nom.sg | sense of shame; conscience | |
@@ -221,7 +228,7 @@
 **Wealth of faith, wealth of ethical conduct, [the wealth of] sense of shame [and] fear of wrongdoing, wealth of learning [and] generosity, and wisdom, indeed, the seventh [kind of] wealth.**
 
 10. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
-    ahaṃ kho pubbe ābādhiko ahosiṃ dukkhito bāḷhagilāno, bhattañca me nacchādesi, na ca me āsi kāye balamattā
+    ahaṃ kho pubbe ābādhiko ahosiṃ dukkhito bāḷhagilāno, bhattañ'ca me nacchādesi, na ca me āsi kāye balamattā
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -282,7 +289,7 @@
 | vītivatto | pp | masc.nom.sg | transcended | |
 | puthujjanabhūmiṃ | noun | fem.acc.sg | level of common man | chaṭṭhī tappurisa |
 | \#puthujjanassa | noun | masc.gen.sg | of the common man | kammadhāraya |
-| \#\#puthu | adj | - | many; separate | |
+| \#\#puthu | adj | | many; separate | |
 | \#\#jana | noun | masc. | person; man | |
 | \#bhūmiṃ | noun | fem.acc.sg | level; plane | |
 
@@ -291,9 +298,12 @@
 **Whoever has such faith in these teachings and is settled on them, this person is called a faith follower who has entered an unalterable fixed course, entered the level of the superior man, transcended the level of the common man.**
 
 12. [DHP227](https://s.dhamma.gift/kn/dhp/index.html#dhp221)
-    porāṇametaṃ atula, netaṃ ajjatanāmiva,
-    nindanti tuṇhimāsīnaṃ, nindanti bahubhāṇinaṃ,
-    mitabhāṇimpi nindanti, natthi loke anindito.
+    porāṇam'etaṃ atula,
+    n'etaṃ ajjatanām'iva,
+    nindanti tuṇhim'āsīnaṃ,
+    nindanti bahubhāṇinaṃ,
+    mitabhāṇim'pi nindanti,
+    n'atthi loke anindito.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -301,43 +311,45 @@
 | \#porāṇaṃ | adj | nt.nom.sg | ancient | taddhita |
 | \#etaṃ | pron | nt.nom.sg | this | |
 | atula | noun | masc.voc.sg | name of a man; lit. immeasurable; uncountable | |
-| netaṃ | sandhi | | this is not | |
+| n'etaṃ | sandhi | | this is not | |
 | \#na | ind | neg | not | |
 | \#etaṃ | pron | nt.nom.sg | this | |
 | ajjatanām'iva | sandhi | | just related to the present | |
 | \#ajjatanaṃ | adj | nt.nom.sg | of the present; modern | taddhita |
-| \#iva | ind | - | just; like | |
+| \#iva | ind | | just; like | |
 | nindanti | verb | pr.3rd.pl | they blame | |
-| tuṇhimāsīnaṃ | sandhi | | sitting silently | |
+| tuṇhim'āsīnaṃ | sandhi | | sitting silently | |
 | \#tuṇhiṃ | ind | adv | silently | |
 | \#āsīnaṃ | adj | masc.acc.sg | sitting | |
 | nindanti | verb | pr.3rd.pl | they blame | |
 | bahubhāṇinaṃ | adj | masc.acc.sg | who talks a lot | kammadhāraya |
-| \#bahu | adj | - | much; many | |
+| \#bahu | adj | | much; many | |
 | \#bhāṇinaṃ | noun | masc.acc.sg | speaker; one who talks | |
-| mitabhāṇim'pi | sandhi | masc.acc.sg | even one who talks in measure | |
+| mitabhāṇim'pi | sandhi | | even one who talks in measure | |
 | \#mitabhāṇiṃ | adj | masc.acc.sg | one who talks in measure | dutiyā tappurisa |
 | \#\#mitaṃ | adj | masc.acc.sg | measured; moderate | |
 | \#\#bhāṇiṃ | noun | masc.acc.sg | speaker | |
 | \#api | ind | emph | even | |
 | nindanti | verb | pr.3rd.pl | they blame | |
-| natthi | verb | pr.3rd.sg | there is not | |
+| n'atthi | sandhi | | there is not | |
+| \#na | ind | neg | not | |
+| \#atthi | verb | pr.3rd.sg | there is | |
 | loke | noun | masc.loc.sg | in the world | |
 | anindito | pp (as noun) | masc.nom.sg | one not blamed | |
 
-**pura \> pora + \*aṇa**
+**pura > pora + \*aṇa**
 
 **ajja + tana**
 
-**This is an ancient thing, Atula, not only related to the present. They blame one sitting silently, they blame one talking a lot, they blame one measured in speech. There is not (anyone) in the world not blamed.**
+**This is an ancient thing, Atula, not only related to the present. They blame one sitting silently, they blame one talking a lot, they blame one measured in speech. There is not [anyone] in the world not blamed.**
 
 13. [AN4.100](https://s.dhamma.gift/an/an4/index.html#an4.100)
-    imesaṃ kho, potaliya, catunnaṃ puggalānaṃ katamo te puggalo khamati abhikkantataro ca paṇītataro cāti?
+    imesaṃ kho, potaliya, catunnaṃ puggalānaṃ katamo te puggalo khamati abhikkantataro ca paṇītataro cā'ti?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | imesaṃ | pron | masc.gen.pl | of these | |
-| kho | ind | - | indeed | |
+| kho | ind | | indeed | |
 | potaliya | noun | masc.voc.sg | Potaliya | |
 | catunnaṃ | adj | masc.gen.pl | of four | |
 | puggalānaṃ | noun | masc.gen.pl | of people | |
@@ -361,17 +373,17 @@
 **Among these four types of persons, Potaliya, which person seems good to you, more excellent and more sublime?**
 
 14. [SN47.10](https://s.dhamma.gift/sn/sn47/index.html#sn47.10)
-    avitakkomhi avicāro ajjhattaṃ satimā sukhamasmīti pajānāti
+    avitakko'mhi avicāro ajjhattaṃ satimā sukham'asmī'ti pajānāti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | avitakko'mhi | sandhi | | I am without thought | |
-| \#avitakko | adj | masc.nom.sg | without thought | kammadhāraya \> bahubbīhi |
+| \#avitakko | adj | masc.nom.sg | without thought | kammadhāraya > bahubbīhi |
 | \#amhi | verb | pr.1st.sg | I am | |
-| avicāro | adj | masc.nom.sg | free from discursive thought | kammadhāraya \> bahubbīhi |
+| avicāro | adj | masc.nom.sg | free from discursive thought | kammadhāraya > bahubbīhi |
 | ajjhattaṃ | ind | adv | internally | |
 | satimā | adj | masc.nom.sg | mindful, aware | taddhita |
-| sukhamasmī'ti | sandhi | | I am comfortable, at ease "" | |
+| sukham'asmī'ti | sandhi | | I am comfortable, at ease "" | |
 | \#sukhaṃ | ind | adv | comfortably | |
 | \#asmi | verb | pr.1st.sg | I am | |
 | \#iti | ind | quotation mark | "" | |
@@ -382,8 +394,10 @@
 **He knows, "I am free from discursive thought, internally mindful and comfortable."**
 
 15. [SNP7](https://s.dhamma.gift/kn/snp/index.html#snp1.7)
-    kodhano upanāhī ca, pāpamakkhī ca yo naro,
-    vipannadiṭṭhi māyāvī, taṃ jaññā vasalo iti.
+    kodhano upanāhī ca,
+    pāpamakkhī ca yo naro,
+    vipannadiṭṭhi māyāvī,
+    taṃ jaññā vasalo iti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -396,14 +410,14 @@
 | ca | ind | conj | and | |
 | yo | pron | masc.nom.sg | whoever | |
 | naro | noun | masc.nom.sg | man | |
-| vipannadiṭṭhi | adj | masc.nom.sg | who has wrong view; with perverted belief | kammadhāraya \> bahubbīhi |
+| vipannadiṭṭhi | adj | masc.nom.sg | who has wrong view; with perverted belief | kammadhāraya > bahubbīhi |
 | \#vipanna | pp | masc. | perverted; wrong | |
 | \#diṭṭhi | noun | fem. | view | |
 | māyāvī | adj | masc.nom.sg | deceitful | taddhita |
 | taṃ | pron | masc.acc.sg | that person | |
 | jaññā | verb | opt.3rd.sg | one should know | |
 | vasalo | noun | masc.nom.sg | outcast | |
-| iti | ind | - | "" | |
+| iti | ind | quotation mark | "" | |
 
 **vipanna + diṭṭhi + ī (taddhita)**
 
@@ -412,12 +426,12 @@
 **Whoever is angry, resentful, slanders badly of others, who has a distorted view, who is deceitful – one should know him as "an outcast".**
 
 16. [SN22.1](https://s.dhamma.gift/sn/sn22/index.html#sn22.1)
-    yo hi, gahapati, imaṃ kāyaṃ pariharanto muhuttampi ārogyaṃ paṭijāneyya, kimaññatra bālyā?
+    yo hi, gahapati, imaṃ kāyaṃ pariharanto muhuttam'pi ārogyaṃ paṭijāneyya, kim'aññatra bālyā?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yo | pron | masc.nom.sg | who, whoever | |
-| hi | ind | - | indeed | |
+| hi | ind | | indeed | |
 | gahapati | noun | masc.voc.sg | householder | chaṭṭhī tappurisa |
 | \#gahassa | noun | nt.gen.sg | of the house | |
 | \#pati | noun | masc. | lord; master | |
@@ -429,7 +443,7 @@
 | \#api | ind | emph | even | |
 | ārogyaṃ | noun | nt.acc.sg | health, freedom from disease | |
 | paṭijāneyya | verb | opt.3rd.sg | he could claim | |
-| kimaññatra | sandhi | (+abl) | what apart from | |
+| kim'aññatra | sandhi | | what apart from | |
 | \#kiṃ | ind | adv | what | |
 | \#aññatra | ind | adv | apart from; other than | taddhita |
 | bālyā | noun | nt.abl.sg | from foolishness | taddhita |
@@ -445,12 +459,12 @@
 **O householder, whoever, taking care of this body, would claim health, even for a moment, what is that other than foolishness?**
 
 17. [AN8.13](https://s.dhamma.gift/an/an8/index.html#an8.13)
-    yāni kho panassa honti sāṭheyyāni kūṭeyyāni jimheyyāni vaṅkeyyāni, tāni yathābhūtaṃ āvikattā hoti satthari vā viññūsu vā sabrahmacārīsu.
+    yāni kho pan'assa honti sāṭheyyāni kūṭeyyāni jimheyyāni vaṅkeyyāni, tāni yathābhūtaṃ āvikattā hoti satthari vā viññūsu vā sabrahmacārīsu.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yāni | pron | nt.nom.pl | whichever | |
-| kho | ind | - | indeed | |
+| kho | ind | | indeed | |
 | pan'assa | sandhi | | and his | |
 | \#pana | ind | conj | and; but | |
 | \#assa | pron | masc.gen.sg | his | |
@@ -519,22 +533,22 @@
 | \#aloṇikehi | adj | masc.instr.pl | not salty | |
 | \#api | ind | | just | |
 
-**[Bhikkhus, suppose a foolish, incompetent, unskillful cook were to present a king or royal minister with various kinds of curries:] (ones) predominantly sour, predominantly bitter, predominantly pungent, predominantly sweet, alkaline, not alkaline, salty, not salty.**
+**[Bhikkhus, suppose a foolish, incompetent, unskilful cook were to present a king or royal minister with various kinds of curries:] [ones] predominantly sour, predominantly bitter, predominantly pungent, predominantly sweet, alkaline, not alkaline, salty, not salty.**
 
 2. [SN20.3](https://s.dhamma.gift/sn/sn20/index.html#sn20.3)
-   seyyathāpi, bhikkhave, yāni kānici kulāni bahutthikāni appapurisāni tāni suppadhaṃsiyāni honti corehi kumbhatthenakehi.
+   seyyathā'pi, bhikkhave, yāni kānici kulāni bahutthikāni appapurisāni tāni suppadhaṃsiyāni honti corehi kumbhatthenakehi.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| seyyathāpi | sandhi | | just like | |
+| seyyathā'pi | sandhi | | just like | |
 | \#seyyathā | ind | adv | just like | |
 | \#api | ind | emph | even | |
 | bhikkhave | noun | masc.voc.pl | monks | |
 | yāni | pron | nt.nom.pl | whichever | |
 | kānici | pron | nt.nom.pl | any whatsoever | taddhita |
 | kulāni | noun | nt.nom.pl | families | |
-| bahutthikāni | adj | nt.nom.pl | with many women | kammadhāraya \> bahubbīhi |
-| appapurisāni | adj | nt.nom.pl | with few men | kammadhāraya \> bahubbīhi |
+| bahutthikāni | adj | nt.nom.pl | with many women | kammadhāraya > bahubbīhi |
+| appapurisāni | adj | nt.nom.pl | with few men | kammadhāraya > bahubbīhi |
 | tāni | pron | nt.nom.pl | those | |
 | suppadhaṃsiyāni | adj | nt.nom.pl | easily overcome | |
 | honti | verb | pr.3rd.pl | they are | |
@@ -552,12 +566,12 @@
 **Just like, monks, whichever families with many women and few men are easily overcome by robbers and burglars ...**
 
 3. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1)
-   kiñcāpi so kamma karoti pāpakaṃ,
+   kiñ'c'āpi so kamma karoti pāpakaṃ,
    kāyena vācā uda cetasā vā,
    abhabba so tassa paṭicchadāya,
    abhabbatā diṭṭhapadassa vuttā,
-   idampi saṅghe ratanaṃ paṇītaṃ,
-   etena saccena suvatthi hotu
+   idam'pi saṅghe ratanaṃ paṇītaṃ,
+   etena saccena suvatthi hotu.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -579,7 +593,7 @@
 | tassa | pron | masc.gen.sg | of that | |
 | paṭicchadāya | noun | masc.dat.sg | to cover, to conceal | |
 | abhabbatā | noun | fem.nom.sg | impossibility, inability | taddhita |
-| diṭṭhapadassa | adj | masc.dat.sg | for (one who has) seen the path | dutiyā tappurisa \> bahubbīhi |
+| diṭṭhapadassa | adj | masc.dat.sg | for (one who has) seen the path | dutiyā tappurisa > bahubbīhi |
 | \#diṭṭha | pp | masc. | seen | |
 | \#padaṃ | noun | nt.acc.sg | path; state | |
 | vuttā | pp | fem.nom.sg | is said | |
@@ -600,4 +614,4 @@
 
 **sat + ya**
 
-**Although he may do an evil deed by body speech or mind, he is unable to hide that, it is said (to be) an impossibility for one who has seen the path – this sublime jewel also exists in the community, by the truth of this statement, may you be well!**
+**Although he may do an evil deed by body speech or mind, he is unable to hide that, it is said [to be] an impossibility for one who has seen the path – this sublime jewel also exists in the community, by the truth of this statement, may you be well!**

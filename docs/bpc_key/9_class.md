@@ -529,7 +529,10 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 ## Class 9 Extra
 
 1. [DHP185](https://s.dhamma.gift/kn/dhp/index.html#dhp179)
-   mattaññutā ca bhattasmiṃ, pantaṃ ca sayan'āsanaṃ, adhicitte ca āyogo, etaṃ buddhānaṃ sāsanaṃ.
+   mattaññutā ca bhattasmiṃ,
+   pantaṃ ca sayan'āsanaṃ,
+   adhicitte ca āyogo,
+   etaṃ buddhānaṃ sāsanaṃ.
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -549,7 +552,10 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 **Moderation in regard to food, a secluded living place [i.e. living in seclusion], and devotion to mental development; this is the teaching of the Buddhas.**
 
 2. [TH251](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (simpl)
-   tasmā hi paññā eva dhanena seyyā, yāya vosānaṃ idha adhigacchati. abyositattā hi bhav'ābhavesu, pāpāni kammāni karoti mohā.
+   tasmā hi paññā eva dhanena seyyā,
+   yāya vosānaṃ idha adhigacchati.
+   abyositattā hi bhav'ābhavesu,
+   pāpāni kammāni karoti mohā.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -574,7 +580,9 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 **Therefore, only wisdom is indeed better than wealth; by which one attains perfection here; because of not being perfect from life to life, one does evil actions out of delusion.**
 
 3. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
-   jīvitānaṃ parikkhāre, bhesajje atha paccaye, na bāḷhaṃ ussukā āsuṃ.
+   jīvitānaṃ parikkhāre,
+   bhesajje atha paccaye,
+   na bāḷhaṃ ussukā āsuṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -591,7 +599,10 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 **They were not overly eager in regard to the requisites of life, medicines and supports.**
 
 4. [DHP152](https://s.dhamma.gift/kn/dhp/index.html#dhp146) (simpl)
-   appassuto puriso, balibaddho va jīrati, maṃsāni tassa vaḍḍhanti, paññā tassa na vaḍḍhati.
+   appassuto puriso,
+   balibaddho va jīrati,
+   maṃsāni tassa vaḍḍhanti,
+   paññā tassa na vaḍḍhati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -696,7 +707,8 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 **Venerable Sir, indeed, in the same way, even by a single one of these eleven doors to the deathless state, I will be able to make myself safe.**
 
 9. [SNP61](https://s.dhamma.gift/kn/snp/index.html#snp5.7)
-   eko ahaṃ sakka mahantaṃ oghaṃ, anissito no visahāmi tārituṃ
+   eko ahaṃ sakka mahantaṃ oghaṃ,
+   anissito no visahāmi tārituṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -713,7 +725,8 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 **Sakyan, alone and independent, I am unable to cross over the great flood.**
 
 10. [SNP46](https://s.dhamma.gift/kn/snp/index.html#snp4.8) (simpl)
-    yesu idha n'atthi paramaṃ uggahītaṃ, tesu tvaṃ kiṃ labhe pasūra?
+    yesu idha n'atthi paramaṃ uggahītaṃ,
+    tesu tvaṃ kiṃ labhe pasūra?
 
 | | | | | |
 | --- | --- | --- | --- | --- |

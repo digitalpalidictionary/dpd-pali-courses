@@ -564,11 +564,12 @@
 | sakkhi- | ind | adv | face to face | |
 | puṭṭho | pp | masc.nom.sg | asked, questioned | √pucch 1 a (ask, question) |
 
-**There are four (kinds of) ascetics, there is not a fifth.**
+**There are four [kinds of] ascetics, there is not a fifth.**
 **Questioned face to face, I clarify those for you.**
 
 2. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1) (simpl)
-   catūhi apāyehi ca vippamutto, cha ca abhiṭhānāni abhabbo kātuṃ
+   catūhi apāyehi ca vippamutto,
+   cha ca abhiṭhānāni abhabbo kātuṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -585,7 +586,10 @@
 **One is released from the four states of misery and is unable to perform the six heinous crimes.**
 
 3. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1)
-   ye ariyasaccāni vibhāvayanti, gambhīrapaññena sudesitāni. kiñ'c'āpi te honti bhusaṃ pamattā, na te bhavaṃ aṭṭhamaṃ ādiyanti.
+   ye ariyasaccāni vibhāvayanti,
+   gambhīrapaññena sudesitāni.
+   kiñ'c'āpi te honti bhusaṃ pamattā,
+   na te bhavaṃ aṭṭhamaṃ ādiyanti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -684,8 +688,10 @@
 **That boil would have nine wound openings, nine natural orifices.**
 
 7. [SNP6](https://s.dhamma.gift/kn/snp/index.html#snp1.6)
-   iti h'etaṃ vijānāma, navamo so parābhavo.
-   dasamaṃ bhagavā brūhi. kiṃ parābhavato mukhaṃ?
+   iti h'etaṃ vijānāma,
+   navamo so parābhavo.
+   dasamaṃ bhagavā brūhi.
+   kiṃ parābhavato mukhaṃ?
 
 | | | | | |
 | --- | --- | --- | --- | --- |

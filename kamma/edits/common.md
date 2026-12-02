@@ -42,6 +42,16 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 
 **Straight apostrophe in Pāḷi (owner rule).** For consistency, every Pāḷi sentence writes its sandhi apostrophe as the straight `'` (`attā'ti`, `ekam'antaṃ`, `n'eva`), never the curved `’`; the same form in a table row or an SBS example follows the sentence.
 
+**Supplied words in square brackets (owner rule).** In an English translation, words added for the English that are not in the Pāḷi go in square brackets (`[he speaks words that are] reasoned`), in every key of every course (`bpc_key`, `ipc_key`). Round brackets are only for notes and alternatives (`(lit.)`, `(thus said …)`). The copula of a "this is that" sentence (implied `hoti`) takes no brackets.
+
+**Literal marker (owner rule).** Write `lit.`, never `lit:` or `lit.:`; before a literal or figurative translation write `(lit.)` / `(fig.)`.
+
+**UK spelling (owner rule).** All English is UK spelling (`tranquillity`, `quarrelled`, `skilful`, `realised`), never US.
+
+**Fixed renderings (owner rule).** `bhagavā` is always "the Blessed One" and `tathāgata` always "Realised One", in glosses and translations.
+
+**Reference labels (owner rule).** References to SNP, UD, TH, THI and ITI use the running number of the text (`SNP7`, `UD45`, `TH206`), never vagga.sutta (`UD5.10`). The link target keeps its own form (`#ud5.5`).
+
 **AN3 sutta link shift (owner rule).** `s.dhamma.gift` follows SuttaCentral numbering, which is one lower than DPD/CST from AN3.48 onward. For AN3 links:
 - `AN3.1`–`AN3.47`: use the same number.
 - `AN3.48`–`AN3.184`: use `AN3.(n−1)`; e.g. `AN3.49` → `an3.48`, `AN3.50` → `an3.49`, `AN3.156` → `an3.155`.

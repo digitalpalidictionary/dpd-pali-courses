@@ -11,8 +11,10 @@
 **Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
 
 1. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1)
-   yathindakhīlo pathaviṃ sito siyā, catubbhi vātehi asampakampiyo.
-   tathūpamaṃ sappurisaṃ vadāmi, yo ariyasaccāni avecca passati.
+   yathindakhīlo pathaviṃ sito siyā,
+   catubbhi vātehi asampakampiyo.
+   tathūpamaṃ sappurisaṃ vadāmi,
+   yo ariyasaccāni avecca passati.
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -194,7 +196,7 @@
 10. [SN22.3](https://s.dhamma.gift/sn/sn22/index.html#sn22.3)
     okaṃ pahāya aniketasārī,
     gāme akubbaṃ muni santhavāni,
-    kāmehi ritto apurakkharāno,
+    kāmehi ritto apurekkharāno,
     kathaṃ na viggayha janena kayirāti.
 
 | | | | | |
@@ -208,7 +210,7 @@
 | santhavāni | | | | |
 | kāmehi | | | | |
 | ritto | | | | |
-| apurakkharāno | | | | |
+| apurekkharāno | | | | |
 | kathaṃ | | | | |
 | na | | | | |
 | viggayha | | | | |

@@ -208,8 +208,10 @@
 | |
 
 8. [SNP62](https://s.dhamma.gift/kn/snp/index.html#snp5.8)
-   santi loke munayo, janā vadanti tayidaṃ kathaṃsu,
-   ñāṇūpapannaṃ no muniṃ vadanti, udāhu ve jīvitenūpapannaṃ.
+   santi loke munayo,
+   janā vadanti tayidaṃ kathaṃsu,
+   ñāṇūpapannaṃ no muniṃ vadanti,
+   udāhu ve jīvitenūpapannaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -439,8 +441,10 @@
 | |
 
 21. [DHP62](https://s.dhamma.gift/kn/dhp/index.html#dhp60)
-    puttā matthi dhanammatthi. iti bālo vihaññati.
-    attā hi attano natthi, kuto puttā kuto dhanaṃ.
+    puttā matthi dhanammatthi.
+    iti bālo vihaññati.
+    attā hi attano natthi,
+    kuto puttā kuto dhanaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -465,8 +469,10 @@
 **Break up all the sandhis in the following sentences.**
 
 1. [DHP389](https://s.dhamma.gift/kn/dhp/index.html#dhp383)
-   na brāhmaṇassa pahareyya, nāssa muñcetha brāhmaṇo,
-   dhī brāhmaṇassa hantāraṃ, tato dhī yassa muñcati.
+   na brāhmaṇassa pahareyya,
+   nāssa muñcetha brāhmaṇo,
+   dhī brāhmaṇassa hantāraṃ,
+   tato dhī yassa muñcati.
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -504,7 +510,10 @@
 | |
 
 3. [DHP338](https://s.dhamma.gift/kn/dhp/index.html#dhp334)
-   yathāpi mūle anupaddave daḷhe, chinnopi rukkho punareva rūhati, evampi taṇhānusaye anūhate, nibbattatī dukkhamidaṃ punappunaṃ.
+   yathāpi mūle anupaddave daḷhe,
+   chinnopi rukkho punareva rūhati,
+   evampi taṇhānusaye anūhate,
+   nibbattatī dukkhamidaṃ punappunaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -549,8 +558,10 @@
 | |
 
 5. [DHP407](https://s.dhamma.gift/kn/dhp/index.html#dhp383)
-   yassa rāgo ca doso ca, māno makkho ca pātito,
-   sāsaporiva āraggā, tamahaṃ brūmi brāhmaṇaṃ.
+   yassa rāgo ca doso ca,
+   māno makkho ca pātito,
+   sāsaporiva āraggā,
+   tamahaṃ brūmi brāhmaṇaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

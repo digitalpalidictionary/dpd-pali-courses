@@ -56,8 +56,10 @@
 | |
 
 3. [DHP422](https://s.dhamma.gift/kn/dhp/index.html#dhp383)
-   usabhaṃ pavaraṃ vīraṃ, mahesiṃ **vijitāvinaṃ**,
-   anejaṃ nhātakaṃ buddhaṃ, tamahaṃ brūmi brāhmaṇaṃ.
+   usabhaṃ pavaraṃ vīraṃ,
+   mahesiṃ **vijitāvinaṃ**,
+   anejaṃ nhātakaṃ buddhaṃ,
+   tamahaṃ brūmi brāhmaṇaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -188,7 +190,10 @@
 | |
 
 10. [SN1.71](https://s.dhamma.gift/sn/sn1/index.html#sn1.71)
-    kiṃsu chetvā sukhaṃ seti, kiṃsu chetvā na socati, kissassu ekadhammassa, vadhaṃ rocesi gotamāti.
+    kiṃsu chetvā sukhaṃ seti,
+    kiṃsu chetvā na socati,
+    kissassu ekadhammassa,
+    vadhaṃ rocesi gotamāti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -208,7 +213,10 @@
 | |
 
 11. [AN3.91](https://s.dhamma.gift/an/an3/index.html#an3.90)
-    yathā divā tathā rattiṃ, yathā rattiṃ tathā divā, abhibhuyya disā sabbā, appamāṇasamādhinā.
+    yathā divā tathā rattiṃ,
+    yathā rattiṃ tathā divā,
+    abhibhuyya disā sabbā,
+    appamāṇasamādhinā.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -315,7 +323,7 @@
 | |
 
 15. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
-    ehi tvaṃ bhikkhu bhojane mattaññū hohi. paṭisaṅkhā yoniso āhāraṃ āhāreyyāsi neva davāya na madāya na maṇḍanāya na vibhūsanāya yāvadeva imassa kāyassa ṭhitiyā yāpanāya vihiṃsūparatiyā brahmacariyānuggahāya iti purāṇañca vedanaṃ paṭihaṅkhāmi navañca vedanaṃ na uppādessāmi yātrā ca no bhavissati anavajjatā ca phāsuvihāro cāti navañca vedanaṃ na uppādessāma yātrā ca no bhavissati anavajjatā ca phāsuvihāro cāti
+    ehi tvaṃ bhikkhu bhojane mattaññū hohi. paṭisaṅkhā yoniso āhāraṃ āhāreyyāsi neva davāya na madāya na maṇḍanāya na vibhūsanāya yāvadeva imassa kāyassa ṭhitiyā yāpanāya vihiṃsūparatiyā brahmacariyānuggahāya iti purāṇañca vedanaṃ paṭihaṅkhāmi navañca vedanaṃ na uppādessāmi yātrā ca no bhavissati anavajjatā ca phāsuvihāro cāti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -352,18 +360,6 @@
 | vedanaṃ | | | | |
 | na | | | | |
 | uppādessāmi | | | | |
-| yātrā | | | | |
-| ca | | | | |
-| no | | | | |
-| bhavissati | | | | |
-| anavajjatā | | | | |
-| ca | | | | |
-| phāsuvihāro | | | | |
-| cāti | | | | |
-| navañca | | | | |
-| vedanaṃ | | | | |
-| na | | | | |
-| uppādessāma | | | | |
 | yātrā | | | | |
 | ca | | | | |
 | no | | | | |
@@ -463,7 +459,8 @@
 | tenupasaṅkameyya | | | | |
 | |
 
-5. [AN10.61](https://s.dhamma.gift/an/an10/index.html#an10.61) ko cāhāro ayonisomanasikārassa? assaddhiyantissa vacanīyaṃ. assaddhiyampāhaṃ, bhikkhave, sāhāraṃ vadāmi, no anāhāraṃ. ko cāhāro assaddhiyassa? asaddhammassavanantissa vacanīyaṃ.
+5. [AN10.61](https://s.dhamma.gift/an/an10/index.html#an10.61)
+   ko cāhāro ayonisomanasikārassa? assaddhiyantissa vacanīyaṃ. assaddhiyampāhaṃ, bhikkhave, sāhāraṃ vadāmi, no anāhāraṃ. ko cāhāro assaddhiyassa? asaddhammassavanantissa vacanīyaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

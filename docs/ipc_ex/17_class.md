@@ -171,7 +171,10 @@
 | |
 
 8. [SNP16](https://s.dhamma.gift/kn/snp/index.html#snp2.4)
-   etādisāni katvāna, sabbatthamaparājitā. sabbattha sotthiṃ gacchanti, taṃ tesaṃ maṅgalamuttamanti.
+   etādisāni katvāna,
+   sabbatthamaparājitā.
+   sabbattha sotthiṃ gacchanti,
+   taṃ tesaṃ maṅgalamuttamanti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -207,7 +210,8 @@
 | |
 
 10. [DHP185](https://s.dhamma.gift/kn/dhp/index.html#dhp179)
-    anūpavādo anūpaghāto, pātimokkhe ca saṃvaro
+    anūpavādo anūpaghāto,
+    pātimokkhe ca saṃvaro
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -283,7 +287,8 @@
 | |
 
 15. [DHP2](https://s.dhamma.gift/kn/dhp/index.html#dhp1)
-    manopubbaṅgamā dhammā, manoseṭṭhā manomayā
+    manopubbaṅgamā dhammā,
+    manoseṭṭhā manomayā
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -426,7 +431,8 @@
 | |
 
 4. [ITI87](https://s.dhamma.gift/kn/iti/index.html)
-   sa ve vitakkāni vicāritāni, sameti vuṭṭhīva rajaṃ samūhataṃ
+   sa ve vitakkāni vicāritāni,
+   sameti vuṭṭhīva rajaṃ samūhataṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -457,7 +463,7 @@
 | |
 
 6. VV 52
-   icc’evaṃ vippalapantiṃ, phandamānaṃ tato tato.
+   iccevaṃ vippalapantiṃ, phandamānaṃ tato tato.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

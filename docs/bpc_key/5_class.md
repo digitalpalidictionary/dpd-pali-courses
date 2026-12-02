@@ -107,7 +107,8 @@
 **They approached and had polite conversation with Venerable Sāriputta.**
 
 9. [TH195](https://s.dhamma.gift/kn/thag/index.html#thag4.1)
-   adhammo nirayaṃ neti, dhammo pāpeti suggatiṃ
+   adhammo nirayaṃ neti,
+   dhammo pāpeti suggatiṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -346,7 +347,8 @@
 **Services [done] for us will be of great fruit.**
 
 25. [KHP7](https://s.dhamma.gift/kn/kp/index.html#kp7)
-    idaṃ vo ñātīnaṃ hotu, sukhitā hontu ñātayo.
+    idaṃ vo ñātīnaṃ hotu,
+    sukhitā hontu ñātayo.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -562,7 +564,8 @@
 ## Class 5 Extra
 
 1. [DHP223](https://s.dhamma.gift/kn/dhp/index.html#dhp221) (simpl)
-   jina kadariyaṃ dānena, jina saccena alikavādinaṃ.
+   jina kadariyaṃ dānena,
+   jina saccena alikavādinaṃ.
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -576,7 +579,8 @@
 **Conquer stinginess by giving; conquer liar by truth.**
 
 2. [TH251](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (simpl)
-   alaṃ bālassa mohāya, no pāraṃ gavesino
+   alaṃ bālassa mohāya,
+   no pāraṃ gavesino
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -644,7 +648,8 @@
 **Go away, friend, for me there is no comfort talking or sitting down together with you.**
 
 6. [SNP70](https://s.dhamma.gift/kn/snp/index.html#snp5.16) (simpl)
-   te diṭṭhiṃ n'ābhijānāmi, gotamassa yasassino.
+   te diṭṭhiṃ n'ābhijānāmi,
+   gotamassa yasassino.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

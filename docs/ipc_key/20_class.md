@@ -11,19 +11,19 @@
 | \#byāpāda [ca] | noun | masc. | ill-will | √pad 3 ya (go, step) |
 | \#padosaṃ [ca] | noun | masc.acc.sg | hatred; aversion | √dus 3 ya (hate, dislike) |
 | pahāya | verb | ger | leaving behind; abandoning | √hā 1 a (abandon) |
-| abyāpannacitto | adj | masc.nom.sg | with a mind without ill-will (lit: with a mind not gone wrong) | kammadhāraya \> bahubbīhi |
+| abyāpannacitto | adj | masc.nom.sg | with a mind without ill-will (lit. with a mind not gone wrong) | kammadhāraya > bahubbīhi |
 | \#abyāpanna | adj | masc. | without ill-will | kammadhāraya |
-| \#\#na | prefix | | not; without | |
+| \#\#na | prefix | neg | not; without | |
 | \#\#byāpanna (or vyāpanna) | adj (pp) | masc. | malevolent | √pad 3 ya (go, step) |
-| \#cittaṃ | noun | nt.nom.sg | a mind | √cit 8 \*e (think, intend) |
+| \#citto | noun | masc.nom.sg | a mind | √cit 8 \*e (think, intend) |
 | viharati | verb | pr.3rd.sg | dwells; abides | √har 1 a (live) |
 | sabbapāṇabhūtahit'ānukampī | adj | masc.nom.sg | compassionate for the well-being of all living beings | catutthī tappurisa |
 | \#sabbapāṇabhūtānaṃ | noun | masc.dat.pl | for all living beings | kammadhāraya |
 | \#\#sabba | pron | masc. | all | |
-| \#\#pāṇabhūtānaṃ | noun | masc.dat.pl (or nt.) | for living beings (lit: for breathing beings) | kammadhāraya |
-| \#\#\#pāṇa | noun | masc. | breath; life | √an 1 a (breath, blow) |
+| \#\#pāṇabhūtānaṃ | noun | masc.dat.pl (or nt.) | for living beings (lit. for breathing beings) | kammadhāraya |
+| \#\#\#pāṇa | noun | masc. | breath; life | √an 1 a (breathe, blow) |
 | \#\#\#bhūtānaṃ | noun (pp) | nt.dat.pl | for living beings; for beings | √bhū 1 a (be, become) |
-| \#hita | adj. (as noun) | nt. | welfare (of); good (of); benefit (of); blessing | √dhā 1 a (place, support) |
+| \#hita | adj (as noun) | nt. | welfare (of); good (of); benefit (of); blessing | √dhā 1 a (place, support) |
 | \#anukampī | adj | masc.nom.sg | compassionate | √kamp 1 a (shake, tremble) |
 
 **Abandoning ill-will and hatred, he dwells with a mind without ill-will, compassionate for the welfare of all living beings.**
@@ -33,14 +33,14 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| ajja't'agge | ind | adv | from today onwards | abyayībhāva (adverbial compound) |
+| ajja't'agge[^34] | ind | adv | from today onwards | abyayībhāva |
 | \#ajja | ind | adv | today | |
 | \#agge | adj | masc.loc.sg | in highest; topmost; foremost; first | |
 | te | pron | 2nd.instr.sg | by you | |
 | āvuso | ind | voc.sg | friend; brother | |
-| samaṇ'uddesa | noun | masc.voc.sg | novice (lit: nearly a monk) | dutiyā tappurisa |
+| samaṇ'uddesa | noun | masc.voc.sg | novice (lit. nearly a monk) | dutiyā tappurisa |
 | \#samaṇaṃ | noun | masc.acc.sg | an ascetic | √sam 3 ya (exert, strive) |
-| \#uddesa | adj | masc.voc.sg | destined to be | √dis 1 a (point out, explain)[^16] |
+| \#uddesa | adj | masc.voc.sg | destined to be | √dis 1 a (point out, explain)[^35] |
 | na | ind | neg | not | |
 | c'eva | sandhi | | and just | |
 | \#ca | ind | conj | and | |
@@ -53,16 +53,18 @@
 **From today onwards, friend novice, the Blessed One is not to be referred to as the teacher by you.**
 
 3. [DHP64](https://s.dhamma.gift/kn/dhp/index.html#dhp60)
-   yāvajīvam'pi ce bālo, paṇḍitaṃ payirupāsati,
-   na so dhammaṃ vijānāti, dabbī sūparasaṃ yathā.
+   yāvajīvam'pi ce bālo,
+   paṇḍitaṃ payirupāsati,
+   na so dhammaṃ vijānāti,
+   dabbī sūparasaṃ yathā.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yāvajīvam'pi | sandhi | | as long as one lives; for one's entire life | |
-| \#yāvajīvaṃ | ind | adv | as long as one lives; lit. as long as life (lasts) | abyayībhāva (adverbial compound) |
+| \#yāvajīvaṃ | ind | adv | as long as one lives; lit. as long as life (lasts) | abyayībhāva |
 | \#\#yāva | ind | prep | as long as | |
 | \#\#jīvaṃ | noun | nt.acc.sg | life | √jīv 1 a (live) |
-| \#api | ind | emph | just; only | |
+| \#api | ind | emph | even | |
 | ce | ind | cond | if | |
 | bālo | noun | masc.nom.sg | a fool | |
 | paṇḍitaṃ | noun | masc.acc.sg | a wise person; a sage | |
@@ -77,7 +79,7 @@
 | \#rasaṃ | noun | masc.acc.sg | the taste | √ras 1 a (taste) |
 | yathā | ind | adv | like; as | |
 
-**[Even] if a fool associates closely with a wise person for the rest of his life, he will not (lit: does not) comprehend the doctrine, as a spoon [does not comprehend] the taste of the soup.**
+**Even if a fool associates closely with a wise person for his whole life, he will not (lit. does not) comprehend the doctrine, as a spoon [does not comprehend] the taste of the soup.**
 
 4. [VIN PAT PC 63](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
    yo pana bhikkhu jānaṃ yathādhammaṃ nihat'ādhikaraṇaṃ punakammāya ukkoṭeyya, pācittiyaṃ.
@@ -88,7 +90,7 @@
 | pana | ind | | but | |
 | bhikkhu | noun | masc.nom.sg | monk | |
 | jānaṃ | prp | masc.nom.sg | knowingly | |
-| yathādhammaṃ | ind | adv | fairly; correctly (lit: according to the law) | abyayībhāva[^17] |
+| yathādhammaṃ | ind | adv | fairly; correctly (lit. according to the law) | abyayībhāva[^36] |
 | \#yathā | ind | adv | according to | |
 | \#dhammā | noun | masc.abl.sg | the law; case; rule | |
 | nihat'ādhikaraṇaṃ | noun | nt.acc.sg | a legal issue which has been disposed of | kammadhāraya |
@@ -97,33 +99,36 @@
 | punakammāya | noun | nt.dat.sg | for further action | abyayībhāva |
 | \#puna | ind | adv | further; again | |
 | \#kammāya | noun | nt.dat.sg | for action | |
-| ukkoṭeyya | verb | opt.3rd.sg | should agitate; should re-open | ud√kuṭ 1 \*e (be crooked, bent) |
+| ukkoṭeyya | verb | opt.3rd.sg | should agitate; should re-open | √kuṭ 1 \*e (be crooked, bent) |
 | pācittiyaṃ | noun | nt.nom.sg | [this is an offence] involving confession | |
 
 **If any monk should knowingly re-open for further action a legal issue which has been disposed of according to the rule, [this is an offence] involving confession.**
 
 5. [DHP356](https://s.dhamma.gift/kn/dhp/index.html#dhp334)
-   tiṇadosāni khettāni, rāgadosā ayaṃ pajā, tasmā hi vītarāgesu, dinnaṃ hoti mahapphalaṃ.
+   tiṇadosāni khettāni,
+   rāgadosā ayaṃ pajā,
+   tasmā hi vītarāgesu,
+   dinnaṃ hoti mahapphalaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| tiṇadosāni | adj | nt.nom.pl | ruined by weeds; having grass as (its) corruption | kammadhāraya \> bahubbīhi |
+| tiṇadosāni | adj | nt.nom.pl | ruined by weeds; having grass as (its) corruption | kammadhāraya > bahubbīhi |
 | \#tiṇa [eva] | noun | nt. | weeds [just] | |
 | \#dosāni | noun (as adj) | nt.nom.pl | defect; corruption; problem | |
 | khettāni | noun | nt.nom.pl | fields | |
-| rāgadosā | adj | fem.nom.sg | ruined by desire; spoiled by passion | kammadhāraya \> bahubbīhi |
+| rāgadosā | adj | fem.nom.sg | ruined by desire; spoiled by passion | kammadhāraya > bahubbīhi |
 | \#rāga [eva] | noun | masc. | desire; passion [just] | |
 | \#dosā | noun (as adj) | fem.nom.sg | defect; corruption; problem | |
 | ayaṃ | pron | fem.nom.sg | this | |
 | pajā | noun | fem.nom.sg | generation | |
 | tasmā | ind | adv (abl sg of ta) | therefore; that is why | |
 | hi | ind | emph | indeed; certainly | |
-| vītarāgesu | adj | masc.loc.pl | in saints; holy men; [those who are] free from desires | kammadhāraya \> bahubbīhi |
+| vītarāgesu | adj | masc.loc.pl | in saints; holy men; [those who are] free from desires | kammadhāraya > bahubbīhi |
 | \#vīta | pp (as adj) | masc. | without; free from | √i 1 a (come, go) |
 | \#rāgesu | noun | masc.loc.pl | in desires; passions | |
 | dinnaṃ | noun (pp) | nt.nom.sg (+loc or dat) | an offering (to) | |
 | hoti | verb | pr.3rd.sg | is | |
-| mahapphalaṃ | adj | nt.nom.sg | of great fruit | kammadhāraya \> bahubbīhi |
+| mahapphalaṃ | adj | nt.nom.sg | of great fruit | kammadhāraya > bahubbīhi |
 | \#mahanta | adj | nt. | great | |
 | \#phalaṃ | noun | nt.nom.sg | fruit | |
 
@@ -147,10 +152,10 @@
 | \#atipātī | adj | masc.nom.sg | attacking; harming; killing | |
 | adinn'ādāyī | adj | masc.nom.sg | who takes what is not given | dutiyā tappurisa |
 | \#adinnaṃ | noun (pp) | nt.acc.sg | (what has not been) offered | kammadhāraya |
-| \#\#na | ind | neg | not | |
+| \#\#na | prefix | neg | not | |
 | \#\#dinnaṃ | pp | nt.acc.sg | offered; given | √dā 1 a (give) |
 | \#ādāyī | adj | masc.nom.sg | taking | √ādā 3 ya (take, seize) |
-| kāmesumicchācārī | adj | masc.nom.sg | who engages in sexual misconduct (lit: one who behaves wrongly regarding sexual pleasures) | alutta sattamī tappurisa |
+| kāmesumicchācārī | adj | masc.nom.sg | who engages in sexual misconduct (lit. one who behaves wrongly regarding sexual pleasures) | alutta sattamī tappurisa |
 | \#kāmesu | noun | masc.loc.pl | regarding sensual/sexual pleasures | |
 | \#micchācārī | adj | masc.nom.sg | one behaving wrongly | kammadhāraya |
 | \#\#micchā | ind | adv | wrongly | |
@@ -158,27 +163,28 @@
 | musāvādī | adj | masc.nom.sg | one speaking falsely | kammadhāraya |
 | \#musā | ind | adv | falsely | |
 | \#vādī | adj | masc.nom.sg | one speaking | |
-| pisuṇavāco | adj | masc.nom.sg | who speaks divisively; who separates others by speech | kammadhāraya \> bahubbīhi |
+| pisuṇavāco | adj | masc.nom.sg | who speaks divisively; who separates others by speech | kammadhāraya > bahubbīhi |
 | \#pisuṇa | adj | masc. | divisive | |
 | \#vāco | adj | masc.nom.sg | talking; speaking | |
-| pharusavāco | adj | masc.nom.sg | one who speaks harshly | kammadhāraya \> bahubbīhi |
+| pharusavāco | adj | masc.nom.sg | one who speaks harshly | kammadhāraya > bahubbīhi |
 | \#pharusa | adj | masc. | harsh; rough | |
 | \#vāco | adj | masc.nom.sg | talking; speaking | |
 | samphappalāpī | adj | masc.nom.sg | who chatters frivolously | dutiyā tappurisa |
 | \#samphaṃ | adj | masc.acc.sg | frivolous | |
-| \#palāpī | noun (agent) | masc.nom.sg | chatterer | |
+| \#palāpī | agent noun | masc.nom.sg | chatterer | |
 | abhijjhālu | adj | masc.nom.sg | covetous; greedy | |
-| byāpannacitto | adj | masc.nom.sg | with a malicious mind | kammadhāraya \> bahubbīhi |
+| byāpannacitto | adj | masc.nom.sg | with a malicious mind | kammadhāraya > bahubbīhi |
 | \#byāpanna | adj | masc. | malevolent; evil | |
 | \#citto | noun | masc.nom.sg | a mind | |
-| micchādiṭṭhiko | adj | masc.nom.sg | one who holds wrong view | kammadhāraya \> bahubbīhi |
+| micchādiṭṭhiko | adj | masc.nom.sg | one who holds wrong view | kammadhāraya > bahubbīhi |
 | \#micchā | ind | adv | wrongly | |
 | \#diṭṭhiko | adj | masc.nom.sg | one holding a view | |
 
 **What do you think, headman, here could be a person who kills living beings, takes what is not given, who engages in sexual misconduct, speaks falsely, divisively, harshly, and chatters frivolously, [one] who is covetous, has a malicious mind and holds a wrong view.**
 
-[^16]: The relevant meaning of uddesa here would be, cf. Cone s.v.: "that to which one refers, point of authority". Cf. also BHSD s.v. śramaṇoddeśa: "a subordinate of a (Buddhist) monk" and MW s.v. uddeśya: "anything to which one refers or which one has in view". There are analogous formations in attuddesa "intended for oneself" (cf. Cone s.v.) and in aññasatthāruddesa "adopting another teacher". Based on this, I would take the meaning of samaṇuddesa as "who refers to a samaṇa as his point of authority" and would analyze as a dutiyā tappurisa. But: cum grano salis.
-[^17]: So also Ñāṇatusita, but puna(r) is an ind. I wonder if it could also be classified as abyayībhāva that retains its case ending, cf. Duroiselle: "Sometimes, however, the case-ending is retained; the cases thus retained being mostly the Ablative and the Locative."
+[^34]: ajja + [t] + agga + e.
+[^35]: The relevant meaning of uddesa here would be, cf. Cone s.v.: "that to which one refers, point of authority". Cf. also BHSD s.v. śramaṇoddeśa: "a subordinate of a (Buddhist) monk" and MW s.v. uddeśya: "anything to which one refers or which one has in view". There are analogous formations in attuddesa "intended for oneself" (cf. Cone s.v.) and in aññasatthāruddesa "adopting another teacher". Based on this, the meaning of samaṇuddesa can be taken as "who refers to a samaṇa as his point of authority", analysed as a dutiyā tappurisa. But: cum grano salis.
+[^36]: So also Ñāṇatusita, but puna(r) is an ind. An alternative classification could be abyayībhāva that retains its case ending, cf. Duroiselle: "Sometimes, however, the case-ending is retained; the cases thus retained being mostly the Ablative and the Locative."
 
 7. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
    so pacchābhattaṃ piṇḍapātapaṭikkanto nisīdati pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya parimukhaṃ satiṃ upaṭṭhapetvā
@@ -206,11 +212,11 @@
 
 **After the meal, after returning from alms-round, he sits down, having folded [his legs] into a cross-legged sitting position, positioning the body uprightly, having set up mindfulness as first priority.**
 
-**pacchābhattaṃ \< pacchā + bhattaṃ (abyayībhāva)**
+**pacchābhattaṃ < pacchā + bhattaṃ (abyayībhāva)**
 
-**piṇḍapāta \< piṇḍaṃ + pāta (dutiyā tappurisa)**
+**piṇḍapāta < piṇḍaṃ + pāta (dutiyā tappurisa)**
 
-**piṇḍapātapaṭikkanta \< piṇḍapātasmā + paṭikkanta (pañcamī tappurisa)**
+**piṇḍapātapaṭikkanta < piṇḍapātasmā + paṭikkanta (pañcamī tappurisa)**
 
 8. [DN22.18](https://s.dhamma.gift/dn/dn22/index.html)
    savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati
@@ -218,27 +224,27 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | savitakkaṃ | adj | nt.acc.sg | with thinking | √takk 8 \*e (think) |
-| savicāraṃ | adj | nt.acc.sg | with discursive thought | √car 1 \*e (move, walk) |
+| savicāraṃ | adj | nt.acc.sg | with examining | √car 1 \*e (move, walk) |
 | vivekajaṃ | adj | nt.acc.sg | born from separation | pañcamī tappurisa |
 | \#vivekasmā | noun | masc.abl.sg | from separation | √vic 1 a (separate) |
 | \#jaṃ | adj | nt.acc.sg | born | √jan 3 ya (be born, produce) |
-| pītisukhaṃ | noun | nt.acc.sg | joy and happiness | dvanda \> bahubbīhi |
-| \#pīti (ca) | noun | fem. | joy | √pī 5 nā (love, please) |
-| \#sukha (ca) | noun | nt. | happiness | √sukh 1 a (please, be comfortable) |
+| pītisukhaṃ | noun | nt.acc.sg | joy and happiness | dvanda > bahubbīhi |
+| \#pīti [ca] | noun | fem. | joy | √pī 5 nā (love, please) |
+| \#sukha [ca] | noun | nt. | happiness | √sukh 1 a (please, be comfortable) |
 | paṭhamaṃ | ordin | nt.acc.sg | first | |
 | jhānaṃ | noun | nt.acc.sg | stage of meditation | √jhā 3 ya (think, meditate) |
 | upasampajja | verb | ger | having reached, attaining | √pad 3 ya (go, step) |
 | viharati | verb | pr.3rd.sg | he lives; he dwells | √har 1 a (live) |
 
-**Having reached the first stage of meditation, which has thinking and discursive thought, and joy and happiness born from solitude, he dwells there.**
+**Having reached the first stage of meditation, which has thinking and examining, and joy and happiness born from separation, he dwells there.**
 
-**savitakka \< saha + vitakka (kammadhāraya \> bahubbīhi)**
+**savitakka < saha + vitakka (kammadhāraya > bahubbīhi)**
 
-**savicāra \< saha + vicāra (kammadhāraya \> bahubbīhi)**
+**savicāra < saha + vicāra (kammadhāraya > bahubbīhi)**
 
-**vivekaja \< vivekasmā + ja (pañcamī tappurisa)**
+**vivekaja < vivekasmā + ja (pañcamī tappurisa)**
 
-**pītisukha \< pīti ca sukha ca (dvanda \> bahubbīhi)**
+**pītisukha < pīti ca sukha ca (dvanda > bahubbīhi)**
 
 9. [MN51](https://s.dhamma.gift/mn/mn51/index.html)
    kālavādī bhūtavādī atthavādī dhammavādī vinayavādī nidhānavatiṃ vācaṃ bhāsitā hoti kālena sāpadesaṃ pariyantavatiṃ atthasaṃhitaṃ
@@ -271,21 +277,21 @@
 | \#atthena | noun | masc.instr.sg | with benefit | √ar 1 a (move, attain) |
 | \#saṃhitaṃ | adj | fem.acc.sg | connected (with); concerning; having | √dhā 1 a (place, support) |
 
-**He speaks at the right time, speaks the truth, speaks what is of benefit, speaks about the doctrine, speaks about the discipline, a speaker of words worth treasuring; at a suitable time, [he speaks] reasonable, within a limit and [what is] advantageous.**
+**He speaks at the right time, speaks the truth, speaks what is of benefit, speaks about the doctrine, speaks about the discipline, a speaker of words worth treasuring; at a suitable time, [he speaks words that are] reasoned, measured and beneficial.**
 
-**kālavādī \< kālena + vādī (tatiyā tappurisa \> bahubbīhi)**
+**kālavādī < kālena + vādī (tatiyā tappurisa > bahubbīhi)**
 
-**bhūtavādī \< bhūtaṃ + vādī (dutiyā tappurisa \> bahubbīhi)**
+**bhūtavādī < bhūtaṃ + vādī (dutiyā tappurisa > bahubbīhi)**
 
-**atthavādī \< atthaṃ + vādī (dutiyā tappurisa \> bahubbīhi)**
+**atthavādī < atthaṃ + vādī (dutiyā tappurisa > bahubbīhi)**
 
-**dhammavādī \< dhammaṃ + vādī (dutiyā tappurisa \> bahubbīhi)**
+**dhammavādī < dhammaṃ + vādī (dutiyā tappurisa > bahubbīhi)**
 
-**vinayavādī \< vinayaṃ + vādī (dutiyā tappurisa \> bahubbīhi)**
+**vinayavādī < vinayaṃ + vādī (dutiyā tappurisa > bahubbīhi)**
 
-**sāpadesaṃ \< saha + apadesa (kammadhāraya \> bahubbīhi)**
+**sāpadesaṃ < saha + apadesa (kammadhāraya > bahubbīhi)**
 
-**atthasaṃhita \< atthena + saṃhita (tatiyā tappurisa)**
+**atthasaṃhita < atthena + saṃhita (tatiyā tappurisa)**
 
 10. [AN7.61](https://s.dhamma.gift/an/an7/index.html#an7.61)
     viggāhikāya moggallāna kathāya sati kathābāhullaṃ pāṭikaṅkhaṃ, kathābāhulle sati uddhaccaṃ
@@ -296,24 +302,24 @@
 | moggallāna | noun | masc.voc.sg | Moggallāna | |
 | kathāya | noun | fem.loc.sg (loc abs) | when talk, speech | √kath 8 \*e (speak, narrate) |
 | sati | prp | fem.loc.sg (loc abs) | when existing, being | √as 1 a (be) |
-| kathābāhullaṃ | noun | nt.nom.sg | excess of speech; over-abundance of talk | |
+| kathābāhullaṃ | noun | nt.nom.sg | excess of speech | |
 | \#kathāya | noun | fem.gen.sg | of speech | √kath 8 \*e (speak, narrate) |
-| \#bāhullaṃ | noun | nt.nom.sg | excess (of); over-abundance (of) | √bah 1 a (increase) |
+| \#bāhullaṃ | noun | nt.nom.sg | excess (of) | √bah 1 a (increase) |
 | pāṭikaṅkhaṃ | adj | nt.nom.sg | to be expected | |
-| kathābāhulle | noun | nt.loc.sg (loc abs) | when abundance of speech | |
+| kathābāhulle | noun | nt.loc.sg (loc abs) | when there is excess of speech | |
 | sati | prp | nt.loc.sg (loc abs) | when existing, being | √as 1 a (be) |
 | uddhaccaṃ | noun | nt.nom.sg | agitation | √dhar 1 a (hold, carry, endure) |
 
-**Moggallāna, when there is quarrelsome talk, an excess of speech is to be expected. When there is an abundance of talk, there is agitation.**
+**Moggallāna, when there is quarrelsome talk, an excess of speech is to be expected. When there is an excess of speech, there is agitation.**
 
-**kathābāhulla \< kathāya + bāhulla (chaṭṭhī tappurisa)**
+**kathābāhulla < kathāya + bāhulla (chaṭṭhī tappurisa)**
 
 11. [SN12.23](https://s.dhamma.gift/sn/sn12/index.html#sn12.23)
-    seyyathāpi, bhikkhave, uparipabbate thullaphusitake deve vassante taṃ udakaṃ yathāninnaṃ pavattamānaṃ pabbatakandarapadarasākhā paripūreti.
+    seyyathā'pi, bhikkhave, uparipabbate thullaphusitake deve vassante taṃ udakaṃ yathāninnaṃ pavattamānaṃ pabbatakandarapadarasākhā paripūreti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| seyyathāpi | ind | - | just like | |
+| seyyathā'pi | sandhi | | just like | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | uparipabbate | noun | masc.loc.sg | on top of the mountain | |
 | \#upari | ind | prep | top | |
@@ -325,7 +331,7 @@
 | vassante | prp | masc.loc.sg (loc abs) | when raining | √vass 1 a (rain) |
 | taṃ | pron | nt.nom.sg | that | |
 | udakaṃ | noun | nt.nom.sg | water | √ud 2 ṃa (be wet) |
-| yathāninnaṃ | ind | adv | downwards (lit: according to the slope) | |
+| yathāninnaṃ | ind | adv | downwards (lit. according to the slope) | |
 | \#yathā | ind | adv | according to | |
 | \#ninnaṃ | adj (as adv) | nt.acc.sg | sloped down | √nam 1 a (bend) |
 | pavattamānaṃ | prp | nt.nom.sg | proceeding | √vatt 1 a (be, proceed) |
@@ -339,15 +345,15 @@
 
 **Just as when the rain cloud is raining big drops on top of the mountain, that water, proceeding downwards, fills up the mountain ravines, crevices and creeks.**
 
-**uparipabbata \< upari + pabbata (kammadhāraya)**
+**uparipabbata < upari + pabbata (kammadhāraya)**
 
-**thullaphusitaka \< thulla + phusitaka (kammadhāraya \> bahubbīhi)**
+**thullaphusitaka < thulla + phusitaka (kammadhāraya > bahubbīhi)**
 
-**yathāninnaṃ \< yathā + ninnaṃ (abyayībhāva)**
+**yathāninnaṃ < yathā + ninnaṃ (abyayībhāva)**
 
-**pabbatakandarapadarasākhā \< pabbatakandarā ca padara ca sākhā ca (dvanda)**
+**pabbatakandarapadarasākhā < pabbatakandarā ca padara ca sākhā ca (dvanda)**
 
-**pabbatakandarā \< pabbata + kandarā (dvanda)**
+**pabbatakandarā < pabbata + kandarā (dvanda)**
 
 12. [MN40](https://s.dhamma.gift/mn/mn40/index.html)
     ehi tvaṃ, bhadramukha, saṅghāṭiko hohi, saṅghāṭikassa te sato saṅghāṭidhāraṇamattena abhijjhālussa abhijjhā pahīyissati.
@@ -359,30 +365,30 @@
 | bhadramukha | noun | masc.voc.sg | my dear, lit. lucky face (one whose face is lucky) | |
 | \#bhadra | adj | masc | lucky | √bhad 1 a (be good, lucky) |
 | \#mukha | noun | masc.voc.sg | face | |
-| saṅghāṭiko | adj | masc.nom.sg | who wears patchwork robe | √ghaṭ 1 a (join together) |
+| saṅghāṭiko | adj | masc.nom.sg | who wears an outer robe | √ghaṭ 1 a (join together) |
 | hohi | verb | imp.2nd.sg | be! | √hū 1 a (be) |
-| saṅghāṭikassa | adj | masc.gen.sg (gen abs) | when who wears patchwork robe | √ghaṭ 1 a (join together) |
+| saṅghāṭikassa | adj | masc.gen.sg (gen abs) | when who wears an outer robe | √ghaṭ 1 a (join together) |
 | te | pron | 2nd.gen.sg (gen abs) | when you | |
 | sato | prp | masc.gen.sg (gen abs) | when existing, being | √as 1 a (be) |
-| saṅghāṭidhāraṇamattena | noun | nt.instr.sg | by the mere fact of wearing a patchwork robe | kammadhāraya |
+| saṅghāṭidhāraṇamattena | noun | nt.instr.sg | by the mere fact of wearing an outer robe | kammadhāraya |
 | \#saṅghāṭidhāraṇa | noun | nt. | wearing an outer robe | dutiyā tappurisa |
 | \#\#saṅghāṭiṃ | noun | fem.acc.sg | outer robe | √ghaṭ 1 a (join together) |
 | \#\#dhāraṇa | noun | nt. | wearing | √dhar 8 \*e (wear, hold, carry) |
 | \#mattena | adj | nt.instr.sg | by the fact of | √mā 5 nā (measure) |
 | abhijjhālussa | adj | masc.gen.sg (gen abs) | when covetous, when greedy | √jhā 3 ya (think, meditate) |
 | abhijjhā | noun | fem.nom.sg | covetousness, greed | √jhā 3 ya (think, meditate) |
-| pahīyissati | verb | pass.fut.3rd.sg | will be abandoned | √hā 1 īya (abandon) |
+| pahīyissati | verb | fut.pass.3rd.sg | will be abandoned | √hā 1 īya (abandon) |
 
-**Come, my dear! Be someone who wears a patchwork robe! When you are someone who wears a patchwork robe, when you are covetous, by the mere fact of wearing a patchwork robe, covetousness will be abandoned.**
+**Come, my dear! Be someone who wears an outer robe! When you are someone who wears an outer robe, when you are covetous, by the mere fact of wearing an outer robe, covetousness will be abandoned.**
 
-**bhadramukha \< bhadra + mukha (kammadhāraya \> bahubbīhi)**
+**bhadramukha < bhadra + mukha (kammadhāraya > bahubbīhi)**
 
-**saṅghāṭidhāraṇamatta \< saṅghāṭidhāraṇa + matta (kammadhāraya)**
+**saṅghāṭidhāraṇamatta < saṅghāṭidhāraṇa + matta (kammadhāraya)**
 
-**saṅghāṭidhāraṇa \< saṅghāṭiṃ + dhāraṇa (dutiyā tappurisa)**
+**saṅghāṭidhāraṇa < saṅghāṭiṃ + dhāraṇa (dutiyā tappurisa)**
 
 13. [MN40](https://s.dhamma.gift/mn/mn40/index.html)
-    tassa sabbehi imehi pāpakehi akusalehi dhammehi visuddhamattānaṃ samanupassato, vimuttamattānaṃ samanupassato, pāmojjaṃ jāyati, pamuditassa pīti jāyati, pītimanassa kāyo passambhati, passaddhakāyo sukhaṃ vedeti, sukhino cittaṃ samādhiyati.
+    tassa sabbehi imehi pāpakehi akusalehi dhammehi visuddham'attānaṃ samanupassato, vimuttam'attānaṃ samanupassato, pāmojjaṃ jāyati, pamuditassa pīti jāyati, pītimanassa kāyo passambhati, passaddhakāyo sukhaṃ vedeti, sukhino cittaṃ samādhiyati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -392,11 +398,11 @@
 | pāpakehi | adj | masc.abl.pl | from bad | |
 | akusalehi | adj | masc.abl.pl | from unskilled | |
 | dhammehi | noun | masc.abl.pl | from mental states | √dhar 1 a (hold, carry, endure) |
-| visuddhamattānaṃ | sandhi | pp + masc | one's own purification; oneself as purified | |
+| visuddham'attānaṃ | sandhi | | one's own purification; oneself as purified | |
 | \#visuddhaṃ | pp | masc.acc.sg | cleansed; purified | √sudh 3 ya (be pure) |
 | \#attānaṃ | noun | masc.acc.sg | oneself | |
 | samanupassato | prp | masc.gen.sg (gen abs) | when seeing | √dis 1 a (see) |
-| vimuttamattānaṃ | sandhi | pp + masc | one's freedom from; oneself as free from | |
+| vimuttam'attānaṃ | sandhi | | one's freedom from; oneself as free from | |
 | \#vimuttaṃ | pp | masc.acc.sg | freed (from); liberated | √muc 2 ṃa (release, free) |
 | \#attānaṃ | noun | masc.acc.sg | oneself | |
 | samanupassato | prp | masc.gen.sg (gen abs) | when seeing | √dis 1 a (see) |
@@ -411,7 +417,7 @@
 | pīti | noun | fem.nom.sg | delight, joy, etc. | √pī 5 nā (love, please) |
 | jāyati | verb | pr.3rd.sg | it is born, it arises | √jan 3 ya (be born, produce) |
 
-**for one who is happy delight arises.**
+**For one who is happy delight arises.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -421,7 +427,7 @@
 | kāyo | noun | masc.nom.sg | body | √ci 5 nā (gather, accumulate) |
 | passambhati | verb | pr.3rd.sg | it calms down, relaxes | √sambh 1 a (be calm, confident) |
 
-**for one who has a joyful mind the body relaxes.**
+**For one who has a joyful mind the body relaxes.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -437,31 +443,31 @@
 | --- | --- | --- | --- | --- |
 | sukhino | adj | masc.dat.sg | for one who is at ease | √sukh 1 a (please, be comfortable) |
 | cittaṃ | noun | nt.nom.sg | the mind | √cit 8 \*e (think, intend) |
-| samādhiyati | verb | pass.pr.3rd.sg | becomes composed, settled | √dhā 1 iya (place, support) |
+| samādhiyati | verb | pr.pass.3rd.sg | becomes composed, settled | √dhā 1 iya (place, support) |
 
-**for one who is at ease the mind becomes settled.**
+**For one who is at ease the mind becomes settled.**
 
-**visuddhamatta \< visuddha + atta (kammadhāraya)**
+**visuddhamatta < visuddha + atta (kammadhāraya)**
 
-**pītimana \< pītiyā + mana (tatiyā tappurisa \> bahubbīhi)**
+**pītimana < pītiyā + mana (tatiyā tappurisa > bahubbīhi)**
 
-**passaddhakāya \< passaddha + kāya (kammadhāraya \> bahubbīhi)**
+**passaddhakāya < passaddha + kāya (kammadhāraya > bahubbīhi)**
 
 14. [AN10.176](https://s.dhamma.gift/an/an10/index.html#an10.176)
-    brāhmaṇā, bhante, pacchābhūmakā kamaṇḍalukā sevālamālikā aggiparicārikā udakorohakā soceyyāni paññapenti, tesāhaṃ soceyyāni rocemī'ti
+    brāhmaṇā, bhante, pacchābhūmakā kamaṇḍalukā sevālamālikā aggiparicārikā udakorohakā soceyyāni paññapenti, tes'āhaṃ soceyyāni rocemī'ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | brāhmaṇā | noun | masc.nom.pl | brahmins | √brah 1 a (increase) |
-| bhante | noun | masc.voc.sg | sir; venerable sir; reverend | √bhad 1 a (be good, lucky) |
-| pacchābhūmakā | adj | masc.nom.pl | from Western lands; belonging to the western district | |
+| bhante | noun | masc.voc.sg | sir; venerable sir; reverend | √bhū 1 a (be, become) |
+| pacchābhūmakā | adj | masc.nom.pl | from western lands; belonging to the western district | |
 | \#pacchā | ind | | western; westward | |
 | \#bhūmakā | adj | masc.nom.pl | from the area; of the region | √bhū 1 a (be, become) |
 | kamaṇḍalukā | adj | masc.nom.pl | who (carry) water pitchers | |
-| sevālamālikā | adj | masc.nom.pl | garlanded with aquatic plants; aquatic plant garland maker | |
+| sevālamālikā | adj | masc.nom.pl | garlanded with aquatic plants | |
 | \#sevāla | noun | masc. | aquatic plant | |
 | \#mālikā | adj | masc.nom.pl | wearing garlands; wreathed in flowers | |
-| aggiparicārikā | adj | masc.nom.pl | who look after the sacred fire | dutiyā tappurisa \> bahubbīhi |
+| aggiparicārikā | adj | masc.nom.pl | who look after the sacred fire | dutiyā tappurisa > bahubbīhi |
 | \#aggiṃ | noun | masc.acc.sg | fire | √agg 1 a (move crookedly) |
 | \#paricārikā | noun | masc.nom.pl | attendants | √car 1 a (move, walk) |
 | udakorohakā | noun | masc.nom.pl | bathers; ritual bathers; lit. who descend into water | |
@@ -469,23 +475,23 @@
 | \#orohakā | noun | masc.nom.pl | who descend | √ruh 1 \*a (ascend, grow) |
 | soceyyāni | noun | nt.acc.pl | purification rites | √suc 1 a (be pure, bright) |
 | paññapenti | verb | pr.3rd.pl | they preach; proclaim | √ñā 5 \*āpe (know) |
-| tesāhaṃ | sandhi | | their I | |
+| tes'āhaṃ | sandhi | | their I | |
 | \#tesaṃ | pron | masc.gen.pl | their, of them | |
 | \#ahaṃ | pron | 1st.nom.sg | I | |
 | soceyyāni | noun | nt.acc.pl | purification rites | √suc 1 a (be pure, bright) |
 | rocemī'ti | sandhi | | I approve of | |
 | \#rocemi | verb | pr.1st.sg | I approve of | √ruc 1 \*e (shine, like) |
-| \#iti | ind | - | "" | |
+| \#iti | ind | quotation mark | "" | |
 
-**Venerable sir, the brahmins from the Western lands who carry water pitchers, who wear moss garlands, who tend the sacred fire, who bathe ritually, they proclaim purification rites. I approve of their purification rites.**
+**Venerable sir, the brahmins from the western lands who carry water pitchers, who are garlanded with aquatic plants, who tend the sacred fire, who bathe ritually, they proclaim purification rites. I approve of their purification rites.**
 
-**pacchābhūmaka \< pacchā + bhūmaka (kammadhāraya \> bahubbīhi)**
+**pacchābhūmaka < pacchā + bhūmaka (kammadhāraya > bahubbīhi)**
 
-**sevālamālika \< sevāla + mālika (kammadhāraya \> bahubbīhi)**
+**sevālamālika < sevāla + mālika (kammadhāraya > bahubbīhi)**
 
-**aggiparicārika \< aggiṃ + paricārika (dutiyā tappurisa \> bahubbīhi)**
+**aggiparicārika < aggiṃ + paricārika (dutiyā tappurisa > bahubbīhi)**
 
-**udakorohaka \< udake + orohaka (sattamī tappurisa \> bahubbīhi)**
+**udakorohaka < udake + orohaka (sattamī tappurisa > bahubbīhi)**
 
 ## Class 20 Extra Examples
 
@@ -506,27 +512,27 @@
 | somanassadomanassānaṃ | noun | nt.gen.pl | of satisfaction and dissatisfaction | dvanda |
 | \#somanassa [ca] | noun | nt. | mental pleasure; satisfaction of mind, joy [and] | √man 3 ya (think) |
 | \#domanassānaṃ [ca] | noun | nt.gen.pl | of distress; dissatisfaction; dejection [and] | √man 3 ya (think) |
-| atthaṅ'gamā | noun | masc.abl.sg (+gen)[^18] | from the passing away (of); with the disappearance (of) | alutta dutiyā tappurisa |
+| atthaṅ'gamā | noun | masc.abl.sg (+gen)[^37] | from the passing away (of); with the disappearance (of) | alutta dutiyā tappurisa |
 | \#atthaṃ | noun | masc.acc.sg | home; rest | |
 | \#gamā | adj | masc.abl.sg | going | √gam 1 a (go) |
-| adukkham'asukhaṃ | adj | nt.acc.sg | neither unpleasant nor pleasant | dvanda[^19] |
+| adukkham'asukhaṃ | adj | nt.acc.sg | neither unpleasant nor pleasant | dvanda[^38] |
 | \#adukkhaṃ [ca] | adj | nt.acc.sg | without suffering | kammadhāraya |
-| \#\#na | prefix | | not | |
+| \#\#na | prefix | neg | not | |
 | \#\#dukkhaṃ | adj | nt.acc.sg | suffering | √dukkh 1 a (be painful) |
 | \#asukhaṃ [ca] | adj | nt.acc.sg | without pleasure | kammadhāraya |
-| \#\#na | prefix | | not | |
+| \#\#na | prefix | neg | not | |
 | \#\#sukhaṃ | adj | nt.acc.sg | pleasure | √sukh 1 a (please, be comfortable) |
-| upekkhāsatipārisuddhiṃ | noun (as adj) | nt.acc.sg | (with) purification of awareness by equanimity | tatiyā tappurisa \> bahubbīhi |
+| upekkhāsatipārisuddhiṃ | noun (as adj) | nt.acc.sg | (with) purification of awareness by equanimity | tatiyā tappurisa > bahubbīhi |
 | \#upekkhāya | noun | fem.instr.sg | by equanimity | √ikkh 1 a (see, mark) |
 | \#satipārisuddhiṃ | noun (as adj) | nt.acc.sg | (with) purity of awareness; purity of mindfulness | chaṭṭhī tappurisa |
 | \#\#satiyā | noun | fem.gen.sg | of awareness | √sar 1 a (remember) |
 | \#\#pārisuddhiṃ | noun | fem.acc.sg | purification | √sudh 3 ya (be pure) |
 | catutthaṃ | ordin | nt.acc.sg | the fourth | |
-| jhānaṃ | noun | nt.acc.sg | state of deep meditative calm | √jhā 3 ya (think, meditate) |
+| jhānaṃ | noun | nt.acc.sg | stage of meditation | √jhā 3 ya (think, meditate) |
 | upasampajja | verb | ger | entering | √pad 3 ya (go, step) |
 | viharati | verb | pr.3rd.sg | he dwells; abides | √har 1 a (live) |
 
-**With the abandoning of pleasure and pain, and with the passing away of joy and dejection already before, he dwells having entered into the fourth stage of meditation, which has no pleasure and no pain, (but) has purification of awareness due to equanimity.**
+**With the abandoning of pleasure and pain, and with the passing away of joy and dejection already before, he dwells having entered into the fourth stage of meditation, which has no pleasure and no pain, [but] has purification of awareness due to equanimity.**
 
 2. [MN91](https://s.dhamma.gift/mn/mn91/index.html)
    dvīsu mahāpurisalakkhaṇesu kaṅkhati vicikicchati n'ādhimuccati na sampasīdati, kos'ohite ca vatthaguyhe, pahūtajivhatāya ca.
@@ -540,17 +546,17 @@
 | \#\#purisassa | noun | masc.gen.sg | of a man | |
 | \#lakkhaṇesu | noun | nt.loc.pl | about, in regard to the auspicious marks | |
 | kaṅkhati | verb | pr.3rd.sg (+loc) | doubts, has doubt (about) | √kaṅkh 1 a (doubt) |
-| vicikicchati | verb | pr.3rd.sg | is uncertain (about) | vi√cit 8 cha (think, intend) |
-| n'ādhimuccati | sandhi | pr.3rd.sg | has not made up his mind (about); does not draw a definite conclusion (about); is not resolved (about) | |
+| vicikicchati | verb | pr.3rd.sg | is uncertain (about) | √cit 8 cha (think, intend) |
+| n'ādhimuccati | sandhi | | has not made up his mind (about); does not draw a definite conclusion (about); is not resolved (about) | |
 | \#na | ind | neg | not | |
-| \#adhimuccati | verb | pr.3rd.sg (+loc) | has made up his mind (about); inclines (to); is resolved (on) | adhi√muc 2 ya (release, free) |
+| \#adhimuccati | verb | pr.3rd.sg (+loc) | has made up his mind (about); inclines (to); is resolved (on) | √muc 2 ya (release, free) |
 | na | ind | neg | not | |
-| sampasīdati | verb | pr.3rd.sg | is settled (on); has made up one's mind (about); has faith (in); inclines (towards) | saṃ+pa√sad 1 a (sink, sit, settle) |
+| sampasīdati | verb | pr.3rd.sg | is settled (on); has made up one's mind (about); has faith (in); inclines (towards) | √sad 1 a (sink, sit, settle) |
 | kos'ohite | adj | nt.loc.sg | (in regard to, about what is) sheathed; enclosed | sattamī tappurisa |
 | \#kose | noun | masc.loc.sg | in a shell; sheath | |
-| \#ohite | pp | nt.loc.sg | hidden; confined within | ava√dhā 1 a (place, support) |
+| \#ohite | pp | nt.loc.sg | hidden; confined within | √dhā 1 a (place, support) |
 | ca | ind | conj | and | |
-| vatthaguyhe | noun (as adj) | nt.loc.sg | male genitals (lit: to be hidden in a cloth) | sattamī tappurisa \> bahubbīhi |
+| vatthaguyhe | noun (as adj) | nt.loc.sg | male genitals (lit. to be hidden in a cloth) | sattamī tappurisa > bahubbīhi |
 | \#vatthe | noun | nt.loc.sg | in a cloth | |
 | \#guyhe | ptp | nt.loc.sg | to be hidden (in); should be hidden (in) | |
 | pahūtajivhatāya | noun | fem.loc.sg | regarding the largeness of the tongue | kammadhāraya |
@@ -576,23 +582,23 @@
 | nigaṇṭhā | noun | masc.nom.pl | naked ascetics; Jains | |
 | satta | card | x.nom.pl | seven | |
 | ca | ind | conj | and | |
-| acelakā | noun | masc.nom.pl | naked ascetics (lit: unclothed); those for whom there are no clothes | kammadhāraya \> bahubbīhi |
-| \#na | ind | neg | not | |
+| acelakā | noun | masc.nom.pl | naked ascetics (lit. unclothed); those for whom there are no clothes | kammadhāraya > bahubbīhi |
+| \#na | prefix | neg | not | |
 | \#celakā | noun | masc.nom.pl | those for whom there are clothes | |
 | satta | card | x.nom.pl | seven | |
 | ca | ind | conj | and | |
-| ekasāṭakā | noun | masc.nom.pl | one-robe ascetics; those for whom there is one cloak | digu \> bahubbīhi |
+| ekasāṭakā | noun | masc.nom.pl | one-robe ascetics; those for whom there is one cloak | digu > bahubbīhi |
 | \#eka | card | masc. | one | |
 | \#sāṭakā | noun | masc.nom.pl | one cloak; outer garment | |
 | satta | card | x.nom.pl | seven | |
 | ca | ind | conj | and | |
-| paribbājakā | noun (agent) | masc.nom.pl | wandering ascetics (lit: those who go around) | |
+| paribbājakā | agent noun | masc.nom.pl | wandering ascetics (lit. those who go around) | |
 | parūḷhakacchanakhalomā | adj | masc.nom.pl | with long armpit hair, nails and body hair | kammadhāraya |
-| \#parūḷha | pp | masc. | long; overgrown | pa√ruh 1 a (ascend, grow) |
+| \#parūḷha | pp | masc. | long; overgrown | √ruh 1 a (ascend, grow) |
 | \#kacchanakhalomā | noun | masc.nom.pl | armpit hair, finger nails, and body hair | dvanda |
-| \#\#kaccha (ca) | noun | masc. | armpit hair [and] | |
-| \#\#nakha (ca) | noun | masc. | finger nails [and] | |
-| \#\#lomā (ca) | noun | masc.nom.pl | body hair [and] | |
+| \#\#kaccha [ca] | noun | masc. | armpit hair [and] | |
+| \#\#nakha [ca] | noun | masc. | finger nails [and] | |
+| \#\#lomā [ca] | noun | masc.nom.pl | body hair [and] | |
 | khārivividham'ādāya | sandhi | | carrying bundles of personal belongings on a pole | |
 | \#khārivividhaṃ | noun | nt.acc.sg | bundles of personal belongings on a pole | kammadhāraya |
 | \#\#khāri | noun | fem. | goods carried on a pole across the shoulders; lit. khāri measure | |
@@ -600,20 +606,20 @@
 | \#ādāya | verb | ger | carrying | |
 | bhagavato | noun | masc.gen.sg | the Blessed One | |
 | avidūre | ind | adv (+gen) | near to | |
-| atikkamanti | verb | pr.3rd.pl | pass by | ati√kam 1 a (go) |
+| atikkamanti | verb | pr.3rd.pl | pass by | √kam 1 a (go) |
 
-**Now on that occasion, seven dread-locked ascetics, seven Jains, seven naked ascetics, seven one-robe ascetics, and seven wandering ascetics, with long armpit hair, nails and body hair, and carrying bundles of personal belongings on a pole, passed by near to the Blessed One.**
+**Now on that occasion, seven dreadlocked ascetics, seven Jains, seven naked ascetics, seven one-robe ascetics, and seven wandering ascetics, with long armpit hair, nails and body hair, and carrying bundles of personal belongings on a pole, passed by near to the Blessed One.**
 
-[^18]: Although -ā is a permitted termination of the instrumental in the -a declension, usually the instrumental takes the ending in -ena. This can be classified as an ablative of cause. Cf. Wijesekara, para. 122: "This use of the abl. brings it into contact with the inst. which as we have seen elsewhere (§67) is also employed to denote reason or cause. Pāṇini has two parallel rules to that effect and Kaccāyana lays down the same rule in both cases, viz. 'hetvatthe' (291 & 277 hetu). [...] It may denote the cause proper, in which case it can be rendered by such expressions as "from", "through", "as a result of" or "in consequence of". e.g., āsavānaṃ khayā anāsavaṃ cetovimuttiṃ upasampajja A I.107; D III.102"
-[^19]: As bahubbīhi qual. jhānaṃ.
+[^37]: Although -ā is a permitted termination of the instrumental in the -a declension, usually the instrumental takes the ending in -ena. This can be classified as an ablative of cause. Cf. Wijesekara, para. 122: "This use of the abl. brings it into contact with the inst. which as we have seen elsewhere (§67) is also employed to denote reason or cause. Pāṇini has two parallel rules to that effect and Kaccāyana lays down the same rule in both cases, viz. 'hetvatthe' (291 & 277 hetu). [...] It may denote the cause proper, in which case it can be rendered by such expressions as "from", "through", "as a result of" or "in consequence of". e.g., āsavānaṃ khayā anāsavaṃ cetovimuttiṃ upasampajja A I.107; D III.102"
+[^38]: As bahubbīhi qual. jhānaṃ.
 
 4. [MN12](https://s.dhamma.gift/mn/mn12/index.html)
-   assosi kho āyasmā sāriputto sunakkhattassa licchaviputtassa vesāliyaṃ parisati evaṃ vācaṃ bhāsamānassa - natthi samaṇassa gotamassa uttarimanussadhammā alamariyañāṇadassanaviseso.
+   assosi kho āyasmā sāriputto sunakkhattassa licchaviputtassa vesāliyaṃ parisati evaṃ vācaṃ bhāsamānassa - n'atthi samaṇassa gotamassa uttarimanussadhammā alamariyañāṇadassanaviseso.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | assosi | verb | aor.3rd.sg | he heard | √su 4 ṇā (hear) |
-| kho | ind | - | truly | |
+| kho | ind | | truly | |
 | āyasmā | noun | masc.nom.sg | venerable | √i 1 a (come, go) |
 | sāriputto | noun | masc.nom.sg | Son of Sāri | |
 | sunakkhattassa | noun | masc.gen.sg (gen abs) | when Lucky Star | |
@@ -625,40 +631,42 @@
 | evaṃ | ind | adv | thus, like this | |
 | vācaṃ | noun | fem.acc.sg | talk, speech | √vac 1 a (say, speak) |
 | bhāsamānassa | prp | masc.gen.sg (gen abs) | when speaking | √bhās 1 a (speak) |
-| natthi | verb | pr.3rd.sg | there is not | √as 1 a (be) |
+| n'atthi | sandhi | | there is not | |
+| \#na | ind | neg | not | |
+| \#atthi | verb | pr.3rd.sg | is; exists | √as 1 a (be) |
 | samaṇassa | noun | masc.dat.sg | for the ascetic | √sam 3 ya (exert, strive) |
 | gotamassa | noun | masc.dat.sg | for Gotama | |
-| uttarimanussadhammā | noun | masc. | superhuman attainments | |
+| uttarimanussadhammā | noun | masc.abl.sg | beyond the human state; superhuman state | |
 | \#uttari | adj | | superior | |
-| \#manussadhammā | noun | masc. | human state | chaṭṭhī tappurisa |
+| \#manussadhammā | noun | masc.abl.sg | human state | chaṭṭhī tappurisa |
 | \#\#manussassa | noun | masc.gen.sg | of human | |
-| \#dhammā | noun | masc.nom.pl | states | √dhar 1 a (hold, carry, endure) |
-| alamariyañāṇadassanaviseso | noun | masc.nom.sg | distinctions of knowledge and vision worthy of the noble ones | |
+| \#\#dhammā | noun | masc.abl.sg | state | √dhar 1 a (hold, carry, endure) |
+| alamariyañāṇadassanaviseso | noun | masc.nom.sg | distinction of knowledge and vision worthy of the noble ones | |
 | \#alamariya | adj | | suitable for a noble person | catutthī tappurisa |
 | \#\#alaṃ | ind | emph (+dat) | suitable | |
 | \#\#ariyānaṃ | noun | masc.dat.pl | for noble persons | |
 | \#ñāṇadassanavisesa | noun | masc. | distinction in knowledge and vision | chaṭṭhī tappurisa |
 | \#\#ñāṇadassanassa | noun | nt.gen.sg | knowledge and vision | |
-| \#\#\#ñāṇa (+ca) | noun | nt. | knowledge | √ñā 5 nā (know) |
-| \#\#\#dassana (+ca) | noun | nt. | vision | √dis 1 a (see) |
+| \#\#\#ñāṇa [ca] | noun | nt. | knowledge | √ñā 5 nā (know) |
+| \#\#\#dassana [ca] | noun | nt. | vision | √dis 1 a (see) |
 | \#\#visesa | noun | masc. | distinction | √sis 8 \*e (remain, distinguish) |
 
-**Venerable Sāriputta heard when Lucky Star, the young Licchavi, was talking in the Vesālī assembly (saying), "The Ascetic Gotama has no super-powers, a distinction of knowledge and vision worthy of the noble ones."**
+**Venerable Sāriputta heard when Lucky Star, the young Licchavi, was talking in the Vesālī assembly [saying], "The Ascetic Gotama has no distinction of knowledge and vision worthy of the noble ones, beyond the human state."**
 
-**sāriputto \< sāriyā + putto (chaṭṭhī tappurisa)**
+**sāriputto < sāriyā + putto (chaṭṭhī tappurisa)**
 
-**sunakkhatta \< su + nakkhatta (kammadhāraya)**
+**sunakkhatta < su + nakkhatta (kammadhāraya)**
 
-**licchaviputta \< licchavīnaṃ + putta (chaṭṭhī tappurisa)**
+**licchaviputta < licchavīnaṃ + putta (chaṭṭhī tappurisa)**
 
-**uttarimanussadhamma \< uttari + manussadhamma (kammadhāraya)**
+**uttarimanussadhamma < uttari + manussadhamma (kammadhāraya)**
 
-**manussadhamma \< manussassa + dhamma (chaṭṭhī tappurisa)**
+**manussadhamma < manussassa + dhamma (chaṭṭhī tappurisa)**
 
-**ñāṇadassana \< ñāṇa ca dassana ca (dvanda)**
+**ñāṇadassana < ñāṇa ca dassana ca (dvanda)**
 
-**ñāṇadassanavisesa \< ñāṇadassanassa + visesa (chaṭṭhī tappurisa)**
+**ñāṇadassanavisesa < ñāṇadassanassa + visesa (chaṭṭhī tappurisa)**
 
-**alamariya \< alaṃ + ariya (catutthī tappurisa)**
+**alamariya < alaṃ + ariya (catutthī tappurisa)**
 
-**alamariyañāṇadassanavisesa \< alamariya + ñāṇadassanavisesa (kammadhāraya)**
+**alamariyañāṇadassanavisesa < alamariya + ñāṇadassanavisesa (kammadhāraya)**

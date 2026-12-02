@@ -23,8 +23,10 @@
 | |
 
 2. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
-   tato pāsādikaṃ āsi, gataṃ bhuttaṃ nisevitaṃ.
-   siniddhā teladhārāva, ahosi iriyāpatho.
+   tato pāsādikaṃ āsi,
+   gataṃ bhuttaṃ nisevitaṃ.
+   siniddhā teladhārāva,
+   ahosi iriyāpatho.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

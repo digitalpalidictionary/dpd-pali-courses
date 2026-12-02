@@ -400,8 +400,10 @@
 **They give up their former names and are known as "Buddha's sons."**
 
 3. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
-   mettaṃ ca sabbalokasmiṃ, mānasaṃ bhāvaye aparimāṇaṃ;
-   uddhaṃ adho ca tiriyaṃ ca, asambādhaṃ, averaṃ, asapattaṃ.
+   mettaṃ ca sabbalokasmiṃ,
+   mānasaṃ bhāvaye aparimāṇaṃ;
+   uddhaṃ adho ca tiriyaṃ ca,
+   asambādhaṃ, averaṃ, asapattaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -428,7 +430,8 @@
 **above, below and across; unobstructed, without enmity, without hostility.**
 
 4. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8) (simpl)
-   diṭṭhā vā ye ca adiṭṭhā, ye ca dūre vasanti avidūre,
+   diṭṭhā vā ye ca adiṭṭhā,
+   ye ca dūre vasanti avidūre,
    bhūtā vā sambhavaṃ esī vā
 
 | | | | | |
@@ -457,7 +460,10 @@
 **[Those] [who] have been born or [those] seeking birth.**
 
 5. [KHP7](https://s.dhamma.gift/kn/kp/index.html#kp7)
-   ayaṃ ca kho dakkhiṇā dinnā, saṅghamhi supatiṭṭhitā. dīgharattaṃ hitāya assa, ṭhānaso upakappati.
+   ayaṃ ca kho dakkhiṇā dinnā,
+   saṅghamhi supatiṭṭhitā.
+   dīgharattaṃ hitāya assa,
+   ṭhānaso upakappati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -497,8 +503,10 @@
 **[If after] [a monk] standing silently for the sake of [it] four times, five times, six times at the most, he should get that robe cloth produced, that is good.**
 
 7. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (simpl)
-   aññathā lokanāthamhi, tiṭṭhante puris'uttame.
-   iriyā āsi bhikkhūnaṃ, aññathā dāni dissati.
+   aññathā lokanāthamhi,
+   tiṭṭhante puris'uttame.
+   iriyā āsi bhikkhūnaṃ,
+   aññathā dāni dissati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -521,7 +529,10 @@
 **Conduct of the monks was different; now [it] is seen [to be] otherwise.**
 
 8. [DHP265](https://s.dhamma.gift/kn/dhp/index.html#dhp256)
-   yo ca sameti pāpāni, aṇuṃ thūlāni sabbaso, samitattā hi pāpānaṃ, samaṇo'ti pavuccati.
+   yo ca sameti pāpāni,
+   aṇuṃ thūlāni sabbaso,
+   samitattā hi pāpānaṃ,
+   samaṇo'ti pavuccati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -541,8 +552,10 @@
 **And he who completely calms evil deeds, [both] minute and large, is indeed called "an ascetic" because of calming evil deeds.**
 
 9. [SNP22](https://s.dhamma.gift/kn/snp/index.html#snp2.10)
-   uṭṭhahatha nisīdatha, ko attho supitena vo,
-   āturānaṃ hi kā niddā, sallaviddhānaṃ ruppataṃ.
+   uṭṭhahatha nisīdatha,
+   ko attho supitena vo,
+   āturānaṃ hi kā niddā,
+   sallaviddhānaṃ ruppataṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -586,8 +599,10 @@
 **O monk, truly you are at fault, you who so foolishly, so misguidedly, so unskilfully, unjustly, baselessly, untruthfully and falsely slandered Sāriputta.**
 
 11. [DHP201](https://s.dhamma.gift/kn/dhp/index.html#dhp197)
-    jayaṃ veraṃ pasavati, dukkhaṃ seti parājito,
-    upasanto sukhaṃ seti, hitvā jayaparājayaṃ.
+    jayaṃ veraṃ pasavati,
+    dukkhaṃ seti parājito,
+    upasanto sukhaṃ seti,
+    hitvā jayaparājayaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

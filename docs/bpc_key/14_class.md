@@ -654,7 +654,12 @@
 **Both unarisen taints do not arise and arisen taints are abandoned.**
 
 32. [SN1.28](https://s.dhamma.gift/sn/sn1/index.html#sn1.28)
-    hitvā agāraṃ pabbajitā, hitvā puttaṃ pasuṃ piyaṃ, hitvā rāgañca (rāgaṃ + ca) dosañca (dosaṃ + ca), avijjañca (avijjaṃ + ca) virājiya, khīṇ'āsavā arahanto, te lokasmiṃ anussukā.
+    hitvā agāraṃ pabbajitā,
+    hitvā puttaṃ pasuṃ piyaṃ,
+    hitvā rāgañca (rāgaṃ + ca) dosañca (dosaṃ + ca),
+    avijjañca (avijjaṃ + ca) virājiya,
+    khīṇ'āsavā arahanto,
+    te lokasmiṃ anussukā.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

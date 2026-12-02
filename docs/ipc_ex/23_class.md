@@ -4,7 +4,7 @@
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
-| eg. patiggaṇhāti | | | pati + √gah + ṇhā + ti / or classical: / √gah 6 (to grasp) + ṇhā \> gaṇhā / pati + gaṇhā + ti |
+| eg. patiggaṇhāti | | | pati + √gah + ṇhā + ti / or classical: / √gah 6 (to grasp) + ṇhā > gaṇhā / pati + gaṇhā + ti |
 | mamaccayena | | | |
 | accagamā | | | |
 | ajjhabhāsi | | | |
@@ -34,7 +34,7 @@
 
 **or the classic way:**
 
-**√gah 6 (to grasp) + ṇhā \> gaṇhā**
+**√gah 6 (to grasp) + ṇhā > gaṇhā**
 
 **pati + gaṇhā + mi**
 
@@ -131,7 +131,10 @@
 | |
 
 5. [DHP191](https://s.dhamma.gift/kn/dhp/index.html#dhp179)
-   dukkhaṃ **dukkhasamuppādaṃ**, dukkhassa ca **atikkamaṃ**, ariyañcaṭṭhaṅgikaṃ maggaṃ, **dukkhūpasamagāminaṃ**.
+   dukkhaṃ **dukkhasamuppādaṃ**,
+   dukkhassa ca **atikkamaṃ**,
+   ariyañcaṭṭhaṅgikaṃ maggaṃ,
+   **dukkhūpasamagāminaṃ**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -146,8 +149,10 @@
 | |
 
 6. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
-   **santussako** ca **subharo** ca, appakicco ca **sallahuka**vutti,
-   santindriyo ca nipako ca, **appagabbho** kulesu **ananugiddho**.
+   **santussako** ca **subharo** ca,
+   appakicco ca **sallahuka**vutti,
+   santindriyo ca nipako ca,
+   **appagabbho** kulesu **ananugiddho**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -168,8 +173,10 @@
 | |
 
 7. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
-   araññe rukkhamūlesu, kandarāsu guhāsu ca.
-   **vivekamanubrūhantā**, **vihaṃsu** tap**parāyaṇā**
+   araññe rukkhamūlesu,
+   kandarāsu guhāsu ca.
+   **vivekamanubrūhantā**,
+   **vihaṃsu** tap**parāyaṇā**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -365,7 +372,7 @@
 
 **or the classic way:**
 
-**√gah 6 (to grasp) + ṇhā \> gaṇhā**
+**√gah 6 (to grasp) + ṇhā > gaṇhā**
 
 **pati + gaṇhā + mi**
 
@@ -403,8 +410,10 @@
 | |
 
 2. [TH251](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
-   passāmi loke **sadhane** manusse, laddhāna vittaṃ na dadanti mohā.
-   luddhā dhanaṃ **sannicayaṃ** karonti, bhiyyova kāme **abhipatthayanti**.
+   passāmi loke **sadhane** manusse,
+   laddhāna vittaṃ na dadanti mohā.
+   luddhā dhanaṃ **sannicayaṃ** karonti,
+   bhiyyova kāme **abhipatthayanti**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -481,8 +490,10 @@
 | |
 
 6. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1)
-   yānīdha bhūtāni **samāgatāni**, bhummāni vā yāni va **antalikkhe**.
-   sabbeva bhūtā **sumanā** bhavantu, athopi **sakkacca** suṇantu bhāsitaṃ.
+   yānīdha bhūtāni **samāgatāni**,
+   bhummāni vā yāni va **antalikkhe**.
+   sabbeva bhūtā **sumanā** bhavantu,
+   athopi **sakkacca** suṇantu bhāsitaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -518,7 +529,10 @@
 | |
 
 8. [SN22.22](https://s.dhamma.gift/sn/sn22/index.html#sn22.22)
-   **nikkhipitvā** garuṃ bhāraṃ, aññaṃ bhāraṃ **anādiya**. **samūlaṃ** taṇham**abbuyha**, **nicchāto** **parinibbutoti**.
+   **nikkhipitvā** garuṃ bhāraṃ,
+   aññaṃ bhāraṃ **anādiya**.
+   **samūlaṃ** taṇham**abbuyha**,
+   **nicchāto** **parinibbutoti**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -535,7 +549,7 @@
 | |
 
 9. [SN20.10](https://s.dhamma.gift/sn/sn20/index.html#sn20.10)
-   atha kho so, bhikkhave, mudumūsi gocarāya **pakkāmi**. tamenaṃ biḷāro gahetvā sahasā **saṅkhāditvā** **ajjhohari**. tassa so mudumūsi antampi khādi, antaguṇampi khādi.
+   atha kho so, bhikkhave, mudumūsi gocarāya **pakkāmi**. tamenaṃ biḷāro gahetvā sahasā **asaṅkhāditvā** **ajjhohari**. tassa so mudumūsi antampi khādi, antaguṇampi khādi.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -550,7 +564,7 @@
 | biḷāro | | | | |
 | gahetvā | | | | |
 | sahasā | | | | |
-| saṅkhāditvā | | | | |
+| asaṅkhāditvā | | | | |
 | ajjhohari | | | | |
 | tassa | | | | |
 | so | | | | |

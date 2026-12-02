@@ -488,7 +488,8 @@
 | |
 
 2. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1) (simpl)
-   catūhi apāyehi ca vippamutto, cha ca abhiṭhānāni abhabbo kātuṃ
+   catūhi apāyehi ca vippamutto,
+   cha ca abhiṭhānāni abhabbo kātuṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -504,7 +505,10 @@
 | |
 
 3. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1)
-   ye ariyasaccāni vibhāvayanti, gambhīrapaññena sudesitāni. kiñ'c'āpi te honti bhusaṃ pamattā, na te bhavaṃ aṭṭhamaṃ ādiyanti.
+   ye ariyasaccāni vibhāvayanti,
+   gambhīrapaññena sudesitāni.
+   kiñ'c'āpi te honti bhusaṃ pamattā,
+   na te bhavaṃ aṭṭhamaṃ ādiyanti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -586,8 +590,10 @@
 | |
 
 7.  [SNP6](https://s.dhamma.gift/kn/snp/index.html#snp1.6)
-   iti h'etaṃ vijānāma, navamo so parābhavo.
-   dasamaṃ bhagavā brūhi. kiṃ parābhavato mukhaṃ?
+   iti h'etaṃ vijānāma,
+   navamo so parābhavo.
+   dasamaṃ bhagavā brūhi.
+   kiṃ parābhavato mukhaṃ?
 
 | | | | | |
 | --- | --- | --- | --- | --- |

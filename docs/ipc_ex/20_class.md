@@ -10,7 +10,7 @@
 | byāpādapadosaṃ | | | | |
 | pahāya | | | | |
 | abyāpannacitto | | | | |
-| cittaṃ | | | | |
+| citto | | | | |
 | viharati | | | | |
 | sabbapāṇabhūtahitānukampī | | | | |
 | |
@@ -35,7 +35,10 @@
 | |
 
 3. [DHP64](https://s.dhamma.gift/kn/dhp/index.html#dhp60)
-   yāvajīvampi ce bālo, paṇḍitaṃ payirupāsati, na so dhammaṃ vijānāti, dabbī sūparasaṃ yathā.
+   yāvajīvampi ce bālo,
+   paṇḍitaṃ payirupāsati,
+   na so dhammaṃ vijānāti,
+   dabbī sūparasaṃ yathā.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -70,7 +73,10 @@
 | |
 
 5. [DHP356](https://s.dhamma.gift/kn/dhp/index.html#dhp334)
-   tiṇadosāni khettāni, rāgadosā ayaṃ pajā, tasmā hi vītarāgesu, dinnaṃ hoti mahapphalaṃ.
+   tiṇadosāni khettāni,
+   rāgadosā ayaṃ pajā,
+   tasmā hi vītarāgesu,
+   dinnaṃ hoti mahapphalaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

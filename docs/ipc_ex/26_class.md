@@ -9,8 +9,10 @@
 **Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
 
 1. [SNP48](https://s.dhamma.gift/kn/snp/index.html#snp4.10)
-   patilīno akuhako, apihālu amaccharī,
-   appagabbho ajeguccho, pesuṇeyye ca no yuto.
+   patilīno akuhako,
+   apihālu amaccharī,
+   appagabbho ajeguccho,
+   pesuṇeyye ca no yuto.
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -27,7 +29,12 @@
 | |
 
 2. [AN5.37](https://s.dhamma.gift/an/an5/index.html#an5.37)
-   sukhassa dātā medhāvī, sukhaṃ so adhigacchati. āyuṃ datvā balaṃ vaṇṇaṃ, sukhañca paṭibhānakaṃ, dīghāyu yasavā hoti, yattha yatthūpapajjatīti.
+   sukhassa dātā medhāvī,
+   sukhaṃ so adhigacchati.
+   āyuṃ datvā balaṃ vaṇṇaṃ,
+   sukhañca paṭibhānakaṃ,
+   dīghāyu yasavā hoti,
+   yattha yatthūpapajjatīti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -219,8 +226,12 @@
 | |
 
 12. [DHP227](https://s.dhamma.gift/kn/dhp/index.html#dhp221)
-    porāṇametaṃ atula, netaṃ ajjatanāmiva,
-    nindanti tuṇhimāsīnaṃ, nindanti bahubhāṇinaṃ, mitabhāṇimpi nindanti, natthi loke anindito.
+    porāṇametaṃ atula,
+    netaṃ ajjatanāmiva,
+    nindanti tuṇhimāsīnaṃ,
+    nindanti bahubhāṇinaṃ,
+    mitabhāṇimpi nindanti,
+    natthi loke anindito.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -273,8 +284,10 @@
 | |
 
 15. [SNP7](https://s.dhamma.gift/kn/snp/index.html#snp1.7)
-    kodhano upanāhī ca, pāpamakkhī ca yo naro,
-    vipannadiṭṭhi māyāvī, taṃ jaññā vasalo iti.
+    kodhano upanāhī ca,
+    pāpamakkhī ca yo naro,
+    vipannadiṭṭhi māyāvī,
+    taṃ jaññā vasalo iti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

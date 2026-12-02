@@ -404,7 +404,8 @@
 | |
 
 4. [SN7.9](https://s.dhamma.gift/sn/sn7/index.html#sn7.9)
-   māno hi te brāhmaṇa khāribhāro, kodho dhūmo bhasmani mosavajjaṃ
+   māno hi te brāhmaṇa khāribhāro,
+   kodho dhūmo bhasmani mosavajjaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |

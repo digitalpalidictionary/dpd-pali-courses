@@ -328,7 +328,8 @@
 **[Is what is impermanent…fit to be regarded thus:] "This is mine, this I am, this is my self?" Certainly not, Venerable Sir.**
 
 18. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
-    saritvā pubbake yogī, tesaṃ vattaṃ anussaraṃ.
+    saritvā pubbake yogī,
+    tesaṃ vattaṃ anussaraṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -360,7 +361,8 @@
 **Monks, by considering the benefit of others, it is enough just to strive with heedfulness.**
 
 20. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
-    na ca khuddaṃ samācare kiñci, yena viññū pare upavadeyyuṃ.
+    na ca khuddaṃ samācare kiñci,
+    yena viññū pare upavadeyyuṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -459,7 +461,8 @@
 **Those monks in the training who dwell aspiring for the highest security from bondage, [who] have not reached their goal; for them my instruction is of this kind.**
 
 25. [DHP184](https://s.dhamma.gift/kn/dhp/index.html#dhp179)
-    na hi pabbajito paraṃ upaghātī, na samaṇo hoti paraṃ viheṭhayanto.
+    na hi pabbajito paraṃ upaghātī,
+    na samaṇo hoti paraṃ viheṭhayanto.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -692,8 +695,10 @@
 **(Internally, I have desire for sense pleasure)**
 
 2. [SNP16](https://s.dhamma.gift/kn/snp/index.html#snp2.4)
-   bahū devā manussā ca, maṅgalāni acintayuṃ,
-   ākaṅkhamānā sotthānaṃ, brūhi maṅgalam'uttamaṃ.
+   bahū devā manussā ca,
+   maṅgalāni acintayuṃ,
+   ākaṅkhamānā sotthānaṃ,
+   brūhi maṅgalam'uttamaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -755,8 +760,10 @@
 **Having heard from here, he does not tell there for a break of them; or having heard in such-and-such a place, he does not tell to these people for a schism of them.**
 
 5. [SN1.6](https://s.dhamma.gift/sn/sn1/index.html#sn1.6)
-   kati jāgarataṃ suttā, kati suttesu jāgarā.
-   katīhi rajaṃ ādeti, katīhi parisujjhati
+   kati jāgarataṃ suttā,
+   kati suttesu jāgarā.
+   katīhi rajaṃ ādeti,
+   katīhi parisujjhati
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -775,8 +782,10 @@
 **How many are sleeping when [others] are awake? How many are staying awake when [others] are sleeping? By how many does one grasp a defilement? By how many is one purified?**
 
 6. [DHP85](https://s.dhamma.gift/kn/dhp/index.html#dhp76)
-   appakā te manussesu, ye janā pāragāmino.
-   atha ayaṃ itarā pajā, tīraṃ eva anudhāvati.
+   appakā te manussesu,
+   ye janā pāragāmino.
+   atha ayaṃ itarā pajā,
+   tīraṃ eva anudhāvati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -797,7 +806,10 @@
 **Few among humans are those people who cross over, but the rest of the people only runs along the shore.**
 
 7. [DHP153](https://s.dhamma.gift/kn/dhp/index.html#dhp146)
-   anekajāti saṃsāraṃ[^5], sandhāvissaṃ anibbisaṃ, gahakāraṃ gavesanto, dukkhā jāti punappunaṃ.
+   anekajāti saṃsāraṃ[^5],
+   sandhāvissaṃ anibbisaṃ,
+   gahakāraṃ gavesanto,
+   dukkhā jāti punappunaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

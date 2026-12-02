@@ -235,7 +235,7 @@
 | mallesu | noun | masc.loc.pl | to/among the Mallas |
 | pakkamati | verb | pr.3rd.sg | he goes away/sets out |
 
-**We hear: [the Blessed One] sets out from the Kosalans to the Mallas (on tour).**
+**We hear: [the Blessed One] sets out from the Kosalans to the Mallas [on tour].**
 
 21. [MN133](https://s.dhamma.gift/mn/mn133/index.html) (simpl)
     dhārehi, bhikkhu, uddesaṃ ca vibhaṅgaṃ ca

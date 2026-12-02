@@ -145,7 +145,8 @@
 | |
 
 12. [SN2.8](https://s.dhamma.gift/sn/sn2/index.html#sn2.8) (simpl)
-    chinda sotaṃ parakkama, kāme panūda brāhmaṇa
+    chinda sotaṃ parakkama,
+    kāme panūda brāhmaṇa
 
 | | | | |
 | --- | --- | --- | --- |
@@ -308,7 +309,9 @@
 | |
 
 26. [MN86](https://s.dhamma.gift/mn/mn86/index.html) (simpl)
-    coro ahaṃ pure āsiṃ, aṅgulimālo vissuto … buddhaṃ saraṇaṃ āgamiṃ.
+    coro ahaṃ pure āsiṃ,
+    aṅgulimālo vissuto …
+    buddhaṃ saraṇaṃ āgamiṃ.
 
 | | | | |
 | --- | --- | --- | --- |
@@ -355,8 +358,10 @@
 ## Class 4 Extra
 
 1. [MN98](https://s.dhamma.gift/mn/mn98/index.html)
-   kassako kammunā **hoti**, sippiko **hoti** kammunā,
-   vāṇijo kammunā **hoti**, pessako **hoti** kammunā.
+   kassako kammunā **hoti**,
+   sippiko **hoti** kammunā,
+   vāṇijo kammunā **hoti**,
+   pessako **hoti** kammunā.
 
 | Pāli | POS | Grammar | English |
 | --- | --- | --- | --- |
@@ -375,7 +380,8 @@
 | |
 
 2. [DHP277](https://s.dhamma.gift/kn/dhp/index.html#dhp273)
-   nibbindati dukkhe esa maggo visuddhiyā
+   nibbindati dukkhe
+   esa maggo visuddhiyā
 
 | | | | |
 | --- | --- | --- | --- |

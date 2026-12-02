@@ -82,7 +82,8 @@
 
 7. **[SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)**
 
-ye keci pāṇabhūtā atthi, tasā **vā** thāvarā **vā** anavasesā
+ye keci pāṇabhūtā atthi,
+tasā **vā** thāvarā **vā** anavasesā
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -113,7 +114,9 @@ dve kassakā **bhātaro** hatā cattāro **ca** balibaddā
 
 9. [SN1.47](https://s.dhamma.gift/sn/sn1/index.html#sn1.47)
 
-ye dadanti upassayaṃ, tesaṃ **divā** **ca** **ratto** **ca**, **sadā** puññaṃ pavaḍḍhati
+ye dadanti upassayaṃ,
+tesaṃ **divā** **ca** **ratto** **ca**,
+**sadā** puññaṃ pavaḍḍhati
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -289,7 +292,10 @@ bhikkhū there sakkarissanti garuṃ karissanti mānessanti pūjessanti
 
 21. **[DHP279](https://s.dhamma.gift/kn/dhp/index.html#dhp273)**
 
-sabbe dhammā anattā iti, yadā paññāya passati, atha nibbindati dukkhe – esa maggo visuddhiyā
+sabbe dhammā anattā iti,
+yadā paññāya passati,
+atha nibbindati dukkhe –
+esa maggo visuddhiyā
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -371,7 +377,8 @@ bhikkhū hirimanto bhavissanti, ottappino bhavissanti, satimanto bhavissanti, pa
 
 26. **[SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)**
 
-sukhino vā khemino hontu, sabbe sattā bhavantu sukhit'attā
+sukhino vā khemino hontu,
+sabbe sattā bhavantu sukhit'attā
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -445,7 +452,8 @@ na bāhuṃ pacālakaṃ antaraghare nisīdissāmi
 
 31. **[SN21.10](https://s.dhamma.gift/sn/sn21/index.html#sn21.10) (simpl)**
 
-sabbābhibhuṃ sabbaviduṃ sumedhaṃ, taṃ naraṃ ekavihārī iti ahaṃ brūmi
+sabbābhibhuṃ sabbaviduṃ sumedhaṃ,
+taṃ naraṃ ekavihārī iti ahaṃ brūmi
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -463,7 +471,8 @@ sabbābhibhuṃ sabbaviduṃ sumedhaṃ, taṃ naraṃ ekavihārī iti ahaṃ br
 ## Class 6 Extra
 
 1. [SNP16](https://s.dhamma.gift/kn/snp/index.html#snp2.4) (simpl)
-   mātāpitu upaṭṭhānaṃ, puttassa ca dārassa saṅgaho[^11]
+   mātāpitu upaṭṭhānaṃ,
+   puttassa ca dārassa saṅgaho[^11]
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -476,7 +485,8 @@ sabbābhibhuṃ sabbaviduṃ sumedhaṃ, taṃ naraṃ ekavihārī iti ahaṃ br
 | |
 
 2. [MN131](https://s.dhamma.gift/mn/mn131/index.html) (simpl)
-   ajja eva ātappaṃ karohi, ko jānāti maraṇaṃ suve
+   ajja eva ātappaṃ karohi,
+   ko jānāti maraṇaṃ suve
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -544,7 +554,10 @@ sabbābhibhuṃ sabbaviduṃ sumedhaṃ, taṃ naraṃ ekavihārī iti ahaṃ br
 | |
 
 6. [DHP76](https://s.dhamma.gift/kn/dhp/index.html#dhp76) (simpl)
-   nidhīnaṃ va pavattāraṃ, vajjadassinaṃ niggayhavādiṃ medhāviṃ paṇḍitaṃ bhajāhi
+   nidhīnaṃ va pavattāraṃ,
+   vajjadassinaṃ
+   niggayhavādiṃ medhāviṃ
+   paṇḍitaṃ bhajāhi
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -559,7 +572,10 @@ sabbābhibhuṃ sabbaviduṃ sumedhaṃ, taṃ naraṃ ekavihārī iti ahaṃ br
 | |
 
 7. [SN7.15](https://s.dhamma.gift/sn/sn7/index.html#sn7.15) (simpl)
-   mātari pitari ca, atho jeṭṭhamhi bhātari. ācariye ca, tesu na mānaṃ karohi.
+   mātari pitari ca,
+   atho jeṭṭhamhi bhātari.
+   ācariye ca,
+   tesu na mānaṃ karohi.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

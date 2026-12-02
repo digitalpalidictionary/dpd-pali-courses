@@ -280,7 +280,8 @@
 **Because of that he would obtain gladness, he would experience pleasure.**
 
 21. [MN131](https://s.dhamma.gift/mn/mn131/index.html)
-    atītaṃ n'ānvāgameyya, nappaṭikaṅkhe anāgataṃ.
+    atītaṃ n'ānvāgameyya,
+    nappaṭikaṅkhe anāgataṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -480,8 +481,10 @@
 **And if there might be some or other reason for that monk for going to see an army…**
 
 4. [UD69](https://s.dhamma.gift/kn/ud/index.html#ud7.9)
-   kiṃ kareyya udapānena, āpā ce sabbadā siyuṃ,
-   taṇhāya mūlato chetvā, kissa pariyesanaṃ care?
+   kiṃ kareyya udapānena,
+   āpā ce sabbadā siyuṃ,
+   taṇhāya mūlato chetvā,
+   kissa pariyesanaṃ care?
 
 | | | | | |
 | --- | --- | --- | --- | --- |

@@ -204,8 +204,10 @@
 | |
 
 13. [DHP87](https://s.dhamma.gift/kn/dhp/index.html#dhp76) (simpl)
-    kaṇhaṃ dhammaṃ vippahāya, sukkaṃ bhāve paṇḍito,
-    okā anokaṃ āgamma, viveke yattha dūramaṃ.
+    kaṇhaṃ dhammaṃ vippahāya,
+    sukkaṃ bhāve paṇḍito,
+    okā anokaṃ āgamma,
+    viveke yattha dūramaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -483,7 +485,10 @@
 ## Class 8 Extra
 
 1. [DHP88](https://s.dhamma.gift/kn/dhp/index.html#dhp76)
-   tatra abhiratiṃ iccheyya, hitvā kāme akiñcano, pariyodapeyya attānaṃ, cittaklesehi paṇḍito.
+   tatra abhiratiṃ iccheyya,
+   hitvā kāme akiñcano,
+   pariyodapeyya attānaṃ,
+   cittaklesehi paṇḍito.
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -546,8 +551,10 @@
 | |
 
 4. [SNP56](https://s.dhamma.gift/kn/snp/index.html#snp5.2)
-   yattha nāmaṃ ca rūpaṃ ca asesaṃ uparujjhati,
-   viññāṇassa nirodhena, ettha etaṃ uparujjhati.
+   yattha nāmaṃ ca rūpaṃ ca
+   asesaṃ uparujjhati,
+   viññāṇassa nirodhena,
+   ettha etaṃ uparujjhati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -566,7 +573,9 @@
 | |
 
 5. [SNP16](https://s.dhamma.gift/kn/snp/index.html#snp2.4)
-   etādisāni katvāna, sabbattha aparājitā, sabbattha sotthiṃ gacchanti
+   etādisāni katvāna,
+   sabbattha aparājitā,
+   sabbattha sotthiṃ gacchanti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -599,7 +608,10 @@
 | |
 
 7. [DHP284](https://s.dhamma.gift/kn/dhp/index.html#dhp273)
-   yāva hi vanatho na chijjati, aṇumatto api narassa nārisu, paṭibaddhamano eva tāva so, vaccho khīrapako va mātari.
+   yāva hi vanatho na chijjati,
+   aṇumatto api narassa nārisu,
+   paṭibaddhamano eva tāva so,
+   vaccho khīrapako va mātari.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

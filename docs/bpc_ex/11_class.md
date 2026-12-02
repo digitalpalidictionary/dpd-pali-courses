@@ -59,7 +59,10 @@
 | |
 
 5. [ITI111](https://s.dhamma.gift/kn/iti/index.html)
-   **āraddhaṃ** hoti vīriyaṃ **asallīnaṃ**, **upaṭṭhitā** sati **asammuṭṭhā**, **passaddho** kāyo **asāraddho**, **samāhitaṃ** cittaṃ **ekaggaṃ**
+   **āraddhaṃ** hoti vīriyaṃ **asallīnaṃ**,
+   **upaṭṭhitā** sati **asammuṭṭhā**,
+   **passaddho** kāyo **asāraddho**,
+   **samāhitaṃ** cittaṃ **ekaggaṃ**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -452,7 +455,10 @@
 ## Class 11 Extra
 
 1. [DHP12](https://s.dhamma.gift/kn/dhp/index.html#dhp1) (simpl)
-   sāraṃ ca sārato ñatvā, asāraṃ ca asārato, te sāraṃ adhigacchanti, sammāsaṅkappe gocarā.[^14]
+   sāraṃ ca sārato ñatvā,
+   asāraṃ ca asārato,
+   te sāraṃ adhigacchanti,
+   sammāsaṅkappe gocarā.[^14]
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -536,8 +542,10 @@
 | |
 
 4. [SN6.2](https://s.dhamma.gift/sn/sn6/index.html#sn6.2)
-   ye ca atītā sambuddhā, ye ca buddhā anāgatā.
-   yo ca eta’r’ahi sambuddho, bahunnaṃ sokanāsano.
+   ye ca atītā sambuddhā,
+   ye ca buddhā anāgatā.
+   yo ca eta’r’ahi sambuddho,
+   bahunnaṃ sokanāsano.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -558,7 +566,10 @@
 | |
 
 5. [DHP86](https://s.dhamma.gift/kn/dhp/index.html#dhp76) (simpl)
-   ye ca kho sammā-akkhāte dhamme dhammaṃ anuvattino, te janā pāraṃ essanti, maccuno dheyyaṃ suduttaraṃ.
+   ye ca kho sammā-akkhāte
+   dhamme dhammaṃ anuvattino,
+   te janā pāraṃ essanti,
+   maccuno dheyyaṃ suduttaraṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -580,7 +591,10 @@
 | |
 
 6. [SNP16](https://s.dhamma.gift/kn/snp/index.html#snp2.4)
-   phuṭṭhassa lokadhammehi, cittaṃ yassa na kampati. asokaṃ virajaṃ khemaṃ, etaṃ maṅgalam’uttamaṃ.
+   phuṭṭhassa lokadhammehi,
+   cittaṃ yassa na kampati.
+   asokaṃ virajaṃ khemaṃ,
+   etaṃ maṅgalam’uttamaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -599,7 +613,8 @@
 | |
 
 7. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
-    **sakko** **ujū** ca **suhujū** ca **suvaco** c’assa **mudu** **anatimānī**
+    **sakko** **ujū** ca **suhujū** ca
+    **suvaco** c’assa **mudu** **anatimānī**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
