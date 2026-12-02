@@ -2,6 +2,10 @@
 
 | Pāḷi | POS | Meaning | Root | Construction | Pattern | cl. |
 | --- | --- | --- | --- | --- | --- | --- |
+| esānaṃ 2 | pron | of these; their |  | ima > esa + ānaṃ | ima pron | 0 |
+| jīvitasaṅkhāra 1 | masc | will to live; intention to live |  | jīvita + saṅkhāra | a masc | 0 |
+| sakyā | masc | people of Sakya; Sakyans | √sak 4 uṇā (be able, be powerful) | √sak + ya + ā | a masc pl | 0 |
+| uṇṇānābhi | masc |  |  | uṇṇā uṇṇanābhi | i masc | 0 |
 | abhisamaya | masc | complete comprehension (of); total understanding (of); completely getting (of); breakthrough (to) | √i 1 a (come, go) | abhi + saṃ + √i > ay + *a | a masc | 2 |
 | adhigama 2 | masc | attainment; achievement; realization (of) | √gam 1 a (go) | adhi + √gam + a | a masc | 2 |
 | akkosa | masc | verbal abuse; insult; name-calling | √kus 1 *a (call, insult) | ā + √kus > kos + *a | a masc | 2 |
@@ -65,6 +69,7 @@
 | nirodha | masc | ending; cessation; termination; finishing (of) | √rudh 2 ṃa (obstruct) | ni + √rudh > rodh + *a | a masc | 2 |
 | nissaya 2 | masc | (vinaya) formal dependence on a teacher | √si 1 a (depend on, associate with) | ni + √si > say + *a | a masc | 2 |
 | nīvaraṇa 1 | masc | obstacle; obstruction; barrier; hindrance | √var 1 a (cover, dress, restrain) | ni > nī + √var + *aṇa | a masc | 2 |
+| pabhava 1 | masc | source; origin; cause; coming into being | √bhū 1 a (be, become) | pa + √bhū > bhav + *a | a masc | 2 |
 | pamāda 1 | masc | carelessness; negligence; heedlessness | √mad 3 ya (be mad, be intoxicated) | pa + √mad > mād + *a | a masc | 2 |
 | papañca | masc | various opinions; proliferation; endless conceptualization | √pañc 8 *e (expand, spread) | pa + √pañc + a | a masc | 2 |
 | paribbājaka | masc | homeless spiritual seeker; wandering ascetic | √vaj 1 a (go on) | pari + √vaj > baj > bāj + *aka | a masc | 2 |
@@ -144,6 +149,7 @@
 | abhivaḍḍhati | pr | increases more and more; surpasses; outgrows | √vaḍḍh 1 a (grow, increase) | abhi + vaḍḍha + ti | ati pr | 3 |
 | acchādeti 1.1 | pr | dresses; clothes; gives clothes (to) | √chad 8 *e (cover, conceal) | ā + chāde + ti | eti pr | 3 |
 | adhigacchati 1 | pr | gets; finds; acquires; obtains | √gam 1 a (go) | adhi + gaccha + ti | ati pr | 3 |
+| anucaṅkamati 2 | pr |  | √kam 1 a (go) | anu + caṅkama + | ati pr | 3 |
 | anussarati 1.1 | pr | remembers; recollects; bears in mind | √sar 1 a (remember) | anu + sara + ti | ati pr | 3 |
 | anuyuñjati 2 | pr | indulges (in); is addicted (to) | √yuj 2 ṃa (yoke, join) | anu + yuñja + ti | ati pr | 3 |
 | bhajati 1.1 | pr | associates; keeps company (with) | √bhaj 1 a (associate, keep company) | bhaja + ti | ati pr | 3 |
@@ -171,6 +177,7 @@
 | neti 1.1 | pr | leads; carries away; takes away | √nī 1 a (lead, carry) | ne + ti | eti pr | 3 |
 | nibbindati 1 | pr | is disenchanted (with); is disinterested (in); is disillusioned (by); loses interest (in); is dispassionate (towards) | √vid 2 ṃa (feel, like) | nī + vinda + ti | ati pr | 3 |
 | nisīdati 1 | pr | sits (on); sits down (in) | √sad 1 a (sink, sit, settle) | ni + sīda + ti | ati pr | 3 |
+| niyyādeti 1 | pr | hands over; delivers; returns (something to) | √yat 8 *e (arrange, hand over) | nī + yāde + ti | eti pr | 3 |
 | okirati | pr | sprinkles; scatters down (onto) | √kir 1 a (scatter, sprinkle) | ava + kira + ti | ati pr | 3 |
 | paggaṇhāti 2 | pr | holds out; raises up | √gah 6 ṇhā (grasp) | pa + gaṇhā + ti | āti pr | 3 |
 | pajahati | pr | gives up; abandons; lets go (of); releases | √hā 1 a (abandon) | pa + jaha + ti | ati pr | 3 |
@@ -213,6 +220,7 @@
 | āmantayati 1 | pr | tells; informs; advises | √mant 8 *aya (counsel, invite) | ā + mantaya + ti | ati pr | 3 |
 | āpajjati 2 | pr | arouses; exhibits; produces; brings into being | √pad 3 ya (go, step) | ā + pajja + ti | ati pr | 3 |
 | āpajjati 5 | pr | causes; effects | √pad 3 ya (go, step) | ā + pajja + ti | ati pr | 3 |
+| āvahāti | pr | brings; confers; is conducive (to); procures | √vah 1 a (carry, bring) | ā + vaha + ti | āti pr | 3 |
 | ḍeti | pr | flies; flies up | √ḍi 1 a (fly) | ḍe + ti | eti pr | 3 |
 | abhinandi 1 | aor | delighted (in); was pleased (with); approved (of); was happy (with); relished | √nand 1 a (delight, enjoy) | abhi + √nand + i | i aor | 4 |
 | abhāsi 1.1 | aor | spoke; said | √bhās 1 a (speak) | a + √bhās + i | i aor isuṃ | 4 |
@@ -325,6 +333,7 @@
 | satthar 1 | masc | master; teacher | √sās 1 a (order, instruct) | √sās + tar | ar masc | 6 |
 | suve | ind | tomorrow |  |  |  | 6 |
 | sīlavant | adj | virtuous; ethical; moral | √sīl 1 a (conduct oneself) | √sīl + a + vant | ant adj | 6 |
+| veḷuvant | adj | full of bamboo; with plentiful bamboo |  | veḷu + vant | ant adj | 6 |
 | vidū 1 | adj | wise; knowing; understanding | √vid 1 a (know) | √vid + ū | ū adj | 6 |
 | viññū 1 | adj | wise; intelligent; discerning; knowledgeable | √ñā 5 nā (know) | vi + √ñā + ū | ū adj | 6 |
 | vā 1 | ind | or; either or |  |  |  | 6 |

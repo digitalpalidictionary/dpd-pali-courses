@@ -2,6 +2,10 @@
 
 | Pāḷi | POS | Meaning | Root | Construction | Pattern | cl. |
 | --- | --- | --- | --- | --- | --- | --- |
+| esānaṃ 2 | pron | of these; their |  | ima > esa + ānaṃ | ima pron | 0 |
+| jīvitasaṅkhāra 1 | masc | will to live; intention to live |  | jīvita + saṅkhāra | a masc | 0 |
+| sakyā | masc | people of Sakya; Sakyans | √sak 4 uṇā (be able, be powerful) | √sak + ya + ā | a masc pl | 0 |
+| uṇṇānābhi | masc |  |  | uṇṇā uṇṇanābhi | i masc | 0 |
 | adhigama 2 | masc | attainment; achievement; realization (of) | √gam 1 a (go) | adhi + √gam + a | a masc | 2 |
 | anusaya | masc | underlying tendency (to); inherent inclination (to); dormant disposition (towards); propensity (to) | √sī 1 a (lie, sleep) | anu + √sī > say + *a | a masc | 2 |
 | attha 2.1 | masc | need; want (for) | √atth 8 *aya (wish for) | √atth + a | a masc | 2 |
@@ -36,6 +40,7 @@
 | nirodha | masc | ending; cessation; termination; finishing (of) | √rudh 2 ṃa (obstruct) | ni + √rudh > rodh + *a | a masc | 2 |
 | nissaya 2 | masc | (vinaya) formal dependence on a teacher | √si 1 a (depend on, associate with) | ni + √si > say + *a | a masc | 2 |
 | nīvaraṇa 1 | masc | obstacle; obstruction; barrier; hindrance | √var 1 a (cover, dress, restrain) | ni > nī + √var + *aṇa | a masc | 2 |
+| pabhava 1 | masc | source; origin; cause; coming into being | √bhū 1 a (be, become) | pa + √bhū > bhav + *a | a masc | 2 |
 | papañca | masc | various opinions; proliferation; endless conceptualization | √pañc 8 *e (expand, spread) | pa + √pañc + a | a masc | 2 |
 | parideva | masc | wailing; crying; lamentation | √dev 1 a (lament) | pari + √dev + a | a masc | 2 |
 | patta 1.1 | masc | bowl; alms bowl; begging bowl | √pā 1 a (drink) | √pā + ta | a masc | 2 |

@@ -2,6 +2,10 @@
 
 | Pāḷi | POS | Meaning | Root | Construction | Pattern | cl. |
 | --- | --- | --- | --- | --- | --- | --- |
+| esānaṃ 2 | pron | of these; their |  | ima > esa + ānaṃ | ima pron | 0 |
+| jīvitasaṅkhāra 1 | masc | will to live; intention to live |  | jīvita + saṅkhāra | a masc | 0 |
+| sakyā | masc | people of Sakya; Sakyans | √sak 4 uṇā (be able, be powerful) | √sak + ya + ā | a masc pl | 0 |
+| uṇṇānābhi | masc |  |  | uṇṇā uṇṇanābhi | i masc | 0 |
 | abhisamaya | masc | complete comprehension (of); total understanding (of); completely getting (of); breakthrough (to) | √i 1 a (come, go) | abhi + saṃ + √i > ay + *a | a masc | 2 |
 | abhisanda | masc | outcome; outflow; stream | √sand 1 a (flow) | abhi + √sand + a | a masc | 2 |
 | accaya 3 | masc | fault; offence; transgression | √i 1 a (come, go) | ati > aty > acc + √i > ay + *a | a masc | 2 |
@@ -119,6 +123,7 @@
 | ogha 1 | masc | (of water) flood; deluge; torrent |  |  | a masc | 2 |
 | ogha 2 | masc | (of defilements) deluge; inundation; torrent |  |  | a masc | 2 |
 | oka 1.1 | masc | home; abode | √uc 3 ya (comfort) | √uc > ok + *a | a masc | 2 |
+| pabhava 1 | masc | source; origin; cause; coming into being | √bhū 1 a (be, become) | pa + √bhū > bhav + *a | a masc | 2 |
 | paccaya 1 | masc | support; requisite; necessity | √i 1 a (come, go) | pati > paty > pacc + √i > ay + *a | a masc | 2 |
 | paccaya 3 | masc | cause; reason; supporting condition; requirement (for) | √i 1 a (come, go) | pati > paty > pacc + √i > ay + *a | a masc | 2 |
 | paccūsa | masc | before dawn; early morning |  | pati > paty > pacc + usa > ūsa + *a | a masc | 2 |
@@ -270,6 +275,7 @@
 | abhivaḍḍhati | pr | increases more and more; surpasses; outgrows | √vaḍḍh 1 a (grow, increase) | abhi + vaḍḍha + ti | ati pr | 3 |
 | acchādeti 1.1 | pr | dresses; clothes; gives clothes (to) | √chad 8 *e (cover, conceal) | ā + chāde + ti | eti pr | 3 |
 | adhigacchati 1 | pr | gets; finds; acquires; obtains | √gam 1 a (go) | adhi + gaccha + ti | ati pr | 3 |
+| anucaṅkamati 2 | pr |  | √kam 1 a (go) | anu + caṅkama + | ati pr | 3 |
 | anudhāvati 1 | pr | runs along; sprints along | √dhāv 1 a (run, flow) | anu + dhāva + ti | ati pr | 3 |
 | anulometi 2 | pr | regulates; settles; balances |  | anu + loma + e + ti | eti pr | 3 |
 | anumodati 1 | pr | approves (of); appreciates; applauds; is pleased (by) | √mud 1 *a (be soft, be happy) | anu + moda + ti | ati pr | 3 |
@@ -322,6 +328,7 @@
 | nikkhipati 2 | pr | puts down; places down; lays down | √khip 1 a (throw) | ni + khipa + ti | ati pr | 3 |
 | nikkhipati 3 | pr | sets aside; lays aside; keeps; saves; stores (something in) | √khip 1 a (throw) | ni + khipa + ti | ati pr | 3 |
 | nisīdati 1 | pr | sits (on); sits down (in) | √sad 1 a (sink, sit, settle) | ni + sīda + ti | ati pr | 3 |
+| niyyādeti 1 | pr | hands over; delivers; returns (something to) | √yat 8 *e (arrange, hand over) | nī + yāde + ti | eti pr | 3 |
 | obhāsati 1.1 | pr | speaks coarsely; speaks suggestively; talks rudely; talks dirty (to) | √bhās 1 a (speak) | ava + bhāsa + ti | ati pr | 3 |
 | okantati | pr | cuts off; carves off; saws off | √kat 2 ṃa (cut) | ava + kanta + ti | ati pr | 3 |
 | okirati | pr | sprinkles; scatters down (onto) | √kir 1 a (scatter, sprinkle) | ava + kira + ti | ati pr | 3 |
@@ -433,6 +440,7 @@
 | āpajjati 2 | pr | arouses; exhibits; produces; brings into being | √pad 3 ya (go, step) | ā + pajja + ti | ati pr | 3 |
 | āpajjati 5 | pr | causes; effects | √pad 3 ya (go, step) | ā + pajja + ti | ati pr | 3 |
 | ārabhati 1.1 | pr | begins; starts; undertakes; arouses oneself; makes an effort (to) | √rabh 1 a (begin) | ā + rabha + ti | ati pr | 3 |
+| āvahāti | pr | brings; confers; is conducive (to); procures | √vah 1 a (carry, bring) | ā + vaha + ti | āti pr | 3 |
 | ḍeti | pr | flies; flies up | √ḍi 1 a (fly) | ḍe + ti | eti pr | 3 |
 | abbhācikkhi | aor | misrepresented; slandered; falsely accused | √cikkh 1 a (show, tell) | abhi > abhy > abbh + ā + √cikkh + i | i aor | 4 |
 | abhaṇi | aor | spoke; recited | √bhaṇ 1 a (talk, speak) | a + √bhaṇ + i | i aor | 4 |
@@ -620,6 +628,7 @@
 | sīlavant | adj | virtuous; ethical; moral | √sīl 1 a (conduct oneself) | √sīl + a + vant | ant adj | 6 |
 | upasaṅkamitar 1 | masc | visitor; guest | √kam 1 a (go) | upa + saṃ + √kam + itar | ar masc | 6 |
 | vajjavant | adj | at fault; in error; with mistakes | √vajj 8 *e (turn, avoid) | √vajj + ya + vant | ant adj | 6 |
+| veḷuvant | adj | full of bamboo; with plentiful bamboo |  | veḷu + vant | ant adj | 6 |
 | vidū 1 | adj | wise; knowing; understanding | √vid 1 a (know) | √vid + ū | ū adj | 6 |
 | viññū 1 | adj | wise; intelligent; discerning; knowledgeable | √ñā 5 nā (know) | vi + √ñā + ū | ū adj | 6 |
 | viññū 2 | masc | wise person; sage; knowledgeable man; intelligent person | √ñā 5 nā (know) | vi + √ñā + ū | ū masc | 6 |
@@ -736,6 +745,7 @@
 | ettha 1 | ind | here; in this place; in this case; in this regard |  | ima + ttha |  | 8 |
 | gahetvā 1 | abs | having taken; having held | √gah 6 ṇhā (grasp) | gahe + tvā |  | 8 |
 | gahetvā 5 | abs | having arrested; having taken prisoner | √gah 6 ṇhā (grasp) | gahe + tvā |  | 8 |
+| gāhetvā 2 | abs |  | √gah 6 *e (grasp) |  |  | 8 |
 | hiri 1 | fem | conscience; sense of right and wrong; scruples; (comm) originating from inside | √hir 3 ya (be ashamed) | √hir + i | i fem | 8 |
 | hitvā | abs | having left; having left behind; having abandoned | √hā 1 a (abandon) | √hā + itvā |  | 8 |
 | idha 1 | ind | here; now; in this world |  | ima + dha |  | 8 |
@@ -755,12 +765,14 @@
 | nati | fem | inclination; tendency; bent; bias | √nam 1 a (bend) | √nam + ti | i fem | 8 |
 | nisajja | ger | sitting down; having sat | √sad 1 a (sink, sit, settle) | ni + √sad + ya |  | 8 |
 | nissāya 1 | ger | leaning (on); depending (on); being supported (by) | √si 1 a (depend on, associate with) | ni + √si > sāy + *ya |  | 8 |
+| niyyādetvā 1 | abs | having handed over; having given (something to) | √yat 8 *e (arrange, hand over) | nī + yāde + tvā |  | 8 |
 | niyyātetvā 1 | abs | having handed over; having delivered; having returned | √yat 8 *e (arrange, hand over) | nī + yāte + tvā |  | 8 |
 | nārī | fem | woman |  | nara > nāra + *ī | ī fem | 8 |
 | paggahetvā 2 | abs | having raised up; having lifted up | √gah 6 ṇhā (grasp) | pa + gahe + tvā |  | 8 |
 | passaddhi | fem | calm; tranquillity; peace; stillness; serenity | √sambh 1 a (be calm, be confident) | pa + √sambh > sabh + ti | i fem | 8 |
 | patvā 1 | abs | having reached; having arrived (at) | √ap 4 uṇā (reach, attain) | pa + √ap + tvā |  | 8 |
 | paṇidhāya 1 | ger | guiding; directing; determining; setting | √dhā 1 a (place, support) | pa + ni + √dhā + ya |  | 8 |
+| paṇidhāya 2 | ger | intending; planning | √dhā 1 a (place, support) | pa + ni + √dhā + ya |  | 8 |
 | paṭicca 1 | ger | dependent; depending (on); contingent (upon); relying (on); because (of); supported (by); on account (of); grounded (on) | √i 1 a (come, go) | pati + √i + tya |  | 8 |
 | paṭiggahetvā 2 | abs | having received; having accepted | √gah 6 ṇhā (grasp) | pati + gahe + tvā |  | 8 |
 | paṭissutvā | abs | having agreed (with); having responded in agreement (to); having assented (to) | √su 4 ṇā (hear) | pati + √su + tvā |  | 8 |
@@ -795,6 +807,7 @@
 | tattha 2 | ind | in that regard; in that case; regarding that matter |  | ta + ttha |  | 8 |
 | therī | fem | senior nun; nun of ten years standing | √ṭhā 1 a (stand) | √ṭhā > thā + ira + ī | ī fem | 8 |
 | uggahetvā 2 | abs | having learned; having memorized | √gah 6 ṇhā (grasp) | ud + gahe + tvā |  | 8 |
+| upagamma 1 | ger | coming to; approaching | √gam 1 a (go) | upa + √gam + ya |  | 8 |
 | upasampajja 1 | ger | arriving at; attaining; having reached | √pad 3 ya (go, step) | upa + saṃ + √pad + ya |  | 8 |
 | upasaṅkamitvā | abs | having approached; having gone; having drawn near (to) | √kam 1 a (go) | upa + saṃ + √kam + itvā |  | 8 |
 | uṭṭhāya | ger | rising; emerging; getting up (from) | √ṭhā 1 a (stand) | ud + √ṭhā + ya |  | 8 |
@@ -907,6 +920,7 @@
 | loṇa 2 | nt | sea-salt; brine |  |  | a nt | 9 |
 | manāpa 2 | nt | pleasant experience; something nice |  |  | a nt | 9 |
 | maraṇa | nt | death; dying | √mar 1 a (die) | √mar + aṇa | a nt | 9 |
+| marituṃ | inf | to die | √mar 1 a (die) | √mar + ituṃ |  | 9 |
 | maṃsa 1 | nt | meat; flesh |  |  | a nt | 9 |
 | maṅgala 1 | nt | what is auspicious; blessing; good omen; prosperity | √maṅg 1 a (be auspicious) | √maṅg + ala | a nt | 9 |
 | maṇḍana | nt | adorning; embellishing; beautifying oneself | √maṇḍ 1 a (adorn) | √maṇḍ + ana | a nt | 9 |
@@ -968,6 +982,7 @@
 | somanassa | nt | (mental) pleasure; happiness; gladness; joy; positive state of mind | √man 3 ya (think) | su > so + √man + as + *ya | a nt | 9 |
 | soracca | nt | kindness; gentleness; compassion; (comm) good virtue | √ram 1 a (delight, please) | su > so + √ram + ta + *ya | a nt | 9 |
 | sotthāna | nt | safety; sanctuary; well-fare; well-being; blessing | √as 1 a (be) | su > so + √as + ti + ana | a nt | 9 |
+| suhuṭṭhita | nt | good wake up; pleasant rising | √ṭhā 1 a (stand) | su + [h] + ud + √ṭhā + ita | a nt | 9 |
 | sukha 2 | nt | ease; comfort; happiness; pleasure; contentment | √sukh 1 a (please, be comfortable) | √sukh + a | a nt east | 9 |
 | sukhakāma | adj | wishing for ease; desiring comfort |  | sukha + kāma | a adj | 9 |
 | sukhāya | nt | comfortable (for) | √sukh 1 a (please, be comfortable) | √sukh + a + āya | a nt | 9 |
@@ -1002,6 +1017,7 @@
 | viharitukāma | adj | wishing to live |  | viharituṃ + kāma | a adj | 9 |
 | viharituṃ | inf | to live; to stay; to remain | √har 1 a (live) | vi + √har + ituṃ |  | 9 |
 | viriya | nt | effort; energy; might; power | √vīr 8 *e (be heroic, be hostile) | √vīr + iya | a nt | 9 |
+| viriyindriya | nt |  |  |  | a nt | 9 |
 | vitakka 3 | nt | thought; reflection; pondering | √takk 8 *e (think) | vi + √takk + a | a nt | 9 |
 | viññāṇa 1 | nt | awareness; consciousness; cognition; mind; fifth of the five aggregates | √ñā 5 nā (know) | vi + √ñā + aṇa | a nt | 9 |
 | vosāna 1 | nt | perfecting; accomplishing; attaining; mastering | √sā 1 a (complete, accomplish) | vi + ava + √sā + ana | a nt | 9 |
@@ -1252,6 +1268,7 @@
 | garu 3 | adj | respected; esteemed; honoured | √gar 1 a (esteem, be heavy) | √gar + u | u adj | 11 |
 | gata 1 | pp | gone (to); went (for) | √gam 1 a (go) | √gam + ta | a pp | 11 |
 | gata 2 | pp | become (a certain way); being in (some state); gone into (a state) | √gam 1 a (go) | √gam + ta | a pp | 11 |
+| gatta 2 | adj | having limbs; with body parts | √gam 1 a (go) | √gam + tta | a adj | 11 |
 | gaṇḍato | ind | as a boil; as an abscess |  | gaṇḍa + to |  | 11 |
 | gutta | pp | guarded; protected; kept watch (over) | √gup 1 a (guard) | √gup + ta | a pp | 11 |
 | hata 2 | pp | killed; slain (by) | √han 1 a (strike, kill) | √han + ta | a pp | 11 |
@@ -1816,6 +1833,7 @@
 | viññeyya 2 | ptp | could be known; should be recognized | √ñā 5 nā (know) | vi + √ñā + eyya | a ptp | 14 |
 | voropeti | pr | (of life) deprives (of); removes (from); cuts off (from); takes down (from) | √ruh 1 *e (ascend, grow) | vi + ava + rope + ti | eti pr | 14 |
 | vuṭṭhāpiyamāna | prp | being raised; being lifted up | √ṭhā 1 *āpe iya (stand) | [v] + ud + ṭhāpiya + māna | māna prp | 14 |
+| vācana 2 | adj | reciting; reading | √vac 1 *e (say, speak) | vāce + ana | a adj | 14 |
 | vītināmeti 1 | pr | (of time) spends; passes | √nam 1 *e (bend) | vi + ati + nāme + ti | eti pr | 14 |
 | vūpakaṭṭha | pp | secluded; isolated; withdrawn (from) | √kas 1 *e (drag, draw) | vi + upa + kāse + ta | a pp | 14 |
 | yāpetuṃ | inf | to sustain oneself (with); to support oneself (by); to keep oneself going | √yā 1 *āpe (go) | yāpe + tuṃ |  | 14 |
@@ -1939,6 +1957,7 @@
 | imasmiṃyeva | sandhi | in this very; in this exact |  | imasmiṃ + [y] + eva |  | 17 |
 | imāhaṃ | sandhi | this I |  | imaṃ + ahaṃ |  | 17 |
 | kathaṃsu | sandhi | how? |  | kathaṃ + su |  | 17 |
+| kimassa 1 | sandhi | what to him? |  | kiṃ + assa |  | 17 |
 | kinti 1 | sandhi | how then?; what then?; in what way? |  | kiṃ + iti |  | 17 |
 | kiñca 1 | sandhi | and what? |  | kiṃ + ca |  | 17 |
 | kiñcarahi | sandhi | what then?; how then?; what exactly?; how is it?; what just?; why? |  | kiṃ + carahi |  | 17 |
@@ -1948,6 +1967,7 @@
 | sakkaroti | pr | honours; esteems; respects |  | sat + karoti | oti pr | 17 |
 | sammappaññāya | fem | with correct understanding; with perfect wisdom |  | sammā + paññā + aya | ā fem | 17 |
 | saññācikā | fem | one's own begging |  | sayaṃ > saṃ + yāca + ikā | ā fem | 17 |
+| sukhamāvahāti | pr | is conducive to comfort; brings happiness; confers ease |  | sukhaṃ + āvahāti | āti pr | 17 |
 | tadanuttaraṃ | sandhi | that unsurpassed |  | tad + anuttaraṃ |  | 17 |
 | tadapi | sandhi | that itself; just that |  | tad + api |  | 17 |
 | tamahaṃ | sandhi | him I; that I |  | taṃ + ahaṃ |  | 17 |
@@ -2044,6 +2064,7 @@
 | atītānāgatapaccuppanna | adj | in the past, the future, and the present |  | atīta + anāgata + paccuppanna | a adj | 19 |
 | avatthukata | adj | uprooted |  | avatthu + kata | a adj | 19 |
 | ayokaṭāha | masc | iron pot; iron pan |  | ayo + kaṭāha | a masc | 19 |
+| aññākoṇḍañña | masc | name of an arahant monk; great disciple of the Buddha; foremost monk in long standing; the Buddha's first monastic disciple; first person to realize the Buddha's teaching |  | aññā + koṇḍañña | a masc | 19 |
 | aḍḍhateyyamāsa | masc | two and a half months |  | aḍḍhateyya + māsa | a masc | 19 |
 | aṅgamaṅgāni | nt | limb by limb; all the limbs |  | aṅgaṃ + aṅga + āni | a nt pl | 19 |
 | aṇumatta | adj | tiniest; smallest |  | aṇu + matta | a adj | 19 |
@@ -2097,6 +2118,7 @@
 | dhammaveda | masc | inspiration from the teaching; enthusiasm from the Dhamma |  | dhamma + veda | a masc | 19 |
 | dhammavicaya | masc | investigation of reality; examining states; analysing the teaching |  | dhamma + vicaya | a masc | 19 |
 | dhammavinaya | masc | teaching and training; doctrine and discipline |  | dhamma + vinaya | a masc | 19 |
+| dhammānudhammapaṭipanna | adj | practising the teaching according to the teaching; following the Dhamma accordingly |  | dhammānudhamma + paṭipanna | a adj | 19 |
 | dhammānupassī | adj | observing phenomena; who watches mental phenomena; (or) observing the nature of things |  | dhamma + anupassī | ī adj | 19 |
 | dhammūpasaṃhita | adj | connected with the teaching; concerning the Dhamma; for the Dhamma |  | dhamma + upasaṃhita | a adj | 19 |
 | dhutaṅga | nt | ascetic practice |  | dhuta + aṅga | a nt | 19 |
@@ -2257,6 +2279,7 @@
 | pañcupādānakkhandhā | masc | five heaps that are clung to; five grasping groups |  | pañca + upādāna + khandha + ā | a masc pl | 19 |
 | paññāvimutti | fem | liberation by understanding; emancipation by insight |  | paññā + vimutti | i fem | 19 |
 | paṭibaddhamana | adj | enamoured; infatuated; smitten; in love |  | paṭibaddha + mana | a adj | 19 |
+| paṭibhānada | adj | giving eloquence; providing wit |  | paṭibhāna + da | a adj | 19 |
 | paṭighanimitta | nt | disliked image in the mind; mental image which irritates one |  | paṭigha + nimitta | a nt | 19 |
 | paṭighānusaya 1 | masc | underlying tendency to aversion; inherent inclination to resistance |  | paṭigha + anusaya | a masc | 19 |
 | paṭikūlasaññā | fem | perception of repulsiveness; concept of unpleasantness (of) |  | paṭikūla + saññā | ā fem | 19 |
@@ -2389,6 +2412,8 @@
 | udakaphusita | nt | drop of water |  | udaka + phusita | a nt | 19 |
 | udapāna | masc | well; (comm) pond; pool |  | uda + pāna | a masc | 19 |
 | uddhamadho | ind | above and below |  | uddhaṃ + adho |  | 19 |
+| upadhinidāna 1 | nt | attachment as source; acquisition as foundation; identification as the origin |  | upadhi + nidāna | a nt | 19 |
+| upadhisamudaya 1 | masc | source of attachment; origination of appropriation |  | upadhi + samudaya | a masc | 19 |
 | upayupādāna | nt | engaging and grasping; approaching and clinging; going near and grabbing hold |  | upaya + upādāna | a nt | 19 |
 | upayupādānābhinivesavinibandha | adj | attached to engaging, grasping and clinging; shackled to going near, grabbing and holding |  | upaya + upādāna + abhinivesa + vinibandha | a adj | 19 |
 | upaṭṭhitakāyassati | adj | with body awareness present; attending mindfully to the body |  | upaṭṭhita + kāyassati | i adj | 19 |

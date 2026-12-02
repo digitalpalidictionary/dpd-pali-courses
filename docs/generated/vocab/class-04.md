@@ -2,6 +2,10 @@
 
 | Pāḷi | POS | Meaning | Root | Construction | Pattern | cl. |
 | --- | --- | --- | --- | --- | --- | --- |
+| esānaṃ 2 | pron | of these; their |  | ima > esa + ānaṃ | ima pron | 0 |
+| jīvitasaṅkhāra 1 | masc | will to live; intention to live |  | jīvita + saṅkhāra | a masc | 0 |
+| sakyā | masc | people of Sakya; Sakyans | √sak 4 uṇā (be able, be powerful) | √sak + ya + ā | a masc pl | 0 |
+| uṇṇānābhi | masc |  |  | uṇṇā uṇṇanābhi | i masc | 0 |
 | adhigama 2 | masc | attainment; achievement; realization (of) | √gam 1 a (go) | adhi + √gam + a | a masc | 2 |
 | anusaya | masc | underlying tendency (to); inherent inclination (to); dormant disposition (towards); propensity (to) | √sī 1 a (lie, sleep) | anu + √sī > say + *a | a masc | 2 |
 | attha 1.1 | masc | meaning; sense; significance | √ar 1 a (move, attain) | √ar + tha | a masc | 2 |
@@ -52,6 +56,7 @@
 | nirodha | masc | ending; cessation; termination; finishing (of) | √rudh 2 ṃa (obstruct) | ni + √rudh > rodh + *a | a masc | 2 |
 | nissaya 2 | masc | (vinaya) formal dependence on a teacher | √si 1 a (depend on, associate with) | ni + √si > say + *a | a masc | 2 |
 | nīvaraṇa 1 | masc | obstacle; obstruction; barrier; hindrance | √var 1 a (cover, dress, restrain) | ni > nī + √var + *aṇa | a masc | 2 |
+| pabhava 1 | masc | source; origin; cause; coming into being | √bhū 1 a (be, become) | pa + √bhū > bhav + *a | a masc | 2 |
 | papañca | masc | various opinions; proliferation; endless conceptualization | √pañc 8 *e (expand, spread) | pa + √pañc + a | a masc | 2 |
 | paribbājaka | masc | homeless spiritual seeker; wandering ascetic | √vaj 1 a (go on) | pari + √vaj > baj > bāj + *aka | a masc | 2 |
 | parideva | masc | wailing; crying; lamentation | √dev 1 a (lament) | pari + √dev + a | a masc | 2 |
@@ -114,6 +119,7 @@
 | āvāsa 1 | masc | home; dwelling place; residence (of) | √vas 1 a (live) | ā + √vas > vās + *a | a masc | 2 |
 | abhisaṅkharoti 2 | pr | does; performs | √kar 7 o (do, make) | abhi + saṃ + kharo + ti | oti pr | 3 |
 | abhivaḍḍhati | pr | increases more and more; surpasses; outgrows | √vaḍḍh 1 a (grow, increase) | abhi + vaḍḍha + ti | ati pr | 3 |
+| anucaṅkamati 2 | pr |  | √kam 1 a (go) | anu + caṅkama + | ati pr | 3 |
 | anussarati 1.1 | pr | remembers; recollects; bears in mind | √sar 1 a (remember) | anu + sara + ti | ati pr | 3 |
 | anuyuñjati 2 | pr | indulges (in); is addicted (to) | √yuj 2 ṃa (yoke, join) | anu + yuñja + ti | ati pr | 3 |
 | bhaṇati 1 | pr | speaks; says; tells | √bhaṇ 1 a (talk, speak) | bhaṇa + ti | ati pr | 3 |
@@ -131,6 +137,7 @@
 | khādati | pr | chews; devours; eats | √khād 1 a (chew) | khāda + ti | ati pr | 3 |
 | labhati 1 | pr | gets; receives; obtains (something for) | √labh 1 a (get) | labha + ti | ati pr | 3 |
 | nibbindati 1 | pr | is disenchanted (with); is disinterested (in); is disillusioned (by); loses interest (in); is dispassionate (towards) | √vid 2 ṃa (feel, like) | nī + vinda + ti | ati pr | 3 |
+| niyyādeti 1 | pr | hands over; delivers; returns (something to) | √yat 8 *e (arrange, hand over) | nī + yāde + ti | eti pr | 3 |
 | paggaṇhāti 2 | pr | holds out; raises up | √gah 6 ṇhā (grasp) | pa + gaṇhā + ti | āti pr | 3 |
 | pajahati | pr | gives up; abandons; lets go (of); releases | √hā 1 a (abandon) | pa + jaha + ti | ati pr | 3 |
 | pajānāti | pr | knows; knows clearly; understands; distinguishes | √ñā 5 nā (know) | pa + jānā + ti | āti pr | 3 |
@@ -160,6 +167,7 @@
 | ājānāti 1 | pr | knows; understands; comprehends | √ñā 5 nā (know) | ā + jānā + ti | āti pr | 3 |
 | āmantayati 1 | pr | tells; informs; advises | √mant 8 *aya (counsel, invite) | ā + mantaya + ti | ati pr | 3 |
 | āpajjati 2 | pr | arouses; exhibits; produces; brings into being | √pad 3 ya (go, step) | ā + pajja + ti | ati pr | 3 |
+| āvahāti | pr | brings; confers; is conducive (to); procures | √vah 1 a (carry, bring) | ā + vaha + ti | āti pr | 3 |
 | abhinandi 1 | aor | delighted (in); was pleased (with); approved (of); was happy (with); relished | √nand 1 a (delight, enjoy) | abhi + √nand + i | i aor | 4 |
 | abhāsi 1.1 | aor | spoke; said | √bhās 1 a (speak) | a + √bhās + i | i aor isuṃ | 4 |
 | agacchi | aor | went; travelled (to) | √gam 1 a (go) | a + gaccha + i | i aor issaṃ | 4 |
