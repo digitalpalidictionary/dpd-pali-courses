@@ -40,6 +40,8 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 
 **Quotative `ti` (owner rule).** `ti` is always the sandhi `iti > ti`, written `X'ti` (`paramatāyā'ti`), never `X ti` or `X' ti`. A table never has its own `| ti |` row: `'ti` joins the cell of the word before it (`| paramatāyā'ti |`, as `| phāsuvihāro cā'ti |`). Merging deletes the `ti` row, so a fix is an owner-approved edit. SBS examples follow the same rule.
 
+**Straight apostrophe in Pāḷi (owner rule).** For consistency, every Pāḷi sentence writes its sandhi apostrophe as the straight `'` (`attā'ti`, `ekam'antaṃ`, `n'eva`), never the curved `’`; the same form in a table row or an SBS example follows the sentence.
+
 **AN3 sutta link shift (owner rule).** `s.dhamma.gift` follows SuttaCentral numbering, which is one lower than DPD/CST from AN3.48 onward. For AN3 links:
 - `AN3.1`–`AN3.47`: use the same number.
 - `AN3.48`–`AN3.184`: use `AN3.(n−1)`; e.g. `AN3.49` → `an3.48`, `AN3.50` → `an3.49`, `AN3.156` → `an3.155`.
