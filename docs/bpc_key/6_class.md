@@ -39,7 +39,7 @@
 **This community of the Blessed One's disciples is worthy of offerings.**
 
 4. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
-   atha kho āyasmato ānandassa etad'ahosi[^4]
+   atha kho āyasmato ānandassa etad'ahosi[^3]
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -464,7 +464,7 @@
 ## Class 6 Extra
 
 1. [SNP16](https://s.dhamma.gift/kn/snp/index.html#snp2.4) (simpl)
-   mātāpitu upaṭṭhānaṃ, puttassa ca dārassa saṅgaho[^5]
+   mātāpitu upaṭṭhānaṃ, puttassa ca dārassa saṅgaho[^4]
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -599,5 +599,5 @@
 
 **There is no bargaining with that death, with [his] great army.**
 
-[^4]: This is a common Pāli idiom.
-[^5]: Originally puttadārassa saṅgaho
+[^3]: This is a common Pāli idiom.
+[^4]: Originally puttadārassa saṅgaho

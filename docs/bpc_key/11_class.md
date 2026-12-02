@@ -414,7 +414,7 @@
 **Who has no regard for righteous men, [who is] not proficient in the teaching of righteous men, [who is] uneducated about the teaching of righteous men, regards form as self.**
 
 20. [MN137](https://s.dhamma.gift/mn/mn137/index.html) (simpl)
-    cakkhuviññeyyānaṃ rūpānaṃ iṭṭhānaṃ kantānaṃ manāpānaṃ manoramānaṃ lok'āmisena[^7] paṭisaṃyuttānaṃ paṭilābhaṃ paṭilābhato samanupassato …
+    cakkhuviññeyyānaṃ rūpānaṃ iṭṭhānaṃ kantānaṃ manāpānaṃ manoramānaṃ lok'āmisena[^6] paṭisaṃyuttānaṃ paṭilābhaṃ paṭilābhato samanupassato …
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -541,7 +541,7 @@
 ## Class 11 Extra
 
 1. [DHP12](https://s.dhamma.gift/kn/dhp/index.html#dhp1) (simpl)
-   sāraṃ ca sārato ñatvā, asāraṃ ca asārato, te sāraṃ adhigacchanti, sammāsaṅkappe gocarā.[^8]
+   sāraṃ ca sārato ñatvā, asāraṃ ca asārato, te sāraṃ adhigacchanti, sammāsaṅkappe gocarā.[^7]
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -723,5 +723,5 @@
 
 **He should be able, straight, upright, meek, soft and not arrogant.**
 
-[^7]: Originally lokāmisapaṭisaṃyuttānaṃ
-[^8]: Originally sammāsaṅkappagocarā
+[^6]: Originally lokāmisapaṭisaṃyuttānaṃ
+[^7]: Originally sammāsaṅkappagocarā
