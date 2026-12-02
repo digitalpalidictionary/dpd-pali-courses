@@ -520,7 +520,7 @@
 | samannāharitvā | verb | abs | having focused | √har 1 a (carry) |
 | ohitasoto | adj | masc.nom.sg | listening attentively; lit. with applied ear | |
 | \#ohita | pp | masc | applied; paid (of attention) | √dhā 1 a (place, support) |
-| \#soto | adj | masc.nom.sg | with applied ear | √su 4 ṇā (hear) |
+| \#soto | adj | masc.nom.sg | having ear; with ear | √su 4 ṇā (hear) |
 | suṇāti | verb | pr.3rd.sg | he listens | √su 4 ṇā (hear) |
 
 **having focused and paid attention to that (task), having concentrated completely with the mind, he listens with applied ear.**

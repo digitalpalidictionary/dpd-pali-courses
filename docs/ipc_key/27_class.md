@@ -326,10 +326,7 @@
 [^39]: OR chaṭṭhī tappurisa
 [^40]: Cf. Cone s.v. and add: "understanding, having penetrated", cf. DN-a: "ñatvā".
 [^41]: This is to be understood as an (adverbial) acc. of direction rather than of the direct object.
-[^42]: The agent in the expression vaso vatteti stands in the genitive, cf. PED s.v. vattati: "(vatteti te tasmiṃ vaso 'have you power over that?')"
-
-    "What do you think, Aggivessana, would a noble, head-anointed king in his own realm have the power to execute one worthy to be executed, or fine one worthy to be fined, or banish one worthy to be banished?"
-
+[^42]: The agent in the expression vaso vatteti stands in the genitive, cf. PED s.v. vattati: "(vatteti te tasmiṃ vaso 'have you power over that?')" "What do you think, Aggivessana, would a noble, head-anointed king in his own realm have the power to execute one worthy to be executed, or fine one worthy to be fined, or banish one worthy to be banished?"
 [^43]: Here: "for the saṃgha: a rule; the offence against that rule; the punishment or reparation for that offence; a procedure", cf. Cone II, p. 465, s.v. dhamma.
 [^44]: "should be dealt with by way of a certain of three rules"
 [^45]: Here in special sense of "a group within a Buddhist saṅgha; an assemblage of bhikkhus for carrying out formal acts, a quorum"

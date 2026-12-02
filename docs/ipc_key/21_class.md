@@ -185,7 +185,6 @@
 **I myself, a seeker, have come to [the one] of such excellent vision, with a question. How is one viewing the world[^24] [so that] the king of death does not see [him]?**
 
 [^20]: Cone s.v. āha, āhu gives āhu as a singular form: "perf. 3. sg. (perf expressing present, past and indefinite time) says, speaks; tells; said, spoke; speaks about; calls, regards as)". Instead CPD and Oberlies 2019 II s.v. list āhu as 3.pl.
-
 [^21]: A different derivation is suggested by Cone s.v.: "imperf. of pa5 + √vac;? or aor. of pa5 + avati2;?", but seems to be uncertain.
 [^22]: Slightly different is Cone: "putting an end to; destruction"
 [^23]: Alternatively, this could be interpreted as a periphrastic future inherited from Sanskrit: "They will say to him."

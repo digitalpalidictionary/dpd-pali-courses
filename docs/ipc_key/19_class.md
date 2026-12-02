@@ -580,10 +580,7 @@
 
 **Those monks who are of few wishes, content, conscientious, scrupulous, [and] desiring training, find fault, criticise and discuss widely [about Venerable Dhaniya]. (source text uses past tense)[^15]**
 
-[^13]: Bahubbīhi based on kammadhāraya: "Whose wishes are few, who have few wishes." Te bhikkhū yesaṃ icchā appā hontīti bhikkhū appicchā.
-
-    **Bh. Bodhi puts it nicely: "The bahubbīhi is not a different kind of compound but a compound of any of the preceding types used as an adjective to describe a noun external to itself."**
-
+[^13]: Bahubbīhi based on kammadhāraya: "Whose wishes are few, who have few wishes." Te bhikkhū yesaṃ icchā appā hontīti bhikkhū appicchā. Bh. Bodhi puts it nicely: "The bahubbīhi is not a different kind of compound but a compound of any of the preceding types used as an adjective to describe a noun external to itself."
 [^14]: bahubbīhi
 [^15]: The historical present can be translated in the past tense.
 
@@ -613,15 +610,15 @@
 | samādhijaṃ | adj | nt.acc.sg | produced by stability of mind | pañcamī tappurisa |
 | \#samādhito | noun | masc.abl.sg | from a collected mind | √dhā 1 \*e (place, support) |
 | \#jaṃ | adj | nt.acc.sg | born | √jan 3 ya (be born, produce) |
-| pītisukhaṃ | noun | nt.acc.sg | joy and happiness | dvanda |
+| pītisukhaṃ | adj | nt.acc.sg | with joy and happiness | dvanda > bahubbīhi |
 | \#pīti [ca] | noun | fem | joy; delight [and] | √pī 5 nā (love, please) |
-| \#sukhaṃ [ca] | noun | nt.acc.sg | happiness; pleasure [and] | √sukh 1 a (please, be comfortable) |
+| \#sukha [ca] | noun | nt | happiness; pleasure [and] | √sukh 1 a (please, be comfortable) |
 | dutiyaṃ | ordin | nt.acc.sg | second | |
 | jhānaṃ | noun | nt.acc.sg | state of deep meditative calm | √jhā 3 ya (think, meditate) |
 | upasampajja | verb | ger | reaching; attaining | √pad 3 ya (go, step) |
 | viharati | verb | pr.3rd.sg | he dwells; he abides | √har 1 a (live) |
 
-**With the settling of thoughts and examinations, [by gaining] settled assurance internally and singleness of mind, and having entered the second state of deep meditative calm, [which is] free from thinking, free from examining, [and with] joy and happiness born from being collected, he dwells.**
+**With the settling of thoughts and examinations, [by gaining] settled assurance internally and singleness of mind, and having entered the second state of deep meditative calm, [which is] free from thinking, free from examining, with joy and happiness born from being collected, he dwells.**
 
 6. [MN18](https://s.dhamma.gift/mn/mn18/index.html)
    yaṃ papañceti tatonidānaṃ purisaṃ papañcasaññāsaṅkhā samudācaranti atītānāgatapaccuppannesu cakkhuviññeyyesu rūpesu.

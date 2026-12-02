@@ -33,7 +33,7 @@
 | \#aniketa | adj | masc. | homeless (lit: one who is without a home) | |
 | \#cārī | noun | masc.nom.sg | one who is wandering | √car 1 a (move, walk) |
 
-**What will I eat? Where will I (myself) eat? Alas, I slept (lit: sleep) badly! Where will I (myself) sleep today? A trainee, one who is wandering without a home, should dispel these lamentable thoughts.**
+**What will I eat? Where will I (myself) eat? Alas, I slept badly! Where will I (myself) sleep today? A trainee, one who is wandering without a home, should dispel these lamentable thoughts.**
 
 2. [SN35.248](https://s.dhamma.gift/sn/sn35/index.html#sn35.248)
    'asmī'ti, bhikkhave, maññitam'etaṃ, 'ayam'aham'asmī'ti maññitam'etaṃ, 'bhavissan'ti maññitam'etaṃ, 'na bhavissan'ti maññitam'etaṃ
