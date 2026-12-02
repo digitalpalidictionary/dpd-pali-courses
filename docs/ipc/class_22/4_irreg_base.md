@@ -1,6 +1,6 @@
 # Irregular Verbal Bases
 
-Most verbs in Pāli are quite predictable in their formation, but there are a few irregularities. Here follows a list of a few common ones. You will be quite familiar with many of these by now, but some will seem strange.
+Most verbs in Pāḷi are quite predictable in their formation, but there are a few irregularities. Here follows a list of a few common ones. You will be quite familiar with many of these by now, but some will seem strange.
 
 **Irregular Present Tense Bases**
 
@@ -17,7 +17,7 @@ Most verbs in Pāli are quite predictable in their formation, but there are a fe
 | **√is** | iccha | icchati | wishes |
 | **√jan** | jāya | jāyati | is born |
 | **√kar** | kubba | kubbati | does; makes |
-| **√kar** | kuru | kurute | he himself does |
+| **√kar** | kuru | kurute | does (for oneself) |
 | **√khī** | khiyya | khiyyati | criticises; complains |
 | **√ñā** | jānā | jānāti | knows |
 | **√pā** | piva | pivati | drinks |
@@ -45,7 +45,7 @@ Most verbs in Pāli are quite predictable in their formation, but there are a fe
 | **√bhā** | bhāhi | bhāhiti | will shine |
 | **√dā** | dassa | dassati | will give |
 | **√gah** | gahessa | gahessati | will grasp |
-| **√han** | haṅkha | paṭihaṅkhati | will kill |
+| **√han** | haṅkha | paṭihaṅkhati | will destroy; will put an end to |
 | **√har** | hāhi | vihāhiti | will live |
 | **√har** | hassa | vihassati | will live |
 | **√hā** | hāssa | pahāssati | will give up |

@@ -1,18 +1,16 @@
 # Perfect Past Tense (parokkhā)
 
-**Kaccāyana (417, 460)**: apaccakkhe parokkhā’tīte.
+**Kaccāyana (417, 460)**: apaccakkhe parokkhā’tīte.[^72]
 
-“when not present to sight, perfect past”
+This tense is very rare in Pāḷi. So much so, that there seems to be some contradiction between traditional grammars and modern grammars about what it actually means!
 
-This tense is very rare in Pāli. So much so, that there seems to be some contradiction between traditional grammars and modern grammars about what it actually means!
-
-The name itself **parokkhā** comes from **paro + akkha**, which means “beyond the eye, unseen, unknown.” Its opposite is **sammukhā**, which means “face to face with, in the presence of”.
+The name itself **parokkhā** comes from **paro + akkha**, which means “beyond the eye, unseen, unknown.” Its opposite is **paccakkha**, which means “before the eyes, visible, in the presence of”.
 
 The **parokkhā** is supposed to refer to a past action that was unseen by the speaker, e.g. “The ancient sages said…”
 
 But modern grammars call it the **Perfect Past Tense**, which is a tense common to Indo-European languages. It means a completed past action. “He **had cooked** the food.”
 
-Whatever the exact meaning, there are so few examples of it in Pāli, that you are safe translating it as a normal past tense, something that happened a long time ago, a completed action, something the speaker personally did not witness.
+Whatever the exact meaning, there are so few examples of it in Pāḷi, that you are safe translating it as a normal past tense, something that happened a long time ago, a completed action, something the speaker personally did not witness.
 
 ## How to Form the Perfect Past Tense
 
@@ -52,3 +50,5 @@ When the Perfect Past occurs in suttas, it is frequently from the irregular root
 **āhaṃsu** – they said (they had said)
 
 **āhu** – they said (they had said)
+
+[^72]: When not present to sight, perfect past.

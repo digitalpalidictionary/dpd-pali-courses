@@ -42,7 +42,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | --- | --- | --- |
 | √tij + ta | ti**bb**a | adj. sharp |
 
-**j + t \> gg**
+**j / jj + t \> gg**
 
 | | | |
 | --- | --- | --- |
@@ -55,7 +55,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | | | |
 | --- | --- | --- |
 | saṃ + √majj + ta | samma**ṭṭh**a | pp. polished |
-| vi + saṃ + √sajj + ta | visaṃsa**ṭṭh**a | pp. separated |
+| vi + saṃ + √saj + ta | visaṃsa**ṭṭh**a | pp. separated |
 
 **t + t \> tt**
 

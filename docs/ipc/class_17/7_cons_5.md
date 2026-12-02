@@ -6,9 +6,9 @@ When **ti** is followed by a vowel, it becomes **cc**
 
 e.g. ati \> aty \> acc + anta \> accanta
 
-In Kaccāyana this is called (19, 22) **sabbo caṃ ti**
+In Kaccāyana this is called (19, 22) **sabbo caṃ ti**[^37]
 
-and (28) **para dvebhāvo ṭhāne**.
+and (28) **para dvebhāvo ṭhāne**.[^38]
 
 | | | | |
 | --- | --- | --- | --- |
@@ -22,3 +22,7 @@ and (28) **para dvebhāvo ṭhāne**.
 As you can see, this mostly occurs with the indeclinable **iti** and the prefixes **ati** and **pati**.
 
 There are a few other **consonant changes** discussed in Kaccāyana. Feel free to study them as an extra task.
+
+[^37]: (The) whole (of **ti**, i.e. **ty**, becomes) **ca**.
+
+[^38]: The following (consonant is) doubled in (the suitable) place.

@@ -1,6 +1,6 @@
-# Pāli Alphabet Analysis
+# Pāḷi Alphabet Analysis
 
-In order to understand some of the lessons that follow, you need to understand the Pāli Alphabet in a bit more detail. A little more information will be given each week.
+In order to understand some of the lessons that follow, you need to understand the Pāḷi Alphabet in a bit more detail. A little more information will be given each week.
 
 Please learn the alphabetical order; it will help you enormously with many of the lessons that follow. You can only understand some of the lessons that follow if you know the layout of the alphabet very well.
 
@@ -22,7 +22,7 @@ Just to refresh your memory, there are 41 letters:
 | **t** | **th** | **d** | **dh** | **n** |
 | **p** | **ph** | **b** | **bh** | **m** |
 
-**8 Semi-Vowels (antaṭṭha)**
+**8 Ungrouped (avagga)**
 
 | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -48,14 +48,14 @@ They are also grouped according to whether each letter is
 
 | Unvoiced / (*aghosa*) | | Voiced / (*ghosavant*) | | |
 | --- | --- | --- | --- | --- |
-| Unaspirates / (*sithila*) | Aspirates / (*dhanita*) | Unaspirates / (*sithila*) | Aspirates / (*dhanita*) | Nasals[^3] / (*nāsika*) |
+| Unaspirates / (*sithila*) | Aspirates / (*dhanita*) | Unaspirates / (*sithila*) | Aspirates / (*dhanita*) | Nasals[^28] / (*nāsika*) |
 | **k** | **kh** | **g** | **gh** | **ṅ** |
 | **c** | **ch** | **j** | **jh** | **ñ** |
 | **ṭ** | **ṭh** | **ḍ** | **ḍh** | **ṇ** |
 | **t** | **th** | **d** | **dh** | **n** |
 | **p** | **ph** | **b** | **bh** | **m** |
 
-[^3]: Please note the nasals of each group, you will need this information later on.
+[^28]: Please note the nasals of each group, you will need this information later on.
 
 In the end, we can combine the consonants into a complex table like this, which you should learn and understand.
 
@@ -64,7 +64,7 @@ In the end, we can combine the consonants into a complex table like this, which 
 | | Unaspirates / (*sithila*) | Aspirates / (*dhanita*) | Unaspirates / (*sithila*) | Aspirates / (*dhanita*) | Nasals / (*nāsika*) |
 | Guttural / (*kaṇṭhaja*) | **k** | **kh** | **g** | **gh** | **ṅ** |
 | Palatal / (*tāluja*) | **c** | **ch** | **j** | **jh** | **ñ** |
-| Cerebral/Retroflex / (*muddhaja*) | **ṭ** | **ṭh** | **ḍ** | **ḍh** | **ṇ** |
+| Cerebral or Retroflex / (*muddhaja*) | **ṭ** | **ṭh** | **ḍ** | **ḍh** | **ṇ** |
 | Dental / (*dantaja*) | **t** | **th** | **d** | **dh** | **n** |
 | Labial / (*oṭṭhaja*) | **p** | **ph** | **b** | **bh** | **m** |
 

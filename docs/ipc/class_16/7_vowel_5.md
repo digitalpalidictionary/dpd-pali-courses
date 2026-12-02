@@ -1,10 +1,8 @@
-# Vowel Changes
+# Possibility #5 — Vowel Changes
 
 All the previous possibilities involved **elision** of some sort.
 
 All the following examples involve **changes** of the vowels.
-
-## Possibility \#5
 
 **a** or **ā** followed by **i** or **ī** can become **e**
 
@@ -24,7 +22,7 @@ and the next word starts with **i**,
 
 together they become **e**
 
-In Kaccāyana this is called (14, 16) **kvac’āsavaṇṇaṃ lutte.**
+In Kaccāyana this is called (14, 16) **kvac’āsavaṇṇaṃ lutte.**[^13]
 
 **a![](../../assets/images/arrow.png)i \> e**
 
@@ -40,14 +38,14 @@ In Kaccāyana this is called (14, 16) **kvac’āsavaṇṇaṃ lutte.**
 | | | |
 | --- | --- | --- |
 | s**a** | **√ī**r + ī | s**e**rī |
-| (with) | to move | independent; free |
+| own, self | to move | independent; free |
 
 **ā![](../../assets/images/arrow.png)ī \> e**
 
 | | | |
 | --- | --- | --- |
 | mah**ā** | **ī**sī | mah**e**sī |
-| great | sage | great sage |
+| great | queen | chief queen |
 
 **a![](../../assets/images/arrow.png)u \> o**
 
@@ -64,10 +62,10 @@ In Kaccāyana this is called (14, 16) **kvac’āsavaṇṇaṃ lutte.**
 
 | | | |
 | --- | --- | --- |
-| udak**a** | **ū**mi | udak**o**mi[^1] |
+| udak**a** | **ū**mi | udak**o**mi[^14] |
 | water | wave | wave of water |
 
-[^1]: Not a textual example
+[^13]: Sometimes, when (a vowel) is elided, (a) dissimilar (vowel results).
 
 **i![](../../assets/images/arrow.png)u \> o**
 
@@ -76,10 +74,8 @@ In Kaccāyana this is called (14, 16) **kvac’āsavaṇṇaṃ lutte.**
 | v**i** | **u**cchijjati | v**o**cchijjati |
 | (very) | is cut up | is completely cut off |
 
-what is **Possibility \#5 ?**
+**What is Possibility #5?**[^15]
 
-**a** or **ā** followed by **i** or **ī** can become **e**
+[^14]: Not a textual example
 
-**a** followed by **u** or **ū** can become **o**
-
-**i** followed by **u** can become **o**
+[^15]: Possibility #5 (vowel changes): **a** or **ā** followed by **i** or **ī** can become **e**; **a** followed by **u** or **ū** can become **o**; **i** followed by **u** can become **o**.

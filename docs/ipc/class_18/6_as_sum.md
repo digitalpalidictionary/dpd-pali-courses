@@ -9,15 +9,16 @@
 | cc | c + y | vi √vi**c y**a | vivi**cc**a |
 | cc | t + y | sa**t y**a | sa**cc**a |
 | cch | t + s | vi ciki**t s**a ti | viciki**cch**ati |
-| cch | th + y | saṃ ka**th** **y**a ā | sāka**cch**ā |
+| cch | th + y | saṃ ka**th y**a ā | sāka**cch**ā |
 | cch | p + s | jigu**p s**a ti | jigu**cch**ati |
 | cch | s + s | jigha**s s**a ā | jigha**cch**ā |
-| jj | j + y | ni √sa**j** **y**a | nisa**jj**a |
+| jj | j + y | vi √bha**j y**a | vibha**jj**a |
 | jj | d + y | √ma**d y**a | ma**jj**a |
 | jjh | dh + y | √bu**dh y**a ti | bu**jjh**ati |
-| ññ | n + y | √ka**n y**a ā | ka**ññ**ā |
+| ññ | n + y | √ma**n y**a ti | ma**ññ**ati |
 | ṭ | r + t | vi √va**r t**a | viva**ṭ**a |
 | ṭṭh | ch + t | √puc**ch t**a | pu**ṭṭh**a |
+| ṭṭh | jj + t | saṃ √ma**jj t**a | samma**ṭṭh**a |
 | ṭṭh | s + t | √di**s t**i | di**ṭṭh**i |
 | ṇṇ | r + n | √tar \> ti**r n**a | ti**ṇṇ**a |
 | t | n + t | √ha**n t**a | ha**t**a |
@@ -25,10 +26,11 @@
 | t | r + t | √ma**r t**a | ma**t**a |
 | tt | c + t | √mu**c t**a | mu**tt**a |
 | tt | j + t | saṃ √yu**j t**a | saṃyu**tt**a |
+| tt | t + t | paṭi √ya**t t**a | paṭiya**tt**a |
 | tt | d + t | √ma**d t**a | ma**tt**a |
 | tt | p + t | saṃ √ta**p t**a | santa**tt**a |
 | tt | r + t | √ka**r t**abba | ka**tt**abba |
-| tth | s + t | su √a**s t**i | so**tth**i |
+| tth | s + t | √sa**s t**a | sa**tth**a |
 | ddh | dh + t | √bu**dh t**a | bu**ddh**a |
 | ddh | bh + t | √la**bh t**a | la**ddh**a |
 | nt | m + t | abhi √ka**m t**a | abhikka**nt**a |
@@ -38,9 +40,8 @@
 | bb | j + t | √ti**j t**a | ti**bb**a |
 | bb | v + y | √di**v y**a ti | di**bb**ati |
 | bbh | bh + y | ā √ra**bh y**a | āra**bbh**a |
-| by | vi | **vi** anta | **by**anta |
 | mm | m + y | ā √ga**m y**a | āga**mm**a |
-| yh | h + y | abhi √ru**h y**a | abhiru**yh**a |
+| yh | h + y | √ga**h y**a ti | ga**yh**ati |
 | ll | l + y | √ja**l y**a | ja**ll**a |
 | ss | s + y | √mu**s y**a ti | mu**ss**ati |
 | ḷh | h + t | √mu**h t**a | mū**ḷh**a |

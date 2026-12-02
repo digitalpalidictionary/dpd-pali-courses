@@ -4,9 +4,9 @@ saṃ + √ās + a \> samāsa
 
 When two or more words are **combined** to form a **single unit**, the result is called a *samāsa*, or compound. e.g. devamanussā.
 
-Grammatically, it is functioning as one unit. Normally only the **last word** in the compound is **declined**, the others remain in their vocative / dictionary / stem form / lemma. e.g. devamanussānaṃ
+Grammatically, it is functioning as one unit. Normally only the **last word** in the compound is **declined**, the others remain in their stem form (dictionary form). e.g. devamanussānaṃ
 
-Traditional Pāli grammar books have an extremely detailed analysis and understanding of compounds.
+Traditional Pāḷi grammar books have an extremely detailed analysis and understanding of compounds.
 
 ## Seven Types of Compounds
 
@@ -40,4 +40,4 @@ e.g. rukkhamūlika (**one** **who** (lives at) the foot of a tree)
 
 e.g. pātimokkhasaṃvarasaṃvuta
 
-(restrained **and** controlled **by** the precepts)
+(controlled **by** restraint of the Pātimokkha; or restrained **and** controlled **by** the Pātimokkha precepts)

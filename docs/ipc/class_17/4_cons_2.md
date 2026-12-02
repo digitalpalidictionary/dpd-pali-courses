@@ -8,15 +8,15 @@ and the following **consonant** **reduplicated**.
 
 **ā** + **kh**āta \> **akkh**āta
 
-In Kaccāyana this is called (28, 40) **para dvebhāvo ṭhāne**
+In Kaccāyana this is called (28, 40) **para dvebhāvo ṭhāne**[^32]
 
-and (26) **rassaṃ**.
+and (26) **rassaṃ**.[^33]
 
 **long vowel + consonant**
 
 | | | | |
 | --- | --- | --- | --- |
-| **ā** | **k**osa | **akk**osa | m. insult |
+| **ā** | **k**osa | **akk**osa | masc. insult |
 | **ā** | **kh**āyati | **akkh**āyati | pr. is said to be |
 | samm**ā** | **g**ata | samm**agg**ata | adj. gone correctly |
 | **ā** | **ñ**āya | **aññ**āya | ger. understanding |
@@ -33,3 +33,7 @@ avijj**ā** + **kh**andha \> avijj**ākkh**andha
 su + **ā** + **kh**āta \> sv**ākkh**āta
 
 taṇh**ā** + **kh**aya \> taṇh**ākkh**aya
+
+[^32]: The following (consonant is) doubled in (the suitable) place.
+
+[^33]: (A vowel becomes) short.

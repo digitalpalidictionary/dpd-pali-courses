@@ -1,8 +1,8 @@
 # Less Frequent kita
 
-All counts on this page are from DPD.[^25]
+All counts on this page are from DPD.[^109]
 
-[^25]: This data is relevant for the year 2026.
+[^109]: This data is relevant for the year 2026.
 
 ## ya
 
@@ -531,7 +531,6 @@ Suffix **tāvī** is used to form **active past participles**.
 | | | | | |
 | --- | --- | --- | --- | --- |
 | ā √ñā | to know | **+ tāvī** | aññā**tāvī** | has understood |
-| √dis | to see | **+ tāvī** | dass**āvī** | has seen |
 | √bhuj | to eat | **+ tāvī** | bhut**tāvī** | has eaten |
 | vi √ji | to conquer | **+ tāvī** | viji**tāvī** | has conquered |
 | abhi saṃ √i | to come | **+ tāvī** | abhisame**tāvī** | has realised |

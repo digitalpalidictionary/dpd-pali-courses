@@ -17,7 +17,7 @@
 
 **Examples of -a- augment coming in-between prefixes and the root.**
 
-| **Pāli** | **Construction** | **Meaning** |
+| **Pāḷi** | **Construction** | **Meaning** |
 | --- | --- | --- |
 | abbhaññāsi | abhi + a + √ñā + si | directly knew |
 | accaruci | ati + a + √ruc + i | outshone |

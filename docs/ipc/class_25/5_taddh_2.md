@@ -124,9 +124,9 @@ In traditional grammars, these fall under many categories, such as living-in, wo
 | sañcetanā | + \*ika | s**a**ñcetan**ika** | done with intention |
 | vacas | + \*ika | v**ā**cas**ika** | done by speech, verbal |
 
-## ima (belonging to, *most*)
+## ima (belonging to the …, *most*)
 
-| | | | belonging to the … |
+| | | | |
 | --- | --- | --- | --- |
 | anta | + ima | ant**ima** | end \> final |
 | heṭṭhā | + ima | heṭṭh**ima** | lower \> lowest |

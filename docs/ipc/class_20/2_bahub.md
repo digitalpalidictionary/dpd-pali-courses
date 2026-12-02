@@ -6,97 +6,97 @@ The best way to explain this type of compound is to start with some examples.
 
 **bahu** (adj. much, lots (of)) + **vīhi** (n. paddy) \> **bahubbīhi**
 
-what part of speech is this?
+What part of speech is this?
 
-what kind of compound is this?
+What kind of compound is this?
 
 **bahubbīhi** janapado
 
-how would you translate this?
+How would you translate this?
 
-what part of speech is bahubbīhi?
+What part of speech is bahubbīhi?
 
 ahaṃ **bahubbīhismiṃ** viharāmi.
 
-how would you translate this?
+How would you translate this?
 
-what part of speech is bahubbīhi?
+What part of speech is bahubbīhi?
 
 odāta (adj. white) + vattha (n. cloth) \> odātavattha
 
-what part of speech is this?
+What part of speech is this?
 
-what kind of compound is this?
+What kind of compound is this?
 
 **odātavattho** gihī
 
-how would you translate this?
+How would you translate this?
 
-what part of speech is **odātavattho**?
+What part of speech is **odātavattho**?
 
 **odātavattho** dānaṃ deti
 
-how would you translate this?
+How would you translate this?
 
-what part of speech is **odātavattho**?
+What part of speech is **odātavattho**?
 
 rukkha (n. tree) + mūla (n. root) \> rukkhamūla
 
-what part of speech is this?
+What part of speech is this?
 
-what kind of compound is this?
+What kind of compound is this?
 
 rukkhamūla + ika \> rukkhamūlika
 
 **rukkhamūliko** samaṇo
 
-how would you translate this?
+How would you translate this?
 
-what part of speech is **rukkhamūliko**?
+What part of speech is **rukkhamūliko**?
 
 **rukkhamūliko** vane jhāyati.
 
-how would you translate this?
+How would you translate this?
 
-what part of speech is **rukkhamūliko**?
+What part of speech is **rukkhamūliko**?
 
 paṃsu (n. dust) + kūla (n. bank, slope) \> paṃsukūla
 
-what part of speech is this?
+What part of speech is this?
 
-what kind of compound is this?
+What kind of compound is this?
 
 **paṃsukūlaṃ** cīvaraṃ
 
-how would you translate this?
+How would you translate this?
 
-what part of speech is **paṃsukūlaṃ**?
+What part of speech is **paṃsukūlaṃ**?
 
 sobhati **paṃsukūlena**,
 
 sīho’va giri-gabbhare. ([TH261](https://s.dhamma.gift/kn/thag/index.html#thag18.1))
 
-how would you translate this?
+How would you translate this?
 
-what part of speech is **paṃsukūlena**?
+What part of speech is **paṃsukūlena**?
 
 pāpa (adj. evil) + icchā (n. wish) \> pāpicchā
 
-what part of speech is this?
+What part of speech is this?
 
-what kind of compound is this?
+What kind of compound is this?
 
 **pāpiccho** puriso
 
-how would you translate this?
+How would you translate this?
 
-what part of speech is **pāpiccho**?
+What part of speech is **pāpiccho**?
 
 **pāpiccho** musāvādaṃ kathesi.
 
-how would you translate this?
+How would you translate this?
 
-what part of speech is **pāpiccho**?
+What part of speech is **pāpiccho**?
 
 From this we can see that any type of **compound**, kammadhāraya, tappurisa etc., can be turned into an **adjective**, in which case it can become a **bahubbīhi-samāsa**.
 
@@ -108,7 +108,7 @@ Furthermore, this compound can also be **used independently** as a noun with an 
 
 (or how to turn a noun into an adjective?)
 
-1.  the first group is just a compound of two members, which has the adjective **-a ending** and is declined in all three genders.
+1.  The first group is just a compound of two members, which has the adjective **-a ending** and is declined in all three genders.
 
 āraddha + vīriya + a
 
@@ -118,37 +118,27 @@ Furthermore, this compound can also be **used independently** as a noun with an 
 
 āraddhavīriy**aṃ** cittaṃ (a mind that has aroused energy)
 
-what type of compound is this?
+What type of compound is this?[^63]
 
-similarly …
+Similarly …
 
 ādittasīso – (a man) whose head is on fire
 
 aññatitthiyo – (an ascetic) who belongs to another religion
 
-bahubhāṇī – (a person) who speaks a lot
-
 chinnapapañco – (a person) who has cut mental proliferation
 
 chinnasoto – (an arahant) who has cut the stream (of craving)
-
-cirappavāsī – (a traveller) who has long lived abroad
 
 dassanasampanno – (a meditator) who has vision
 
 dhammadharo – (a monk) who bears the teaching
 
-ekavihārī – (a monk) who lives alone
-
-kālavādī – (a person) who speaks at the proper time
-
 katapuñño – (a person) who has made merit
 
-2.  using the prefix **sa- (with)**
+2.  Using the prefix **sa- (with)**
 
 sahirañño – (a man) who has gold
-
-sapattabhāro – (a bird) carrying its own wings
 
 satiṇakaṭṭhodakaṃ – (a country) having grass, wood and water
 
@@ -164,7 +154,7 @@ sakiñcano – (a person) who has possessions
 
 sappabhāsaṃ – (a mind) which is radiant
 
-3.  the negative of **sa-** are adjectives beginning with **a- (without)**
+3.  The opposite of **sa-** is **a-** (without).
 
 adhano – (a person) without wealth
 
@@ -182,7 +172,7 @@ avitakkaṃ – (state) free from thinking
 
 avicāraṃ – (state) free from investigation
 
-4.  sometimes the suffixes **-ka**, **-aka** or **-ika** are added to nouns to create adjectives.
+4.  Sometimes the suffixes **-ka**, **-aka** or **-ika** are added to nouns to create adjectives.
 
 a + cela + **ka** \> acelaka
 
@@ -217,6 +207,16 @@ micchā + diṭṭhi + **ka** \> micchādiṭṭhiko
 satta + vassa + **ika** \> sattavassiko
 
 (an illness) lasting for seven years
+
+5.  Using **-ī** possessive adjectives and agent nouns (**one who**)
+
+bahubhāṇī – (a person) who speaks a lot
+
+cirappavāsī – (a traveller) who has long lived abroad
+
+ekavihārī – (a monk) who lives alone
+
+kālavādī – (a person) who speaks at the proper time
 
 In bahubbīhi compounds, **feminine nouns** take their **masculine forms** when they become adjectives
 
@@ -264,12 +264,10 @@ The most important thing to remember with bahubbīhi compounds is that often the
 
 Perhaps you can understand what **Kaccāyana (328, 352)** means now:
 
-aññapad’atthesu bahubbīhi.
+aññapad’atthesu bahubbīhi.[^64][^65]
 
-when the meaning is another word - bahubbīhi
+[^63]: It is a *bahubbīhi*: *āraddha* (aroused) + *vīriya* (energy) describes someone else, “one whose energy is aroused”.
 
-(or)
+[^64]: When the meaning is another word - *bahubbīhi*. (or) When the meaning of another (i.e. external) word (*ya*, *ima*, etc.) (is predominant) - it is called *bahubbīhi samāsa*.
 
-when the meaning of another (i.e. external) word (ya, ima, etc.) (is predominant) - it is called bahubbīhi samāsa[^8]
-
-[^8]: Some grammatical sources recognize a complete bahubbīhi only when it is a noun.
+[^65]: Some grammatical sources recognize a complete *bahubbīhi* only when it is a noun.

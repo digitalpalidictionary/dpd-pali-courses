@@ -1,16 +1,14 @@
 # Imperfect Past Tense (hiyyattanī)
 
-**Kaccāyana (418, 456)**: hiyyopabhuti paccakkhe hiyyattanī.
-
-“starting from yesterday, when seen, is imperfect past tense”
+**Kaccāyana (418, 456)**: hiyyopabhuti paccakkhe hiyyattanī.[^73]
 
 As the name implies, **hiyyo** means “yesterday”, this past tense was used for events which happened from yesterday backwards, but were seen by the speaker.
 
 Modern grammars translate it as a continuous past tense “was going”, but it’s safe to translate it just as a normal past tense “went”.
 
-This past tense has also almost completely died out in Pāli, apart from some common roots like √gam √chid √dis √vac etc, and mostly in poetry. In DPD there are **75**[^12] Tipiṭaka examples so far.
+This past tense has also almost completely died out in Pāḷi, apart from some common roots like √gam √chid √dis √vac etc, and mostly in poetry. In DPD there are **75**[^74] Tipiṭaka examples so far.
 
-[^12]: This data is relevant for the year 2026.
+[^73]: Starting from yesterday, when seen, is imperfect past tense.
 
 This verbal form also can take an **a-** augment in front, like the aorist. Let’s look at the conjugation.
 
@@ -42,3 +40,5 @@ A practical example:
 agam**ā** rājagahaṃ buddho ([SNP27](https://s.dhamma.gift/kn/snp/index.html#snp3.1))
 
 the Buddha **went** to Rājagaha
+
+[^74]: This data is relevant for the year 2026.

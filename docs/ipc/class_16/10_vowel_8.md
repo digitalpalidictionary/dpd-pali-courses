@@ -1,6 +1,4 @@
-# Consonant Insertions
-
-## Possibility \#8
+# Possibility #8 — Consonant Insertions
 
 The consonants **y v m d n t r ḷ h** may be inserted between two vowels. The most frequently used are **d r m y v**.
 
@@ -12,7 +10,7 @@ This means:
 
 **y** may be inserted between two vowels
 
-In Kaccāyana this is called (35, 34) **ya va ma da na ta ra lā c’āgamā.**
+In Kaccāyana this is called (35, 34) **ya va ma da na ta ra lā c’āgamā.**[^23]
 
 **y (common)**
 
@@ -60,15 +58,6 @@ In Kaccāyana this is called (35, 34) **ya va ma da na ta ra lā c’āgamā.**
 | kiñc**i** | **e**va | kiñci**d**eva |
 | something | just | just something |
 
-**n (rare)**
-
-| | | |
-| --- | --- | --- |
-| vutta atth**ā** | **e**va | vutt’atthā**n**eva |
-| said meaning | just | the meanings have already been stated |
-| s**a** | **d**iṭṭhi | sa**n**diṭṭhi |
-| own | view | one’s own belief |
-
 **t (rare)**
 
 | | | |
@@ -107,6 +96,8 @@ In Kaccāyana this is called (35, 34) **ya va ma da na ta ra lā c’āgamā.**
 | s**u** | **u**jū | su**h**ujū |
 | (well) | straight | very straight |
 
-**what is Possibility \#8 ?**
+**What is Possibility #8?**[^24]
 
-The consonants **y v m d n t r ḷ h** may be inserted between two vowels. The most frequently used are **d r m y v**.
+[^23]: (The letters) ya, va, ma, da, na, ta, ra and la (are) insertions.
+
+[^24]: Possibility #8 (consonant insertion): the consonants **y v m d n t r ḷ h** may be inserted between two vowels; the most frequently used are **d r m y v**.

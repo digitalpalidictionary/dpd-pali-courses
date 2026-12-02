@@ -4,7 +4,7 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| asoka | + tā | asoka**tā** | sorrow-less-ness |
+| asoka | + tā | asoka**tā** | sorrowlessness |
 | bhabba | + tā | bhabba**tā** | capability |
 | dhamma | + tā | dhamma**tā** | nature, character |
 | garu | + tā | garu**tā** | respectability |

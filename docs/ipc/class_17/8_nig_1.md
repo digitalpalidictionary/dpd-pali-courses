@@ -1,6 +1,6 @@
-# Niggahīta Sandhi
+# Niggahita Sandhi
 
-Niggahīta sandhi takes place when a word **ending in ṃ** is followed by a word **beginning with a vowel or a consonant**.
+Niggahita sandhi takes place when a word **ending in ṃ** is followed by a word **beginning with a vowel or a consonant**.
 
 ## Possibility \#1
 
@@ -8,7 +8,7 @@ When **ṃ** is followed by a **consonant**, it may remain **unchanged**.
 
 e.g. eva**ṃ v**utte \> eva**ṃ v**utte
 
-In Kaccāyana this is called (30, 58) **aṃ byañjane niggahitaṃ**.
+In Kaccāyana this is called (30, 58) **aṃ byañjane niggahitaṃ**.[^39]
 
 **ṃ + consonant**
 
@@ -32,7 +32,7 @@ In Kaccāyana this is called (30, 58) **aṃ byañjane niggahitaṃ**.
 | ekamanta**ṃ** | | **n**isīdi | sat down on one side |
 | anekavihita**ṃ** | | **p**ubbenivāsaṃ | various kinds of past lives |
 | disa**ṃ** | | **ph**aritvā | pervading the directions |
-| eva**ṃ** | | **b**ahulīkatā | often practiced in this way |
+| eva**ṃ** | | **b**ahulīkatā | often practised in this way |
 | citta**ṃ** | | **bh**āveti | develops the mind |
 | ala**ṃ** | | **m**e | it is suitable for me |
 | yathābāla**ṃ** | | **y**athāmūḷhaṃ | so stupidly, so foolishly! |
@@ -41,8 +41,12 @@ In Kaccāyana this is called (30, 58) **aṃ byañjane niggahitaṃ**.
 | aya**ṃ** | | **v**uccati | this is called |
 | eka**ṃ** | | **s**amayaṃ | one time |
 | pahāna**ṃ** | | **h**oti | is abandoned |
-| sa**ṃ** | | **kh**itta | saṃkhitta |
-| sa**ṃ** | | **s**andati | saṃsandati |
-| eva**ṃ** | | **d**iṭṭhī | evaṃdiṭṭhī |
+| sa**ṃ** | | **kh**itta | pp. brief; concise (saṃkhitta) |
+| sa**ṃ** | | **s**andati | pr. merges together (saṃsandati) |
+| eva**ṃ** | | **d**iṭṭhī | adj. of such a view (evaṃdiṭṭhī) |
 
-Why make a rule if it remains unchanged?
+Why make a rule if it remains unchanged?[^40]
+
+[^39]: Before a letter, the *niggahita* (stays as) **aṃ**.
+
+[^40]: Because **ṃ** changes in the other possibilities, the rule records that staying unchanged is also a normal option.

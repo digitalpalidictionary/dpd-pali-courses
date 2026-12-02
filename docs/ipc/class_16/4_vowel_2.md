@@ -16,7 +16,7 @@ the **i** can be elided,
 
 and only the **u** will remain.
 
-In Kaccāyana this is called (13, 15) **vā paro asarūpo.**
+In Kaccāyana this is called (13, 15) **vā paro asarūpo.**[^7]
 
 **a![](../../assets/images/pacman-forward.png)i \> a**
 
@@ -129,6 +129,8 @@ In Kaccāyana this is called (13, 15) **vā paro asarūpo.**
 | pāt**o** | **e**va | pāt**o**va |
 | morning | just | early morning |
 
-what is **Possibility \#2**?
+**What is Possibility #2?**[^8]
 
-When a dissimilar vowel follows another vowel, it is sometimes elided.
+[^7]: Optionally, the following (vowel is elided) when dissimilar.
+
+[^8]: Possibility #2 (elision of the following vowel): when **a** dissimilar vowel follows another vowel, it is sometimes elided.

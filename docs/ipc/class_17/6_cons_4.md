@@ -6,11 +6,11 @@ when followed by a consonant
 
 for the sake of meter in verse.
 
-In Kaccāyana this is called (27, 39) **lopañ’ca tatr’ākāro.**
+In Kaccāyana this is called (27, 39) **lopañ’ca tatr’ākāro.**[^36]
 
 e.g. atha nibbindati dukkhe, **esa m**aggo visuddhiyā.
 
-([DHP277](https://s.dhamma.gift/kn/dhp/index.html#dhp273))
+([DHP278](https://s.dhamma.gift/kn/dhp/index.html#dhp273))
 
 eko araññe viharam’appamatto,
 
@@ -55,3 +55,5 @@ sampassataṃ brāhmaṇa **n’esa d**hammo.
 **Counter-examples:**
 
 All the normal cases when the word remains **so**, **eso**, or **n’eso**
+
+[^36]: And (there is) elision, and there (in that place) the a-vowel.

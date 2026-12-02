@@ -10,11 +10,11 @@ What are the **four** different kinds of Group 1 bhūvādigaṇa roots?
 
 **Group 1.1**
 
-These roots **end in a consonant** and the conjugational sign **-a-** is added directly to the root to make the base. This is by far the most common group in Pāli.
+These roots **end in a consonant** and the conjugational sign **-a-** is added directly to the root to make the base. This is by far the most common group in Pāḷi.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| √gam[^14] | a | **gaccha** | gacchati | goes |
+| √gam[^87] | a | **gaccha** | gacchati | goes |
 | √dis | a | **passa** | passati | sees |
 | √kam | a | kama | kamati | goes, enters |
 | √as | a | **as**, **sa** | atthi | is |
@@ -34,11 +34,11 @@ These roots **end in a consonant** and the conjugational sign **-a-** is added d
 | √labh | a | labha | labhati | gets |
 | √vis | a | visa | nivisati | settles down; lit. enters down |
 
-[^14]: All the roots that follow are in order from most common to less common
+[^87]: All the roots that follow are in order from most common to least common
 
 **Group 1.2**
 
-These roots **end in a vowel** and the verbal terminations are added directly to the root. Sometimes the vowel undergoes **guṇa**.
+These roots **end in a vowel**. Sometimes the vowel undergoes **guṇa**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -53,13 +53,12 @@ These roots **end in a vowel** and the verbal terminations are added directly to
 
 **Group 1.3**
 
-These roots **end in i ī u ū** and, when they take the conjugational sign **-a-**, they are transformed to **ay** and **av** according to **guṇa**.
+These roots **end in i ī u ū** and, when they take the conjugational sign **-a-**, they are transformed to **ay/āy** and **av/āv** according to **guṇa**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √bhū | a | bh**ava** | bhavati | exists |
 | √si | a | s**aya** | nissayati | depends on |
-| √pā | a | p**iva** | pivati | drinks |
 | √su | a | s**ava** | savati | flows |
 | √nī | a | n**aya** | nayati | leads |
 | √bhī | a | bh**āya** | bhāyati | fears |
@@ -118,7 +117,7 @@ These roots undergo reduplication to form the base.
 | √sak | ṇu | sakko | sakkoti | is able |
 | √hi | ṇā | hiṇā | pahiṇāti | sends |
 
-As you can see, these are quite rare.
+There are few roots in this group, but some are very common.
 
 ## 5. kiyādigaṇa (-nā-)
 
@@ -138,12 +137,12 @@ As you can see, these are quite rare.
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √gah | ṇhā | gaṇhā | gaṇhāti | grabs |
-| √tas | ṇhā | (taṇhā) | (taṇhāti) | thirsts |
+| √tas | ṇhā | (taṇhā) | (taṇhāti)[^88] | thirsts |
 | √us | ṇhā | (uṇhā) | (uṇhāti) | heats |
 
-## 7. tanādigaṇa (-o- *-yira-*)[^15]
+## 7. tanādigaṇa (-o- *-yira-*)[^89]
 
-[^15]: It’s in the traditional grammar books, but it’s actually a more passive form.
+[^88]: The forms in brackets are theoretical: they are not found as verbs. The sign ṇhā is only seen in words such as taṇhā (craving) and uṇha (hot).
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -163,3 +162,8 @@ As you can see, these are quite rare.
 | √cit | e | cete | ceteti | thinks |
 | √lok | e | loke | oloketi | looks at; looks down |
 | √mant | e | mante | manteti | counsels, addresses |
+| √vid | aya | vedaya | vedayati | feels, experiences |
+| √dhar | aya | dhāraya | dhārayati | holds, keeps, carries |
+| √atth | aya | atthaya | patthayati | wishes, wants |
+
+[^89]: It’s in the traditional grammar books, but it’s actually a more passive form.

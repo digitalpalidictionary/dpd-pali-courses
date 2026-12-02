@@ -1,10 +1,8 @@
 # Aorist (ajjatanī)
 
-**Kaccāyana (419, 469)**: samīpe’jjatanī.
+**Kaccāyana (419, 469)**: samīpe’jjatanī.[^75]
 
-“when recent, aorist.”
-
-Ajja means “today” in Pāli. As the name implies, this past tense was originally only used for the recent past, things that happened earlier today.
+Ajja means “today” in Pāḷi. As the name implies, this past tense was originally only used for the recent past, things that happened earlier today.
 
 Today **I went** to the village.
 
@@ -34,14 +32,16 @@ Let’s look at the aorist **reflexive** **voice** and **passive voice**.
 | | | |
 | --- | --- | --- |
 | | **sg** | **pl** |
-| 3 paṭhama | chijj**ā** | chijj**ū** |
-| 2 majjhima | chijj**ise** | chijj**ivhaṃ** |
-| 1 uttama | chijj**aṃ** | chijj**imhe** |
+| 3 paṭhama | *chijj**ā*** | *chijj**ū*** |
+| 2 majjhima | *chijj**ise*** | *chijj**ivhaṃ*** |
+| 1 uttama | *chijj**aṃ*** | *chijj**imhe*** |
 
 The Passive Aorist with Attanopada endings exists in theory. If you find an example of it, please let us know :)
 
 A practical example of the aorist attanopada:
 
-… bhagavantaṃ gāthāya **ajjhabhāsatha** ([SN1.1](https://s.dhamma.gift/sn/sn1/index.html#sn1.1) etc.)
+imam’atthaṃ dhaniyo **abhāsatha** ([SNP2](https://s.dhamma.gift/kn/snp/index.html#snp1.2))
 
-… **addressed** the Blessed One in verse
+Dhaniya **said** this
+
+[^75]: When recent, aorist.

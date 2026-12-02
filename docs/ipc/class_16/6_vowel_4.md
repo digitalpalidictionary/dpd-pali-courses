@@ -16,7 +16,7 @@ the first **a** can be lengthened,
 
 and the second **i** can be elided.
 
-In Kaccāyana this is called (16, 18) **pubbo ca.**
+In Kaccāyana this is called (16, 18) **pubbo ca.**[^11]
 
 **a![](../../assets/images/arrow.png)![](../../assets/images/pacman-forward.png)i \> ā**
 
@@ -53,6 +53,8 @@ This occurs with all words ending in **a + iti**.
 
 This occurs with all words ending in **u + iti**.
 
-what is **Possibility \#4 ?**
+**What is Possibility #4?**[^12]
 
-When the second vowel is elided, the first vowel may be lengthened.
+[^11]: And the preceding (vowel may also be lengthened).
+
+[^12]: Possibility #4 (lengthening of the preceding vowel): when the second vowel is elided, the first vowel may be lengthened.

@@ -2,7 +2,7 @@
 
 “twin compounds” or “copulative compounds”
 
-**Kaccāyana (329, 357)**: nāmānaṃ samuccayo dvando.
+**Kaccāyana (329, 357)**: nāmānaṃ samuccayo dvando.[^59]
 
 This is the easiest type of compound, where two or more nouns, adjectives or adverbs are joined by **ca** and become one word.
 
@@ -24,7 +24,7 @@ dev**a**manuss**ehi** “**with** gods and **with** men”
 
 samaṇ**a**brāhmaṇ**ānaṃ** “**of** ascetics and **of** priests”
 
-the first member is in the dictionary form (vocative singular) and the compound takes the **gender** and **declension** of the last member.
+The first member is in the stem form (dictionary form) and the compound takes the **gender** and **declension** of the last member.
 
 | | | |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ the first member is in the dictionary form (vocative singular) and the compound 
 
 (collective twin compound)
 
-dvanda-samāsa often occurs in the **neuter** **singular** and the members are taken **collectively**.
+Dvanda-samāsa often occurs in the **neuter** **singular** and the members are taken **collectively**.
 
 tiṇa + kaṭṭha + sākhā + palāsa \> tiṇakaṭṭhasākhāpalās**aṃ**
 
@@ -51,7 +51,7 @@ tiṇa + kaṭṭha + sākhā + palāsa \> tiṇakaṭṭhasākhāpalās**aṃ**
 | ahorattaṃ | day and night |
 | anayabyasanaṃ | misfortune and disaster |
 | bhattavetanaṃ | food and wages |
-| dukkhadomanassaṃ | pain and stress |
+| dukkhadomanassaṃ | pain and distress |
 | hirottappaṃ | conscience and concern |
 | jarāmaraṇaṃ | old age and death |
 | jātarūparajataṃ | gold and silver |
@@ -65,7 +65,7 @@ tiṇa + kaṭṭha + sākhā + palāsa \> tiṇakaṭṭhasākhāpalās**aṃ**
 | pītisukhaṃ | joy and happiness |
 | sākhāpalāsaṃ | branches and leaves |
 | sayanāsanaṃ | bed and seat |
-| senāsanaṃ | bedding and seating |
+| senāsanaṃ | living place; lit. sleeping and sitting |
 | sīlabbataṃ | rites and rituals |
 | surāmerayaṃ | wine and spirits |
 | thīnamiddhaṃ | dullness and drowsiness |
@@ -92,3 +92,5 @@ aṭṭha + dasa \> aṭṭhārasa “18” eight **and** ten
 catu + āsīti \> caturāsīti “84” four **and** eighty
 
 cha + tiṃsā \> chattiṃsā “36” six **and** thirty
+
+[^59]: The conjunction of nouns (is) *dvanda*.

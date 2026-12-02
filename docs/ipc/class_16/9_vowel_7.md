@@ -14,7 +14,7 @@ and the next word starts with **a**,
 
 together they become **vā**
 
-In Kaccāyana this is called (18, 20) **vam’od’ud’antānaṃ.**
+In Kaccāyana this is called (18, 20) **vam’od’ud’antānaṃ.**[^20]
 
 **o![](../../assets/images/arrow.png)a \> va**
 
@@ -22,7 +22,7 @@ In Kaccāyana this is called (18, 20) **vam’od’ud’antānaṃ.**
 | --- | --- | --- |
 | k**o** | **a**ttho | k**va**ttho |
 | what | meaning | what is the meaning? |
-| s**o** | **a**haṃ | s**va**haṃ |
+| s**o** | **a**haṃ | s**va**haṃ[^21] |
 | that | I | that I |
 
 **o![](../../assets/images/arrow.png)a \> vā**
@@ -78,6 +78,10 @@ In Kaccāyana this is called (18, 20) **vam’od’ud’antānaṃ.**
 | t**u** | **e**va | t**ve**va |
 | but/yet | just | however |
 
-what is **Possibility \#7 ?**
+**What is Possibility #7?**[^22]
 
-**u** or **o** followed by a dissimilar vowel can become its relative semi-vowel **v**. The following vowel may be lengthened.
+[^20]: **va** (is the substitute) for (vowels) ending in **o** and **u**.
+
+[^21]: Both **svahaṃ** and **svāhaṃ** occur; the short form **svahaṃ** is found in verse.
+
+[^22]: Possibility #7 (**u** or **o** become **v**): **u** or **o** followed by a dissimilar vowel can become its relative semi-vowel **v**, and the following vowel may be lengthened.

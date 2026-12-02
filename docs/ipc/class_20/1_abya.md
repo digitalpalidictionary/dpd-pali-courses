@@ -2,9 +2,7 @@
 
 (indeclinable-nature-compounds)
 
-**Kaccāyana (319, 330)**: upasagga-nipāta-pubbako abyayībhāvo.
-
-preposition or indeclinable particle in front (is an) indeclinable-nature (compound)
+**Kaccāyana (319, 330)**: upasagga-nipāta-pubbako abyayībhāvo.[^60]
 
 1.  The first member of these compounds is an **adverb** or **preposition** or other **indeclinable particle**.
 
@@ -35,16 +33,16 @@ e.g. **yāvajīvaṃ**. ind, adv. as long as life lasts, for the whole of life
 | **yathā** | like, as | **bhūta** | become | **yathābhūtaṃ** | adv | as it is, lit. as it has become |
 | **yāva** | as far as | **tatiya** | third | **yāvatatiyaṃ** | adv | up to the third time |
 
-## Sometimes the original case ending is maintained
+## Original case ending maintained
 
 | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- |
-| **purā** | before | **aruṇā** | from dawn | **purāruṇā** | adv[^7] | before dawn |
+| **purā** | before | **aruṇā** | from dawn | **purāruṇā** | adv[^61] | before dawn |
 | **ajja** | today | **aṇho** | day | **ajjaṇho** | adv | this day |
 | **anu** | following | **pubbena** | with previous | **anupubbena** | adv | gradually |
 | **antarā** | between | **magge** | on road | **antarāmagge** | adv | along the road, / on the way |
 
-[^7]: Some grammar books take them just as adjectives used adverbially in context.
+[^60]: Preposition or indeclinable particle in front (is an) indeclinable-nature (compound).
 
 ## Some prefixes and indeclinables used in abyayībhāva compounds
 
@@ -65,7 +63,6 @@ e.g. **yāvajīvaṃ**. ind, adv. as long as life lasts, for the whole of life
 | nir- | without, not |
 | oraṃ | below, underneath, less |
 | pacchā | afterwards |
-| paccūsa | early |
 | pari- | all around, completely |
 | pati- | against, back, towards |
 | pure | before |
@@ -81,4 +78,8 @@ e.g. **yāvajīvaṃ**. ind, adv. as long as life lasts, for the whole of life
 | yāva | as long as |
 | yena | where |
 
-What makes a compound an abyayībhāva?
+What makes a compound an abyayībhāva?[^62]
+
+[^61]: Some grammar books take them just as adjectives used adverbially in context.
+
+[^62]: A compound is an *abyayībhāva* when its first member is an indeclinable (a preposition, particle or adverb) and the whole compound works as an indeclinable, usually an adverb.

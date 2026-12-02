@@ -2,13 +2,11 @@
 
 “madhouse”
 
-**Kaccāyana (326, 341)**: ubhe tappurisā.
-
-327\. am’ādayo parapadebhi.
+**Kaccāyana (326, 341)**: ubhe tappurisā.[^57] ; (327. 351) am’ādayo parapadebhi.[^58]
 
 In these compounds, the **first member** is in any **case** (except nominative and vocative) qualifying the second member.
 
-tappurisa is an example of a tappurisa compound
+The Pāḷi word **tappurisa** is an example of a tappurisa compound.
 
 tassa + purisa \> ta + purisa \> tappurisa (his man)
 
@@ -20,49 +18,49 @@ tassa + purisa \> ta + purisa \> tappurisa (his man)
 
 ## dutiyā tappurisa (accusative case)
 
-araññ**aṃ** gato \> araññagato (gone to the forest)
+araññ**aṃ** + gato \> araññagato (gone to the forest)
 
-adinn**aṃ** ādāna \> adinnādāna (taking what is not given)
+adinn**aṃ** + ādāna \> adinnādāna (taking what is not given)
 
-sampajān**aṃ** kārī \> sampajānakārī (lit. making clear awareness)
+sampajān**aṃ** + kārī \> sampajānakārī (lit. making clear awareness)
 
-sot**aṃ** āpanna \> sotāpanna (lit. entered the stream)
+sot**aṃ** + āpanna \> sotāpanna (lit. entered the stream)
 
 ## tatiyā tappurisa (instrumental case)
 
-buddh**ena** bhāsito \> buddhabhāsito (spoken **by** the Buddha)
+buddh**ena** + bhāsito \> buddhabhāsito (spoken **by** the Buddha)
 
-viññ**ūhi** garahito \> viññugarahito (blamed **by** the wise)
+viññ**ūhi** + garahito \> viññugarahito (blamed **by** the wise)
 
-att**anā** danta \> attadanta (tamed **by** oneself)
+att**anā** + danta \> attadanta (tamed **by** oneself)
 
-brahm**unā** datta \> brahmadatta (given **by** god)
+brahm**unā** + datta \> brahmadatta (given **by** god)
 
-kav**īhi** kata \> kavikata (made **by** poets)
+kav**īhi** + kata \> kavikata (made **by** poets)
 
 ## catutthī tappurisa (dative case)
 
-kathin**assa** dussaṃ \> kathin**a**dussaṃ (cloth **for** the Kathina)
+kathin**assa** + dussaṃ \> kathin**a**dussaṃ (cloth **for** the Kathina)
 
-ra**ñño** arahaṃ \> rāj**ā**rahaṃ (worthy **for** the King)
+ra**ñño** + arahaṃ \> rāj**ā**rahaṃ (fit **for** a king)
 
-lok**assa** anukampā \> lokānukampā (compassion **for** the world)
+lok**assa** + anukampā \> lokānukampā (compassion **for** the world)
 
 mukh**assa** + udaka \> mukhodaka (water **for** the face)
 
-all compounds with infinitive/dative + kāma are in this category
+All compounds with infinitive/dative + kāma are in this category.
 
-jīvit**uṃ** kāma \> jīvit**u**kāma (wishing **to** live)
+jīvit**uṃ** + kāma \> jīvit**u**kāma (wishing **to** live)
 
-gant**uṃ** kāmo \> gant**u**kāmo (wanting **to** go)
+gant**uṃ** + kāmo \> gant**u**kāmo (wanting **to** go)
 
-aññāt**uṃ** kāma \> aññāt**u**kāma (wanting **to** know)
+aññāt**uṃ** + kāma \> aññāt**u**kāma (wanting **to** know)
 
-bhott**uṃ** kamyatā \> bhott**u**kamyatā (desire **to** eat)
+bhott**uṃ** + kamyatā \> bhott**u**kamyatā (desire **to** eat)
 
-cāvet**uṃ** kāma \> cāvet**u**kāma (wanting **to** make fall)
+cāvet**uṃ** + kāma \> cāvet**u**kāma (wanting **to** make fall)
 
-compounds with infinitive + kāma may be called *tuṃpaccaya tappurisa* in some grammar books.
+Compounds with infinitive + kāma may be called *tuṃpaccaya tappurisa* in some grammar books.
 
 ## pañcamī tappurisa (ablative case)
 
@@ -70,7 +68,7 @@ danger of, separation from, freedom from etc.
 
 yog**asmā** + khemo \> yogakkhemo (freedom **from** bondage)
 
-het**unā** samuppanna \> hetusamuppanna (arisen **from** cause)
+het**unā** + samuppanna \> hetusamuppanna (arisen **from** cause)
 
 vivek**asmā** + ja \> vivekaja (born **from** seclusion)
 
@@ -78,74 +76,80 @@ udak**ā** + anuggata \> udakānuggata (not risen **out of** the water)
 
 ## chaṭṭhī tappurisa (genitive case)
 
-most common
+Most common.
 
-ra**ñño** kumāra \> rājakumāra (son **of** the King)
+ra**ñño** + kumāra \> rājakumāra (son **of** the King)
 
-buddh**assa** sāvako \> buddhasāvako (disciple **of** the Buddha)
+buddh**assa** + sāvako \> buddhasāvako (disciple **of** the Buddha)
 
-ādicc**assa** bandhu \> ādiccabandhu (relative **of** the sun)
+ādicc**assa** + bandhu \> ādiccabandhu (relative **of** the sun)
 
-āsav**ānaṃ** khaya \> āsavakkhaya (destruction **of** the defilements)
+āsav**ānaṃ** + khaya \> āsavakkhaya (destruction **of** the effluents)
 
 bhikkh**ūnaṃ** + saṅgho \> bhikkhusaṅgho (assembly **of** monks)
 
 ## sattamī tappurisa (locative case)
 
-araññ**e** vāso \> araññavāso (living **in** the forest)
+araññ**e** + vāso \> araññavāso (living **in** the forest)
 
-gām**e** vāsī \> gāmavāsī (living **in** a village = villager)
+gām**e** + vāsī \> gāmavāsī (living **in** a village = villager)
 
-guh**āyaṃ** āsaya \> guhāsaya (resting **in** a cave)
+guh**āyaṃ** + āsaya \> guhāsaya (resting **in** a cave)
 
 bhūm**asmiṃ** + ṭha \> bhūmaṭṭha (standing **on** the ground)
 
-dhamm**e** rato \> dhammarato (delighting **in** the teaching)
+dhamm**e** + rato \> dhammarato (delighting **in** the teaching)
 
-indriy**esu** saṃvara \> indriyasaṃvara (restraint **in** the faculties)
+indriy**esu** + saṃvara \> indriyasaṃvara (restraint **in** the faculties)
 
 ## alutta tappurisa (not elided case)
 
-In a few cases the case ending is not elided
+In a few cases the case ending is not elided.
 
-**alutta dutiyā tappurisa - accusative (most common)**
+### alutta dutiyā tappurisa (accusative case)
+
+Most common.
 
 atth**aṃ** + gama \> attha**ṅ**gama (lit. going home)
 
-pabh**aṃ** kara \> pabha**ṅ**kara (lit. light maker)
+pabh**aṃ** + kara \> pabha**ṅ**kara (lit. light maker)
 
-sabb**aṃ** jaha \> sabba**ñ**jaha (giving up everything)
+sabb**aṃ** + jaha \> sabba**ñ**jaha (giving up everything)
 
-dūr**aṃ** gama \> dūra**ṅ**gama (going far)
+dūr**aṃ** + gama \> dūra**ṅ**gama (going far)
 
-**alutta tatiyā tappurisa - instrumental**
+### alutta tatiyā tappurisa (instrumental case)
 
 vaḷav**ābhi** + ratha \> vaḷav**ābhi**ratha (chariot [drawn] **by** mares)
 
 antak**ena** + adhipanna \> antak**enā**dhipanna (seized **by** death)
 
-**alutta catutthī tappurisa - dative**
+### alutta catutthī tappurisa (dative case)
 
-par**assa** padaṃ \> par**assa**padaṃ (lit. word **for** another = active voice)
+par**assa** + padaṃ \> par**assa**padaṃ (lit. word **for** another = active voice)
 
-att**ano** pada \> att**ano**pada (lit. word **for** oneself = reflexive voice)
+att**ano** + pada \> att**ano**pada (lit. word **for** oneself = reflexive voice)
 
 satth**u** + gārava \> satth**u**gārava (respect **for** the teacher)
 
-**alutta pañcamī tappurisa - ablative**
+### alutta pañcamī tappurisa (ablative case)
 
 bandhan**ā** + mokkha \> bandhan**ā**mokkha (release **from** imprisonment)
 
-**alutta chaṭṭhī tappurisa - genitive**
+### alutta chaṭṭhī tappurisa (genitive case)
 
-dev**ānaṃ** indo \> dev**ānam**indo (lord **of** the devas)
+dev**ānaṃ** + indo \> dev**ānam**indo (lord **of** the devas)
 
-buddh**ānaṃ** uppāda \> buddh**ānam**uppāda (arising **of** buddhas)
+buddh**ānaṃ** + uppāda \> buddh**ānam**uppāda (arising **of** buddhas)
 
-dukkh**assa** anta \> dukkh**assa**nta (end **of** suffering)
+dukkh**assa** + anta \> dukkh**assa**nta (end **of** suffering)
 
-**alutta sattamī tappurisa - locative**
+### alutta sattamī tappurisa (locative case)
 
 man**asi** + kāro \> man**asi**kāro (making **in** mind = attention)
 
 majjh**e** + kalyāṇaṃ \> majjh**e**kalyāṇaṃ (beneficial **in** the middle)
+
+[^57]: Both (*digu* and *kammadhāraya* are) *tappurisa*.
+
+[^58]: Those beginning with **am** (accusative etc.) (are compounded) with the following words.

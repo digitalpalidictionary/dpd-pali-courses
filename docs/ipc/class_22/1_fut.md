@@ -1,8 +1,6 @@
 # Future Tense (bhavissantī)
 
-**Kaccāyana (421, 473)**: anāgate bhavissantī.
-
-“When not arrived, future tense”
+**Kaccāyana (421, 473)**: anāgate bhavissantī.[^84]
 
 Please conjugate the word **gacchati** in the future tense active voice. What’s another form?
 
@@ -10,7 +8,7 @@ Now, let’s look at the future tense **reflexive** **voice** and **passive voic
 
 (Theory) How is the future reflexive formed? How is the future reflexive passive formed?
 
-**Future Reflexive “will go by oneself”**
+**Future Attanopada “will go by oneself”**
 **(√gam + issate \> gamissate)**
 
 | | | |
@@ -20,7 +18,7 @@ Now, let’s look at the future tense **reflexive** **voice** and **passive voic
 | 2 majjhima | gam**issase** | gam**issavhe** |
 | 1 uttama | gam**issaṃ** | gam**issāmhe** |
 
-**Future Passive Reflexive “will be killed (by oneself)”**
+**Future Passive Attanopada “will be killed (by oneself)”**
 **(√han + ya \> hañña)**
 
 | | | |
@@ -29,3 +27,5 @@ Now, let’s look at the future tense **reflexive** **voice** and **passive voic
 | 3 paṭhama | haññ**issate** | haññ**issante** |
 | 2 majjhima | haññ**issase** | haññ**issavhe** |
 | 1 uttama | haññ**issaṃ** | haññ**issāmhe** |
+
+[^84]: When not arrived, future tense.

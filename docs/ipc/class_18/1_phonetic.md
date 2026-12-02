@@ -4,7 +4,7 @@ There are six types of phonetic changes that happen in Sandhi. Some of them you 
 
 1.  Assimilation
 
-2.  Adaption
+2.  Adaptation
 
 3.  Metathesis
 
@@ -14,13 +14,13 @@ There are six types of phonetic changes that happen in Sandhi. Some of them you 
 
 6.  Simplification
 
+Here is each type in more detail.
+
 1.  **Assimilation** happens when two consonants come into contact with each other. There are three types.
 
 -   **Progressive Assimilation**
 
 √da**m + y**a \> da**mm**a (ptp. to be tamed)
-
-√bu**dh + t**a \> bu**dht**a \> bu**ddh**a (pp. known)
 
 -   **Regressive Assimilation**
 
@@ -30,13 +30,15 @@ ud + √pa**d + n**a \> uppa**nn**a (pp. arisen)
 
 -   **Reciprocal Assimilation (mutual)**
 
+√bu**dh + t**a \> bu**dht**a \> bu**ddh**a (pp. woken up)
+
 √la**bh + t**a \> la**bht**a \> la**ddh**a (pp. obtained)
 
 √jī**r + n**a \> ji**ṇṇ**a (pp. old)
 
 (mainly for ease in pronunciation)
 
-2.  **Adaption** occurs when a consonant changes under the influence of another consonant. We have seen this with nasal consonants.
+2.  **Adaptation** occurs when a consonant changes under the influence of another consonant. We have seen this with nasal consonants.
 
 sa**ṃ + t**iṭṭhati \> sa**nt**iṭṭhati
 
@@ -80,7 +82,7 @@ Assimilation
 -   Regressive Assimilation
 -   Reciprocal Assimilation
 
-Adaption
+Adaptation
 
 Metathesis
 

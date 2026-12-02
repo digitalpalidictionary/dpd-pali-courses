@@ -2,9 +2,9 @@
 
 “blackbird”
 
-(object / bearer)
+(lit. kamma “object” + dhāraya “bearer”)
 
-**Kaccāyana (324, 339)**: dvipade tuly’ādhikaraṇe kammadhārayo.
+**Kaccāyana (324, 339)**: dvipade tuly’ādhikaraṇe kammadhārayo.[^54]
 
 Kammadhāraya compounds normally consist of two members in the **same case** which modify the meaning of each other. The resulting samāsa can be a **noun**, an **adjective** or an **adverb**.
 
@@ -16,9 +16,9 @@ There are **9 kinds of kammadhāraya** compounds according to traditional gramma
 
 adjective + noun
 
-mahant**o** puris**o** \> mahāpuriso (great man)
+mahant**o** + puris**o** \> mahāpuriso (great man)
 
-mahant**aṃ** bal**aṃ** \> mahabbalaṃ (great force)
+mahant**aṃ** + bal**aṃ** \> mahabbalaṃ (great force)
 
 thull**aṃ** + accay**aṃ** \> thullaccay**aṃ** (heavy offence)
 
@@ -58,7 +58,7 @@ They can be classified as *dvanda* compounds.
 
 noun + noun
 
-in which the first member indicates the origin of the second term, or the relation in which the second term stands to the first.
+In which the first member indicates the origin of the second term, or the relation in which the second term stands to the first.
 
 **iti**; **evaṃ**; **saṅkhāto**; **hutvā**
 
@@ -74,11 +74,11 @@ Some of the above examples can be classified as *tappurisa* compounds.
 
 noun “is like” noun
 
-tathāgato *viya* sīho \> tathāgatasīha (Realised One like a lion \> lion-like Buddha)
+tathāgato sīho *viya* \> tathāgatasīha (Realised One like a lion \> lion-like Buddha)
 
-buddho *viya* nāgo \> buddhanāgo (Buddha Nāga-like)
+buddho nāgo *viya* \> buddhanāgo (Buddha Nāga-like)
 
-**ādicca** (sun), **sīha** (lion), **puṅgava** (bull), **usabha** (bull), **nāga** (elephant, dragon) are frequently used (see *APA* for a lot of examples)
+**ādicca** (sun), **sīha** (lion), **puṅgava** (bull), **usabha** (bull), **nāga** (elephant, dragon) are frequently used (see *APA*[^55] for a lot of examples)
 
 ## avadhāraṇa-pubba-pada
 
@@ -110,9 +110,11 @@ na + noun
 
 na + ariyo \> **an**ariyo (ignoble)
 
-na + kusala \> **a**kusala (unskilful)
+na + kusala \> **a**kusala (not skilful)
 
 na + anta \> **an**anta (without limit)
+
+na + tiṇṇa \> **ana**tiṇṇa (not crossed over)
 
 na \> **na / an / a / ana**
 
@@ -122,7 +124,7 @@ na \> **na / an / a / ana**
 
 prefix + noun
 
-pa + vagga \> pavagga (group of labial consonants)
+pa + vacana \> pāvacana (scripture; canonical text)
 
 su + gandho \> sugandho (fragrant; lit. good smell)
 
@@ -152,8 +154,12 @@ e.g. puma + liṅga \> pulliṅga (masculine gender)
 
 e.g. brāhmaṇī + dārikā \> brāhmaṇadārikā (Brahman girl)
 
-5.  **na-** becomes **an-** before a vowel and **a-** before a consonant
+5.  **na-** often becomes **an-** before a vowel and **a-** before a consonant
 
 e.g. na + ariyo \> anariyo (ignoble)
 
 e.g. na + kusala \> akusala (not skilful)
+
+[^54]: In (a compound of) two words with the same reference (same case), (it is called) *kammadhāraya*.
+
+[^55]: **APA** is the *Therāpadāna*, Book 10 of the *Khuddaka Nikāya* (Legends of the Elder Monks).

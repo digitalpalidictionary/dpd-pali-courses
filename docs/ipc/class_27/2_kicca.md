@@ -2,11 +2,7 @@
 
 You are already familiar with all these suffixes used to form **potential participles**.
 
-Please note in many of the examples that follow
-
-just the **root** or **base** + **suffix** is being used,
-
-but the same applies to **prefix** + **root** or **base** + **suffix**
+Please note in many of the examples that follow just the **root** or **base** + **suffix** is being used, but the same applies to **prefix** + **root** or **base** + **suffix**
 
 ## tabba (ptp)
 

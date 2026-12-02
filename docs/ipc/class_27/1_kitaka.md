@@ -10,7 +10,7 @@ bala + **vant** \> bala**vant**
 
 There are two types of primary derivatives, **kita** and **kicca**.
 
-**Kita** (lit. done) include all the suffixes which create **nouns**, **adjectives**, **substantives** and the **present and past** **participles**. e.g. \*a, \*ana, \*aka, ma, nta, māna, etc.
+**Kita** (lit. done) include all the suffixes which create **nouns**, **adjectives** and the **present and past** **participles**. e.g. \*a, \*ana, \*aka, ma, nta, māna, etc.
 
 **Kicca** (lit. to be done) are only those suffixes which create the **potential** **participles**. e.g. tabba, anīya, \*ya, tya, etc.
 

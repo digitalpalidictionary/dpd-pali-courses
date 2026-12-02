@@ -6,13 +6,13 @@ Active voice: The man cuts the tree.
 
 Passive: The tree is cut by the man.
 
-In Pāli that would be rendered as
+In Pāḷi that would be rendered as
 
 puriso rukkhaṃ chindati
 
 rukkho purisena chindīyati
 
-In Sanskrit, there are **three distinct voices of verbs**, active, **reflexive or middle** and passive. In Pāli (as in all the other Prakrit languages), only two voices are now primarily used, the active and the passive.
+In Sanskrit, there are **three distinct voices of verbs**, active, **reflexive or middle** and passive. In Pāḷi (as in all the other Prakrit languages), only two voices are now primarily used, the active and the passive.
 
 The only time you will encounter the middle or reflexive voice is in poetry, but it is important to recognise it, since these verses contain important and subtle doctrinal ideas.
 

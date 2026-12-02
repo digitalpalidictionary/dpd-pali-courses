@@ -1,6 +1,4 @@
-# Lengthening of a Vowel
-
-## Possibility \#3
+# Possibility #3 — Lengthening of a Vowel
 
 When the first vowel is elided, the following vowel may be lengthened.
 
@@ -18,7 +16,7 @@ the first **a** can be elided,
 
 and the second **a** can be lengthened.
 
-In Kaccāyana this is called (15, 17) **dīghaṃ.**
+In Kaccāyana this is called (15, 17) **dīghaṃ.**[^9]
 
 **a![](../../assets/images/pacman-backwards.png)![](../../assets/images/arrow.png)a \> ā**
 
@@ -119,6 +117,8 @@ In Kaccāyana this is called (15, 17) **dīghaṃ.**
 | bah**u** | **u**pakāra | bah**ū**pakāra |
 | much | help | very helpful |
 
-what is **Possibility \#3 ?**
+**What is Possibility #3?**[^10]
 
-When the first vowel is elided, the following vowel may be lengthened.
+[^9]: (A vowel becomes) long.
+
+[^10]: Possibility #3 (lengthening of a vowel): when the first vowel is elided, the following vowel may be lengthened.

@@ -1,6 +1,6 @@
 # Review of Verbs
 
-1.  How is a verb formed in Pāli?
+1.  How is a verb formed in Pāḷi?
 
 2.  What is a root?
 
@@ -20,7 +20,7 @@
 
 10. In what case do we find the agent?
 
-11. What are the 8 tenses/modes of verbs in Pāli?
+11. What are the 8 tenses/modes of verbs in Pāḷi?
 
 12. What are the two different types of verbal endings?
 

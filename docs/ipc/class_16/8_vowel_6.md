@@ -14,15 +14,15 @@ and the next word starts with **a**,
 
 together they become **ya**
 
-In Kaccāyana this is called (21, 22) **ivaṇṇo yaṃ navā.**
+In Kaccāyana this is called (21, 22) **ivaṇṇo yaṃ navā.**[^16]
 
-and (17) **yam’edantass’ādeso.**
+and (17) **yam’edantass’ādeso.**[^17]
 
 **i![](../../assets/images/arrow.png)a \> ya**
 
 | | | |
 | --- | --- | --- |
-| pamutt**i** | **a**tthi | pamut**ya**tthi |
+| pamutt**i** | **a**tthi | pamut**ya**tthi[^18] |
 | liberation | there is | there is freedom |
 | sat**i** | **a**ssa | sat**ya**ssa |
 | mindfulness | his | mindfulness (is) his |
@@ -61,6 +61,12 @@ and (17) **yam’edantass’ādeso.**
 | t**e** | **a**yaṃ | t**yā**yaṃ |
 | your | this | this (…) of yours |
 
-what is **Possibility \#6 ?**
+**What is Possibility #6?**[^19]
 
-**i** or **e** followed by a dissimilar vowel can become its relative semi-vowel **y**. The following vowel may be lengthened.
+[^16]: An i-vowel (becomes) ya, optionally.
+
+[^17]: **ya** (is) the substitute for (a vowel) ending in **e**.
+
+[^18]: The double **tt** of *pamutti* becomes a single **t** in the result.
+
+[^19]: Possibility #6 (**i** or **e** become **y**): **i** or **e** followed by a dissimilar vowel can become its relative semi-vowel **y**, and the following vowel may be lengthened.

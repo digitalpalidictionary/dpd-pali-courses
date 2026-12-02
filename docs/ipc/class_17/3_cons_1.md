@@ -8,9 +8,9 @@ There are thousands of such examples.
 
 e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 
-In Kaccāyana this is called (28, 40) **para dvebhāvo ṭhāne** and
+In Kaccāyana this is called (28, 40) **para dvebhāvo ṭhāne**[^29] and
 
-(29) **vagge ghosāghosānaṃ tatiyapaṭhamā**.
+(29) **vagge ghosāghosānaṃ tatiyapaṭhamā**.[^30]
 
 **vowel + k**
 
@@ -73,7 +73,7 @@ In Kaccāyana this is called (28, 40) **para dvebhāvo ṭhāne** and
 | | | | |
 | --- | --- | --- | --- |
 | p**a** | **jh**āyati | pa**jjh**āyati | pr. broods; is anxious |
-| abh**i** | **jh**ā | abhi**jjh**ā | f. covetousness |
+| abh**i** | **jh**ā | abhi**jjh**ā | fem. covetousness |
 
 **vowel + ñ**
 
@@ -95,9 +95,9 @@ In Kaccāyana this is called (28, 40) **para dvebhāvo ṭhāne** and
 
 | | | | |
 | --- | --- | --- | --- |
-| n**i** | **ḍ**eti | ni**ḍḍ**eti[^4] | pr. weeds out |
+| n**i** | **ḍ**eti | ni**ḍḍ**eti[^31] | pr. weeds out |
 
-[^4]: (commentary example)
+[^29]: The following (consonant is) doubled in (the suitable) place.
 
 **vowel + t**
 
@@ -112,7 +112,7 @@ In Kaccāyana this is called (28, 40) **para dvebhāvo ṭhāne** and
 | | | | |
 | --- | --- | --- | --- |
 | na \> **a** | **th**addha | a**tth**addha | adj. not stubborn |
-| v**i** | **th**āra | vi**tth**āra | m. breadth |
+| v**i** | **th**āra | vi**tth**āra | masc. breadth |
 | an**u** | **th**unāti | anu**tth**unāti | pr. wails, moans |
 | **o** | **th**arati | o**tth**arati | pr. spreads over |
 
@@ -140,7 +140,7 @@ In Kaccāyana this is called (28, 40) **para dvebhāvo ṭhāne** and
 
 | | | | |
 | --- | --- | --- | --- |
-| na \> **a** | **p**amāda | a**pp**amāda | m. carefulness |
+| na \> **a** | **p**amāda | a**pp**amāda | masc. carefulness |
 | at**i** | **p**ago | ati**pp**ago | adv. very early |
 | āy**u** | **p**amāṇa | āyu**pp**amāṇa | nt. length of life |
 
@@ -200,3 +200,7 @@ ajāt**a** + **s**attu \> ajāta**s**attu
 up**a** + **p**ajjati \> upa**p**ajjati
 
 p**a** + **d**āleti \> pa**d**āleti
+
+[^30]: In a class (of consonants), the third and the first (letters) (are doubled) for voiced and unvoiced (consonants) respectively.
+
+[^31]: commentary example

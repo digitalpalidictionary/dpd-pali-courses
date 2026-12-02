@@ -18,6 +18,12 @@ and the next word starts with **e**,
 
 and **e** becomes **ri**
 
-In Kaccāyana this is called (22, 28) **ev’ādissa ri pubbo ca rasso.**
+In Kaccāyana this is called (22, 28) **ev’ādissa ri pubbo ca rasso.**[^25]
+
+**What is Possibility #9?**[^26]
 
 *sara-sandhi-niṭṭhitaṃ*
+
+[^25]: Of (a word) beginning with **e**, (there is) **ri**, and the preceding (vowel becomes) short.
+
+[^26]: Possibility #9 (**e** becomes **ri**): when a word ends in a long vowel and the next word begins with **e**, the **e** may change to **ri** and the long vowel is shortened.

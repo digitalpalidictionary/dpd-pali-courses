@@ -1,12 +1,10 @@
-# Elision of a Vowel
+# Possibility #1 — Elision of a Vowel
 
-Vowel elision is of two types, **forward** and **backwards** elision.
+Vowel elision is of two types, **forward** and **backward** elision.
 
 Think of a *Pac-Man* going forward, ![](../../assets/images/pacman-forward.png) it eats the letter in front of it. This is called **forward elision**.
 
-Think of a *Pac-Man* going backwards, ![](../../assets/images/pacman-backwards.png) it eats the letter behind it. This is called **backwards elision**, and is very common in Pāli.
-
-## Possibility \#1
+Think of a *Pac-Man* going backward, ![](../../assets/images/pacman-backwards.png) it eats the letter behind it. This is called **backward elision**, and is very common in Pāḷi.
 
 A vowel before another vowel is sometimes elided.
 
@@ -24,7 +22,7 @@ the **a** can be elided,
 
 and only the **u** will remain.
 
-In Kaccāyana this is called (12, 13) **sarā sare lopaṃ.**
+In Kaccāyana this is called (12, 13)[^4] **sarā sare lopaṃ.**[^5]
 
 **a![](../../assets/images/pacman-backwards.png)a \> a**
 
@@ -50,7 +48,7 @@ In Kaccāyana this is called (12, 13) **sarā sare lopaṃ.**
 | khīṇ**a** | **ā**sava | khīṇ**ā**sava |
 | destroyed | effluent | who has destroyed the effluents |
 | sen**a** | **ā**sana | sen**ā**sana |
-| bed | seat | lodging |
+| bed | seat | living place; lit. sleeping and sitting |
 
 **a![](../../assets/images/pacman-backwards.png)i \> i**
 
@@ -85,7 +83,7 @@ In Kaccāyana this is called (12, 13) **sarā sare lopaṃ.**
 | aj**a** | **e**ḷakā | aj**e**ḷakā |
 | goat | sheep | goats and sheep |
 | vivicc**a** | **e**va | vivicc**e**va |
-| separating | just | just secluding oneself |
+| separating | just | just separating |
 | c**a** | **e**va | c**e**va |
 | and, but | even | and even, but even |
 | tatr**a** | **e**va | tatr**e**va |
@@ -151,7 +149,7 @@ In Kaccāyana this is called (12, 13) **sarā sare lopaṃ.**
 | h**i** | **e**taṃ | h**e**taṃ |
 | indeed | this | this indeed |
 | idān**i** | **e**va | idān**e**va |
-| now | just | only now |
+| now | just | just now |
 | sabbeh**i** | **e**va | sabbeh**e**va |
 | by all | just | with all indeed |
 | sant**i** | **e**ttha | sant**e**ttha |
@@ -162,7 +160,7 @@ In Kaccāyana this is called (12, 13) **sarā sare lopaṃ.**
 | | | |
 | --- | --- | --- |
 | hir**i** | **o**ttappa | hir**o**ttappa |
-| conscience | shame in wrongdoing | conscience and concern |
+| conscience | concern | conscience and concern |
 
 **ī![](../../assets/images/pacman-backwards.png)u \> u**
 
@@ -221,13 +219,13 @@ In Kaccāyana this is called (12, 13) **sarā sare lopaṃ.**
 | | | |
 | --- | --- | --- |
 | sabb**e** | **e**va | sabb**e**va |
-| all | only | all of them |
+| all | just | all of them |
 | pubb**e** | **e**va | pubb**e**va |
-| before | only | only before |
+| before | just | previously |
 | c**e** | **e**taṃ | c**e**taṃ |
 | if | this | if this |
 | c**e** | **e**va | c**e**va |
-| if | only | only if |
+| if | just | if just |
 
 **o![](../../assets/images/pacman-backwards.png)u \> u**
 
@@ -245,6 +243,10 @@ In Kaccāyana this is called (12, 13) **sarā sare lopaṃ.**
 | kut**o** | **e**ttha | kut**e**ttha |
 | from where? | here | what in this regard? |
 
-what is **Possibility \#1** ?
+**What is Possibility #1?**[^6]
 
-A vowel before another vowel is sometimes elided.
+[^4]: First number = rule order in Kaccāyana; second number = corresponding rule number in the Padarūpasiddhi.
+
+[^5]: Vowels (are) elided before a vowel.
+
+[^6]: Possibility #1 (elision of **a** vowel): **a** vowel before another vowel is sometimes elided.

@@ -14,7 +14,7 @@
 
 ## How to progress with Pāli from here
 
-Please check out our recommendation on [**Advanced Pāli**](https://sasanarakkha.github.io/study-tools/pali-class/pali-class-adv.html)
+Please check out our recommendation on [**Advanced Pāli**](https://sasanarakkha.github.io/study-tools/6-pali-class/1-pali-class-adv/)
 
 ## Feedback
 

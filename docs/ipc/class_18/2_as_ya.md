@@ -1,8 +1,8 @@
 # Phonetic Changes of -y-
 
-This is by far the most common type of phonetic change and occurs with the formation of **passive verbs**, verbs of the **3rd** **conjugation**, **gerunds**, and numerous **derived** **nouns**.
+This is by far the most common type of phonetic change and occurs with the formation of **passive verbs**, **group 3** verbs, **gerunds**, and numerous **derived** **nouns**.
 
-Often a part of speech ending in **-i** can change to **-y** and then these same rules apply.
+Often a word or prefix ending in **-i** can change to **-y** and then these same rules apply.
 
 How is **ya** used to form **group 3 & passive verbs**?
 
@@ -40,7 +40,7 @@ prefixes + √root + **ya** \> gerund
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| ā | √gam | (to go) | **+ ya** | āga**mm**a | arriving |
+| ā | √gam | (to go) | **+ ya** | āga**mm**a | coming |
 | vi | √sajj | (to relinquish) | **+ ya** | visajja | releasing |
 
 **k + y \> kk**
@@ -79,6 +79,7 @@ prefixes + √root + **ya** \> gerund
 | √kath + ya | ka**cch**a | ptp. should be said |
 | tatha + ya | ta**cch**a | adj. truthful |
 | ratha + yā | ra**cch**ā | fem. carriage road |
+| saṃ + √kath + yā | sāka**cch**ā | fem. conversation |
 
 **d + y \> jj**
 

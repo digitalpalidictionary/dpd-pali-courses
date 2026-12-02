@@ -2,15 +2,11 @@
 
 saṃ + √dhā + i \> sandhi
 
-Sandhi literally means placing together, combination, connecting, combining. It is sometimes called euphonic combination, which means “sweet sounding combination.”
+Sandhi literally means placing together, combination, connecting, combining. In English linguistics it is sometimes called **euphonic combination**, which means “sweet sounding combination”: sounds merging to flow more smoothly in speech.
 
 It refers to the changes that take place when different parts of the language are joined together.
 
 This occurs at every level of the language, from the formation of words to the basic elements of roots, prefixes, suffixes, and secondary derivatives, all the way to building complex compounds that consist of many words joined together.
-
-## What is sandhi called in English?
-
-In English linguistics this is called **euphonic combination** — sounds merging to flow more smoothly in speech.
 
 ## Some English examples of Sandhi
 
@@ -48,10 +44,10 @@ Can you think of any others?
 
 For ease and economy of pronunciation — the changes make the combined sounds easier to say.
 
-There are three basic types of Sandhi in Pāli:
+There are three basic types of Sandhi in Pāḷi:
 
 1.  **Vowel Sandhi** (*sara-sandhi*) which occurs when vowels are joined together
 
 2.  **Consonant Sandhi** (*vyañjana-sandhi*) which occurs when consonants are joined together
 
-3.  **Ṃ Sandhi** (*niggahīta-sandhi*) which occurs when the nasal letter ṃ joins with vowels or consonants.
+3.  **Ṃ Sandhi** (*niggahita-sandhi*) which occurs when the nasal letter ṃ joins with vowels or consonants.

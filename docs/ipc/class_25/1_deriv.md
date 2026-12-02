@@ -1,6 +1,6 @@
 # Derivatives
 
-So far we have looked at how verbs and participles are formed. Now we take a look at how **nouns**, **adjectives** and **substantives** are formed.
+So far we have looked at how verbs and participles are formed. Now we take a look at how **nouns** and **adjectives** are formed.
 
 The root is a primitive or abstract idea expressed by a monosyllabic word, e.g. √pac (cook). Note that it is not an actual verb “cook” but the **abstract concept** of cooking itself.
 

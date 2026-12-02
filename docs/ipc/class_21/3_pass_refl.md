@@ -26,13 +26,13 @@ In Sanskrit, passive verbs **must** take the attanopada endings e.g.
 
 “is said to be; is called”:
 
-Pāli – vucca**ti**
+Pāḷi – vucca**ti**
 
 Sanskrit – ucya**te**
 
-In Pāli this is more flexible and either **parassapada** or **attanopada** verbal endings can be used.
+In Pāḷi this is more flexible and either **parassapada** or **attanopada** verbal endings can be used.
 
-In summary, in Pāli you can find the passive voice with **parassapada** and **attanopada** endings; the meaning is the same.
+In summary, in Pāḷi you can find the passive voice with **parassapada** and **attanopada** endings; the meaning is the same.
 
 Please explain how the **active voice** gets formed.
 
@@ -40,4 +40,4 @@ Please explain how the **reflexive voice** gets formed.
 
 Please explain how the **passive voice** gets formed.
 
-What is the meaning of the Pāli words **parassapada** and **attanopada**?
+What is the meaning of the Pāḷi words **parassapada** and **attanopada**?

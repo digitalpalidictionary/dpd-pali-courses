@@ -6,7 +6,7 @@ the **ṃ** may be **transformed** into the nasal of the vagga to which that con
 
 e.g. kāla**ṃ** + **k**ata \> kāla**ṅ**kata
 
-In Kaccāyana this is called (31, 49) **vagg’antaṃ vā vagge.**
+In Kaccāyana this is called (31, 49) **vagg’antaṃ vā vagge.**[^41]
 
 Please take note of the nasal of each group:
 
@@ -14,67 +14,64 @@ Please take note of the nasal of each group:
 | --- | --- | --- | --- | --- | --- |
 | **guttural** | **k** | **kh** | **g** | **gh** | **ṅ** |
 | **palatal** | **c** | **ch** | **j** | **jh** | **ñ** |
-| **cerebral** | **ṭ** | **ṭh** | **ḍ** | **ḍh** | **ṇ** |
+| **cerebral or retroflex** | **ṭ** | **ṭh** | **ḍ** | **ḍh** | **ṇ** |
 | **dental** | **t** | **th** | **d** | **dh** | **n** |
 | **labial** | **p** | **ph** | **b** | **bh** | **m** |
 
-**ṃ + guttural \> ṅ**
+**ṃ + guttural (k kh g gh ṅ) \> ṅ**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| **k** | **kh** | **g** | **gh** | **ṅ** |
 | kāla**ṃ** | **k**ata | kāla**ṅ**kata | pp. died, lit. time done | |
 | aha**ṃ** | **k**āra | aha**ṅ**kāra | masc. “I making” | |
 | sa**ṃ** | **kh**āra | sa**ṅ**khāra | masc. condition | |
 | attha**ṃ** | **g**ata | attha**ṅ**gata | pp. set, lit. gone home | |
-| sa**ṃ** | **g**ha | sa**ṅ**gha | masc. community | |
+| sa**ṃ** | √**gh**aṭ | sa**ṅ**gha | masc. community | |
 
-**ṃ + palatal \> ñ**
+**ṃ + palatal (c ch j jh ñ) \> ñ**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| **c** | **ch** | **j** | **jh** | **ñ** |
 | dhamma**ṃ** | **c**a | dhamma**ñ**ca | and dhamma | |
 | sa**ṃ** | **ch**avi | sa**ñ**chavī | adj. covered by skin | |
-| sa**ṃ** | **j**āti | sa**ñ**jāti | f. birth, arising | |
-| sa**ṃ** | **jh**ā | sa**ñ**jhā[^5] | f. evening | |
-| sa**ṃ** | **ñ**ā | sa**ñ**ñā | f. perception | |
+| sa**ṃ** | **j**āti | sa**ñ**jāti | fem. birth, arising | |
+| sa**ṃ** | **jh**ā | sa**ñ**jhā[^42] | fem. evening | |
+| sa**ṃ** | **ñ**ā | sa**ñ**ñā | fem. perception | |
 
-[^5]: comm word
+[^41]: (The *niggahita* becomes) the last (nasal) of the class, optionally, before (a letter of) the class.
 
-**ṃ + retroflex \> ṇ**
+**ṃ + retroflex (ṭ ṭh ḍ ḍh ṇ) \> ṇ**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| **ṭ** | **ṭh** | **ḍ** | **ḍh** | **ṇ** |
 | sa**ṃ** | **ṭh**āna | sa**ṇ**ṭhāna | nt. shape; form | |
 | sa**ṃ** | **ṭh**ahati | sa**ṇ**ṭhahati | pr. settles in | |
 | sa**ṃ** | √ḍaṃs \> **ḍ**ās + \*a | sa**ṇ**ḍāsa | masc. pincers | |
 
-**ṃ + dental \> n**
+**ṃ + dental (t th d dh n) \> n**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| **t** | **th** | **d** | **dh** | **n** |
 | sa**ṃ** | **t**āpeti | sa**n**tāpeti | pr. burns | |
 | sa**ṃ** | **th**ata | sa**n**thata | pp. spread | |
 | sa**ṃ** | **d**asseti | sa**n**dasseti | pr. explains | |
 | sa**ṃ** | **dh**āvita | sa**n**dhāvita | pp. transmigrated | |
-| sa**ṃ** | **n**icaya | sa**n**nicaya | m. accumulation | |
+| sa**ṃ** | **n**icaya | sa**n**nicaya | masc. accumulation | |
 
-**ṃ + labial \> m**
+**ṃ + labial (p ph b bh m) \> m**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| **p** | **ph** | **b** | **bh** | **m** |
-| upa + sa**ṃ** | **p**adā | upasa**m**padā | f. higher ordination | |
-| sa**ṃ** | **ph**assa | sa**m**phassa | m. touch, contact | |
+| upa + sa**ṃ** | **p**adā | upasa**m**padā | fem. higher ordination | |
+| sa**ṃ** | **ph**assa | sa**m**phassa | masc. touch, contact | |
 | abhi + sa**ṃ** | **b**uddha | abhisa**m**buddha | pp. woke up completely | |
-| paṭi + sa**ṃ** | **bh**idā | paṭisa**m**bhidā | f. analytical insight | |
+| paṭi + sa**ṃ** | **bh**idā | paṭisa**m**bhidā | fem. analytical insight | |
 | sa**ṃ** | **m**ajjati | sa**m**majjati | pr. sweeps | |
 
 **Counter-examples:**
 
 ta**ṃ k**ammaṃ \> ta**ṃ** kammaṃ
 
-saṃ khitta \> sa**ṃ**khitta
+sa**ṃ k**hitta \> sa**ṃ**khitta
+
+[^42]: commentary example

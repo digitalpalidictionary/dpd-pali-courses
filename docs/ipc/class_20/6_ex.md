@@ -8,7 +8,7 @@
 
 **brāhmaṇagahapatikānampi** tasmiṃ samaye na phāsu hoti
 
-— [AN2.40](https://s.dhamma.gift/an/an2/index.html#an2.40)
+— [AN2.39](https://s.dhamma.gift/an/an2/index.html#an2.39)
 
 sāvikā bhavissanti … **dhammānudhammappaṭipannā**
 

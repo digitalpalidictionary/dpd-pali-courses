@@ -2,7 +2,7 @@
 
 Consonant Sandhi occurs when a word **ending in a vowel** is followed by a word **beginning with a consonant** (or parts of a word).
 
-There are three basic types of Consonant Sandhi:
+There are three basic types of Consonant Sandhi, which appear in five possibilities:
 
 1.  Reduplication
 

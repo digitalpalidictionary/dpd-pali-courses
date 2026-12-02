@@ -6,7 +6,7 @@ can be **lengthened** or **shortened**
 
 for the sake of meter in verse.
 
-In Kaccāyana this is called (25, 37) **dīghaṃ** and (26, 38) **rassaṃ**
+In Kaccāyana this is called (25, 37) **dīghaṃ**[^34] and (26, 38) **rassaṃ**[^35]
 
 **lengthened**:
 
@@ -36,12 +36,6 @@ mattaṃ jānato laddhabhojane.
 
 **shortened**:
 
-uddhaṃ adho ca tiriyaṃ,
-
-disā anudisā sv**a**haṃ
-
-([SN4.23](https://s.dhamma.gift/sn/sn4/index.html#sn4.23))
-
 yaṃ kiñci yiṭṭhaṃ v**a** hutaṃ v**a** loke,
 
 saṃvaccharaṃ yajetha puññapekkho.
@@ -57,3 +51,7 @@ papañcasamatikkante, tiṇṇasokapariddave.
 **Counter-examples:**
 
 All the normal cases where vowels do not get lengthened or shortened.
+
+[^34]: (A vowel becomes) long.
+
+[^35]: (A vowel becomes) short.

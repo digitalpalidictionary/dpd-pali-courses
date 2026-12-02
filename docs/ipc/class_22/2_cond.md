@@ -1,18 +1,16 @@
 # Conditional Tense (kālātipatti)
 
-**Kaccāyana (422, 475)**: kriy’ātipanne’tīte kālātipatti.
+**Kaccāyana (422, 475)**: kriy’ātipanne’tīte kālātipatti.[^85]
 
-“when action has expired in the past, conditional”
+“The Conditional[^86], expressing future time relatively to something that is past, and an action unable to be performed on account of some difficulty in the way of its execution.” (Charles Duroiselle)
 
-The Conditional[^13], expressing future time relatively to something that is past, and an action unable to be performed on account of some difficulty in the way of its execution. (Charles Duroiselle)
-
-[^13]: Examples in English: If he hadn’t left, we would have had our class face to face. (or) If he had been here, we would have had our class.
+[^85]: When action has expired in the past, conditional.
 
 Now, let’s look at the conditional tense **active and reflexive voice**. The **conditional passive** only exists in grammar books.
 
 How is the conditional reflexive formed? (Theoretically) How is the passive formed?
 
-**Conditional Active “[if] would be; could have been”**
+**Conditional Parassapada “[if] would be; could have been”**
 
 | | | |
 | --- | --- | --- |
@@ -21,11 +19,13 @@ How is the conditional reflexive formed? (Theoretically) How is the passive form
 | 2 majjhima | abhav**issa** / abhav**isse** | abhav**issatha** |
 | 1 uttama | abhav**issaṃ** | abhav**issamha** / abhav**issāmhā** |
 
-**Conditional Reflexive “[if] oneself would be; could have been by oneself”**
+**Conditional Attanopada “[if] oneself would be; could have been by oneself”**
 
 | | | |
 | --- | --- | --- |
 | | **sg** | **pl** |
-| 3 paṭhama | abhav**issatha** | abhav**issiṃsu** |
+| 3 paṭhama | abhav**issatha** | abhav**issisu** |
 | 2 majjhima | abhav**issase** | abhav**issavhe** |
 | 1 uttama | abhav**issiṃ** | abhav**issāmhase** |
+
+[^86]: Examples in English: If he hadn’t left, we would have had our class face to face. (or) If he had been here, we would have had our class.

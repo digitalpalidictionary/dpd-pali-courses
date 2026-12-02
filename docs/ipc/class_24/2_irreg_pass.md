@@ -8,15 +8,15 @@
 
 ## Roots ending in -ā change to -ī
 
-Kacc 502, 493. **yamhi dā dhā mā ṭhā hā pā maha-math’ādīnam’ī**.
+Kacc 502, 493. **yamhi dā dhā mā ṭhā hā pā maha-math’ādīnam’ī**.[^96]
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
 | √dā | to give | (ī)ya | d**ī**ya | dīyati | is given |
-| √dhā | to hold | (ī)ya | dh**ī**ya | dhīyati[^22] | is held |
+| √dhā | to hold | (ī)ya | dh**ī**ya | dhīyati[^97] | is held |
 | √pā | to drink | (ī)ya | p**ī**ya | pīyati | is drunk |
 
-[^22]: Commentary example
+[^96]: Before **ya**, (the vowel) of **dā, dhā, mā, ṭhā, hā, pā, maha, math** etc. (becomes) **ī**.
 
 ## In roots ending in a short vowel, that vowel gets lengthened
 
@@ -55,13 +55,13 @@ These bases (marked with \*) mostly exist in participle forms.
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| √yaj | to sacrifice | ya | ijja | ijjati[^23] | is sacrificed |
+| √yaj | to sacrifice | ya | ijja | ijjati[^98] | is sacrificed |
 
-[^23]: Not a textual example
+[^97]: Commentary example
 
 ## Some roots with va- change to vu- or u-
 
-Kacc 487, 478. vaca vasa vah’ādīnam’ukāro vassa ye.
+Kacc 487, 478. vaca vasa vah’ādīnam’ukāro vassa ye.[^99]
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
@@ -73,7 +73,7 @@ Kacc 487, 478. vaca vasa vah’ādīnam’ukāro vassa ye.
 
 ## va \> vu
 
-While on the topic, **va \> vu** is a very common phonetic change in Pāli, especially in past participles.
+While on the topic, **va \> vu** is a very common phonetic change in Pāḷi, especially in past participles.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -92,3 +92,7 @@ While on the topic, **va \> vu** is a very common phonetic change in Pāli, espe
 | √**va**tt | to proceed | adj | **vu**ttika | living (in comps) |
 | √**pha**r | to pervade | pp | **phu**ṭa | pervaded |
 | √**bha**r | to support | adj | pa**bhu**ti | beginning with |
+
+[^98]: Not a textual example
+
+[^99]: Before **ya**, for (the roots) **vaca, vasa, vah** etc., (there is) the **u**-vowel (in place) of **va**.

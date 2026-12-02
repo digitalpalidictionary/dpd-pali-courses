@@ -12,11 +12,10 @@ When prefixes **ud-, dur-, nir-** combine with roots beginning with a consonant,
 | dur | √thūl | r + th \> tth \> ṭṭh | duṭṭhulla | heavy; gross |
 | nir | √kuh | r + k \> kk | nikkuha | not deceitful |
 | nir | √mal | r + m \> mm | nimmala | spotless |
-| sat | dhamma | t + dh \> ddh | saddhamma | true doctrine |
 
 -   **Sanskrit influence assimilation**
 
-Some roots which in Sanskrit have a double consonant become one consonant in Pāli. The first consonant of such a root may duplicate in combination with a prefix(es) ending in a vowel.
+Some roots which in Sanskrit have a consonant cluster become one consonant in Pāḷi. The first consonant of such a root may duplicate in combination with a prefix(es) ending in a vowel.
 
 | **prefix** | **sk root** | **pāli root** | **word** | **meaning** |
 | --- | --- | --- | --- | --- |

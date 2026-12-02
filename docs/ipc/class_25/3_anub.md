@@ -12,9 +12,7 @@ e.g. **ṇa** or **\*a**
 | √c**a**r | to walk | + \*a (+ ṇa) | c**ā**r**a** |
 | √c**a**j | to give up | + \*a (+ ṇa) | c**ā**g**a** |
 
-Please note - when there is an *anubandha* (\*), the first vowel is *always* lengthened, e.g. magadha + \*a \> m**ā**gadh**a**.
-
-Except when …
+Please note - when there is an *anubandha* (\*), the first vowel is strengthened, e.g. magadha + \*a \> m**ā**gadh**a**, except when …
 
 1.  a double consonant follows, e.g. a**ddh**ā + \*ika \> a**ddh**ika
 

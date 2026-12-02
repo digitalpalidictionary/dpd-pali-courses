@@ -1,20 +1,20 @@
 # Digu-samāsa or Numerical Compounds
 
-**Kaccāyana (325, 348)**: saṅkhyāpubbo digu.
+**Kaccāyana (325, 348)**: saṅkhyāpubbo digu.[^56]
 
 These are similar to adjectival compounds, but their first member is a **number**.
 
-digu is an example of a digu compound
+Digu is an example of a digu compound.
 
 dvi + gāvo \> digu (two cows)
 
-There are two kinds of numerical compounds
+There are two kinds of numerical compounds.
 
 ## samāhāra-digu-samāsa
 
 (collective numerical compounds)
 
-taken **collectively** or as a group and occur in **neuter** **singular**
+Taken **collectively** or as a group and occur in **neuter** **singular**.
 
 ekabhattaṃ (one meal)
 
@@ -73,3 +73,5 @@ pañcindriyāni (five faculties)
 aṭṭhānisaṃsā (eight benefits)
 
 etc.
+
+[^56]: (A compound) with a number first (is) *digu*.
