@@ -32,13 +32,13 @@ addhānakkhamo hoti, padhānakkhamo hoti, appābādho hoti, asitaṃ pītaṃ kh
 | | | | | |
 | --- | --- | --- | --- | --- |
 | addhāna- | | | | |
-| khamo | | | | |
+| -khamo | | | | |
 | hoti | | | | |
 | padhāna- | | | | |
-| khamo | | | | |
+| -khamo | | | | |
 | hoti | | | | |
 | appa- | | | | |
-| ābādho | | | | |
+| -ābādho | | | | |
 | hoti | | | | |
 | asitaṃ | | | | |
 | pītaṃ | | | | |
@@ -48,7 +48,7 @@ addhānakkhamo hoti, padhānakkhamo hoti, appābādho hoti, asitaṃ pītaṃ kh
 | pariṇāmaṃ | | | | |
 | gacchati | | | | |
 | caṅkama- | | | | |
-| adhigato | | | | |
+| -adhigato | | | | |
 | samādhi | | | | |
 | ciraṭṭhitiko | | | | |
 | hoti | | | | |
@@ -103,7 +103,7 @@ accayaṃ accayato na passati, accayaṃ accayato disvā yathādhammaṃ nappa�
 | disvā | | | | |
 | yathādhammaṃ | | | | |
 | na- | | | | |
-| paṭikaroti | | | | |
+| -paṭikaroti | | | | |
 | parassa | | | | |
 | kho | | | | |
 | pana | | | | |
@@ -111,7 +111,7 @@ accayaṃ accayato na passati, accayaṃ accayato disvā yathādhammaṃ nappa�
 | desentassa | | | | |
 | yathādhammaṃ | | | | |
 | na- | | | | |
-| paṭiggaṇhāti | | | | |
+| -paṭiggaṇhāti | | | | |
 | |
 
 imehi kho, bhikkhave, tīhi dhammehi samannāgato bālo veditabbo.
@@ -183,12 +183,12 @@ kālena ca bhāsitā hoti, saccā ca bhāsitā hoti, saṇhā ca bhāsitā hoti,
 | bhāsitā | | | | |
 | hoti | | | | |
 | attha- | | | | |
-| saṃhitā | | | | |
+| -saṃhitā | | | | |
 | ca | | | | |
 | bhāsitā | | | | |
 | hoti | | | | |
 | metta- | | | | |
-| cittena | | | | |
+| -cittena | | | | |
 | ca | | | | |
 | bhāsitā | | | | |
 | hoti | | | | |

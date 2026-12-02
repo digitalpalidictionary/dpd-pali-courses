@@ -34,7 +34,7 @@ addhānakkhamo hoti, padhānakkhamo hoti, appābādho hoti, asitaṃ pītaṃ kh
 | | | | | |
 | --- | --- | --- | --- | --- |
 | addhāna- | noun | nt | of a long path, time, or journey | |
-| khamo | adj | masc.nom.sg (+gen) | patient, enduring, bearing | √kham 1 a (tolerate, endure) |
+| -khamo | adj | masc.nom.sg (+gen) | patient, enduring, bearing | √kham 1 a (tolerate, endure) |
 | hoti | verb | pr.3rd.sg | he is | √hū 1 a (be) |
 
 **He is able to endure a journey,**
@@ -42,7 +42,7 @@ addhānakkhamo hoti, padhānakkhamo hoti, appābādho hoti, asitaṃ pītaṃ kh
 | | | | | |
 | --- | --- | --- | --- | --- |
 | padhāna- | noun | nt | exertion, energetic effort, striving | √dhā 1 a (place, support) |
-| khamo | adj | masc.nom.sg (+gen) | enduring; patient, bearing | √kham 1 a (tolerate, endure) |
+| -khamo | adj | masc.nom.sg (+gen) | enduring; patient, bearing | √kham 1 a (tolerate, endure) |
 | hoti | verb | pr.3rd.sg | he is | √hū 1 a (be) |
 
 **He is capable of striving,**
@@ -50,7 +50,7 @@ addhānakkhamo hoti, padhānakkhamo hoti, appābādho hoti, asitaṃ pītaṃ kh
 | | | | | |
 | --- | --- | --- | --- | --- |
 | appa- | adj | masc | not many | |
-| ābādho | noun | masc.nom.sg | affliction, illness, disease | √bādh 1 a (press, oppress) |
+| -ābādho | noun | masc.nom.sg | affliction, illness, disease | √bādh 1 a (press, oppress) |
 | hoti | verb | pr.3rd.sg | he is | √hū 1 a (be) |
 
 **He is healthy (lit. of not many illnesses)**
@@ -70,7 +70,7 @@ addhānakkhamo hoti, padhānakkhamo hoti, appābādho hoti, asitaṃ pītaṃ kh
 | | | | | |
 | --- | --- | --- | --- | --- |
 | caṅkama- | noun | masc | walking meditation; walking up and down | √kam 1 a (go) |
-| adhigato | pp | masc.nom.sg | attained; obtained; understood | √gam 1 a (go) |
+| -adhigato | pp | masc.nom.sg | attained; obtained; understood | √gam 1 a (go) |
 | samādhi | noun | masc.nom.sg | concentration, stability of mind, unity | √dhā 1 a (place, support) |
 | ciraṭṭhitiko | adj | masc.nom.sg | long-lasting; perpetual (lit. long-standing) | |
 | hoti | verb | pr.3rd.sg | is | √hū 1 a (be) |
@@ -134,7 +134,7 @@ accayaṃ accayato na passati, accayaṃ accayato disvā yathādhammaṃ nappa�
 | disvā | verb | abs | having seen; having found; having understood | √dis 1 a (see) |
 | yathādhammaṃ | ind | adv | in accordance with the teaching; correctly; properly | |
 | na- | ind | neg | not | |
-| paṭikaroti | verb | pr.3rd.sg (+acc) | redresses, fixes, makes amends | √kar 7 o (do, make) |
+| -paṭikaroti | verb | pr.3rd.sg (+acc) | redresses, fixes, makes amends | √kar 7 o (do, make) |
 
 **Having understood a fault as a fault, he does not redress it in accordance with the Doctrine.**
 
@@ -147,7 +147,7 @@ accayaṃ accayato na passati, accayaṃ accayato disvā yathādhammaṃ nappa�
 | desentassa | prp | masc.gen.sg (gen abs) | when confessing (a fault) (lit. pointing out) | √dis 1 \*e (point out, explain) |
 | yathādhammaṃ | ind | adv | in accordance with the teaching; correctly; properly | |
 | na- | ind | neg | not | |
-| paṭiggaṇhāti | verb | pr.3rd.sg | takes; receives; accepts | √gah 6 ṇhā (grasp) |
+| -paṭiggaṇhāti | verb | pr.3rd.sg | takes; receives; accepts | √gah 6 ṇhā (grasp) |
 
 **Indeed, when another person is confessing a fault, he does not accept [it] in accordance with the Doctrine.**
 
@@ -217,12 +217,12 @@ kālena ca bhāsitā hoti, saccā ca bhāsitā hoti, saṇhā ca bhāsitā hoti,
 | bhāsitā | pp | fem.nom.sg | said; spoken | √bhās 1 a (speak) |
 | hoti | verb | pr.3rd.sg | it is | √hū 1 a (be) |
 | attha- | noun | masc | good; welfare; prosperity, profit, benefit; goal | |
-| saṃhitā | pp | fem.nom.sg | connected with, having (lit. connected with the goal) | √dhā 1 a (place, support) |
+| -saṃhitā | pp | fem.nom.sg | connected with, having (lit. connected with the goal) | √dhā 1 a (place, support) |
 | ca | ind | conj | and | |
 | bhāsitā | pp | fem.nom.sg | said; spoken | √bhās 1 a (speak) |
 | hoti | verb | pr.3rd.sg | it is | √hū 1 a (be) |
 | metta- | adj | nt | friendly, benevolent, kind | √mitt 1 a (be friendly) |
-| cittena | noun | nt.instr.sg | with mind | √cit 8 \*e (think, intend) |
+| -cittena | noun | nt.instr.sg | with mind | √cit 8 \*e (think, intend) |
 | ca | ind | conj | and | |
 | bhāsitā | pp | fem.nom.sg | said; spoken | √bhās 1 a (speak) |
 | hoti | verb | pr.3rd.sg | it is | √hū 1 a (be) |

@@ -35,7 +35,7 @@ Report columns (TSV):
 - Course ranges: bpc classes 1-15, ipc classes 16-29.
 
 Key table format (what edits touch): row `| word | pos | grammar | gloss | root |`. Gotchas:
-- Word cell may be `\\#word` or `**word**`; compare after stripping `\\#` and `*`.
+- Word cell may be `**word**`, or a sandhi/compound part row `na-` / `-ahaṃ` / `brahma--` (older: `\\#word`); compare after stripping hyphens, `\\#` and `*`.
 - Split cells on `|` (not ` | `): rows with an empty root cell end `| |`.
 - Root cells use DPD style `√kar 7 \\*e (do, make)` (the `･`/`×` mark is removed in BPC and IPC), not bare `√kar`.
 - Causatives: POS `verb.caus`, grammar without "caus" (e.g. `opt.3rd.sg`).
@@ -181,6 +181,22 @@ def clean_word(cell: str) -> str:
     w = w.replace("**", "").replace("\\#", "")
     w = w.replace("ṁ", "ṃ")
     return w.strip().strip('.,;:!?"“”').strip()
+
+
+def is_part_cell(cell: str, course: str) -> bool:
+    """A first cell marking a sandhi or compound part: `\\#` prefix, or (ipc only) a hyphen at either end.
+
+    bpc lists a compound only by its parts (`sammā-` / `-sambuddhassa`, no whole-word row), so its part rows
+    stay checked against the sentence; only ipc reads a hyphen as a part marker.
+    """
+    if cell.startswith("\\#"):
+        return True
+    if course != "ipc":
+        return False
+    w = FOOTNOTE_RE.sub("", cell).replace("**", "")
+    w = re.sub(r"\s*[(\[].*$", "", w).strip()
+    w = w.split(" > ")[0].strip()  # replacement notation: `sayaṃ- > saṃ`
+    return w.startswith("-") or w.endswith("-")
 
 
 def sentence_of(item_line: str) -> str:
@@ -426,7 +442,7 @@ def check_words(rows: list[Row]) -> list[Finding]:
     found: list[Finding] = []
     items: dict[tuple[str, str, str, int], list[Row]] = {}
     for r in rows:
-        if r.item and not r.cells[0].startswith("\\#"):
+        if r.item and not is_part_cell(r.cells[0], r.course):
             items.setdefault((r.course, r.file, r.section, r.item), []).append(r)
     for rs in items.values():
         sentence = rs[0].sentence

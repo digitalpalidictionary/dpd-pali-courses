@@ -50,7 +50,7 @@
 | viharati | verb | pr.3rd.sg | he lives; dwells | √har 1 a (live) |
 | mahāvane | noun | nt.loc.sg | in the great wood | |
 | kūṭāgāra- | noun | nt | building with peaked roof | |
-| sālāyaṃ | noun | fem.loc.sg | in the hall | |
+| -sālāyaṃ | noun | fem.loc.sg | in the hall | |
 
 **At one time the Blessed One was living in Vesālī, in the great wood, in the hall of the building with the peaked roof.**
 

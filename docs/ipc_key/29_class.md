@@ -29,8 +29,8 @@ disvāna taṇhaṃ aratiṃ ragañ'ca,
 | taṇhaṃ | noun | fem.acc.sg | craving | |
 | aratiṃ | noun | fem.acc.sg | dissatisfaction; aversion (lit. non-delight) | |
 | ragañ'ca | sandhi | | and Ragā (lust) | |
-| \#ragaṃ | noun | fem.acc.sg | lust; passion (m.c. for rāgaṃ) | |
-| \#ca | ind | conj | and | |
+| ragaṃ- | noun | fem.acc.sg | lust; passion (m.c. for rāgaṃ) | |
+| -ca | ind | conj | and | |
 
 **Having seen craving, non-delight, and desire (the three daughters of Death)**
 
@@ -39,8 +39,8 @@ n'āhosi chando api methunasmiṃ.
 | | | | | |
 | --- | --- | --- | --- | --- |
 | n'āhosi | sandhi | | there was no(t) | |
-| \#na | ind | neg | not | |
-| \#ahosi | verb | aor.3rd.sg | there was | a + √hū + a + si |
+| na- | ind | neg | not | |
+| -ahosi | verb | aor.3rd.sg | there was | a + √hū + a + si |
 | chando | noun | masc.nom.sg (+loc) | desire (for) | |
 | api | ind | | even; any | |
 | methunasmiṃ | noun | nt.loc.sg | sexual intercourse | |
@@ -52,14 +52,14 @@ kim'ev'idaṃ muttakarīsapuṇṇaṃ,
 | | | | | |
 | --- | --- | --- | --- | --- |
 | kim'ev'idaṃ | sandhi | | not to mention this | |
-| \#kiṃ | pron | nt.nom.sg | what? | |
-| \#eva | ind | emph | only; just | |
-| \#idaṃ | pron | nt.nom.sg | this | |
+| kiṃ- | pron | nt.nom.sg | what? | |
+| -eva- | ind | emph | only; just | |
+| -idaṃ | pron | nt.nom.sg | this | |
 | muttakarīsapuṇṇaṃ | adj | nt.nom.sg | full of urine and excrement | chaṭṭhī tappurisa |
-| \#muttakarīsaṃ | noun | nt.nom.sg | urine and excrement | dvanda |
-| \#\#mutta [ca] | noun | nt. | (of) urine | |
-| \#\#karīsa [ca] | noun | nt. | (of) excrement | |
-| \#puṇṇaṃ | adj | nt.nom.sg | full | √pūr + na |
+| muttakarīsaṃ- | noun | nt.nom.sg | urine and excrement | dvanda |
+| mutta-- [ca] | noun | nt. | (of) urine | |
+| --karīsa [ca] | noun | nt. | (of) excrement | |
+| -puṇṇaṃ | adj | nt.nom.sg | full | √pūr + na |
 
 **What about this [thing] full of urine and excrement?**
 
@@ -68,8 +68,8 @@ pādā'pi naṃ samphusituṃ na icche.
 | | | | | |
 | --- | --- | --- | --- | --- |
 | pādā'pi | sandhi | | even with foot | |
-| \#pādā | noun | masc.instr.sg | by foot | |
-| \#api | ind | | even | |
+| pādā- | noun | masc.instr.sg | by foot | |
+| -api | ind | | even | |
 | naṃ | pron | nt.acc.sg | her | |
 | samphusituṃ | verb | inf | to touch (with) | saṃ + √phus + ituṃ |
 | na | ind | neg | not | |
@@ -88,9 +88,9 @@ etādisaṃ ce ratanaṃ na icchasi,
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| etādisaṃ[^86] | adj | nt.acc.sg | such as this; of this type | kammadhāraya |
-| \#eta | pron | nt. | this | |
-| \#ādisaṃ | adj | nt.nom.sg | kind; quality | |
+| etādisaṃ[^89] | adj | nt.acc.sg | such as this; of this type | kammadhāraya |
+| eta- | pron | nt. | this | |
+| -ādisaṃ | adj | nt.nom.sg | kind; quality | |
 | ce | ind | cond | if | |
 | ratanaṃ | noun | nt.acc.sg | treasure; jewel | |
 | na | ind | neg | not | |
@@ -104,8 +104,8 @@ nāriṃ nar'indehi bahūhi patthitaṃ.
 | --- | --- | --- | --- | --- |
 | nāriṃ | noun | fem.acc.sg | a woman | |
 | nar'indehi | noun | masc.instr.pl | by rulers of men | chaṭṭhī tappurisa |
-| \#narānaṃ | noun | masc.gen.pl | of men | |
-| \#indehi | noun | masc.instr.pl | by rulers | |
+| narānaṃ- | noun | masc.gen.pl | of men | |
+| -indehi | noun | masc.instr.pl | by rulers | |
 | bahūhi | adj | masc.instr.pl | by many | |
 | patthitaṃ | pp | fem.acc.sg | desired (by); sought after (by) | pa + √atth + ita |
 
@@ -116,11 +116,11 @@ diṭṭhigataṃ sīlavataṃ nu jīvitaṃ,
 | | | | | |
 | --- | --- | --- | --- | --- |
 | diṭṭhigataṃ | noun | nt.acc.sg | (wrong or false) belief; misconception | dutiyā tappurisa |
-| \#diṭṭhiṃ | noun | fem.acc.sg | belief; view | |
-| \#gataṃ | pp | nt.acc.sg | gone | √gam + ta |
+| diṭṭhiṃ- | noun | fem.acc.sg | belief; view | |
+| -gataṃ | pp | nt.acc.sg | gone | √gam + ta |
 | sīlavataṃ | noun | nt.acc.sg | precepts and practices; ethics and observances | dvanda |
-| \#sīla [ca] | noun | nt. | precept; ethics | |
-| \#vataṃ [ca] | noun | nt.acc.sg | practice; observance | |
+| sīla- [ca] | noun | nt. | precept; ethics | |
+| -vataṃ [ca] | noun | nt.acc.sg | practice; observance | |
 | nu | ind | question marker | ? | |
 | jīvitaṃ | noun | nt.acc.sg | lifestyle | |
 
@@ -131,19 +131,19 @@ bhav'ūpapattiñ'ca vadesi kīdisaṃ.
 | | | | | |
 | --- | --- | --- | --- | --- |
 | bhav'ūpapattiñ'ca | sandhi | | and re-arising into existence | |
-| \#bhavūpapattiṃ | noun | fem.acc.sg | rebirth (or re-arising) into existence | dvanda |
-| \#\#bhava | noun | masc. | existence | |
-| \#\#upapattiṃ | noun | fem.acc.sg | rebirth; re-arising | |
-| \#ca | ind | conj | and | |
+| bhavūpapattiṃ- | noun | fem.acc.sg | rebirth (or re-arising) into existence | dvanda |
+| bhava-- | noun | masc. | existence | |
+| --upapattiṃ | noun | fem.acc.sg | rebirth; re-arising | |
+| -ca | ind | conj | and | |
 | vadesi | verb | pr.2nd.sg | you say; proclaim | √vad + a + si |
-| kīdisaṃ[^87] | adj | nt.acc.sg | of what kind? | kammadhāraya |
-| \#ka | pron | nt. | what? | |
-| \#ādisaṃ | adj | nt.acc.sg | kind; quality | |
+| kīdisaṃ[^90] | adj | nt.acc.sg | of what kind? | kammadhāraya |
+| ka- | pron | nt. | what? | |
+| -ādisaṃ | adj | nt.acc.sg | kind; quality | |
 
 **And re-arising into existence do you proclaim?**
 
-[^86]: This is etad + disa (S. dṛśa), corresponding to S. etādṛśa, tādṛśa. An adjective \*ādisa (S. \*ādṛśa) is listed neither in PED, CPD nor Cone and is also unknown to MW, Apte and Böthlingk, so it seems this is a ghost word in DPD.
-[^87]: See kīdṛśa.
+[^89]: This is etad + disa (S. dṛśa), corresponding to S. etādṛśa, tādṛśa. An adjective \*ādisa (S. \*ādṛśa) is listed neither in PED, CPD nor Cone and is also unknown to MW, Apte and Böthlingk, so it seems this is a ghost word in DPD.
+[^90]: See kīdṛśa.
 
 idaṃ vadāmī'ti na tassa hoti, (māgaṇḍiyā'ti bhagavā)
 dhammesu niccheyya samuggahītaṃ.
@@ -158,14 +158,14 @@ idaṃ vadāmī'ti na tassa hoti, (māgaṇḍiyā'ti bhagavā)
 | --- | --- | --- | --- | --- |
 | idaṃ | pron | nt.acc.sg | this | |
 | vadāmī'ti | sandhi | | "...I say; proclaim" | |
-| \#vadāmi | verb | pr.1st.sg | I say; proclaim | √vad + a + mi |
-| \#iti | ind | quotation mark | "" | |
+| vadāmi- | verb | pr.1st.sg | I say; proclaim | √vad + a + mi |
+| -iti | ind | quotation mark | "" | |
 | na | ind | neg | not | |
 | tassa | pron | masc.dat.sg | to him; to one | |
 | hoti | verb | pr.3rd.sg | there is | |
 | māgaṇḍiyā'ti | sandhi | | "Māgaṇḍiya" | |
-| \#māgaṇḍiya | noun | masc.voc.sg | Māgaṇḍiya | |
-| \#iti | ind | quotation mark | "" | |
+| māgaṇḍiya- | noun | masc.voc.sg | Māgaṇḍiya | |
+| -iti | ind | quotation mark | "" | |
 | bhagavā | noun | masc.nom.sg | the Blessed One | |
 
 **"Māgaṇḍiya," said the Blessed One, "it does not occur to one, [the thought], 'I say this'. (lit. there is not to one)**
@@ -185,8 +185,8 @@ passañ'ca diṭṭhīsu anuggahāya,
 | | | | | |
 | --- | --- | --- | --- | --- |
 | passañ'ca | sandhi | | but seeing | |
-| \#passaṃ | prp | masc.nom.sg | seeing | √dis + a + nta |
-| \#ca | ind | conj | but; and | |
+| passaṃ- | prp | masc.nom.sg | seeing | √dis + a + nta |
+| -ca | ind | conj | but; and | |
 | diṭṭhīsu | noun | fem.loc.pl | in regard to views; from among views | |
 | anuggahāya | verb | ger | not taking up | na + ud + √gah + ṇhā + ya |
 
@@ -197,8 +197,8 @@ ajjhattasantiṃ pacinaṃ adassaṃ.
 | | | | | |
 | --- | --- | --- | --- | --- |
 | ajjhattasantiṃ | noun | fem.acc.sg | inner peace | kammadhāraya |
-| \#ajjhatta | adj | fem. | inner | |
-| \#santiṃ | noun | fem.acc.sg | peace | |
+| ajjhatta- | adj | fem. | inner | |
+| -santiṃ | noun | fem.acc.sg | peace | |
 | pacinaṃ | prp | masc.nom.sg | discerning (lit. picking) | pa + √ci + nā + nta |
 | adassaṃ | verb | aor.1st.sg | I saw | a + √dis + a + aṃ |
 
@@ -215,7 +215,7 @@ vinicchayā yāni pakappitāni, (iti māgaṇḍiyo)
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| vinicchayā[^88] | noun | masc.nom.pl | evaluations | |
+| vinicchayā[^91] | noun | masc.nom.pl | evaluations | |
 | yāni | pron | nt.nom.pl | whichever (things) | |
 | pakappitāni | pp | nt.nom.pl | what have been imagined; fabricated; fashioned | pa + √kapp + ita |
 | iti | ind | quotation mark | "" | |
@@ -223,7 +223,7 @@ vinicchayā yāni pakappitāni, (iti māgaṇḍiyo)
 
 **"The evaluations, whatever things have been fashioned," ([said] Māgaṇḍiya),**
 
-[^88]: Most translators read vinicchayā as ablative singular, "fashioned from judgement", which fits pakappitāni (nt.pl). The nom.pl subject taken here does not agree with it.
+[^91]: Most translators read vinicchayā as ablative singular, "fashioned from judgement", which fits pakappitāni (nt.pl). The nom.pl subject taken here does not agree with it.
 
 te ve munī brūsi anuggahāya.
 
@@ -242,14 +242,14 @@ ajjhattasantī'ti yam'etam'atthaṃ,
 | | | | | |
 | --- | --- | --- | --- | --- |
 | ajjhattasantī'ti | sandhi | | "inner peace" | |
-| \#ajjhattasanti | noun | fem.nom.sg | inner peace | kammadhāraya |
-| \#\#ajjhatta | adj | fem. | inner | |
-| \#\#santi | noun | fem.nom.sg | peace | |
-| \#iti | ind | quotation mark | "" | |
+| ajjhattasanti- | noun | fem.nom.sg | inner peace | kammadhāraya |
+| ajjhatta-- | adj | fem. | inner | |
+| --santi | noun | fem.nom.sg | peace | |
+| -iti | ind | quotation mark | "" | |
 | yam'etam'atthaṃ | sandhi | | which is this meaning; concerning this matter | |
-| \#yaṃ | pron | nt.nom.sg | which | |
-| \#etaṃ | pron | nt.nom.sg | this | |
-| \#atthaṃ | noun | nt.nom.sg | matter | |
+| yaṃ- | pron | nt.nom.sg | which | |
+| -etaṃ- | pron | nt.nom.sg | this | |
+| -atthaṃ | noun | nt.nom.sg | matter | |
 
 **"Inner peace", whatever this means**
 
@@ -285,8 +285,8 @@ na diṭṭhiyā na sutiyā na ñāṇena, (māgaṇḍiyā'ti bhagavā)
 | na | ind | neg | nor | |
 | ñāṇena | noun | nt.instr.sg | by knowledge | |
 | māgaṇḍiyā'ti | sandhi | | "...Māgaṇḍiya" | |
-| \#māgaṇḍiya | noun | masc.voc.sg | Māgaṇḍiya | |
-| \#iti | ind | quotation mark | "" | |
+| māgaṇḍiya- | noun | masc.voc.sg | Māgaṇḍiya | |
+| -iti | ind | quotation mark | "" | |
 | bhagavā | noun | masc.nom.sg | the Blessed One | |
 
 **"Not by view, nor by learning, nor by knowledge, (Māgaṇḍiya," [said] the Blessed One),**
@@ -296,14 +296,14 @@ sīlabbaten'āpi na suddhim'āha.
 | | | | | |
 | --- | --- | --- | --- | --- |
 | sīlabbaten'āpi | sandhi | | also by virtue and practice | |
-| \#sīlabbatena | noun | nt.instr.sg | by virtue and practice; by ethics and observance(s) | dvanda |
-| \#\#sīlena [ca] | noun | nt.instr.sg | virtue | |
-| \#\#vatena [ca] | noun | nt.instr.sg | by practice; by observance(s) | v>b |
-| \#api | ind | | also; even | |
+| sīlabbatena- | noun | nt.instr.sg | by virtue and practice; by ethics and observance(s) | dvanda |
+| sīlena-- [ca] | noun | nt.instr.sg | virtue | |
+| --vatena [ca] | noun | nt.instr.sg | by practice; by observance(s) | v>b |
+| -api | ind | | also; even | |
 | na | ind | neg | not | |
 | suddhim'āha | sandhi | | of purity is it said | |
-| \#suddhiṃ | noun | fem.acc.sg | purity | |
-| \#āha | verb | perf.3rd.sg | it is said (i.e. I say; speak) | |
+| suddhiṃ- | noun | fem.acc.sg | purity | |
+| -āha | verb | perf.3rd.sg | it is said (i.e. I say; speak) | |
 
 **Also not by virtue and practice, do I speak of purity.**
 
@@ -324,8 +324,8 @@ asīlatā abbatā no'pi tena.
 | asīlatā(ya) | noun | fem.instr.sg | without moral conduct | |
 | abbatā | adj | nt.instr.sg | without religious practice; without ritual observance(s) | |
 | no'pi | sandhi | | nor even | |
-| \#no | ind | neg | nor | |
-| \#api | ind | | even | |
+| no- | ind | neg | nor | |
+| -api | ind | | even | |
 | tena | pron | nt.instr.sg | with that | |
 
 **Nor even without that moral conduct and religious observance.**
@@ -384,14 +384,14 @@ sīlabbaten'āpi na suddhim'āha.
 | | | | | |
 | --- | --- | --- | --- | --- |
 | sīlabbaten'āpi | sandhi | | even by virtue and practice | |
-| \#sīlabbatena | noun | nt.instr.sg | virtue and practice | dvanda |
-| \#\#sīlena [ca] | noun | nt.instr.sg | by virtue | |
-| \#\#vatena [ca] | noun | nt.instr.sg | by practice; by observance | |
-| \#api | ind | | even | |
+| sīlabbatena- | noun | nt.instr.sg | virtue and practice | dvanda |
+| sīlena-- [ca] | noun | nt.instr.sg | by virtue | |
+| --vatena [ca] | noun | nt.instr.sg | by practice; by observance | |
+| -api | ind | | even | |
 | na | ind | neg | nor | |
 | suddhim'āha | sandhi | | one speaks of purity | |
-| \#suddhiṃ | noun | fem.acc.sg | purity | |
-| \#āha | verb | perf.3rd.sg | one speaks; one says | |
+| suddhiṃ- | noun | fem.acc.sg | purity | |
+| -āha | verb | perf.3rd.sg | one speaks; one says | |
 
 **Nor even by virtue and observance(s) that one speaks of purity,**
 
@@ -412,8 +412,8 @@ asīlatā abbatā no'pi tena.
 | asīlatā | noun | fem.instr.sg | without moral conduct | |
 | abbatā | adj | nt.instr.sg | without religious practice; without ritual observance(s) | |
 | no'pi | sandhi | | nor even | |
-| \#no | ind | neg | nor | |
-| \#api | ind | | even | |
+| no- | ind | neg | nor | |
+| -api | ind | | even | |
 | tena | pron | nt.instr.sg | with that | |
 
 **Nor even without that moral conduct and observance(s),**
@@ -423,11 +423,11 @@ maññām'ahaṃ momuham'eva dhammaṃ,
 | | | | | |
 | --- | --- | --- | --- | --- |
 | maññām'ahaṃ | sandhi | | I am thinking; imagining | |
-| \#maññāmi | verb | pr.1st.sg | I think; imagine | √man + ya + mi |
-| \#ahaṃ | pron | 1st.nom.sg | I | |
+| maññāmi- | verb | pr.1st.sg | I think; imagine | √man + ya + mi |
+| -ahaṃ | pron | 1st.nom.sg | I | |
 | momuham'eva | sandhi | | just completely confused | |
-| \#momuhaṃ | adj | masc.acc.sg | very foolish; completely confused; totally deluded; entirely stupid | |
-| \#eva | ind | emph | just | |
+| momuhaṃ- | adj | masc.acc.sg | very foolish; completely confused; totally deluded; entirely stupid | |
+| -eva | ind | emph | just | |
 | dhammaṃ | noun | masc.acc.sg | teaching | |
 
 **[Then] I am imagining [this] teaching [is] just completely confused;**
@@ -455,13 +455,13 @@ diṭṭhañ'ca nissāya anupucchamāno, (māgaṇḍiyā'ti bhagavā)
 | | | | | |
 | --- | --- | --- | --- | --- |
 | diṭṭhañ'ca | sandhi | | and sight; and view | |
-| \#diṭṭhaṃ | noun | nt.acc.sg | sight, view | |
-| \#ca | ind | conj | and | |
+| diṭṭhaṃ- | noun | nt.acc.sg | sight, view | |
+| -ca | ind | conj | and | |
 | nissāya | verb | ger | depending (on) | ni + √si + a + ya |
 | anupucchamāno | prp | masc.nom.sg | asking (about); inquiring (after) | anu + √pucch + a + māna |
 | māgaṇḍiyā'ti | sandhi | | "...Māgaṇḍiya," | |
-| \#māgaṇḍiya | noun | masc.voc.sg | Māgaṇḍiya | |
-| \#iti | ind | quotation mark | "" | |
+| māgaṇḍiya- | noun | masc.voc.sg | Māgaṇḍiya | |
+| -iti | ind | quotation mark | "" | |
 | bhagavā | noun | masc.nom.sg | [said] the Blessed One | |
 
 **"Asking [questions] depending on view, (Māgaṇḍiya," [said] the Blessed One),**
@@ -472,8 +472,8 @@ samuggahītesu pamoham'āgā
 | --- | --- | --- | --- | --- |
 | samuggahītesu | pp | nt.loc.pl | regarding what [things] have been accepted; what have been taken up | saṃ + ud + √gah + ita |
 | pamoham'āgā | sandhi | | you have come to bewilderment | |
-| \#pamohaṃ | noun | masc.acc.sg | bewilderment | |
-| \#āgā | verb | imperf.2nd.sg | you have come | ā +√gam +ā |
+| pamohaṃ- | noun | masc.acc.sg | bewilderment | |
+| -āgā | verb | imperf.2nd.sg | you have come | ā +√gam +ā |
 
 **You have come to bewilderment regarding what [things] have been accepted,**
 
@@ -484,11 +484,11 @@ ito ca n'āddakkhi aṇum'pi saññaṃ,
 | ito | ind | adv | because of this; lit. from this | |
 | ca | ind | conj | and; but | |
 | n'āddakkhi | sandhi | | you did not see | |
-| \#na | ind | neg | not | |
-| \#addakkhi | verb | aor.2nd.sg | you saw | a + √dis + a + i |
+| na- | ind | neg | not | |
+| -addakkhi | verb | aor.2nd.sg | you saw | a + √dis + a + i |
 | aṇum'pi | sandhi | | even tiny | |
-| \#aṇuṃ | adj | fem.acc.sg | tiny; minuscule | |
-| \#api | ind | emph | even | |
+| aṇuṃ- | adj | fem.acc.sg | tiny; minuscule | |
+| -api | ind | emph | even | |
 | saññaṃ | noun | fem.acc.sg | notion | |
 
 **But because of this you did not see (lit. he did not see) even a minuscule notion,**
@@ -551,8 +551,8 @@ samo visesī'ti na tassa hoti.
 | --- | --- | --- | --- | --- |
 | samo | adj | masc.nom.sg | equal | |
 | visesī'ti | sandhi | | "...superior" | |
-| \#visesī | adj | masc.nom.sg | superior | |
-| \#iti | ind | quotation mark | "" | |
+| visesī- | adj | masc.nom.sg | superior | |
+| -iti | ind | quotation mark | "" | |
 | na | ind | neg | not | |
 | tassa | pron | masc.dat.sg | to him; for him | |
 | hoti | verb | pr.3rd.sg | there is | √hū + a + ti |
@@ -571,8 +571,8 @@ saccan'ti so brāhmaṇo kiṃ vadeyya,
 | | | | | |
 | --- | --- | --- | --- | --- |
 | saccan'ti | sandhi | | "...true" | |
-| \#saccaṃ | adj | nt.nom.sg | true | |
-| \#iti | ind | quotation mark | "" | |
+| saccaṃ- | adj | nt.nom.sg | true | |
+| -iti | ind | quotation mark | "" | |
 | so | pron | masc.nom.sg | that | |
 | brāhmaṇo | noun | masc.nom.sg | brahmin | |
 | kiṃ | pron | nt.acc.sg | why; what; how | |
@@ -585,8 +585,8 @@ musā'ti vā so vivadetha kena.
 | | | | | |
 | --- | --- | --- | --- | --- |
 | musā'ti | sandhi | | "...false" | |
-| \#musā | ind | adv | false | |
-| \#iti | ind | quotation mark | "" | |
+| musā- | ind | adv | false | |
+| -iti | ind | quotation mark | "" | |
 | vā | ind | conj | or | |
 | so | pron | masc.nom.sg | he | |
 | vivadetha | verb | opt.reflx.3rd.sg | he would quarrel | vi + √vad + a + etha |
@@ -602,11 +602,11 @@ yasmiṃ samaṃ visamaṃ vā'pi n'atthi,
 | samaṃ | adj (as noun) | nt.nom.sg | what is equal; equality | |
 | visamaṃ | adj (as noun) | nt.nom.sg | what is unequal; inequality | |
 | vā'pi | sandhi | | or even | |
-| \#vā | ind | conj | or | |
-| \#api | ind | | even | |
+| vā- | ind | conj | or | |
+| -api | ind | | even | |
 | n'atthi | sandhi | | there is not | |
-| \#na | ind | neg | not | |
-| \#atthi | verb | pr.3rd.sg | there is | √as + ti |
+| na- | ind | neg | not | |
+| -atthi | verb | pr.3rd.sg | there is | √as + ti |
 
 **[One] in whom there is not [an idea of] equality or inequality,**
 
@@ -635,8 +635,8 @@ okaṃ pahāya aniketasārī,
 | okaṃ | noun | masc.acc.sg | home | |
 | pahāya | verb | ger | leaving behind; abandoning | pa + √hā + ya |
 | aniketasārī | adj | masc.nom.sg | wandering homeless | kammadhāraya |
-| \#aniketa | adj | masc. | homeless | na + ni + √kit + \*a |
-| \#sārī | adj | masc.nom.sg | wandering; going around | |
+| aniketa- | adj | masc. | homeless | na + ni + √kit + \*a |
+| -sārī | adj | masc.nom.sg | wandering; going around | |
 
 **Leaving home, wandering around homeless,**
 
@@ -710,10 +710,10 @@ jalambujaṃ kaṇḍakaṃ vārijaṃ yathā,
 | | | | | |
 | --- | --- | --- | --- | --- |
 | jalambujaṃ | noun | nt.nom.sg | the aquatic lotus (lit. water born) | kammadhāraya |
-| \#jala | noun | nt. | water | |
-| \#ambuja | noun | nt. | aquatic (lit. born from water) | pañcamī tappurisa |
-| \#\#ambunā | noun | nt.abl.sg | from water | |
-| \#\#ja | adj | nt. (+abl) | born | |
+| jala- | noun | nt. | water | |
+| -ambuja | noun | nt. | aquatic (lit. born from water) | pañcamī tappurisa |
+| ambunā-- | noun | nt.abl.sg | from water | |
+| --ja | adj | nt. (+abl) | born | |
 | kaṇḍakaṃ | adj | nt.nom.sg | thorny-stemmed | |
 | vārijaṃ | noun | nt.nom.sg | lotus (lit. born from water) | |
 | yathā | ind | adv | like; as | |
@@ -727,8 +727,8 @@ jalena paṅkena c'anūpalittaṃ,
 | jalena | noun | nt.instr.sg | by water | |
 | paṅkena | noun | masc.instr.sg | by mud | |
 | c'anūpalittaṃ | sandhi | | and unstained; unsullied | |
-| \#ca | ind | conj | and | |
-| \#anūpalittaṃ | pp | nt.nom.sg | not smeared (by); not sullied (by) | na + upa + √lip + ta |
+| ca- | ind | conj | and | |
+| -anūpalittaṃ | pp | nt.nom.sg | not smeared (by); not sullied (by) | na + upa + √lip + ta |
 
 **And unsullied by water and mud,**
 
@@ -739,8 +739,8 @@ evaṃ munī santivādo agiddho,
 | evaṃ | ind | adv | so; in the same manner; just so | |
 | munī | noun | masc.nom.sg | the sage; the monk; the hermit | |
 | santivādo | adj | masc.nom.sg | professing peace; (a proponent of) a doctrine of peace | kammadhāraya > bahubbīhi |
-| \#santi | noun | fem. | (of) peace | |
-| \#vādo | adj | masc.nom.sg | having a doctrine | |
+| santi- | noun | fem. | (of) peace | |
+| -vādo | adj | masc.nom.sg | having a doctrine | |
 | agiddho | adj | masc.nom.sg | without greed; without desire | na + √gidh + ta |
 
 **So the sage/hermit professing peace, without greed,**
@@ -770,8 +770,8 @@ na vedagū diṭṭhiyā na mutiyā,
 | --- | --- | --- | --- | --- |
 | na | ind | neg | not | |
 | vedagū | noun | masc.nom.sg | who has perfect knowledge | dutiyā tappurisa |
-| \#vedaṃ | noun | nt.acc.sg | knowledge; understanding | |
-| \#gū | noun | masc.nom.sg | complete in (lit. goer) | |
+| vedaṃ- | noun | nt.acc.sg | knowledge; understanding | |
+| -gū | noun | masc.nom.sg | complete in (lit. goer) | |
 | diṭṭhiyā | noun | fem.instr.sg | by view | |
 | na | ind | neg | not | |
 | mutiyā | noun | fem.instr.sg | by opinion; by thought | |
@@ -784,13 +784,13 @@ sa mānam'eti na hi tammayo so.
 | --- | --- | --- | --- | --- |
 | sa | pron | masc.nom.sg | he | |
 | mānam'eti | sandhi | | goes to conceit | |
-| \#mānaṃ | noun | masc.acc.sg | conceit | |
-| \#eti | verb | pr.3rd.sg | goes to | |
+| mānaṃ- | noun | masc.acc.sg | conceit | |
+| -eti | verb | pr.3rd.sg | goes to | |
 | na | ind | neg | not | |
 | hi | ind | | indeed; truly | |
 | tammayo | adj | masc.nom.sg | identified (with) (lit. made of that) | alutta dutiyā tappurisa |
-| \#taṃ | pron | masc.acc.sg | that | |
-| \#mayo | adj | masc.nom.sg | made of | |
+| taṃ- | pron | masc.acc.sg | that | |
+| -mayo | adj | masc.nom.sg | made of | |
 | so | pron | masc.nom.sg | he | |
 
 **Go to conceit, he is not made-of-that (or, he does not identify with [that]).**
@@ -802,8 +802,8 @@ na kammunā no'pi sutena neyyo,
 | na | ind | neg | not | |
 | kammunā | noun | nt.instr.sg | by action | |
 | no'pi | sandhi | | nor even | |
-| \#no | ind | neg | not; nor | |
-| \#api | ind | | even | |
+| no- | ind | neg | not; nor | |
+| -api | ind | | even | |
 | sutena | noun | nt.instr.sg | by learning | |
 | neyyo | ptp | masc.nom.sg (+instr) | he could be led astray (by); misguided | √nī + eyya |
 
@@ -831,8 +831,8 @@ saññāvirattassa na santi ganthā,
 | | | | | |
 | --- | --- | --- | --- | --- |
 | saññāvirattassa | adj | masc.dat.sg | (for one who is) detached from perception | pañcamī tappurisa |
-| \#saññāya | noun | fem.abl.sg | from perception | |
-| \#virattassa | pp | masc.dat.sg | (for one who is) detached | vi + √raj + ta |
+| saññāya- | noun | fem.abl.sg | from perception | |
+| -virattassa | pp | masc.dat.sg | (for one who is) detached | vi + √raj + ta |
 | na | ind | neg | not; no | |
 | santi | verb | pr.3rd.pl | there are | √as + a + nti |
 | ganthā | noun | masc.nom.pl | knots | |
@@ -844,8 +844,8 @@ paññāvimuttassa na santi mohā.
 | | | | | |
 | --- | --- | --- | --- | --- |
 | paññāvimuttassa | adj | masc.dat.sg | (for one who is) liberated by wisdom | tatiyā tappurisa |
-| \#paññāya | noun | fem.instr.sg | by/through wisdom | |
-| \#vimuttassa | pp | masc.dat.sg | (for one who is) liberated | vi + √muc + ta |
+| paññāya- | noun | fem.instr.sg | by/through wisdom | |
+| -vimuttassa | pp | masc.dat.sg | (for one who is) liberated | vi + √muc + ta |
 | na | ind | neg | not; no | |
 | santi | verb | pr.3rd.pl | there are | |
 | mohā | noun | masc.nom.pl | delusions | |
@@ -857,11 +857,11 @@ saññañ'ca diṭṭhiñ'ca ye aggahesuṃ,
 | | | | | |
 | --- | --- | --- | --- | --- |
 | saññañ'ca | sandhi | | and perception | |
-| \#saññaṃ | noun | fem.acc.sg | label; concept; idea; notion | |
-| \#ca | ind | conj | and | |
+| saññaṃ- | noun | fem.acc.sg | label; concept; idea; notion | |
+| -ca | ind | conj | and | |
 | diṭṭhiñ'ca | sandhi | | and view | |
-| \#diṭṭhiṃ | noun | fem.acc.sg | view | |
-| \#ca | ind | conj | and | |
+| diṭṭhiṃ- | noun | fem.acc.sg | view | |
+| -ca | ind | conj | and | |
 | ye | pron | masc.nom.pl | those | |
 | aggahesuṃ | verb | aor.3rd.pl (+acc) | grabbed hold (of); taken up | a + √gah + e + suṃ |
 
@@ -875,7 +875,7 @@ te ghaṭṭayantā vicaranti loke'ti.
 | ghaṭṭayantā | prp | masc.nom.pl | clashing | √ghaṭṭ + \*aya + nta |
 | vicaranti | verb | pr.3rd.pl (+loc) | wander about (in) | vi + √car + a + nti |
 | loke'ti | sandhi | | "...the world" | |
-| \#loke | noun | masc.loc.sg | world | |
-| \#iti | ind | quotation mark | "" | |
+| loke- | noun | masc.loc.sg | world | |
+| -iti | ind | quotation mark | "" | |
 
 **They wander about in the world clashing [with others/each other]."**

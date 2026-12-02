@@ -77,7 +77,7 @@
 | divasaṃ | ind | adv | by day, during the day | √div 3 ya (shine) |
 | santatte | pp | masc.loc.sg | in heated | √tap 1 a (burn, radiate heat) |
 | ayo- | noun | masc | iron | |
-| kaṭāhe | noun | masc.loc.sg | in pot | |
+| -kaṭāhe | noun | masc.loc.sg | in pot | |
 | dve | card | x.acc.pl | two | |
 | vā | ind | conj | or | |
 | tīṇi | card | nt.acc.pl | three | |
@@ -159,7 +159,7 @@
 | --- | --- | --- | --- | --- |
 | eso + eva + anto | idiom | | just this is the end | |
 | paṭigha- | noun | masc | conflict, anger, repulsion | √ghaṭ 8 \*e (strike, kill) |
-| anusayānaṃ | noun | masc.gen.pl | of the underlying tendencies, latent tendencies | √sī 1 a (lie, sleep) |
+| -anusayānaṃ | noun | masc.gen.pl | of the underlying tendencies, latent tendencies | √sī 1 a (lie, sleep) |
 
 **Just this is the end of the underlying tendencies to aversion.**
 
@@ -199,7 +199,7 @@
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | pañho | noun | masc.nom.sg | question | √pañh 1 a (ask, question) |
 | ekaṃsa- | adj | masc | direct, straight | |
-| byākaraṇīyo | ptp | masc.nom.sg | should be answered | √kar 7 o (do, make) |
+| -byākaraṇīyo | ptp | masc.nom.sg | should be answered | √kar 7 o (do, make) |
 
 **There is, monks, a question which should be answered directly**
 
@@ -209,7 +209,7 @@
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | pañho | noun | masc.nom.sg | question | √pañh 1 a (ask, question) |
 | vibhajja- | verb | abs | explaining in detail; analysing in detail | √bhaj 1 a (divide, distribute) |
-| byākaraṇīyo | ptp | masc.nom.sg | should be answered | √kar 7 o (do, make) |
+| -byākaraṇīyo | ptp | masc.nom.sg | should be answered | √kar 7 o (do, make) |
 
 **There is, monks, a question which should be answered by analysing in detail.**
 
@@ -228,7 +228,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | adhicittaṃ- | noun | nt | meditation, higher mind | |
-| anuyuttena | pp | masc.instr.sg | by devoted to | √yuj 2 ṃa (yoke, join) |
+| -anuyuttena | pp | masc.instr.sg | by devoted to | √yuj 2 ṃa (yoke, join) |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | bhikkhunā | noun | masc.instr.sg | by a monk | √bhikkh 1 a (beg) |
 | pañca | card | x.nom.pl | five | |
@@ -468,7 +468,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yathā- | ind | adv | as; how | |
-| paññattesu | pp | nt.loc.pl | in formulated; prescribed; declared | √ñā 5 \*āpe (know) |
+| -paññattesu | pp | nt.loc.pl | in formulated; prescribed; declared | √ñā 5 \*āpe (know) |
 | sikkhāpadesu | noun | nt.loc.pl | in training rules | |
 | samādāya | verb | abs | undertaking; accepting | √ādā 3 ya (take, seize) |
 | vattissanti | verb | fut.3rd.pl | they will practise (lit. proceed) | √vatt 1 a (be, proceed) |
@@ -476,7 +476,7 @@
 **[And] will proceed, having undertaken the training rules as they have been laid down.**
 
 25. [AN7.49](https://s.dhamma.gift/an/an7/index.html#an7.49)
-    āhāre paṭikūlasaññāya paricitena[^9], bhikkhave, bhikkhuno cetasā bahulaṃ viharato, rasataṇhāya cittaṃ patilīyati patikuṭati pativattati, na sampasāriyati, upekkhā vā pāṭikulyatā vā saṇṭhāti.
+    āhāre paṭikūlasaññāya paricitena[^10], bhikkhave, bhikkhuno cetasā bahulaṃ viharato, rasataṇhāya cittaṃ patilīyati patikuṭati pativattati, na sampasāriyati, upekkhā vā pāṭikulyatā vā saṇṭhāti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -872,4 +872,4 @@
 
 **"Look here, man! Did you not see a woman or man among human beings ill, afflicted, extremely ill, lying down immersed in his own urine and excrement, being lifted up by others, being laid down by others?"**
 
-[^9]: Originally āhāre paṭikūlasaññāparicitena
+[^10]: Originally āhāre paṭikūlasaññāparicitena

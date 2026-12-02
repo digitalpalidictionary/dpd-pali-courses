@@ -107,17 +107,17 @@
 | |
 
 9. [AN5.57](https://s.dhamma.gift/an/an5/index.html#an5.57)
-   byādhi-dhammo **amhi[^7]**
+   byādhi-dhammo **amhi[^8]**
 
 | | | | |
 | --- | --- | --- | --- |
 | byādhi- | | | |
-| dhammo | | | |
+| -dhammo | | | |
 | amhi | | | |
 | |
 
 10. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
-    “samaṇā amha” iti[^8] paṭijānātha
+    “samaṇā amha” iti[^9] paṭijānātha
 
 | | | | |
 | --- | --- | --- | --- |
@@ -352,8 +352,8 @@
 | iti | ind | | (end of quote) |
 | |
 
-[^7]: Originally byādhidhammo’mhi
-[^8]: Originally amhā’ti
+[^8]: Originally byādhidhammo’mhi
+[^9]: Originally amhā’ti
 
 ## Class 4 Extra
 
@@ -425,14 +425,14 @@
 | --- | --- | --- | --- |
 | ādittaṃ | pp | nt.nom.sg | |
 | rāga- | | masc | |
-| agginā | | | |
+| -agginā | | | |
 | dosa- | | masc | |
-| agginā | | | |
+| -agginā | | | |
 | moha- | | masc | |
-| agginā | | | |
+| -agginā | | | |
 | |
 
-6. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (modif) [^9]
+6. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (modif) [^10]
    samaṇassa ahu vitakko
 
 | | | | |
@@ -442,4 +442,4 @@
 | vitakko | | | |
 | |
 
-[^9]: Here and in other examples, this means that the sutta sentences have been significantly modified to fit the topic covered in the current class.
+[^10]: Here and in other examples, this means that the sutta sentences have been significantly modified to fit the topic covered in the current class.

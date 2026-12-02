@@ -84,7 +84,7 @@
 | imāni | pron | | | |
 | bhikkhave | | | | |
 | pañha- | | | | |
-| byākaraṇāni | | | | |
+| -byākaraṇāni | | | | |
 | katamāni | | | | |
 | cattāri | card | | | |
 | |

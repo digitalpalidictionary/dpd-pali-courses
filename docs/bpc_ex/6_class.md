@@ -36,7 +36,7 @@
 | |
 
 4. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
-   atha kho **āyasmato** ānandassa etad’ahosi[^10]
+   atha kho **āyasmato** ānandassa etad’ahosi[^11]
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -46,7 +46,7 @@
 | etadahosi | | | | |
 | |
 
-[^10]: This is a common Pāli idiom.
+[^11]: This is a common Pāli idiom.
 
 5. **[VIN PAT SA 12](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4)**
 
@@ -472,7 +472,7 @@ taṃ naraṃ ekavihārī iti ahaṃ brūmi
 
 1. [SNP16](https://s.dhamma.gift/kn/snp/index.html#snp2.4) (simpl)
    mātāpitu upaṭṭhānaṃ,
-   puttassa ca dārassa saṅgaho[^11]
+   puttassa ca dārassa saṅgaho[^12]
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -615,4 +615,4 @@ taṃ naraṃ ekavihārī iti ahaṃ brūmi
 | na | | | | |
 | hoti | | | | |
 | |
-[^11]: Originally puttadārassa saṅgaho
+[^12]: Originally puttadārassa saṅgaho

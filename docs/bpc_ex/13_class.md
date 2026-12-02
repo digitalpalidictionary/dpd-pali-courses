@@ -414,7 +414,7 @@
 | |
 
 6. [VIN PAT NP 10](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm6) (simpl)
-   catukkhattuṃ pañcakkhattuṃ chakkhattuṃ[^15] paramaṃ tuṇhībhūto uddissa tiṭṭhamāno taṃ cīvaraṃ abhinipphādeyya, iccetaṃ kusalaṃ
+   catukkhattuṃ pañcakkhattuṃ chakkhattuṃ[^16] paramaṃ tuṇhībhūto uddissa tiṭṭhamāno taṃ cīvaraṃ abhinipphādeyya, iccetaṃ kusalaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -577,4 +577,4 @@
 | es'ev'anto | | | | |
 | dukkhassā”ti | | | | |
 | |
-[^15]: Originally chakkhattuparamaṃ
+[^16]: Originally chakkhattuparamaṃ

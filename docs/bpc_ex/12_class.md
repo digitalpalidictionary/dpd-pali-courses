@@ -91,7 +91,7 @@
 | bhikkhave | | | | |
 | aññaṃ | | | | |
 | eka- | | | | |
-| dhammam | | | | |
+| -dhammam | | | | |
 | ‘pi | | | | |
 | samanupassāmi | | | | |
 | yena | | | | |
@@ -134,7 +134,7 @@
 | phasso | | | | |
 | dutiyo | | | | |
 | mano- | | | | |
-| sañcetanā | | | | |
+| -sañcetanā | | | | |
 | tatiyā | | | | |
 | viññāṇaṃ | | | | |
 | catutthaṃ | | | | |
@@ -162,7 +162,7 @@
 | --- | --- | --- | --- | --- |
 | so | | | | |
 | mettā- | | | | |
-| sahagatena | | | | |
+| -sahagatena | | | | |
 | cetasā | | | | |
 | ekaṃ | | | | |
 | disaṃ | | | | |
@@ -484,7 +484,7 @@
 | te | | | | |
 | āvikaromi | | | | |
 | sakkhi- | | | | |
-| puṭṭho | | | | |
+| -puṭṭho | | | | |
 | |
 
 2. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1) (simpl)

@@ -1,7 +1,7 @@
 # Class 2 Exercises
 
 1. [SN10.8](https://s.dhamma.gift/sn/sn10/index.html#sn10.8)
-   **buddho[^1]** kira **loke uppanno**
+   **buddho[^2]** kira **loke uppanno**
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -11,8 +11,8 @@
 | uppanno | pp | | | |
 | |
 
-2. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (simpl)[^2]
-   **araññe** **rukkhānaṃ** **mūlesu[^3]**,
+2. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (simpl)[^3]
+   **araññe** **rukkhānaṃ** **mūlesu[^4]**,
    **kandarāsu** **guhāsu** ca
 
 | | | | | |
@@ -41,7 +41,7 @@
 | |
 
 4. [AN10.48](https://s.dhamma.gift/an/an10/index.html#an10.48)
-   **uttari** **manussassa** **dhammo** **alam’ariyo** **ñāṇadassanassa** **viseso[^4]**
+   **uttari** **manussassa** **dhammo** **alam’ariyo** **ñāṇadassanassa** **viseso[^5]**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -54,7 +54,7 @@
 | |
 
 5. [VIN PAT SE 55](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm9) (simpl)
-   na sāmisena **hatthena** pānīyassa **thālakaṃ**[^5] paṭiggahessāmi
+   na sāmisena **hatthena** pānīyassa **thālakaṃ**[^6] paṭiggahessāmi
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -139,7 +139,7 @@
 | --- | --- | --- | --- | --- |
 | kāmehi | | | | |
 | lokamhi | | | | |
-| **[there is no satisfaction]**[^6] |
+| **[there is no satisfaction]**[^7] |
 
 13. devā manussā
 
@@ -307,12 +307,12 @@
 | vinayasmiṃ | | | | |
 | |
 
-[^1]: Please pay attention to the bolded words, as they are related to the topic studied in the corresponding class. For every class, the first few sentences will contain some bold words.
-[^2]: Here and in other examples, this means that the sutta sentences have been insignificantly simplified to fit the topic covered in the current class.
-[^3]: For simplicity, the comp rukkhamūlesu is broken into two parts.
-[^4]: Original compounds are uttarimanussadhammo alam’ariyañāṇadassanaviseso
-[^5]: Original compound is pānīyathālakaṃ
-[^6]: In some sentences in first class, we provide a few words that may help you understand the context.
+[^2]: Please pay attention to the bolded words, as they are related to the topic studied in the corresponding class. For every class, the first few sentences will contain some bold words.
+[^3]: Here and in other examples, this means that the sutta sentences have been insignificantly simplified to fit the topic covered in the current class.
+[^4]: For simplicity, the comp rukkhamūlesu is broken into two parts.
+[^5]: Original compounds are uttarimanussadhammo alam’ariyañāṇadassanaviseso
+[^6]: Original compound is pānīyathālakaṃ
+[^7]: In some sentences in first class, we provide a few words that may help you understand the context.
 
 ## Class 2 Extra
 
@@ -326,14 +326,14 @@
 | avijjāya | | | | |
 | tv'eva | tu + eva | ind + ind | but thus; however | |
 | asesa- | adj | masc | complete | |
-| virāga- | | | | |
-| nirodhā | | | | |
+| -virāga- | | | | |
+| -nirodhā | | | | |
 | saṅkhāra- | | | | |
-| nirodho | | | | |
+| -nirodho | | | | |
 | saṅkhāra- | | | | |
-| nirodhā | | | | |
+| -nirodhā | | | | |
 | viññāṇa- | | | | |
-| nirodho | | | | |
+| -nirodho | | | | |
 | nāmarūpa- | | | | |
 | saḷāyatana- | | | | |
 | phassa- | | | | |
@@ -343,12 +343,12 @@
 | bhava- | | | | |
 | jāti- | | | | |
 | jarā- | | | | |
-| maraṇaṃ | | | | |
+| -maraṇaṃ | | | | |
 | soka- | | | | |
-| parideva- | | | | |
-| dukkha- | | | | |
-| domanassa- | | | | |
-| upāyāsā | | | | |
+| -parideva- | | | | |
+| -dukkha- | | | | |
+| -domanassa- | | | | |
+| -upāyāsā | | | | |
 | nirujjhanti | verb | pr.3rd.pl | cease | |
 | |
 

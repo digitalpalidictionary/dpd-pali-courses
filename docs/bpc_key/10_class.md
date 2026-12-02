@@ -806,7 +806,7 @@
 **Few among humans are those people who cross over, but the rest of the people only runs along the shore.**
 
 7. [DHP153](https://s.dhamma.gift/kn/dhp/index.html#dhp146)
-   anekajāti saṃsāraṃ[^5],
+   anekajāti saṃsāraṃ[^6],
    sandhāvissaṃ anibbisaṃ,
    gahakāraṃ gavesanto,
    dukkhā jāti punappunaṃ.
@@ -825,4 +825,4 @@
 
 **With many births I wandered in cyclic existence, not finding, seeking the house-builder. Birth again and again [is] suffering.**
 
-[^5]: Originally a comp anekajātisaṃsāraṃ - transmigration through many births; cyclical existence having multiple rebirths; lit. many births wandering on
+[^6]: Originally a comp anekajātisaṃsāraṃ - transmigration through many births; cyclical existence having multiple rebirths; lit. many births wandering on

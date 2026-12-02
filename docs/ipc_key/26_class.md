@@ -50,19 +50,19 @@
 | balaṃ | noun | nt.acc.sg | strength; power | |
 | vaṇṇaṃ | noun | masc.acc.sg | beauty | |
 | sukhañ'ca | sandhi | | and happiness; and pleasure | |
-| \#sukhaṃ | noun | nt.acc.sg | happiness; pleasure | |
-| \#ca | ind | conj | and | |
+| sukhaṃ- | noun | nt.acc.sg | happiness; pleasure | |
+| -ca | ind | conj | and | |
 | **paṭibhānakaṃ** | noun | nt.acc.sg | understanding; intelligence | pati + √bhaṇ + \*a + ka |
 | dīgh'āyu | adj | masc.nom.sg | with long life | kammadhāraya > bahubbīhi |
-| \#dīgha | adj | | long | |
-| \#āyu | noun | nt.nom.sg | life | |
+| dīgha- | adj | | long | |
+| -āyu | noun | nt.nom.sg | life | |
 | **yasavā** | adj | masc.nom.sg | famous; renowned (lit. having fame quality) | yasas + vant |
 | hoti | verb | pr.3rd.sg | he is; he becomes | |
 | **yattha** | ind | adv | wherever | ya + ttha |
 | yatth'ūpapajjatī'ti | sandhi | | wherever he is reborn | |
-| \#yattha | ind | adv | wherever | |
-| \#upapajjati | verb | pr.3rd.sg | is reborn | upa + √pad + ya + ti |
-| \#iti | ind | quotation mark | "" | |
+| yattha- | ind | adv | wherever | |
+| -upapajjati- | verb | pr.3rd.sg | is reborn | upa + √pad + ya + ti |
+| -iti | ind | quotation mark | "" | |
 
 **"The intelligent man, [who is a] bestower of happiness, obtains happiness; having given long life, strength, beauty, happiness and understanding, he has long life and is renowned wherever he is reborn."**
 
@@ -80,12 +80,12 @@
 | jātiyā | noun | fem.abl.sg | from birth | |
 | jiṇṇaṃ | adj | masc.acc.sg | worn out; spent; old; decayed | |
 | gopānasivaṅkaṃ | adj | masc.acc.sg | as crooked as a rafter | kammadhāraya |
-| \#gopānasī [viya] | noun | fem. | rafter; beam | |
-| \#vaṅka | adj | masc. | bent; crooked | |
+| gopānasī- [viya] | noun | fem. | rafter; beam | |
+| -vaṅka | adj | masc. | bent; crooked | |
 | bhoggaṃ | adj | masc.acc.sg | bent; crooked | |
 | daṇḍaparāyaṇaṃ | adj | masc.acc.sg | leaning on a stick; supported by a staff | sattamī tappurisa |
-| \#daṇḍa | noun | masc. | stick; staff | |
-| \#parāyaṇaṃ | adj | masc. | supported (by); leaning (on) | |
+| daṇḍa- | noun | masc. | stick; staff | |
+| -parāyaṇaṃ | adj | masc. | supported (by); leaning (on) | |
 | pavedhamānaṃ | prp | masc.acc.sg | trembling; quivering | pa + √vedh + a + māna |
 | gacchantaṃ | prp | masc.acc.sg | going; walking | √gam + a + nta |
 
@@ -98,18 +98,18 @@
 | --- | --- | --- | --- | --- |
 | yo | pron | masc.nom.sg | which | |
 | c'āyaṃ | sandhi | | and this | |
-| \#ca | ind | conj | and | |
-| \#ayaṃ | pron | masc.nom.sg | this | |
+| ca- | ind | conj | and | |
+| -ayaṃ | pron | masc.nom.sg | this | |
 | atta**kilamath**'ānuyogo | noun | masc.nom.sg | practice of self-mortification | chaṭṭhī tappurisa |
-| \#atta**kilamath**assa | noun | masc.gen.sg | self-mortification | dutiyā tappurisa |
-| \#\#attānaṃ | noun | masc.acc.sg | self | |
-| \#\#kilamathaṃ | noun | masc.acc.sg | mortification; fatigue; weariness | kilama + tha |
-| \#anuyogo | noun | masc.nom.sg | practice (of); devotion to | |
+| atta**kilamath**assa- | noun | masc.gen.sg | self-mortification | dutiyā tappurisa |
+| attānaṃ-- | noun | masc.acc.sg | self | |
+| --kilamathaṃ | noun | masc.acc.sg | mortification; fatigue; weariness | kilama + tha |
+| -anuyogo | noun | masc.nom.sg | practice (of); devotion to | |
 | dukkho | adj | masc.nom.sg | unpleasant; painful | |
 | anariyo | adj | masc.nom.sg | ignoble; coarse | |
 | anatthasañhito | adj | masc.nom.sg | unprofitable; unbeneficial | kammadhāraya |
-| \#anattha | noun | masc. | harm; misfortune; damage | |
-| \#sañhito | pp | masc.nom.sg | connected with; concerning | saṃ + √dhā + ita |
+| anattha- | noun | masc. | harm; misfortune; damage | |
+| -sañhito | pp | masc.nom.sg | connected with; concerning | saṃ + √dhā + ita |
 
 **…and this practice of self-mortification, which is painful, ignoble, [and] unbeneficial.**
 
@@ -150,24 +150,24 @@
 | --- | --- | --- | --- | --- |
 | te | pron | masc.nom.pl | they | |
 | puttamaṃsāni | noun | nt.acc.pl | the flesh of [their] son | chaṭṭhī tappurisa |
-| \#puttassa | noun | masc.gen.sg | of the son | |
-| \#maṃsāni | noun | nt.acc.pl | flesh | |
+| puttassa- | noun | masc.gen.sg | of the son | |
+| -maṃsāni | noun | nt.acc.pl | flesh | |
 | c'eva | sandhi | | and just | |
-| \#ca | ind | conj | and | |
-| \#eva | ind | emph | just | |
+| ca- | ind | conj | and | |
+| -eva | ind | emph | just | |
 | khādeyyuṃ | verb | opt.3rd.pl | they would eat; devour | √khād + a + eyyuṃ |
 | ure | noun | masc.loc.sg | breast; heart | |
 | ca | ind | conj | and | |
 | paṭipiseyyuṃ | verb | opt.3rd.pl (+acc) | they would beat against | pati + √pis + ṃa + eyyuṃ |
 | **kahaṃ** | ind | adv | where | ka + haṃ |
 | ekaputtaka | noun | masc.voc.sg | only young son | digu |
-| \#eka | adj | masc. | only | |
-| \#puttaka | noun | masc.voc.sg | young son | putta + ka |
+| eka- | adj | masc. | only | |
+| -puttaka | noun | masc.voc.sg | young son | putta + ka |
 | kahaṃ | ind | adv | where | |
 | ekaputtakā'ti | sandhi | | "...only young son" | |
-| \#eka | adj | masc. | only; one | |
-| \#puttaka | noun | masc.voc.sg | young son | putta + ka |
-| \#iti | ind | quotation mark | "" | |
+| eka- | adj | masc. | only; one | |
+| -puttaka- | noun | masc.voc.sg | young son | putta + ka |
+| -iti | ind | quotation mark | "" | |
 
 **And just as they would eat (or, were eating) the flesh of [their] son, they would beat their breasts, [saying] "Where [are you] [our] only young son, where [are you] [our] only young son?"**
 
@@ -184,8 +184,8 @@
 | verena | noun | nt.instr.sg | by ill-will; by hatred | |
 | verāni | noun | nt.nom.pl | ill-will(s); hatred(s); animosities | |
 | sammant'īdha | sandhi | | are calmed here | |
-| \#sammanti | verb | pr.pass.3rd.pl | is (lit. are) calmed; is (are) appeased | √sam + ya + nti |
-| \#idha | ind | adv | here; in this world; now | |
+| sammanti- | verb | pr.pass.3rd.pl | is (lit. are) calmed; is (are) appeased | √sam + ya + nti |
+| -idha | ind | adv | here; in this world; now | |
 | **kudācanaṃ** | ind | adv | at some time; at any time; ever | ka + dā + canaṃ |
 | averena | noun | nt.instr.sg | by not hatred; by non-ill-will | |
 | ca | ind | conj | and; but | |
@@ -205,19 +205,19 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | saddhādhanaṃ | noun | nt.nom.sg | wealth of faith; value of confidence | kammadhāraya |
-| \#saddhā (eva) | noun | fem. | faith; trust | |
-| \#dhanaṃ | noun | nt.nom.sg | wealth; value | |
+| saddhā- (eva) | noun | fem. | faith; trust | |
+| -dhanaṃ | noun | nt.nom.sg | wealth; value | |
 | sīladhanaṃ | noun | nt.nom.sg | value of good behaviour; treasure of conduct | kammadhāraya |
-| \#sīla (eva) | noun | nt. | ethical conduct | |
-| \#dhanaṃ | noun | nt.nom.sg | wealth; value | |
+| sīla- (eva) | noun | nt. | ethical conduct | |
+| -dhanaṃ | noun | nt.nom.sg | wealth; value | |
 | hirī | noun | fem.nom.sg | sense of shame; conscience | |
 | ottappiyaṃ | noun | nt.nom.sg | fear of wrongdoing | |
 | dhanaṃ | noun | nt.nom.sg | wealth; value | |
 | sutadhanañ'ca | sandhi | | and the value of learning | |
-| \#sutadhanaṃ | noun | nt.nom.sg | value of learning; treasure of knowledge | kammadhāraya |
-| \#\#suta (eva) | noun | nt. | learning; knowledge | |
-| \#\#dhanaṃ | noun | nt.nom.sg | wealth | |
-| \#ca | ind | conj | and | |
+| sutadhanaṃ- | noun | nt.nom.sg | value of learning; treasure of knowledge | kammadhāraya |
+| suta-- (eva) | noun | nt. | learning; knowledge | |
+| --dhanaṃ | noun | nt.nom.sg | wealth | |
+| -ca | ind | conj | and | |
 | cāgo | noun | masc.nom.sg | generosity | |
 | ca | ind | conj | and | |
 | paññā | noun | fem.nom.sg | wisdom | |
@@ -239,11 +239,11 @@
 | ahosiṃ | verb | aor.1st.sg | I was | |
 | dukkhito | adj | masc.nom.sg | suffering | |
 | bāḷhagilāno | adj | masc.nom.sg | extremely ill | |
-| \#bāḷha | adj | | extreme | |
-| \#gilāno | adj | | ill | |
+| bāḷha- | adj | | extreme | |
+| -gilāno | adj | | ill | |
 | bhattañ'ca | sandhi | | and food | |
-| \#bhattaṃ | noun | nt.nom.sg | food | |
-| \#ca | ind | conj | and | |
+| bhattaṃ- | noun | nt.nom.sg | food | |
+| -ca | ind | conj | and | |
 | me | pron | 1st.dat.sg | to me | |
 | nacchādesi | verb | aor.3rd.sg | it did not please | |
 | na | ind | neg | not | |
@@ -252,8 +252,8 @@
 | āsi | verb | aor.3rd.sg | there was | |
 | kāye | noun | masc.loc.sg | in body | |
 | balamattā | noun | fem.nom.sg | some strength | |
-| \#bala | noun | nt. | strength | |
-| \#mattā | noun | fem. | measure; amount | |
+| bala- | noun | nt. | strength | |
+| -mattā | noun | fem. | measure; amount | |
 
 **ābādha + ika**
 
@@ -274,24 +274,24 @@
 | ayaṃ | pron | masc.nom.sg | he, this person | |
 | vuccati | verb | pr.pass.3rd.sg | is called | |
 | saddhānusārī | noun | masc.nom.sg | faith follower | |
-| \#saddhā | noun | fem. | faith | |
-| \#anusārī | adj | masc.nom.sg | follower | |
+| saddhā- | noun | fem. | faith | |
+| -anusārī | adj | masc.nom.sg | follower | |
 | okkanto | pp | masc.nom.sg | entered | |
 | sammattaniyāmaṃ | noun | masc.acc.sg | fixed correct course | |
-| \#sammatta | noun | nt. | rightness | taddhita |
-| \#niyāma | noun | masc. | fixed course; certainty | |
+| sammatta- | noun | nt. | rightness | taddhita |
+| -niyāma | noun | masc. | fixed course; certainty | |
 | sappurisabhūmiṃ | noun | fem.acc.sg | level of the honourable man | chaṭṭhī tappurisa |
-| \#sappurisānaṃ | noun | masc.gen.pl | of honourable men | kammadhāraya |
-| \#\#sat | ind | | good; right; true | |
-| \#\#purisa | noun | masc. | man | |
-| \#bhūmiṃ | noun | fem. | plane; level; stage; sphere | |
+| sappurisānaṃ- | noun | masc.gen.pl | of honourable men | kammadhāraya |
+| sat-- | ind | | good; right; true | |
+| --purisa | noun | masc. | man | |
+| -bhūmiṃ | noun | fem. | plane; level; stage; sphere | |
 | okkanto | pp | masc.nom.sg | entered | |
 | vītivatto | pp | masc.nom.sg | transcended | |
 | puthujjanabhūmiṃ | noun | fem.acc.sg | level of common man | chaṭṭhī tappurisa |
-| \#puthujjanassa | noun | masc.gen.sg | of the common man | kammadhāraya |
-| \#\#puthu | adj | | many; separate | |
-| \#\#jana | noun | masc. | person; man | |
-| \#bhūmiṃ | noun | fem.acc.sg | level; plane | |
+| puthujjanassa- | noun | masc.gen.sg | of the common man | kammadhāraya |
+| puthu-- | adj | | many; separate | |
+| --jana | noun | masc. | person; man | |
+| -bhūmiṃ | noun | fem.acc.sg | level; plane | |
 
 **sammā + tta**
 
@@ -308,32 +308,32 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | porāṇam'etaṃ | sandhi | | this is ancient | |
-| \#porāṇaṃ | adj | nt.nom.sg | ancient | taddhita |
-| \#etaṃ | pron | nt.nom.sg | this | |
+| porāṇaṃ- | adj | nt.nom.sg | ancient | taddhita |
+| -etaṃ | pron | nt.nom.sg | this | |
 | atula | noun | masc.voc.sg | name of a man; lit. immeasurable; uncountable | |
 | n'etaṃ | sandhi | | this is not | |
-| \#na | ind | neg | not | |
-| \#etaṃ | pron | nt.nom.sg | this | |
+| na- | ind | neg | not | |
+| -etaṃ | pron | nt.nom.sg | this | |
 | ajjatanām'iva | sandhi | | just related to the present | |
-| \#ajjatanaṃ | adj | nt.nom.sg | of the present; modern | taddhita |
-| \#iva | ind | | just; like | |
+| ajjatanaṃ- | adj | nt.nom.sg | of the present; modern | taddhita |
+| -iva | ind | | just; like | |
 | nindanti | verb | pr.3rd.pl | they blame | |
 | tuṇhim'āsīnaṃ | sandhi | | sitting silently | |
-| \#tuṇhiṃ | ind | adv | silently | |
-| \#āsīnaṃ | adj | masc.acc.sg | sitting | |
+| tuṇhiṃ- | ind | adv | silently | |
+| -āsīnaṃ | adj | masc.acc.sg | sitting | |
 | nindanti | verb | pr.3rd.pl | they blame | |
 | bahubhāṇinaṃ | adj | masc.acc.sg | who talks a lot | kammadhāraya |
-| \#bahu | adj | | much; many | |
-| \#bhāṇinaṃ | noun | masc.acc.sg | speaker; one who talks | |
+| bahu- | adj | | much; many | |
+| -bhāṇinaṃ | noun | masc.acc.sg | speaker; one who talks | |
 | mitabhāṇim'pi | sandhi | | even one who talks in measure | |
-| \#mitabhāṇiṃ | adj | masc.acc.sg | one who talks in measure | dutiyā tappurisa |
-| \#\#mitaṃ | adj | masc.acc.sg | measured; moderate | |
-| \#\#bhāṇiṃ | noun | masc.acc.sg | speaker | |
-| \#api | ind | emph | even | |
+| mitabhāṇiṃ- | adj | masc.acc.sg | one who talks in measure | dutiyā tappurisa |
+| mitaṃ-- | adj | masc.acc.sg | measured; moderate | |
+| --bhāṇiṃ | noun | masc.acc.sg | speaker | |
+| -api | ind | emph | even | |
 | nindanti | verb | pr.3rd.pl | they blame | |
 | n'atthi | sandhi | | there is not | |
-| \#na | ind | neg | not | |
-| \#atthi | verb | pr.3rd.sg | there is | |
+| na- | ind | neg | not | |
+| -atthi | verb | pr.3rd.sg | there is | |
 | loke | noun | masc.loc.sg | in the world | |
 | anindito | pp (as noun) | masc.nom.sg | one not blamed | |
 
@@ -361,8 +361,8 @@
 | ca | ind | conj | and | |
 | paṇītataro | adj | masc.nom.sg | more refined | taddhita |
 | cā'ti | sandhi | | and "" | |
-| \#ca | ind | conj | and | |
-| \#iti | ind | quotation mark | "" | |
+| ca- | ind | conj | and | |
+| -iti | ind | quotation mark | "" | |
 
 **ka + tama**
 
@@ -378,15 +378,15 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | avitakko'mhi | sandhi | | I am without thought | |
-| \#avitakko | adj | masc.nom.sg | without thought | kammadhāraya > bahubbīhi |
-| \#amhi | verb | pr.1st.sg | I am | |
+| avitakko- | adj | masc.nom.sg | without thought | kammadhāraya > bahubbīhi |
+| -amhi | verb | pr.1st.sg | I am | |
 | avicāro | adj | masc.nom.sg | free from discursive thought | kammadhāraya > bahubbīhi |
 | ajjhattaṃ | ind | adv | internally | |
 | satimā | adj | masc.nom.sg | mindful, aware | taddhita |
 | sukham'asmī'ti | sandhi | | I am comfortable, at ease "" | |
-| \#sukhaṃ | ind | adv | comfortably | |
-| \#asmi | verb | pr.1st.sg | I am | |
-| \#iti | ind | quotation mark | "" | |
+| sukhaṃ- | ind | adv | comfortably | |
+| -asmi- | verb | pr.1st.sg | I am | |
+| -iti | ind | quotation mark | "" | |
 | pajānāti | verb | pr.3rd.sg | he understands | |
 
 **sati + mant**
@@ -405,14 +405,14 @@
 | upanāhī | adj | masc.nom.sg | resentful | |
 | ca | ind | conj | and | |
 | pāpamakkhī | adj | masc.nom.sg | who slanders badly | |
-| \#pāpa | adj | nt. | bad; evil | |
-| \#makkhī | adj | masc.nom.sg | slanderer | |
+| pāpa- | adj | nt. | bad; evil | |
+| -makkhī | adj | masc.nom.sg | slanderer | |
 | ca | ind | conj | and | |
 | yo | pron | masc.nom.sg | whoever | |
 | naro | noun | masc.nom.sg | man | |
 | vipannadiṭṭhi | adj | masc.nom.sg | who has wrong view; with perverted belief | kammadhāraya > bahubbīhi |
-| \#vipanna | pp | masc. | perverted; wrong | |
-| \#diṭṭhi | noun | fem. | view | |
+| vipanna- | pp | masc. | perverted; wrong | |
+| -diṭṭhi | noun | fem. | view | |
 | māyāvī | adj | masc.nom.sg | deceitful | taddhita |
 | taṃ | pron | masc.acc.sg | that person | |
 | jaññā | verb | opt.3rd.sg | one should know | |
@@ -433,19 +433,19 @@
 | yo | pron | masc.nom.sg | who, whoever | |
 | hi | ind | | indeed | |
 | gahapati | noun | masc.voc.sg | householder | chaṭṭhī tappurisa |
-| \#gahassa | noun | nt.gen.sg | of the house | |
-| \#pati | noun | masc. | lord; master | |
+| gahassa- | noun | nt.gen.sg | of the house | |
+| -pati | noun | masc. | lord; master | |
 | imaṃ | pron | masc.acc.sg | this | |
 | kāyaṃ | noun | masc.acc.sg | body | |
 | pariharanto | prp | masc.nom.sg | carrying around, taking care of | |
 | muhuttam'pi | sandhi | | even for a moment | |
-| \#muhuttaṃ | ind | adv | for a moment | |
-| \#api | ind | emph | even | |
+| muhuttaṃ- | ind | adv | for a moment | |
+| -api | ind | emph | even | |
 | ārogyaṃ | noun | nt.acc.sg | health, freedom from disease | |
 | paṭijāneyya | verb | opt.3rd.sg | he could claim | |
 | kim'aññatra | sandhi | | what apart from | |
-| \#kiṃ | ind | adv | what | |
-| \#aññatra | ind | adv | apart from; other than | taddhita |
+| kiṃ- | ind | adv | what | |
+| -aññatra | ind | adv | apart from; other than | taddhita |
 | bālyā | noun | nt.abl.sg | from foolishness | taddhita |
 
 **muhu + tta + aṃ (taddhita)**
@@ -466,8 +466,8 @@
 | yāni | pron | nt.nom.pl | whichever | |
 | kho | ind | | indeed | |
 | pan'assa | sandhi | | and his | |
-| \#pana | ind | conj | and; but | |
-| \#assa | pron | masc.gen.sg | his | |
+| pana- | ind | conj | and; but | |
+| -assa | pron | masc.gen.sg | his | |
 | honti | verb | pr.3rd.pl | there are | |
 | sāṭheyyāni | noun | nt.nom.pl | treachery | taddhita |
 | kūṭeyyāni | noun | nt.nom.pl | crookedness | taddhita |
@@ -501,37 +501,37 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | **ambil**'aggehi'pi | sandhi | | just predominantly sour | |
-| \#ambilaggehi | adj | masc.instr/abl.pl | predominantly sour | kammadhāraya |
-| \#\#ambila | adj | | sour | amba + ila |
-| \#\#aggehi | adj | masc.instr.pl | extremely; most | |
-| \#api | ind | | just; only | |
+| ambilaggehi- | adj | masc.instr/abl.pl | predominantly sour | kammadhāraya |
+| ambila-- | adj | | sour | amba + ila |
+| --aggehi | adj | masc.instr.pl | extremely; most | |
+| -api | ind | | just; only | |
 | **tittak**'aggehi'pi | sandhi | | just predominantly bitter | |
-| \#**tittak**aggehi | adj | masc.instr.pl | predominantly bitter | kammadhāraya |
-| \#\#**tittaka** | adj | | bitter | √tij + ta + ka |
-| \#\#aggehi | adj | masc.instr.pl | extremely; most | |
-| \#api | ind | | just | |
+| **tittak**aggehi- | adj | masc.instr.pl | predominantly bitter | kammadhāraya |
+| **tittaka--** | adj | | bitter | √tij + ta + ka |
+| --aggehi | adj | masc.instr.pl | extremely; most | |
+| -api | ind | | just | |
 | **kaṭuk**'aggehi'pi | sandhi | | just predominantly pungent | |
-| \#**kaṭuk**aggehi | adj | masc.instr.pl | predominantly pungent | |
-| \#\#**kaṭuka** | adj | | pungent; acerbic | kaṭu + ka |
-| \#\#aggehi | adj | masc.instr.pl | extremely; most | |
-| \#api | ind | | just | |
+| **kaṭuk**aggehi- | adj | masc.instr.pl | predominantly pungent | |
+| **kaṭuka--** | adj | | pungent; acerbic | kaṭu + ka |
+| --aggehi | adj | masc.instr.pl | extremely; most | |
+| -api | ind | | just | |
 | **madhur**'aggehi'pi | sandhi | | just predominantly sweet | |
-| \#**madhur**aggehi | adj | masc.instr.pl | predominantly sweet | kammadhāraya |
-| \#\#**madhura** | adj | | sweet | madhu + ra |
-| \#\#aggehi | adj | masc.instr.pl | extremely; most | |
-| \#api | ind | | just | |
+| **madhur**aggehi- | adj | masc.instr.pl | predominantly sweet | kammadhāraya |
+| **madhura--** | adj | | sweet | madhu + ra |
+| --aggehi | adj | masc.instr.pl | extremely; most | |
+| -api | ind | | just | |
 | **khārikehi**'pi | sandhi | | even hot | |
-| \#**khārikehi** | adj | masc.instr.pl | hot; alkaline; caustic | khāra + ika |
-| \#api | ind | | just | |
+| **khārikehi-** | adj | masc.instr.pl | hot; alkaline; caustic | khāra + ika |
+| -api | ind | | just | |
 | akhārikehi'pi | sandhi | | even not hot | |
-| \#akhārikehi | adj | masc.instr.pl | not hot; not alkaline; not caustic | |
-| \#api | ind | | just | |
+| akhārikehi- | adj | masc.instr.pl | not hot; not alkaline; not caustic | |
+| -api | ind | | just | |
 | **loṇikehi**'pi | sandhi | | even salty | |
-| \#**loṇikehi** | adj | masc.instr.pl | salty | loṇa + ika |
-| \#api | ind | | just | |
+| **loṇikehi-** | adj | masc.instr.pl | salty | loṇa + ika |
+| -api | ind | | just | |
 | aloṇikehi'pi | sandhi | | even not salty | |
-| \#aloṇikehi | adj | masc.instr.pl | not salty | |
-| \#api | ind | | just | |
+| aloṇikehi- | adj | masc.instr.pl | not salty | |
+| -api | ind | | just | |
 
 **[Bhikkhus, suppose a foolish, incompetent, unskilful cook were to present a king or royal minister with various kinds of curries:] [ones] predominantly sour, predominantly bitter, predominantly pungent, predominantly sweet, alkaline, not alkaline, salty, not salty.**
 
@@ -541,8 +541,8 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | seyyathā'pi | sandhi | | just like | |
-| \#seyyathā | ind | adv | just like | |
-| \#api | ind | emph | even | |
+| seyyathā- | ind | adv | just like | |
+| -api | ind | emph | even | |
 | bhikkhave | noun | masc.voc.pl | monks | |
 | yāni | pron | nt.nom.pl | whichever | |
 | kānici | pron | nt.nom.pl | any whatsoever | taddhita |
@@ -554,8 +554,8 @@
 | honti | verb | pr.3rd.pl | they are | |
 | corehi | noun | masc.instr.pl | by thieves | |
 | kumbhatthenakehi | noun | masc.instr.pl | by burglars | |
-| \#kumbha | noun | masc. | pot; jar | |
-| \#thenakehi | noun | masc.instr.pl | by thieves | |
+| kumbha- | noun | masc. | pot; jar | |
+| -thenakehi | noun | masc.instr.pl | by thieves | |
 
 **bahu + itthi + ka (taddhita)**
 
@@ -576,9 +576,9 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | kiñ'c'āpi | sandhi | | although, however much | |
-| \#kiṃ | ind | interr | what | |
-| \#ca | ind | conj | and | |
-| \#api | ind | emph | even | |
+| kiṃ- | ind | interr | what | |
+| -ca- | ind | conj | and | |
+| -api | ind | emph | even | |
 | so | pron | masc.nom.sg | he | |
 | kamma (irreg) | noun | nt.acc.sg | action, deed | |
 | karoti | verb | pr.3rd.sg | he does | |
@@ -594,12 +594,12 @@
 | paṭicchadāya | noun | masc.dat.sg | to cover, to conceal | |
 | abhabbatā | noun | fem.nom.sg | impossibility, inability | taddhita |
 | diṭṭhapadassa | adj | masc.dat.sg | for (one who has) seen the path | dutiyā tappurisa > bahubbīhi |
-| \#diṭṭha | pp | masc. | seen | |
-| \#padaṃ | noun | nt.acc.sg | path; state | |
+| diṭṭha- | pp | masc. | seen | |
+| -padaṃ | noun | nt.acc.sg | path; state | |
 | vuttā | pp | fem.nom.sg | is said | |
 | idam'pi | sandhi | | this | |
-| \#idaṃ | pron | nt.nom.sg | this | |
-| \#api | ind | emph | too; also | |
+| idaṃ- | pron | nt.nom.sg | this | |
+| -api | ind | emph | too; also | |
 | saṅghe | noun | masc.loc.sg | in the community | |
 | ratanaṃ | noun | nt.nom.sg | gem, jewel | |
 | paṇītaṃ | adj | nt.nom.sg | refined | |

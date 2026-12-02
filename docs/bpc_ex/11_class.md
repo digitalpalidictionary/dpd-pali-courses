@@ -49,12 +49,12 @@
 | seyyathāpi | | | | |
 | bhikkhave | | | | |
 | ādittacelo | | | | |
-| \#āditto | | | | |
-| \#celo | | | | |
+| āditto- | | | | |
+| -celo | | | | |
 | vā | | | | |
 | ādittasīso | | | | |
-| \#āditto | | | | |
-| \#sīso | | | | |
+| āditto- | | | | |
+| -sīso | | | | |
 | vā | | | | |
 | |
 
@@ -131,9 +131,9 @@
 | bhikkhū | | | | |
 | navā | | | | |
 | acira- | | | | |
-| pabbajitā | | | | |
+| -pabbajitā | | | | |
 | adhunā- | | | | |
-| āgatā | | | | |
+| -āgatā | | | | |
 | imaṃ | | | | |
 | dhammavinayaṃ | | | | |
 | |
@@ -345,7 +345,7 @@
 | |
 
 20. [MN137](https://s.dhamma.gift/mn/mn137/index.html) (simpl)
-    cakkhuviññeyyānaṃ rūpānaṃ iṭṭhānaṃ kantānaṃ manāpānaṃ manoramānaṃ lok’āmisena[^13] paṭisaṃyuttānaṃ paṭilābhaṃ paṭilābhato samanupassato …
+    cakkhuviññeyyānaṃ rūpānaṃ iṭṭhānaṃ kantānaṃ manāpānaṃ manoramānaṃ lok’āmisena[^14] paṭisaṃyuttānaṃ paṭilābhaṃ paṭilābhato samanupassato …
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -458,7 +458,7 @@
    sāraṃ ca sārato ñatvā,
    asāraṃ ca asārato,
    te sāraṃ adhigacchanti,
-   sammāsaṅkappe gocarā.[^14]
+   sammāsaṅkappe gocarā.[^15]
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -577,7 +577,7 @@
 | ca | | | | |
 | kho | | | | |
 | sammā- | ind | adv | | |
-| akkhāte | | | | |
+| -akkhāte | | | | |
 | dhamme | | | | |
 | dhammaṃ | | | | |
 | anuvattino | | | | |
@@ -628,5 +628,5 @@
 | mudu | | | | |
 | anatimānī | | | | |
 | |
-[^13]: Originally lokāmisapaṭisaṃyuttānaṃ
-[^14]: Originally sammāsaṅkappagocarā
+[^14]: Originally lokāmisapaṭisaṃyuttānaṃ
+[^15]: Originally sammāsaṅkappagocarā

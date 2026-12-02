@@ -44,7 +44,7 @@
 **It is the path for the overcoming of sorrow and lamentation, for the attainment of the [right] method, for personal experience of total emancipation.**
 
 4. [AN10.48](https://s.dhamma.gift/an/an10/index.html#an10.48)
-   uttari manuss**assa** dhamm**o** alam'ariy**o** ñāṇadassan**assa** vises**o**[^1]
+   uttari manuss**assa** dhamm**o** alam'ariy**o** ñāṇadassan**assa** vises**o**[^2]
 
 | | | | |
 | --- | --- | --- | --- |
@@ -345,10 +345,10 @@
 | avijjāya | noun | fem.gen.sg | of ignorance |
 | tv'eva | sandhi (tu + eva) | ind + ind | but thus; however |
 | asesa- | adj | masc | complete |
-| virāga- | noun | masc | the fading away |
-| nirodhā | noun | masc.abl.sg | from cessation |
+| -virāga- | noun | masc | the fading away |
+| -nirodhā | noun | masc.abl.sg | from cessation |
 | saṅkhāra- | noun | masc | volitional formation |
-| nirodho | noun | masc.nom.sg | the cessation |
+| -nirodho | noun | masc.nom.sg | the cessation |
 | viññāṇa- | noun | nt | consciousness |
 | nāmarūpa- | noun | nt | name and form |
 | saḷāyatana- | noun | nt | six sense bases |
@@ -359,12 +359,12 @@
 | bhava- | noun | masc | becoming |
 | jāti- | noun | fem | birth |
 | jarā- | noun | fem | old age |
-| maraṇaṃ | noun | nt.nom.sg | death |
+| -maraṇaṃ | noun | nt.nom.sg | death |
 | soka- | noun | masc | grief; sorrow |
-| parideva- | noun | masc | lamentation |
-| dukkha- | noun | nt | suffering |
-| domanassa- | noun | nt | displeasure |
-| upāyāsā | noun | masc.nom.pl | afflictions |
+| -parideva- | noun | masc | lamentation |
+| -dukkha- | noun | nt | suffering |
+| -domanassa- | noun | nt | displeasure |
+| -upāyāsā | noun | masc.nom.pl | afflictions |
 | nirujjhanti | verb | pr.3rd.pl | cease |
 
 **But from the complete fading away and cessation of ignorance there is cessation of volitional formations; from the cessation of volitional formations, cessation of consciousness; from the cessation of consciousness, cessation of name-and-form; from the cessation of name-and-form, cessation of the six sense bases; from the cessation of the six sense bases, cessation of contact; from the cessation of contact, cessation of feeling; from the cessation of feeling, cessation of craving; from the cessation of craving, cessation of clinging; from the cessation of clinging, cessation of becoming; from the cessation of becoming, cessation of birth; from the cessation of birth, old age and death, sorrow, lamentation, pain, displeasure and afflictions cease.**
@@ -399,4 +399,4 @@
 
 **[Far] from the Saṅgha [and] the Saṅgha [is far from]…**
 
-[^1]: Original compounds are uttarimanussadhammo alam'ariyañāṇadassanaviseso
+[^2]: Original compounds are uttarimanussadhammo alam'ariyañāṇadassanaviseso

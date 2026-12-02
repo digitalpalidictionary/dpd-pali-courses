@@ -107,7 +107,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | imāni | pron | nt.nom.pl | these | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | pañha- | noun | masc | question | √pañh 1 a (ask, question) |
-| byākaraṇāni | noun | nt.nom.pl | answering; replying | √kar 7 o (do, make) |
+| -byākaraṇāni | noun | nt.nom.pl | answering; replying | √kar 7 o (do, make) |
 | katamāni | pron | nt.nom.pl | what? | |
 | cattāri | card | nt.nom.pl | four | |
 

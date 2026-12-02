@@ -137,7 +137,7 @@
 | ajjhositabbaṃ | | | | |
 | eso + eva + anto | | | | |
 | paṭigha- | | | | |
-| anusayānaṃ | | | | |
+| -anusayānaṃ | | | | |
 | |
 
 10.  [VIN PAT SA 12](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4)
@@ -179,7 +179,7 @@
 | bhikkhave | | | | |
 | pañho | | | | |
 | vibhajja- | | | | |
-| byākaraṇīyo | | | | |
+| -byākaraṇīyo | | | | |
 | atthi | | | | |
 | bhikkhave | | | | |
 | pañho | | | | |
@@ -192,7 +192,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | adhicittaṃ- | | | | |
-| anuyuttena | | | | |
+| -anuyuttena | | | | |
 | bhikkhave | | | | |
 | bhikkhunā | | | | |
 | pañca | | | | |
@@ -412,7 +412,7 @@
 | |
 
 25.  [AN7.49](https://s.dhamma.gift/an/an7/index.html#an7.49)
-    āhāre paṭikūlasaññāya paricitena[^16], bhikkhave, bhikkhuno cetasā bahulaṃ viharato, rasataṇhāya cittaṃ patilīyati patikuṭati pativattati, na sampasāriyati, upekkhā vā pāṭikulyatā vā saṇṭhāti.
+    āhāre paṭikūlasaññāya paricitena[^17], bhikkhave, bhikkhuno cetasā bahulaṃ viharato, rasataṇhāya cittaṃ patilīyati patikuṭati pativattati, na sampasāriyati, upekkhā vā pāṭikulyatā vā saṇṭhāti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -736,4 +736,4 @@
 | aññehi | | | | |
 | saṃvesiyamānaṃ | | | | |
 | |
-[^16]: Originally āhāre paṭikūlasaññāparicitena
+[^17]: Originally āhāre paṭikūlasaññāparicitena

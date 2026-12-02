@@ -157,9 +157,9 @@
 | bhikkhū | noun | masc.nom.pl | monks | √bhikkh 1 a (beg) |
 | navā | adj | masc.nom.pl | fresh, newcomers | |
 | acira- | adj | masc | recent; not long | |
-| pabbajitā | pp | masc.nom.pl | ordained | √vaj 1 a (go on) |
+| -pabbajitā | pp | masc.nom.pl | ordained | √vaj 1 a (go on) |
 | adhunā- | ind | adv | recently, just now | |
-| āgatā | pp | masc.nom.pl | come, arrived | √gam 1 a (go) |
+| -āgatā | pp | masc.nom.pl | come, arrived | √gam 1 a (go) |
 | imaṃ | pron | masc.acc.sg | this | |
 | dhammavinayaṃ | noun | masc.acc.sg | Doctrine and Discipline | |
 
@@ -417,7 +417,7 @@
 **Who has no regard for righteous men, [who is] not proficient in the teaching of righteous men, [who is] uneducated about the teaching of righteous men, regards form as self.**
 
 20. [MN137](https://s.dhamma.gift/mn/mn137/index.html) (simpl)
-    cakkhuviññeyyānaṃ rūpānaṃ iṭṭhānaṃ kantānaṃ manāpānaṃ manoramānaṃ lok'āmisena[^6] paṭisaṃyuttānaṃ paṭilābhaṃ paṭilābhato samanupassato …
+    cakkhuviññeyyānaṃ rūpānaṃ iṭṭhānaṃ kantānaṃ manāpānaṃ manoramānaṃ lok'āmisena[^7] paṭisaṃyuttānaṃ paṭilābhaṃ paṭilābhato samanupassato …
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -547,7 +547,7 @@
    sāraṃ ca sārato ñatvā,
    asāraṃ ca asārato,
    te sāraṃ adhigacchanti,
-   sammāsaṅkappe gocarā.[^7]
+   sammāsaṅkappe gocarā.[^8]
 
 | Pāli | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -684,7 +684,7 @@
 | ca | ind | conj | and | |
 | kho | ind | emph | indeed | |
 | sammā- | ind | adv | perfectly; completely | |
-| akkhāte | pp | masc.loc.sg | in announced; declared | √khā 1 a (tell, announce) |
+| -akkhāte | pp | masc.loc.sg | in announced; declared | √khā 1 a (tell, announce) |
 | dhamme | noun | masc.loc.sg | in teaching | √dhar 1 a (hold, carry, endure) |
 | dhammaṃ | noun | masc.acc.sg | the doctrine; teaching | √dhar 1 a (hold, carry, endure) |
 | anuvattino | adj | masc.nom.pl | following; acting according to | √vatt 1 a (be, proceed) |
@@ -738,5 +738,5 @@
 
 **He should be able, straight, upright, meek, soft and not arrogant.**
 
-[^6]: Originally lokāmisapaṭisaṃyuttānaṃ
-[^7]: Originally sammāsaṅkappagocarā
+[^7]: Originally lokāmisapaṭisaṃyuttānaṃ
+[^8]: Originally sammāsaṅkappagocarā

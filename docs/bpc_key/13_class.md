@@ -483,7 +483,7 @@
 **And, indeed, this gift that has been given, [and is] well placed among the community of monks, would be for the benefit for a long time, and [also] is serving immediately.**
 
 6. [VIN PAT NP 10](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm6) (simpl)
-   catukkhattuṃ pañcakkhattuṃ chakkhattuṃ[^8] paramaṃ tuṇhībhūto uddissa tiṭṭhamāno taṃ cīvaraṃ abhinipphādeyya, iccetaṃ kusalaṃ
+   catukkhattuṃ pañcakkhattuṃ chakkhattuṃ[^9] paramaṃ tuṇhībhūto uddissa tiṭṭhamāno taṃ cīvaraṃ abhinipphādeyya, iccetaṃ kusalaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -679,4 +679,4 @@
 
 **Therefore, you, Bāhiya, [are] neither here, nor in another world, nor in-between the two; just this is the end of suffering."**
 
-[^8]: Originally chakkhattuparamaṃ
+[^9]: Originally chakkhattuparamaṃ

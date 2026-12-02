@@ -19,8 +19,8 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yath'indakhīlo | sandhi | | like gate post of a city | |
-| \#yathā | ind | adv | like | |
-| \#indakhīlo | noun | masc.nom.sg | Inda's column; gate post of a city | |
+| yathā- | ind | adv | like | |
+| -indakhīlo | noun | masc.nom.sg | Inda's column; gate post of a city | |
 | pathaviṃ | noun | fem.acc.sg | earth | |
 | **sito** | pp | masc.nom.sg | planted (in); fixed (to) | √si + ta |
 | siyā | verb | opt.3rd.sg | may be; would be | √as + a + ā |
@@ -28,17 +28,17 @@
 | vātehi | noun | masc.instr.pl | by the wind(s) | |
 | **asampakampiyo** | ptp | masc.nom.sg | unshakeable (by); unmoveable (by) | na + saṃ + pa + √kamp + iya |
 | tath'ūpamaṃ | adj | masc.acc.sg | like that; similar to that | kammadhāraya |
-| \#tathā | ind | adv | similarly; in such a way | |
-| \#upamaṃ | adj | masc.acc.sg | similar to; like | |
+| tathā- | ind | adv | similarly; in such a way | |
+| -upamaṃ | adj | masc.acc.sg | similar to; like | |
 | sappurisaṃ | noun | masc.acc.sg | a good man; a virtuous man | kammadhāraya |
-| \#sat | ind | | true; good | |
-| \#purisaṃ | noun | masc.acc.sg | man | |
+| sat- | ind | | true; good | |
+| -purisaṃ | noun | masc.acc.sg | man | |
 | vadāmi | verb | pr.1st.sg (+acc) | I say (to); I tell (to) | √vad + a + mi |
 | yo | pron | masc.nom.sg | who; he | |
-| ariyasaccāni | noun | nt.acc.pl | noble truths | kammadhāraya[^69] |
-| \#ariya | adj | masc. | noble | |
-| \#saccāni | noun | nt.acc.pl | truths | |
-| avecca | ind | | perfectly; absolutely (lit. going into)[^70] | ava + √i + a + tya |
+| ariyasaccāni | noun | nt.acc.pl | noble truths | kammadhāraya[^72] |
+| ariya- | adj | masc. | noble | |
+| -saccāni | noun | nt.acc.pl | truths | |
+| avecca | ind | | perfectly; absolutely (lit. going into)[^73] | ava + √i + a + tya |
 | passati | verb | pr.3rd.sg | sees; understands | √dis + a + ti |
 
 **Like Inda's column [that] would be planted [firmly] in the earth, unshakeable by the four winds, similar to that, I say [is] a virtuous man who perfectly understands the noble truths.**
@@ -53,22 +53,22 @@
 | āpatti | noun | fem.nom.sg | an offence; a transgression | |
 | so | pron | masc.nom.sg | he | |
 | āvikareyya | verb | opt.3rd.sg | he should disclose | |
-| \#āvi | ind | adv | openly; in full view | |
-| \#kareyya | verb | opt.3rd.sg | he should make | |
+| āvi- | ind | adv | openly; in full view | |
+| -kareyya | verb | opt.3rd.sg | he should make | |
 | **asantiyā** | prp | fem.loc.sg (loc abs) | not existing; not being present | na + √as + a + nta |
 | āpattiyā | noun | fem.loc.sg (loc abs) | [when] the offence | |
 | tuṇhī | ind | adv | silent | |
 | **bhavitabbaṃ** | ptp | nt.nom.sg | there should be; it is to be | √bhū + \*itabba |
 | tuṇhībhāvena | noun | masc.instr.sg | by being silent | kammadhāraya |
-| \#tuṇhī | ind | adv | silent | |
-| \#bhāvena | noun | masc.instr.sg | by the state [of being] | |
+| tuṇhī- | ind | adv | silent | |
+| -bhāvena | noun | masc.instr.sg | by the state [of being] | |
 | kho | ind | emph | indeed | |
 | pan'āyasmante | sandhi | | moreover the Venerables | |
-| \#pana | ind | | moreover; and so; but; or; however | |
-| \#āyasmante | noun | masc.acc.pl | the Venerables | |
+| pana- | ind | | moreover; and so; but; or; however | |
+| -āyasmante | noun | masc.acc.pl | the Venerables | |
 | **parisuddhā**'ti | sandhi | | "...[are] pure" | |
-| \#**parisuddhā** | adj | masc.nom.pl | pure | pari + √sudh + ta |
-| \#iti | ind | quotation mark | "" | |
+| **parisuddhā-** | adj | masc.nom.pl | pure | pari + √sudh + ta |
+| -iti | ind | quotation mark | "" | |
 | vedissāmi | verb | fut.1st.sg | I shall know | √vid + \*e + issa + mi |
 
 **For whoever there may be an offence, he should disclose [it]. When there is not an offence (lit. when an offence is not existing), one should be silent. By being silent, then, indeed, I shall know "the Venerables [are] pure."**
@@ -93,14 +93,14 @@
 | **paribhojanīyaṃ** | noun (ptp) | nt.acc.sg | rinsing water (lit. to be used) | pari + √bhuj + \*anīya |
 | upaṭṭhāpeti | verb | pr.caus.3rd.sg | sets out (lit. causes to stand near) | upa + √ṭhā + \*āpe + ti |
 | avakkārapātiṃ | noun | fem.acc.sg | the bowl for leftovers | catutthī tappurisa |
-| \#avakkārāya | noun | masc.dat.sg | for leftovers; remains | |
-| \#pātiṃ | noun | fem.acc.sg | bowl; dish | |
+| avakkārāya- | noun | masc.dat.sg | for leftovers; remains | |
+| -pātiṃ | noun | fem.acc.sg | bowl; dish | |
 | upaṭṭhāpeti | verb | pr.caus.3rd.sg | sets out | |
 
 **In this regard, Venerable Sir, whichever of us returns first from the village for the purpose of collecting alms food prepares the seats, sets out the drinking water, and water for rinsing, [and] sets out the bowl for leftovers.**
 
 4. [SN46.53](https://s.dhamma.gift/sn/sn46/index.html#sn46.53)
-   **sammodanīyaṃ** kathaṃ **sāraṇīyaṃ** vītisāretvā ekam'antaṃ[^71] nisīdiṃsu
+   **sammodanīyaṃ** kathaṃ **sāraṇīyaṃ** vītisāretvā ekam'antaṃ[^74] nisīdiṃsu
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -109,8 +109,8 @@
 | **sāraṇīyaṃ** | adj | fem.acc.sg | pleasant; polite (lit. to be desired) | saṃ + √raj + aṇīya |
 | vītisāretvā | verb | abs | having conducted | |
 | ekam'antaṃ | sandhi | | to one side | |
-| \#eka | card | masc. | one | |
-| \#antaṃ | noun | masc.acc.sg | side | |
+| eka- | card | masc. | one | |
+| -antaṃ | noun | masc.acc.sg | side | |
 | nisīdiṃsu | verb | aor.3rd.pl | they sat down | ni + √sad + a + iṃsu |
 
 **Having conducted a polite, friendly conversation, they sat down to one side.**
@@ -121,20 +121,20 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | oḷārikassa'pi | sandhi | | even of gross | |
-| \#oḷārikassa | adj | masc.gen.sg | of gross | |
-| \#api | ind | | but | |
+| oḷārikassa- | adj | masc.gen.sg | of gross | |
+| -api | ind | | but | |
 | kho | ind | emph | indeed | |
 | ahaṃ | pron | 1st.nom.sg | I | |
 | poṭṭhapāda | noun | masc.voc.sg | Poṭṭhapāda | |
 | attapaṭilābhassa | noun | masc.gen.sg | of the acquisition of a self | chaṭṭhī tappurisa |
-| \#attano | noun | masc.gen.sg | of a self | |
-| \#paṭilābhassa | noun | masc.gen.sg | of the obtaining (of); of the acquiring (of) | |
+| attano- | noun | masc.gen.sg | of a self | |
+| -paṭilābhassa | noun | masc.gen.sg | of the obtaining (of); of the acquiring (of) | |
 | pahānāya | noun | nt.dat.sg (+gen) | for the giving up; abandoning | |
 | dhammaṃ | noun | masc.acc.sg | the doctrine | |
 | desemi | verb | pr.caus.1st.sg | I teach | √dis + \*e + mi |
 | yathā**paṭipannānaṃ** | sandhi | | when practised (lit. like gone along) | |
-| \#yathā | ind | adv | like; as | |
-| \#**paṭipannānaṃ** | pp | masc.gen/dat.pl | for (those who are) practising; lit. gone along | pati + √pad + na |
+| yathā- | ind | adv | like; as | |
+| **-paṭipannānaṃ** | pp | masc.gen/dat.pl | for (those who are) practising; lit. gone along | pati + √pad + na |
 | vo | pron | 2nd.gen.pl | of you; your | |
 | saṃkilesikā | adj | masc.nom.pl | defiling; corrupting | |
 | dhammā | noun | masc.nom.pl | mental states | |
@@ -152,11 +152,11 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | ajj'eva | sandhi | | this very day; right now | |
-| \#ajja | ind | adv | today | |
-| \#eva | ind | emph | just | |
+| ajja- | ind | adv | today | |
+| -eva | ind | emph | just | |
 | **kiccam'ātappaṃ** | sandhi | | effort should be made | |
-| \#kiccaṃ | ptp | nt.nom.sg | should be done | √kar + tya |
-| \#ātappaṃ | noun | nt.nom.sg | effort | ā + √tap + ya |
+| kiccaṃ- | ptp | nt.nom.sg | should be done | √kar + tya |
+| -ātappaṃ | noun | nt.nom.sg | effort | ā + √tap + ya |
 | ko | pron | masc.nom.sg | who | |
 | jaññā | verb | opt.3rd.sg | could know | √ñā + nā + eyya |
 | maraṇaṃ | noun | nt.nom.sg | death | |
@@ -178,10 +178,10 @@
 | na | ind | neg | not | |
 | lajjare | verb | pr.reflx.3rd.pl (+loc) | they embarrass themselves (about) | |
 | micchādiṭṭhisamādānā | adj | masc.nom.pl | believing in wrong views (lit. taking up wrong views) | dutiyā tappurisa > bahubbīhi |
-| \#micchādiṭṭhiṃ | noun | fem.acc.sg | wrong view | kammadhāraya |
-| \#\#micchā | adj | fem. | wrong | |
-| \#\#diṭṭhiṃ | noun | fem.acc.sg | view | |
-| \#samādānā | noun | nt.nom.pl | undertaking(s) | |
+| micchādiṭṭhiṃ- | noun | fem.acc.sg | wrong view | kammadhāraya |
+| micchā-- | adj | fem. | wrong | |
+| --diṭṭhiṃ | noun | fem.acc.sg | view | |
+| -samādānā | noun | nt.nom.pl | undertaking(s) | |
 | sattā | noun | masc.nom.pl | living beings | |
 | gacchanti | verb | pr.3rd.pl | go | √gam + a + nti |
 | duggatiṃ | noun | fem.acc.sg | (to) a bad destination; state of misery | |
@@ -201,8 +201,8 @@
 | rañño | noun | masc.gen.sg | of a king | |
 | khattiyassa | adj | masc.gen.sg | of a noble | |
 | muddh'**āvasittassa** | adj | masc.gen.sg | of a head-anointed; inaugurated | sattamī tappurisa |
-| \#muddhani | noun | masc.loc.sg | on the head | |
-| \#avasittassa | pp | masc.gen.sg | anointed | ava + √sic + ta |
+| muddhani- | noun | masc.loc.sg | on the head | |
+| -avasittassa | pp | masc.gen.sg | anointed | ava + √sic + ta |
 | sakasmiṃ | adj | nt.loc.sg | in one's own | |
 | **vijite** | noun | nt.loc.sg | realm; kingdom | vi + √ji + ta |
 | vaso | noun | masc.nom.sg | authority; power | |
@@ -216,7 +216,7 @@
 | vā | ind | conj | or | |
 | pabbājetuṃ | verb | inf | to banish | pa + √vaj + \*e + tuṃ |
 
-**What do you think, Aggivessana, would a noble, head-anointed king[^72] wield power in his own realm, to execute one worthy to be executed, or fine one worthy to be fined, or banish one worthy to be banished?**
+**What do you think, Aggivessana, would a noble, head-anointed king[^75] wield power in his own realm, to execute one worthy to be executed, or fine one worthy to be fined, or banish one worthy to be banished?**
 
 9. [VIN PAT AN 1](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm5)
    nisajjaṃ bhikkhu **paṭijānamāno** tiṇṇaṃ dhammānaṃ aññatarena **kāretabbo** pārājikena vā saṅghādisesena vā pācittiyena vā
@@ -227,7 +227,7 @@
 | bhikkhu | noun | masc.nom.sg | a monk | |
 | **paṭijānamāno** | prp | masc.nom.sg | admitting | pati + √ñā + nā + māna |
 | tiṇṇaṃ | card | masc.gen.pl | of three | |
-| dhammānaṃ | noun | masc.gen.pl | of laws; cases; rules[^73] | |
+| dhammānaṃ | noun | masc.gen.pl | of laws; cases; rules[^76] | |
 | aññatarena | pron | masc.instr.sg | with one (of); either one (of) | |
 | **kāretabbo** | ptp | masc.nom.sg | should be made to do; should be dealt with | √kar + \*e + tabba |
 | pārājikena | noun | nt.instr.sg | [what is] according to [a case] involving disqualification | |
@@ -237,7 +237,7 @@
 | pācittiyena | noun | nt.instr.sg | [what is] according to [a case] involving confession | |
 | vā | ind | conj | or | |
 
-**The monk admitting the sitting down should be made to do by one of three rules[^74]: [what is] according to [a case] involving disqualification or [what is] according to [a case] involving the community from start to finish or [what is] according to a case involving confession.**
+**The monk admitting the sitting down should be made to do by one of three rules[^77]: [what is] according to [a case] involving disqualification or [what is] according to [a case] involving the community from start to finish or [what is] according to a case involving confession.**
 
 10. [SN22.3](https://s.dhamma.gift/sn/sn22/index.html#sn22.3)
     okaṃ pahāya aniketasārī,
@@ -250,8 +250,8 @@
 | okaṃ | noun | masc.acc.sg | home; abode | |
 | pahāya | verb | ger | leaving behind | pa + √hā + ya |
 | aniketasārī | adj | masc.nom.sg | wandering homeless | kammadhāraya |
-| \#aniketa | adj | masc. | homeless | na + ni + √kit + \*a |
-| \#sārī | adj | masc.nom.sg | wandering | |
+| aniketa- | adj | masc. | homeless | na + ni + √kit + \*a |
+| -sārī | adj | masc.nom.sg | wandering | |
 | gāme | noun | masc.loc.sg | in a village | |
 | **akubbaṃ** | prp | masc.nom.sg | not making | na + √kar + o + nta |
 | muni | noun | masc.nom.sg | the sage | |
@@ -264,8 +264,8 @@
 | viggayha | verb | ger | quarrelling (with); arguing (with) | vi + √gah + ya |
 | janena | noun | masc.instr.sg | with people | |
 | kayirā'ti | sandhi | | "...he would do" | |
-| \#kayirā | verb | opt.3rd.sg | he would do | √kar + iya + ā |
-| \#iti | ind | quotation mark | "" | |
+| kayirā- | verb | opt.3rd.sg | he would do | √kar + iya + ā |
+| -iti | ind | quotation mark | "" | |
 
 **"Leaving behind home, the sage is wandering homeless, not making close associations in the village, free from sense pleasures, not preferring, he would not make talk quarrelling with people (lit. he would not, having quarrelled with people, make talk)."**
 
@@ -275,16 +275,16 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | ekena'pi | sandhi | | even by one | |
-| \#ekena | card | masc.instr.sg | by one | |
-| \#api | ind | | even | |
+| ekena- | card | masc.instr.sg | by one | |
+| -api | ind | | even | |
 | ce | ind | cond | if | |
 | ūno | adj | masc.nom.sg | deficient; lacking | |
 | vīsatigaṇo | adj | masc.nom.sg | with a quorum of twenty | digu > bahubbīhi |
-| \#vīsati | card | fem.nom.sg | twenty | |
-| \#gaṇo | noun | masc.nom.sg | group[^75] | |
+| vīsati- | card | fem.nom.sg | twenty | |
+| -gaṇo | noun | masc.nom.sg | group[^78] | |
 | bhikkhusaṅgho | noun | masc.nom.sg | community of monks | chaṭṭhī tappurisa |
-| \#bhikkhūnaṃ | noun | masc.gen.pl | of monks | |
-| \#saṅgho | noun | masc.nom.sg | community | |
+| bhikkhūnaṃ- | noun | masc.gen.pl | of monks | |
+| -saṅgho | noun | masc.nom.sg | community | |
 | taṃ | pron | masc.acc.sg | that | |
 | bhikkhuṃ | noun | masc.acc.sg | monk | |
 | abbheyya | verb | opt.3rd.sg | should rehabilitate; should reinstate | ā + √vhe + a + eyya |
@@ -305,18 +305,18 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | **niṭṭhita**cīvarasmiṃ | noun | nt.loc.sg (loc abs) | when the robe cloth is complete | kammadhāraya |
-| \#niṭṭhita | pp | nt. | is completed; is finished (lit. stood down) | ni + √ṭhā + ita |
-| \#cīvarasmiṃ | noun | nt.loc.sg (loc abs) | when the robe cloth | |
+| niṭṭhita- | pp | nt. | is completed; is finished (lit. stood down) | ni + √ṭhā + ita |
+| -cīvarasmiṃ | noun | nt.loc.sg (loc abs) | when the robe cloth | |
 | bhikkhunā | noun | masc.instr.sg | by a monk | |
 | **ubbhatasmiṃ** | pp | nt.loc.sg (loc abs) | when has been withdrawn; lifted up | ud + √bhar + ta |
 | kathine | noun | nt.loc.sg (loc abs) | when Kathina [frame-privileges] | |
 | das'āhaparamaṃ | ind | adv | for ten days at the most | |
-| \#dasa | card | nt. | ten | |
-| \#aha | noun | nt. | days | |
-| \#paramaṃ | ind | adv | at the most | |
+| dasa- | card | nt. | ten | |
+| -aha- | noun | nt. | days | |
+| -paramaṃ | ind | adv | at the most | |
 | atirekacīvaraṃ | noun | nt.nom.sg | excess robe cloth | kammadhāraya |
-| \#atireka | adj | nt. | excess | |
-| \#cīvaraṃ | noun | nt.nom.sg | robe-cloth; robe | |
+| atireka- | adj | nt. | excess | |
+| -cīvaraṃ | noun | nt.nom.sg | robe-cloth; robe | |
 | **dhāretabbaṃ** | ptp | nt.nom.sg | is to be kept; stored (lit. to be carried) | √dhar + \*e + tabba |
 | taṃ | pron | masc.acc.sg | that (i.e. the ten days) | |
 | **atikkāmayato** | prp | masc.dat.sg | for [one] exceeding; going over (lit. causing to go beyond) | ati + √kam + \*aya + nta |
@@ -325,13 +325,13 @@
 
 **When the robe(-cloth) is finished by a monk, [and] when the Kathina [privileges] have been withdrawn, [then] excess robe-cloth is to be kept for ten days at the most. For [one] exceeding [the ten days], this is an offence requiring confession and forfeiture.**
 
-[^69]: Or chaṭṭhī tappurisa.
-[^70]: Cf. Cone s.v. and add: "understanding, having penetrated", cf. DN-a: "ñatvā".
-[^71]: This is to be understood as an (adverbial) acc. of direction rather than of the direct object.
-[^72]: The agent in the expression vaso vatteti stands in the genitive, cf. PED s.v. vattati: "(vatteti te tasmiṃ vaso 'have you power over that?')" "What do you think, Aggivessana, would a noble, head-anointed king in his own realm have the power to execute one worthy to be executed, or fine one worthy to be fined, or banish one worthy to be banished?"
-[^73]: Here: "for the saṃgha: a rule; the offence against that rule; the punishment or reparation for that offence; a procedure", cf. Cone II, p. 465, s.v. dhamma.
-[^74]: "Should be dealt with by way of a certain of three rules."
-[^75]: Here in special sense of "a group within a Buddhist saṅgha; an assemblage of bhikkhus for carrying out formal acts, a quorum".
+[^72]: Or chaṭṭhī tappurisa.
+[^73]: Cf. Cone s.v. and add: "understanding, having penetrated", cf. DN-a: "ñatvā".
+[^74]: This is to be understood as an (adverbial) acc. of direction rather than of the direct object.
+[^75]: The agent in the expression vaso vatteti stands in the genitive, cf. PED s.v. vattati: "(vatteti te tasmiṃ vaso 'have you power over that?')" "What do you think, Aggivessana, would a noble, head-anointed king in his own realm have the power to execute one worthy to be executed, or fine one worthy to be fined, or banish one worthy to be banished?"
+[^76]: Here: "for the saṃgha: a rule; the offence against that rule; the punishment or reparation for that offence; a procedure", cf. Cone II, p. 465, s.v. dhamma.
+[^77]: "Should be dealt with by way of a certain of three rules."
+[^78]: Here in special sense of "a group within a Buddhist saṅgha; an assemblage of bhikkhus for carrying out formal acts, a quorum".
 
 ## Class 27 Extra Examples
 
@@ -343,13 +343,13 @@
 | ye | pron | nt.nom.pl | which; that | |
 | te | pron | nt.nom.pl | those | |
 | kāya**viññeyyā** | adj | nt.nom.pl | known by the body | tatiyā tappurisa |
-| \#kāyena | noun | masc.instr.sg | by the body | |
-| \#**viññeyyā** | ptp | nt.nom.pl | to be known | vi + √ñā + eyya |
+| kāyena- | noun | masc.instr.sg | by the body | |
+| **-viññeyyā** | ptp | nt.nom.pl | to be known | vi + √ñā + eyya |
 | **phoṭṭhabbā** | noun (ptp) | nt.nom.pl | (what) is tangible, a tangible object (lit. to be touched) | √phus + \*tabba |
 | **asamphuṭṭhā** | pp | nt.nom.pl | not felt | na + saṃ + √phus + ta |
 | asamphuṭṭhapubbā | adj | nt.nom.pl | never touched/felt before | kammadhāraya |
-| \#asamphuṭṭha | pp | nt. | not touched/felt | |
-| \#pubbā | adj | nt.nom.pl | before | |
+| asamphuṭṭha- | pp | nt. | not touched/felt | |
+| -pubbā | adj | nt.nom.pl | before | |
 | na | ind | neg | not | |
 | ca | ind | conj | and | |
 | phusasi | verb | pr.2nd.sg | you feel; experience | |
@@ -358,8 +358,8 @@
 | te | pron | 2nd.dat.sg | by you | |
 | hoti | verb | pr.3rd.sg | there is | |
 | **phuseyyan**'ti | sandhi | | "...I would myself touch" | |
-| **\#phuseyyaṃ** | verb | opt.reflx.1st.sg | I would touch | √phus + eyya |
-| \#iti | ind | quotation mark | "" | |
+| **phuseyyaṃ-** | verb | opt.reflx.1st.sg | I would touch | √phus + eyya |
+| -iti | ind | quotation mark | "" | |
 
 **"[Do you have any lust, desire, or affection] for those tangible objects known by the body, that [you have] not felt, never felt before, that you do not feel and could not be felt by you?**
 
@@ -371,23 +371,23 @@
 | te | pron | masc.nom.pl | those | |
 | ca | ind | | and if | |
 | h'āvuso | sandhi | | truly friend | |
-| \#hi | ind | emph | truly | |
-| \#āvuso | ind | voc.sg | friend | |
+| hi- | ind | emph | truly | |
+| -āvuso | ind | voc.sg | friend | |
 | āyusaṅkhārā | noun | masc.nom.pl | conditions for life; life force(s) | |
-| \#āyu | noun | nt. | life | |
-| \#saṅkhārā | noun | masc.nom.pl | conditioned things; condition; fabrication[^76] | |
+| āyu- | noun | nt. | life | |
+| -saṅkhārā | noun | masc.nom.pl | conditioned things; condition; fabrication[^79] | |
 | abhaviṃsu | verb | aor.3rd.pl | they were | a + √bhū + a + iṃsu |
 | te | pron | masc.nom.pl | those | |
 | **vedaniyā** | ptp | masc.nom.pl | could be felt; could be experienced (lit. to be felt) | √vid + \*aniya |
 | dhammā | noun | masc.nom.pl | mental states | |
-| na'y'idaṃ | sandhi | | not this[^77] | |
-| \#na | ind | neg | not | |
-| \#idaṃ | pron | nt.nom.sg | this | |
+| na'y'idaṃ | sandhi | | not this[^80] | |
+| na- | ind | neg | not | |
+| -idaṃ | pron | nt.nom.sg | this | |
 | saññā**vedayita**nirodhaṃ | noun | masc.acc.sg | cessation of perception and feeling | chaṭṭhī tappurisa |
-| \#saññāvedayitassa | noun | nt.gen.sg | of perception and feeling | dvanda |
-| \#\#saññā | noun | fem. | perception | |
-| \#\#vedayita | noun | nt. | feeling; felt experience | √vid + \*aya + ita |
-| \#nirodhaṃ | noun | masc.acc.sg (+gen) | cessation (of) | |
+| saññāvedayitassa- | noun | nt.gen.sg | of perception and feeling | dvanda |
+| saññā-- | noun | fem. | perception | |
+| --vedayita | noun | nt. | feeling; felt experience | √vid + \*aya + ita |
+| -nirodhaṃ | noun | masc.acc.sg (+gen) | cessation (of) | |
 | **samāpannassa** | pp | masc.dat.sg | entered | saṃ + ā + √pad + na |
 | bhikkhuno | noun | masc.dat.sg | for a monk | |
 | vuṭṭhānaṃ | noun | nt.nom.sg | emerging | |
@@ -406,13 +406,13 @@
 | **saṅghike** | adj | masc.loc.sg | belonging to the community | saṃ + √ghaṭ + a + ika |
 | vihāre | noun | masc.loc.sg | in a dwelling | |
 | uparivehāsakuṭiyā | noun | fem.loc.sg | upper floor room (lit. above sky hut) | kammadhāraya |
-| \#uparivehāse | adj | masc.loc.sg | upstairs; above the ground (lit. up in the air) | kammadhāraya |
-| \#\#upari | ind | prep | above | |
-| \#\#vehāsassa | noun | masc.gen.sg | (of the) sky | |
-| \#kuṭiyā | noun | fem. | hut | |
+| uparivehāse- | adj | masc.loc.sg | upstairs; above the ground (lit. up in the air) | kammadhāraya |
+| upari-- | ind | prep | above | |
+| --vehāsassa | noun | masc.gen.sg | (of the) sky | |
+| -kuṭiyā | noun | fem. | hut | |
 | **āhaccapādakaṃ** | adj | masc.acc.sg | with removable legs | kammadhāraya |
-| \#āhacca | adj (ptp) | masc. | removable; detachable (lit. to be carried away) | ā + √har + tya |
-| \#pādakaṃ | adj | masc.acc.sg | having feet; with legs | √pad + \*a + ka |
+| āhacca- | adj (ptp) | masc. | removable; detachable (lit. to be carried away) | ā + √har + tya |
+| -pādakaṃ | adj | masc.acc.sg | having feet; with legs | √pad + \*a + ka |
 | mañcaṃ | noun | masc.acc.sg | bed | |
 | vā | ind | conj | or | |
 | pīṭhaṃ | noun | nt.acc.sg | chair; bench | |
@@ -434,27 +434,27 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | gāth'**ābhigītaṃ** | adj | nt.nom.sg | chanted over with verses; recited over | tatiyā tappurisa |
-| \#gāthāya | noun | fem.instr.sg | with verse(s) | |
-| \#abhigītaṃ | pp | | chanted over | abhi + √gā + ta |
+| gāthāya- | noun | fem.instr.sg | with verse(s) | |
+| -abhigītaṃ | pp | | chanted over | abhi + √gā + ta |
 | me | pron | 1st.dat.sg | for me | |
 | **abhojaneyyaṃ** | ptp | nt.nom.sg | not fit to be eaten; not edible | na + √bhuj + aneyya |
 | **sampassataṃ** | prp | masc.gen.pl | of those who are seeing | saṃ + √dis + a + nta |
 | brāhmaṇa | noun | masc.voc.sg | brahmin | |
 | n'esa | sandhi | | this [is] not | |
-| \#na | ind | neg | not | |
-| \#esa | pron | masc.nom.sg | this | |
-| dhammo | noun | masc.nom.sg | principle[^78] | |
+| na- | ind | neg | not | |
+| -esa | pron | masc.nom.sg | this | |
+| dhammo | noun | masc.nom.sg | principle[^81] | |
 | gāth'ābhigītaṃ | adj | nt.acc.sg | chanted over with verses | |
 | panudanti | verb | pr.3rd.pl | dispel; drive out; reject | pa + √nud + a + nti |
 | buddhā | noun | masc.nom.pl | the Awakened Ones | |
 | dhamme | noun | masc.loc.sg (loc abs) | when [their] principle | |
 | satī | prp | masc.loc.sg (loc abs) | when being; existing | with metrically lengthened ī |
 | brāhmaṇa | noun | masc.voc.sg | brahmin | |
-| vutti'r'esā | sandhi | | this is [their] way of life[^79] | |
-| \#vutti | noun | fem.nom.sg | way of life | |
-| \#esā | pron | fem.nom.sg | this is | |
+| vutti'r'esā | sandhi | | this is [their] way of life[^82] | |
+| vutti- | noun | fem.nom.sg | way of life | |
+| -esā | pron | fem.nom.sg | this is | |
 
-**[Food] chanted over with verses is not fit for me to eat; this is not the principle of those[^80] who are seeing, Brahmin. The Awakened Ones reject [things] chanted over with verses; [that] being [their] principle[^81], Brahmin, this is [their] way of life.**
+**[Food] chanted over with verses is not fit for me to eat; this is not the principle of those[^83] who are seeing, Brahmin. The Awakened Ones reject [things] chanted over with verses; [that] being [their] principle[^84], Brahmin, this is [their] way of life.**
 
 5. [SNP42](https://s.dhamma.gift/kn/snp/index.html#snp4.4)
    **diṭṭhena** ce suddhi narassa hoti,
@@ -478,7 +478,7 @@
 | so | pron | masc.nom.sg | he | |
 | sujjhati | verb | pr.pass.3rd.sg | is purified | √sudh + ya + ti |
 | sopadhīko | adj | masc.nom.sg | who has attachments | sa + upa + √dhā + i + ika |
-| diṭṭhī[^82] | noun | masc.nom.sg | who has a view; who has the opinion | |
+| diṭṭhī[^85] | noun | masc.nom.sg | who has a view; who has the opinion | |
 | hi | ind | emph | indeed; certainly | |
 | naṃ | pron | masc.acc.sg | that, him | |
 | pāva | verb | perf.3rd.sg | revealed, told of | √vad + a + a |
@@ -490,10 +490,10 @@
 **Then he is purified by another, being with attachments.**
 **The one with view revealed him as one who asserts thus.**
 
-[^76]: Although Cone has not reached the letter s yet, under previous lemmata she suggests "motive force(s)" for saṅkhāra, which seems to be fitting here as well.
-[^77]: na + [y] + idaṃ.
-[^78]: Here "the way things ought to be; the way one should act (depending on who one is); right, appropriate conduct; duty; what is right", cf. Cone II, p. 466, s.v. dhamma, who cites this passage.
-[^79]: vutti + [r] + esā.
-[^80]: Alt. "the right way for those who are seeing".
-[^81]: Alt. "as that is/that being the right way".
-[^82]: Norman reads diṭṭhī as fem.nom.sg: "his view [is what] proclaims him". The masc. reading "who has a view" taken here leaves the following pāva without a subject.
+[^79]: Although Cone has not reached the letter s yet, under previous lemmata she suggests "motive force(s)" for saṅkhāra, which seems to be fitting here as well.
+[^80]: na + [y] + idaṃ.
+[^81]: Here "the way things ought to be; the way one should act (depending on who one is); right, appropriate conduct; duty; what is right", cf. Cone II, p. 466, s.v. dhamma, who cites this passage.
+[^82]: vutti + [r] + esā.
+[^83]: Alt. "the right way for those who are seeing".
+[^84]: Alt. "as that is/that being the right way".
+[^85]: Norman reads diṭṭhī as fem.nom.sg: "his view [is what] proclaims him". The masc. reading "who has a view" taken here leaves the following pāva without a subject.

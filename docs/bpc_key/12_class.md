@@ -105,7 +105,7 @@
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | aññaṃ | adj | masc.acc.sg | another | |
 | eka- | card | masc | one | |
-| dhammam | noun | masc.acc.sg | thing | √dhar 1 a (hold, carry, endure) |
+| -dhammam | noun | masc.acc.sg | thing | √dhar 1 a (hold, carry, endure) |
 | 'pi | ind | ind | even | |
 | samanupassāmi | verb | pr.1st.sg | I see | √dis 1 a (see) |
 
@@ -169,7 +169,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | mano- | noun | masc | mind, heart | √man 3 ya (think) |
-| sañcetanā | noun | fem.nom.sg | intention, volition | √cit 8 \*e (think, intend) |
+| -sañcetanā | noun | fem.nom.sg | intention, volition | √cit 8 \*e (think, intend) |
 | tatiyā | ordin | fem.nom.sg | third | |
 
 **Mental volition is the third**
@@ -204,7 +204,7 @@
 | --- | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he | |
 | mettā- | noun | fem | goodwill | √mitt 1 a (be friendly) |
-| sahagatena | adj | masc.instr.sg | with full of; accompanied by | |
+| -sahagatena | adj | masc.instr.sg | with full of; accompanied by | |
 | cetasā | noun | masc.instr.sg | with a mind | √cit 8 \*e (think, intend) |
 | ekaṃ | card | fem.acc.sg | one | |
 | disaṃ | noun | fem.acc.sg | direction | |
@@ -562,7 +562,7 @@
 | te | pron | 2nd.dat.sg | to you, for you | |
 | āvikaromi | verb | pr.1st.sg | I make open, clarify | |
 | sakkhi- | ind | adv | face to face | |
-| puṭṭho | pp | masc.nom.sg | asked, questioned | √pucch 1 a (ask, question) |
+| -puṭṭho | pp | masc.nom.sg | asked, questioned | √pucch 1 a (ask, question) |
 
 **There are four [kinds of] ascetics, there is not a fifth.**
 **Questioned face to face, I clarify those for you.**

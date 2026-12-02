@@ -715,7 +715,7 @@ yena bhagavā tena-upasaṅkami
 | |
 
 7. [DHP153](https://s.dhamma.gift/kn/dhp/index.html#dhp146)
-   anekajāti saṃsāraṃ[^12],
+   anekajāti saṃsāraṃ[^13],
    sandhāvissaṃ anibbisaṃ,
    gahakāraṃ gavesanto,
    dukkhā jāti punappunaṃ.
@@ -732,4 +732,4 @@ yena bhagavā tena-upasaṅkami
 | jāti | | | | |
 | punappunaṃ | ind | adv | | |
 | |
-[^12]: Originally a comp anekajātisaṃsāraṃ - transmigration through many births; cyclical existence having multiple rebirths; lit. many births wandering on
+[^13]: Originally a comp anekajātisaṃsāraṃ - transmigration through many births; cyclical existence having multiple rebirths; lit. many births wandering on

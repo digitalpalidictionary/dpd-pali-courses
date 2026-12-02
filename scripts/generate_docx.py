@@ -48,6 +48,19 @@ def clean_markdown_content(content: str) -> str:
     return content
 
 
+HYPHEN_RUN_RE = re.compile(r"(?<=[^\s|-])-{2,}|-{2,}(?=[^\s|-])")
+
+
+def escape_part_hyphens(content: str) -> str:
+    """Escape hyphen runs on a table word (`brahma--`, `---samudaya`) so pandoc smart keeps them literal."""
+    return "\n".join(
+        HYPHEN_RUN_RE.sub(lambda m: "\\-" * len(m.group(0)), line)
+        if line.startswith("|")
+        else line
+        for line in content.split("\n")
+    )
+
+
 def fix_internal_links(content: str) -> str:
     """Converts relative links to internal PDF/DOCX anchors."""
 
@@ -139,6 +152,7 @@ def aggregate_markdown(
     for i, (file_path, content) in enumerate(files_data):
         c = clean_markdown_content(content)
         c = stack_table_cells(c, OPENXML_BR)
+        c = escape_part_hyphens(c)
         c = fix_internal_links(c)
         c = preprocess_inline_images(c)
 

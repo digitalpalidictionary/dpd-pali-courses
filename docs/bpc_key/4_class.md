@@ -109,7 +109,7 @@
 **I went from my own village to such and such a village.**
 
 9. [AN5.57](https://s.dhamma.gift/an/an5/index.html#an5.57)
-   byādhi-dhammo amhi[^2]
+   byādhi-dhammo amhi[^3]
 
 | | | | |
 | --- | --- | --- | --- |
@@ -444,11 +444,11 @@
 | --- | --- | --- | --- |
 | ādittaṃ | pp | nt.nom.sg | blazing; burning |
 | rāga- | noun | masc | (of) lust |
-| agginā | noun | masc.instr.sg | with the fire |
+| -agginā | noun | masc.instr.sg | with the fire |
 | dosa- | noun | masc | (of) hatred |
-| agginā | noun | masc.instr.sg | with the fire |
+| -agginā | noun | masc.instr.sg | with the fire |
 | moha- | noun | masc | (of) delusion |
-| agginā | noun | masc.instr.sg | with the fire |
+| -agginā | noun | masc.instr.sg | with the fire |
 
 **It is burning with the fire of lust, with the fire of hatred, with the fire of delusion.**
 
@@ -463,4 +463,4 @@
 
 **It was a thought of the ascetic.**
 
-[^2]: Originally byādhidhammomhi
+[^3]: Originally byādhidhammomhi
