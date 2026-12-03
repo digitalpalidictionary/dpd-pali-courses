@@ -52,15 +52,15 @@ Suffix **ta** is the most common *kita* suffix. As we saw in the last class, it 
 | √budh | know, wake up | **+ ta** | bud**dha** | awakened one |
 | √dhur | be crooked, be corrupt | **+ ta** | dhut**ta** | rogue |
 | √dū | go, run | **+ ta** | dū**ta** | messenger |
-| vi ā √rabh | to begin | **+ ta** | viyārab**bha** | effort |
-| vi √saj | to cling | **+ ta** | visa**ta** | attachment |
+| vi ā √rabh | begin | **+ ta** | viyārab**bha** | effort |
+| vi √saj | stick, cling | **+ ta** | visa**ta** | attachment |
 | √kudh | be angry | **+ ta** | kud**dha** | angry person |
 
 **+ ta neuter nouns**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| nī √as | to throw | **+ ta** | nirat**ta** | rejecting |
+| nī √as | throw, hurl | **+ ta** | nirat**ta** | rejecting |
 | √chad | cover, conceal | **+ ta** | chat**ta** | sunshade |
 | √gā | sing | **+ ta** | g**īta** | song |
 | √hu | pour, offer as oblation | **+ ta** | hu**ta** | oblation |
@@ -71,9 +71,9 @@ Suffix **ta** is the most common *kita* suffix. As we saw in the last class, it 
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| dur √kar | to do | **+ ta** | dukka**ṭa** | badly done |
-| su √gam | to go | **+ ta** | suga**ta** | going well |
-| nir √chā | to be hungry | **+ ta** | nicchā**ta** | satisfied |
+| dur √kar | do, make | **+ ta** | dukka**ṭa** | badly done |
+| su √gam | go | **+ ta** | suga**ta** | going well |
+| nir √chā | be hungry | **+ ta** | nicchā**ta** | satisfied |
 
 ## a
 
@@ -90,21 +90,21 @@ Suffix **a** is used to form a large group of **masculine nouns**, **masculine a
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| pa √as | to throw | **+ a** | pās**a** | throw |
+| pa √as | throw, hurl | **+ a** | pās**a** | throw |
 | √bham | turn, revolve, buzz | **+ a** | bham**a** | lathe |
 | √chand | desire, please | **+ a** | chand**a** | desire |
 | √dīp | shine, explain | **+ a** | dīp**a** | light |
 | √gaṇ | calculate, group | **+ a** | gaṇ**a** | crowd |
-| ā √jīv | to live | **+ a** | ājīv**a** | livelihood |
+| ā √jīv | live | **+ a** | ājīv**a** | livelihood |
 | √kalah | argue | **+ a** | kalah**a** | argument |
 | √kaṇḍ | break, pierce | **+ a** | kaṇḍ**a** | arrow |
-| pa √lip | to smear | **+ a** | palip**a** | mud, marsh |
+| pa √lip | coat, smear | **+ a** | palip**a** | mud, marsh |
 | √magg | seek, search | **+ a** | magg**a** | road |
 | √veṭh | wind, twist | **+ a** | veṭh**a** | wrap, band |
 | √ras | taste | **+ a** | ras**a** | flavour |
 | √sapp | crawl | **+ a** | sapp**a** | snake |
 | √sar | make sound | **+ a** | sar**a** | sound |
-| ā √tap | to burn | **+ a** | ātap**a** | sunshine |
+| ā √tap | burn, radiate heat | **+ a** | ātap**a** | sunshine |
 | √thambh | support, be stiff | **+ a** | thambh**a** | pillar |
 
 **+ a masculine agent nouns**
@@ -113,7 +113,7 @@ Suffix **a** is used to form a large group of **masculine nouns**, **masculine a
 | --- | --- | --- | --- | --- |
 | √jan | be born, produce | **+ a** | jan**a** | person |
 | √rāj | rule, shine | **+ a** | rāj**a** | king, ruler |
-| ā √rakkh | to guard | **+ a** | ārakkh**a** | guard |
+| ā √rakkh | protect | **+ a** | ārakkh**a** | guard |
 | √then | steal | **+ a** | then**a** | thief |
 | √vīr | be heroic, be hostile | **+ a** | vīr**a** | hero |
 | √nāth | have power, protect | **+ a** | nāth**a** | protector |
@@ -138,16 +138,16 @@ Suffix **a** is used to form a large group of **masculine nouns**, **masculine a
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √arah | deserve, be worthy | **+ a** | arah**a** | worthy |
-| ā √bil | to break | **+ a** | āvil**a** | unclear |
+| ā √bil | break, chop | **+ a** | āvil**a** | unclear |
 | √cal | shake, tremble | **+ a** | cal**a** | unsteady |
 | √dakkh | be able, please | **+ a** | dakkh**a** | skilled |
 | √jar | age | **+ a** | jar**a** | old |
 | √kham | tolerate, endure | **+ a** | kham**a** | patient |
 | √pī | love, please | **+ a** | piy**a** | dear |
-| vi √raj | to colour | **+ a** | viraj**a** | stainless |
+| vi √raj | colour | **+ a** | viraj**a** | stainless |
 | √subh | shine, adorn | **+ a** | subh**a** | beautiful |
 | √thūl | be fat, be coarse | **+ a** | thūl**a** | gross |
-| ā √tur | to hurt | **+ a** | ātur**a** | sick, ill |
+| ā √tur | hurt, be sick | **+ a** | ātur**a** | sick, ill |
 
 ## ita
 
@@ -166,7 +166,7 @@ Suffix **ita** is most often used to form **past participles**, but is also used
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √tus | be content, be pleased | **+ ita** | tus**ita** | heaven; lit. satisfied |
-| pa √vaj | to go on | **+ ita** | pabbaj**ita** | monk |
+| pa √vaj | go on | **+ ita** | pabbaj**ita** | monk |
 | √dhā | place, support | **+ ita** | h**ita** | friend |
 
 **+ ita neuter nouns**
@@ -182,14 +182,14 @@ Suffix **ita** is most often used to form **past participles**, but is also used
 | √phus | touch | **+ ita** | phus**ita** | drop |
 | √ru | cry, howl | **+ ita** | r**avita** | sound, cry |
 | √sup | lie down, sleep | **+ ita** | sup**ita** | sleep |
-| pa √vedh | to fear, shake | **+ ita** | pavedh**ita** | trembling |
+| pa √vedh | shake, fear | **+ ita** | pavedh**ita** | trembling |
 
 **+ ita adjectives**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| dur √car | to act | **+ ita** | duccar**ita** | bad; immoral |
-| su √bhū | to be | **+ ita** | subhāv**ita**[^103] | well cultivated |
+| dur √car | act, behave | **+ ita** | duccar**ita** | bad; immoral |
+| su √bhū | be, become | **+ ita** | subhāv**ita**[^103] | well cultivated |
 
 ## nta
 
@@ -207,7 +207,7 @@ Suffix **nta** is used to form the **present participle**, which we looked at in
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √as | be | **+ nta** | sa**nta** | virtuous man |
-| anu √yā | to go | **+ nta** | anuya**nta** | subordinate |
+| anu √yā | go | **+ nta** | anuya**nta** | subordinate |
 
 **+ nta adjectives**
 
@@ -241,16 +241,16 @@ Suffix **\*a** forms a large group of **masculine nouns**, **masculine agent nou
 | √lubh | be greedy | **+ \*a** | l**o**bh**a** | greed |
 | √muh | be deluded, be confused | **+ \*a** | m**o**h**a** | delusion |
 | √pas | tie, bind | **+ \*a** | p**ā**s**a** | snare, trap |
-| pa √pat | to fall | **+ \*a** | pap**ā**t**a** | cliff |
+| pa √pat | fall | **+ \*a** | pap**ā**t**a** | cliff |
 | √phal | split open | **+ \*a** | ph**ā**l**a** | ploughshare |
 | √raj | desire | **+ \*a** | r**ā**g**a** | desire |
 | √rudh | obstruct | **+ \*a** | r**o**dh**a** | obstacle |
 | √ruj | hurt, be painful | **+ \*a** | r**o**g**a** | disease |
-| ā √sas | to breathe | **+ \*a** | ass**ā**s**a** | inhalation |
-| ā √sī | to sleep | **+ \*a** | ās**aya** | tendency |
+| ā √sas | breath | **+ \*a** | ass**ā**s**a** | inhalation |
+| ā √sī | lie, sleep | **+ \*a** | ās**aya** | tendency |
 | √sid | sweat, steam | **+ \*a** | s**e**d**a** | sweat |
 | √taḷ | beat | **+ \*a** | t**ā**ḷ**a** | music |
-| vi √vic | to separate | **+ \*a** | viv**e**k**a** | solitude |
+| vi √vic | separate | **+ \*a** | viv**e**k**a** | solitude |
 | √yaj | honour, sacrifice | **+ \*a** | y**ā**j**a** | sacrifice, gift |
 
 **+ \*a masculine agent nouns**
@@ -259,7 +259,7 @@ Suffix **\*a** forms a large group of **masculine nouns**, **masculine agent nou
 | --- | --- | --- | --- | --- |
 | √mar | die | **+ \*a** | m**ā**r**a** | Death |
 | √yudh | fight | **+ \*a** | y**o**dh**a** | warrior |
-| ā √ruh | to climb | **+ \*a** | ār**o**h**a** | rider |
+| ā √ruh | ascend, grow | **+ \*a** | ār**o**h**a** | rider |
 | √kar | do, make | **+ \*a** | k**ā**r**a** | smith |
 
 **+ \*a neuter nouns**
@@ -267,12 +267,12 @@ Suffix **\*a** forms a large group of **masculine nouns**, **masculine agent nou
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √an | breathe, blow | **+ \*a** | **ā**n**a** | breathing |
-| pati √bhaṇ | to speak | **+ \*a** | paṭibh**ā**n**a** | eloquence, wit |
+| pati √bhaṇ | talk, speak | **+ \*a** | paṭibh**ā**n**a** | eloquence, wit |
 | √bhī | fear | **+ \*a** | bh**aya** | fear, terror |
 | √jal | hide, conceal | **+ \*a** | j**ā**l**a** | net |
-| ā √ju | to be fast | **+ \*a** | āj**ava** | rapids, current |
+| ā √ju | be fast | **+ \*a** | āj**ava** | rapids, current |
 | √mun | think, know | **+ \*a** | m**o**n**a** | silence |
-| saṃ √tan | to stretch | **+ \*a** | sant**ā**n**a** | continuity |
+| saṃ √tan | stretch, extend | **+ \*a** | sant**ā**n**a** | continuity |
 | √tir | cross | **+ \*a** | t**ī**r**a** | riverbank |
 | √cil | clothe | **+ \*a** | c**e**l**a** | clothing |
 | √ji | conquer | **+ \*a** | j**aya** | victory |
@@ -286,12 +286,12 @@ Suffix **\*a** forms a large group of **masculine nouns**, **masculine agent nou
 | √sis | remain, distinguish | **+ \*a** | s**e**s**a** | remaining |
 | √sit | be white | **+ \*a** | s**e**t**a** | white |
 | √bhī | fear | **+ \*a** | bh**aya** | dangerous |
-| nir √bhuj | to eat, enjoy | **+ \*a** | nibbh**o**g**a** | poor |
+| nir √bhuj | use, eat, enjoy | **+ \*a** | nibbh**o**g**a** | poor |
 | √ghur | scream, be awful | **+ \*a** | gh**o**r**a** | terrible |
-| ni √kam | to desire | **+ \*a** | nik**ā**m**a** | pleasant |
-| upa √kar | to do | **+ \*a** | upak**ā**r**a** | helpful |
-| na √suc | to grieve | **+ \*a** | as**o**k**a** | sorrow-free |
-| ud √tan | to stretch | **+ \*a** | utt**ā**n**a** | open, evident |
+| ni √kam | desire | **+ \*a** | nik**ā**m**a** | pleasant |
+| upa √kar | do, make | **+ \*a** | upak**ā**r**a** | helpful |
+| na √suc | grieve | **+ \*a** | as**o**k**a** | sorrow-free |
+| ud √tan | stretch, extend | **+ \*a** | utt**ā**n**a** | open, evident |
 
 ## ana
 
@@ -309,13 +309,13 @@ Suffix **ana** is used to form a large group of **neuter nouns** and a few **adj
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| pa √aj | to go, drive | **+ ana** | pāc**ana** | cattle prod, goad |
+| pa √aj | go, drive | **+ ana** | pāc**ana** | cattle prod, goad |
 | √as | throw, hurl | **+ ana** | as**ana** | missile, arrow |
 | √as | eat | **+ ana** | as**ana** | food |
 | √ās | sit | **+ ana** | ās**ana** | seat |
 | √bandh | bind, tie | **+ ana** | bandh**ana** | imprisonment |
-| vi √bhūs | to decorate | **+ ana** | vibhūs**ana** | adornment |
-| vi √dhaṃs | to destroy | **+ ana** | viddhaṃs**ana** | destruction |
+| vi √bhūs | adorn, decorate | **+ ana** | vibhūs**ana** | adornment |
+| vi √dhaṃs | fall down, destroy | **+ ana** | viddhaṃs**ana** | destruction |
 | √gam | go | **+ ana** | gam**ana** | travel |
 | √vac | say, speak | **+ ana** | vac**ana** | term, expression |
 | √vañc | be bent, deceive | **+ ana** | vañc**ana** | fraud |
@@ -326,7 +326,7 @@ Suffix **ana** is used to form a large group of **neuter nouns** and a few **adj
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √jan | be born, produce | **+ ana** | jan**ana** | creating, causing |
-| upa √vatt | to go on | **+ ana** | upavatt**ana** | nearby |
+| upa √vatt | be, proceed | **+ ana** | upavatt**ana** | nearby |
 | √es | seek, search | **+ ana** | es**ana** | seeking, searching |
 | √phand | shake, quiver | **+ ana** | phand**ana** | trembling, shaking |
 | √vas | wear, dress | **+ ana** | vas**ana** | wearing |
@@ -363,8 +363,8 @@ We already looked at the past participles in the last class. Can you think of an
 | √ji | conquer | **+ na** | ji**na** | conqueror, victor |
 | √jīr | grow old, decay | **+ na** | jiṇ**ṇa** | old man |
 | √mad | be mad, be intoxicated | **+ na** | ma**nda** | fool |
-| pati ud √pad | to go | **+ na** | paccuppan**na** | present |
-| pa √sad | to sink | **+ na** | pasan**na** | believer |
+| pati ud √pad | go, step | **+ na** | paccuppan**na** | present |
+| pa √sad | sink, sit, settle | **+ na** | pasan**na** | believer |
 | √var | cover, dress, restrain | **+ na** | vaṇ**ṇa** | colour, beauty, etc |
 | √yaj | honour, sacrifice | **+ na** | yañ**ña** | sacrifice, offering |
 
@@ -373,15 +373,15 @@ We already looked at the past participles in the last class. Can you think of an
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √ad | eat | **+ na** | an**na** | food |
-| pa √hā | to abandon | **+ na** | pahā**na** | giving up |
+| pa √hā | abandon | **+ na** | pahā**na** | giving up |
 
 **+ na adjectives**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| su √var | to cover | **+ na** | suvaṇ**ṇa** | beautiful |
-| dur √chad | to cover | **+ na** | ducchan**na** | poorly-roofed |
-| su √car | to act | **+ na** | suc**i**ṇ**ṇa** | well practised |
+| su √var | cover, dress, restrain | **+ na** | suvaṇ**ṇa** | beautiful |
+| dur √chad | cover, conceal | **+ na** | ducchan**na** | poorly-roofed |
+| su √car | act, behave | **+ na** | suc**i**ṇ**ṇa** | well practised |
 
 ## ti
 
@@ -403,11 +403,11 @@ Suffix **ti** is used mostly to form **feminine nouns**, but there are also a fe
 | √dis | see | **+ ti** | diṭ**ṭhi** | view, belief, opinion |
 | √gam | go | **+ ti** | ga**ti** | destination, destiny |
 | √gup | guard | **+ ti** | gut**ti** | guarding, protecting |
-| ā √hu | to offer | **+ ti** | āhu**ti** | oblation, offering |
+| ā √hu | pour, offer as oblation | **+ ti** | āhu**ti** | oblation, offering |
 | √jan | be born, produce | **+ ti** | jā**ti** | birth |
-| ava √kam | to go | **+ ti** | okkan**ti** | entry, descent |
+| ava √kam | go | **+ ti** | okkan**ti** | entry, descent |
 | √kham | tolerate, endure | **+ ti** | khan**ti** | patience |
-| vi √muc | to free | **+ ti** | vimut**ti** | freedom, liberation |
+| vi √muc | release, free | **+ ti** | vimut**ti** | freedom, liberation |
 
 ## aka
 
@@ -424,7 +424,7 @@ Suffix **aka** is used to form a large group of **masculine agent nouns** and a 
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| upa √ās | to sit | **+ aka** | upās**aka** | disciple |
+| upa √ās | sit | **+ aka** | upās**aka** | disciple |
 | √bhikkh | beg | **+ aka** | bhikkh**aka** | beggar |
 | √dā | give | **+ aka** | dā**yaka** | donor |
 | √kass | drag, draw along | **+ aka** | kass**aka** | farmer |
@@ -446,8 +446,8 @@ Suffix **aka** is used to form a large group of **masculine agent nouns** and a 
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| vi √sajj | to let loose | **+ aka** | vissajj**aka** | distributing |
-| vi √dis | to see | **+ aka** | vipass**aka**[^105] | insightful |
+| vi √sajj | relinquish, let loose | **+ aka** | vissajj**aka** | distributing |
+| vi √dis | see | **+ aka** | vipass**aka**[^105] | insightful |
 
 ## ī
 
@@ -484,12 +484,12 @@ Suffix **ī** (Sanskrit -in) is used to form **agent adjectives** which are ofte
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| apa √cāy | to honour | **+ ī** | apacāy**ī** | honouring |
+| apa √cāy | honour | **+ ī** | apacāy**ī** | honouring |
 | √dhaṃs | fall down, destroy | **+ ī** | dhaṃs**ī** | corrupt, fallen |
 | √jīv | live | **+ ī** | jīv**ī** | living |
-| anu √kamp | to shake | **+ ī** | anukamp**ī** | compassionate |
-| pa √khand | to jump | **+ ī** | pakkhand**ī** | bold, audacious |
-| saṃ √ñā | to know | **+ ī** | saññ**ī** | percipient |
+| anu √kamp | shake, tremble | **+ ī** | anukamp**ī** | compassionate |
+| pa √khand | jump | **+ ī** | pakkhand**ī** | bold, audacious |
+| saṃ √ñā | know | **+ ī** | saññ**ī** | percipient |
 | √vac | say, speak | **+ ī** | vac**ī** | verbal |
 
 ## aṇa
@@ -511,29 +511,29 @@ Suffix **aṇa** is used to form a large group of **neuter nouns** and a few **a
 | √bhar | carry, support | **+ aṇa** | bhar**aṇa** | support, help |
 | √car | act, behave | **+ aṇa** | car**aṇa** | behaviour |
 | √gah | grasp | **+ aṇa** | gah**aṇa** | grasping |
-| vi ā √kar | to do, make | **+ aṇa** | vyākar**aṇa** | answer |
-| pa √kar | to do, make | **+ aṇa** | pakar**aṇa** | affair, event |
+| vi ā √kar | do, make | **+ aṇa** | vyākar**aṇa** | answer |
+| pa √kar | do, make | **+ aṇa** | pakar**aṇa** | affair, event |
 | √lakkh | mark | **+ aṇa** | lakkh**aṇa** | auspicious sign |
 | √mar | die | **+ aṇa** | mar**aṇa** | death |
-| nī √sar | to flow | **+ aṇa** | nissar**aṇa** | escape, exit |
-| ā √var | to block | **+ aṇa** | āvar**aṇa** | obstacle, blockage |
+| nī √sar | go, flow | **+ aṇa** | nissar**aṇa** | escape, exit |
+| ā √var | cover, dress, restrain | **+ aṇa** | āvar**aṇa** | obstacle, blockage |
 
 **+ aṇa masculine nouns**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| vi √cakkh | to see | **+ aṇa** | vicakkh**aṇa** | intelligent person |
-| ava √har | to take | **+ aṇa** | avahar**aṇa** | one who steals |
+| vi √cakkh | see | **+ aṇa** | vicakkh**aṇa** | intelligent person |
+| ava √har | take, seize | **+ aṇa** | avahar**aṇa** | one who steals |
 
 **+ aṇa adjectives**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| na √añj | to smear | **+ aṇa** | anaṅg**aṇa** | spotless |
-| vi √cakkh | to see | **+ aṇa** | vicakkh**aṇa** | watchful, wise |
+| na √añj | smear, anoint | **+ aṇa** | anaṅg**aṇa** | spotless |
+| vi √cakkh | see | **+ aṇa** | vicakkh**aṇa** | watchful, wise |
 | √kar | do, make | **+ aṇa** | kar**aṇa** | helpful, useful |
 | √kap | take pity | **+ aṇa** | kap**aṇa** | poor, wretched |
-| ā √var | to block | **+ aṇa** | āvar**aṇa** | obstructing, blocking |
+| ā √var | cover, dress, restrain | **+ aṇa** | āvar**aṇa** | obstructing, blocking |
 
 ## ā
 
@@ -554,10 +554,10 @@ Suffix **ā** is only used to form **feminine nouns**, many of them **abstract**
 | √kath | speak, narrate | **+ ā** | kath**ā** | talk |
 | √sikkh | learn, train | **+ ā** | sikkh**ā** | training; practice |
 | √kamp | shake, tremble | **+ ā** | kamp**ā** | tremor |
-| ā √bhā | to shine | **+ ā** | ābh**ā** | light, radiance |
+| ā √bhā | shine, speak | **+ ā** | ābh**ā** | light, radiance |
 | √bhās | speak | **+ ā** | bhās**ā** | speech, language |
-| vi √bhūs | to decorate | **+ ā** | vibhūs**ā** | decoration |
-| abhi √jhā | to think | **+ ā** | abhijjh**ā** | covetousness |
+| vi √bhūs | adorn, decorate | **+ ā** | vibhūs**ā** | decoration |
+| abhi √jhā | think, meditate | **+ ā** | abhijjh**ā** | covetousness |
 
 ## anā
 
@@ -575,9 +575,9 @@ Suffix **ā** is only used to form **feminine nouns**, many of them **abstract**
 | √lap | speak, chat | **+ anā** | lap**anā** | chattering |
 | √pūj | honour, venerate | **+ anā** | pūj**anā** | veneration |
 | √sev | serve, associate | **+ anā** | sev**anā** | association |
-| ā √rādh | to succeed | **+ anā** | ārādh**anā** | accomplishment |
-| ati √yāc | to beg | **+ anā** | atiyāc**anā** | asking too much |
-| pa √atth | to wish for | **+ anā** | patth**anā** | aspiration, intention, wish |
+| ā √rādh | succeed, please | **+ anā** | ārādh**anā** | accomplishment |
+| ati √yāc | beg | **+ anā** | atiyāc**anā** | asking too much |
+| pa √atth | wish for | **+ anā** | patth**anā** | aspiration, intention, wish |
 | √ar | move, attain | **+ anā** | app**anā**[^107] | absorption |
 
 ## \*ī
@@ -608,8 +608,8 @@ Suffix **\*ī** is used to form a large group of **adjectives** and some **mascu
 | √car | act, behave | **+ \*ī** | c**ā**r**ī** | living, behaving |
 | √gah | grasp | **+ \*ī** | g**ā**h**ī** | grabbing, grasping |
 | √kar | do, make | **+ \*ī** | k**ā**r**ī** | doing, making |
-| ati √man | to think | **+ \*ī** | atim**ā**n**ī** | being conceited |
-| ni √pat | to fall | **+ \*ī** | nip**ā**t**ī** | falling, landing |
+| ati √man | think | **+ \*ī** | atim**ā**n**ī** | being conceited |
+| ni √pat | fall | **+ \*ī** | nip**ā**t**ī** | falling, landing |
 | √pus | nourish, take care | **+ \*ī** | p**o**s**ī** | taking care of |
 | √sī | lie, sleep | **+ \*ī** | s**ā**y**ī** | sleeping |
 | √taḷ | beat | **+ \*ī** | t**ā**ḷ**ī** | striking, hitting |
@@ -634,8 +634,8 @@ Suffix **\*ī** is used to form a large group of **adjectives** and some **mascu
 | √pu | purify, cleanse | **+ \*aka** | p**āvaka** | fire; lit. purifier |
 | √su | hear | **+ \*aka** | s**āvaka** | disciple; lit. hearer |
 | √vad | say, speak | **+ \*aka** | v**ā**d**aka** | speaker |
-| ni √gah | to seize | **+ \*aka** | nigg**ā**h**aka** | oppressor |
-| pari √vaj | to go on | **+ \*aka** | paribb**ā**j**aka** | wanderer |
+| ni √gah | grasp | **+ \*aka** | nigg**ā**h**aka** | oppressor |
+| pari √vaj | go on | **+ \*aka** | paribb**ā**j**aka** | wanderer |
 
 **+ \*aka adjectives**
 
@@ -662,14 +662,14 @@ Suffix **i** is used to form a large group of **feminine and masculine nouns** a
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| upa √ādā | to take | **+ i** | upād**i** | fuel, clinging |
+| upa √ādā | take, seize | **+ i** | upād**i** | fuel, clinging |
 | √atth | wish for | **+ i** | atth**i** | seeker |
-| ni √dhā | to place | **+ i** | nidh**i** | treasure |
-| saṃ √dhā | to place | **+ i** | sandh**i** | sandhi; conjunction |
-| pa ni √dhā | to support | **+ i** | paṇidh**i** | prayer, aspiration |
-| upa √dhā | to support | **+ i** | upadh**i** | foundation |
-| vi ā √dhā | to support | **+ i** | byādh**i** | disease |
-| na √suc | to be pure | **+ i** | asuc**i** | filth |
+| ni √dhā | place, support | **+ i** | nidh**i** | treasure |
+| saṃ √dhā | place, support | **+ i** | sandh**i** | sandhi; conjunction |
+| pa ni √dhā | place, support | **+ i** | paṇidh**i** | prayer, aspiration |
+| upa √dhā | place, support | **+ i** | upadh**i** | foundation |
+| vi ā √dhā | place, support | **+ i** | byādh**i** | disease |
+| na √suc | be pure, be bright | **+ i** | asuc**i** | filth |
 | √jhā | think, meditate | **+ i** | jhāy**i** | meditator |
 
 **+ i feminine nouns**
@@ -697,9 +697,9 @@ Suffix **i** is used to form a large group of **feminine and masculine nouns** a
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √suc | be pure, be bright | **+ i** | suc**i** | pure |
-| sa √akkh | to see | **+ i** | sakkh**i** | personally experiencing |
-| nir upa √dhā | to support | **+ i** | nirupadh**i** | without attachment |
-| na √suc | to be pure | **+ i** | asuc**i** | impure |
+| sa √akkh | see | **+ i** | sakkh**i** | personally experiencing |
+| nir upa √dhā | place, support | **+ i** | nirupadh**i** | without attachment |
+| na √suc | be pure, be bright | **+ i** | asuc**i** | impure |
 
 ## tar
 
@@ -720,7 +720,7 @@ Suffix **i** is used to form a large group of **feminine and masculine nouns** a
 | √gam | go | **+ tar** | gan**tar** | traveller, visitor |
 | √ghaṭ | strike, kill | **+ tar** | ghāte**tar**[^109] | killer |
 | √han | strike, kill | **+ tar** | han**tar** | striker, killer |
-| ā √khā | to tell | **+ tar** | akkhā**tar** | speaker, who tells |
+| ā √khā | tell, announce | **+ tar** | akkhā**tar** | speaker, who tells |
 | √man | think | **+ tar** | man**tar** | thinker |
 
 [^103]: √bhū + \*e > bhāve

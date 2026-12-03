@@ -18,7 +18,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| pa + √vatt | to be, proceed | + ana | pavattana | happening |
+| pa + √vatt | be, proceed | + ana | pavattana | happening |
 | √bhar | carry, support | + aṇa | bharaṇa | supporting |
 | √cud | impel, accuse | + \*anā | c**o**danā | prompting |
 | √ādā | take, seize | + ana | ādāna | eating |
@@ -29,7 +29,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| pa + √sad | to sink, sit, settle | + \*a | pasāda | brightness |
+| pa + √sad | sink, sit, settle | + \*a | pasāda | brightness |
 | √day | be kind, have pity | + ā | dayā | compassion |
 | √iss | be envious, be jealous | + ā | issā | jealousy |
 | √sar | remember | + ti | sati | memory |

@@ -26,8 +26,8 @@ A1-only-leading-to; otherwise A2-wording.
 
 Coverage: a table cell that gives only the root (`√x`, bold or with a footnote ref) next to a gloss is a mention. A cell
 gloss with no leading "to" and no word in common with any DPD meaning of that root is not detected (filter in
-find_mentions). A cell with a prefix before the root (`vi + ā + √kar`, `pa √as`) is skipped by design: it gives the
-meaning of the prefixed verb, not of the root. An inline bracketed gloss whose root is directly preceded by `+ ` or by a
+find_mentions). A cell with a prefix before the root (`vi + ā + √kar`, `pa √as`) is a mention too; its homonym is
+picked by the word in the row. An inline bracketed gloss whose root is directly preceded by `+ ` or by a
 prefix word (`ā + √har (to bring)`) is skipped for the same reason.
 """
 
@@ -46,7 +46,7 @@ DB = os.environ.get("DPD_DB", "/Users/deva/Documents/dpd-db/dpd.db")
 FOLDERS = ["bpc", "bpc_ex", "bpc_key", "ipc", "ipc_ex", "ipc_key"]
 LESSON_FOLDERS = {"bpc", "ipc"}
 INLINE = re.compile(r"(√[^\s|,;()\[\]]+)(?: (\d))?(?: (\\?\*?[^\s()]+))? ?\(([^()]*)\)")
-CELL_ROOT = re.compile(r"(√[^\s|+]+?)(?:\[\^\d+\])?")
+CELL_ROOT = re.compile(r"(?:[^\W\d_]+(?: \+ | ))*(√[^\s|+]+?)(?:\[\^\d+\])?")
 EXCLUDED = re.compile(r"(Sanskrit|e\.g|lit|see|from)")
 HEADER = [
     "category",

@@ -19,10 +19,10 @@ All counts on this page are from DPD.[^110]
 | --- | --- | --- | --- | --- |
 | √dhan | be rich | **+ ya** | dhañ**ña** | fortunate, lucky |
 | √div | shine | **+ ya** | dib**ba** | divine, heavenly |
-| ā √jan | to be born | **+ ya** | ājañ**ña** | thoroughbred |
+| ā √jan | be born, produce | **+ ya** | ājañ**ña** | thoroughbred |
 | √kal | accomplish | **+ ya** | kal**la** | proper, valid |
 | √kam | desire | **+ ya** | kam**ya** | desiring, wishing |
-| na √kup | to shake | **+ ya** | akup**pa** | unshakable |
+| na √kup | shake, be angry | **+ ya** | akup**pa** | unshakable |
 | √mā | measure | **+ ya** | ma**ya** | made of |
 | √tul | weigh | **+ ya** | tul**ya** | equal, similar |
 
@@ -32,9 +32,9 @@ All counts on this page are from DPD.[^110]
 | --- | --- | --- | --- | --- |
 | √dhan | be rich | **+ ya** | dhañ**ña** | grain |
 | √mad | be mad, be intoxicated | **+ ya** | maj**ja** | drug, intoxicant |
-| na √puṇ | to be skilful, precise | **+ ya** | apuñ**ña** | demerit |
+| na √puṇ | be skilful, be precise | **+ ya** | apuñ**ña** | demerit |
 | √rāj | rule, shine | **+ ya** | raj**ja** | kingdom |
-| dur √sīl | to conduct | **+ ya** | dussīl**ya** | bad behaviour |
+| dur √sīl | conduct oneself | **+ ya** | dussīl**ya** | bad behaviour |
 
 **+ ya masculine nouns**
 
@@ -64,20 +64,20 @@ Suffix **\*ana** is used to form a large group of **neuter nouns** and a few **a
 | √i | come, go | **+ \*ana** | **ayana** | way |
 | √pus | nourish, take care | **+ \*ana** | p**o**s**ana** | taking care of |
 | √sī | lie, sleep | **+ \*ana** | s**ayana** | bed, couch |
-| ni √vis | to enter | **+ \*ana** | niv**e**s**ana** | house, home |
+| ni √vis | enter | **+ \*ana** | niv**e**s**ana** | house, home |
 
 **+ \*ana adjectives**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| sa √bhuj | to eat, enjoy | **+ \*ana** | sabh**o**j**ana** | with food |
-| na √cit | to think | **+ \*ana** | ac**e**t**ana** | unconscious |
-| parā √i | to go | **+ \*ana** | par**āyana** | destined for |
+| sa √bhuj | use, eat, enjoy | **+ \*ana** | sabh**o**j**ana** | with food |
+| na √cit | think, intend | **+ \*ana** | ac**e**t**ana** | unconscious |
+| parā √i | come, go | **+ \*ana** | par**āyana** | destined for |
 | √ju | be fast | **+ \*ana** | j**avana** | speedy, quick |
 | √kudh | be angry | **+ \*ana** | k**o**dh**ana** | angry |
 | √subh | shine, adorn | **+ \*ana** | s**o**bh**ana** | radiant, shining |
-| adhi √vah | to carry | **+ \*ana** | adhiv**ā**h**ana** | carrying |
-| na ni √vis | to enter | **+ \*ana** | aniv**e**s**ana** | without attachment |
+| adhi √vah | carry, bring | **+ \*ana** | adhiv**ā**h**ana** | carrying |
+| na ni √vis | enter | **+ \*ana** | aniv**e**s**ana** | without attachment |
 
 ## itar
 
@@ -91,11 +91,11 @@ Suffix **\*ana** is used to form a large group of **neuter nouns** and a few **a
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √bhās | speak | **+ itar** | bhās**itar** | speaker |
-| ni √dā | to sleep | **+ itar** | niddāy**itar** | sleeper |
-| upa saṃ √kam | to go | **+ itar** | upasaṅkam**itar** | visitor, guest |
+| ni √dā | sleep | **+ itar** | niddāy**itar** | sleeper |
+| upa saṃ √kam | go | **+ itar** | upasaṅkam**itar** | visitor, guest |
 | √katth | boast | **+ itar** | katth**itar** | boaster, braggart |
 | √pucch | ask, question | **+ itar** | pucch**itar** | questioner, asker |
-| anu √sar | to remember | **+ itar** | anussar**itar** | memoriser |
+| anu √sar | remember | **+ itar** | anussar**itar** | memoriser |
 | √sikkh | learn, train | **+ itar** | sikkh**itar** | practitioner |
 
 ## u
@@ -114,9 +114,9 @@ Suffix **\*ana** is used to form a large group of **neuter nouns** and a few **a
 | --- | --- | --- | --- | --- |
 | √bah | increase | **+ u** | bah**u** | many, lots |
 | √bandh | bind, tie | **+ u** | bandh**u** | tied to, connected |
-| pa √bhañj | to break | **+ u** | pabhaṅg**u** | brittle, breakable |
+| pa √bhañj | break, destroy | **+ u** | pabhaṅg**u** | brittle, breakable |
 | √gar | esteem, be heavy | **+ u** | gar**u** | heavy, serious |
-| pa √hū | to be | **+ u** | pah**u** | able, capable |
+| pa √hū | be | **+ u** | pah**u** | able, capable |
 | √mud | be soft, be happy | **+ u** | mud**u** | soft, flexible |
 | √puth | expand | **+ u** | puth**u** | broad, wide, flat |
 | √sād | taste, relish | **+ u** | sād**u** | sweet, delicious |
@@ -134,8 +134,8 @@ Suffix **\*ana** is used to form a large group of **neuter nouns** and a few **a
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √cakkh | see | **+ u** | cakkh**u** | eye |
-| nir √ganth | to tie | **+ u** | nighaṇḍ**u** | glossary, dictionary |
-| na √sādh | to accomplish | **+ u** | asādh**u** | badness, evil |
+| nir √ganth | tie, bind | **+ u** | nighaṇḍ**u** | glossary, dictionary |
+| na √sādh | accomplish | **+ u** | asādh**u** | badness, evil |
 
 ## ma
 
@@ -177,14 +177,14 @@ Suffix **ikā** is used to form feminine nouns and feminine agent nouns.
 | √jīv | live | **+ ikā** | jīv**ikā** | livelihood |
 | √makkh | rub, erase | **+ ikā** | makkh**ikā** | fly (smearer) |
 | √vass | rain | **+ ikā** | vass**ikā** | jasmine |
-| ā √khā | to tell | **+ ikā** | akkhāy**ikā** | story, tale |
-| vi √jambh | to yawn | **+ ikā** | vijambh**ikā** | yawn & stretch |
+| ā √khā | tell, announce | **+ ikā** | akkhāy**ikā** | story, tale |
+| vi √jambh | yawn, stretch, wake up | **+ ikā** | vijambh**ikā** | yawn & stretch |
 
 **+ ikā feminine agent nouns**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| upa √ās | to sit | **+ ikā** | upās**ikā** | female devotee |
+| upa √ās | sit | **+ ikā** | upās**ikā** | female devotee |
 | √dā | give | **+ ikā** | dāy**ikā** | female giver |
 
 ## iya
@@ -206,16 +206,16 @@ Suffix **ikā** is used to form feminine nouns and feminine agent nouns.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| ā √car | to act | **+ iya** | ācar**iya** | teacher |
+| ā √car | act, behave | **+ iya** | ācar**iya** | teacher |
 
 **+ iya neuter nouns**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √car | act, behave | **+ iya** | car**iya** | conduct, behaviour |
-| na sad √dhā | to support | **+ iya** | asaddh**iya** | disbelief, lack of faith |
+| na sad √dhā | place, support | **+ iya** | asaddh**iya** | disbelief, lack of faith |
 | √jāgar | be awake, be watchful | **+ iya** | jāgar**iya** | wakefulness |
-| na √kar | to do, make | **+ iya** | akir**iya** | non-doing |
+| na √kar | do, make | **+ iya** | akir**iya** | non-doing |
 | √vīr | be heroic, be hostile | **+ iya** | vīr**iya** | effort, energy, might |
 
 ## āna
@@ -241,7 +241,7 @@ Suffix **āna**, as we saw last week, is used to form the **present participle**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| vi √cit | to mark | **+ ra** | vicit**ta** | diverse, varied |
+| vi √cit | mark | **+ ra** | vicit**ta** | diverse, varied |
 | √dhā | place, support | **+ ra** | dhī**ra** | stable, constant |
 | √dhī | think | **+ ra** | dhī**ra** | wise, intelligent |
 | √dū | go, run | **+ ra** | dū**ra** | far away, distant |
@@ -260,7 +260,7 @@ Suffix **āna**, as we saw last week, is used to form the **present participle**
 | --- | --- | --- | --- | --- |
 | √dhī | think | **+ ra** | dhī**ra** | wise man, sage |
 | √suc | be pure, be bright | **+ ra** | suk**ka** | planet Venus |
-| saṃ √ud | to be wet | **+ ra** | samud**da** | ocean |
+| saṃ √ud | be wet | **+ ra** | samud**da** | ocean |
 
 ## \*i
 
@@ -276,8 +276,8 @@ Suffix **āna**, as we saw last week, is used to form the **present participle**
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √budh | know, wake up | **+ \*i** | b**o**dh**i** | awakening |
-| ni √ghaṭ | to harm | **+ \*i** | nigh**ā**t**i** | defeat, loss |
-| ud √ghaṭ | to harm | **+ \*i** | uggh**ā**t**i** | victory |
+| ni √ghaṭ | strike, kill | **+ \*i** | nigh**ā**t**i** | defeat, loss |
+| ud √ghaṭ | strike, kill | **+ \*i** | uggh**ā**t**i** | victory |
 | √jut | shine | **+ \*i** | j**o**t**i** | light |
 | √kuṭ | be crooked, be bent | **+ \*i** | k**o**ṭ**i** | end, point |
 
@@ -308,8 +308,8 @@ Suffix **āna**, as we saw last week, is used to form the **present participle**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| saṃ √ar | to move, attain | **+ tha** | samat**tha** | skilled, able |
-| su pa √tir | to cross | **+ tha** | supatit**tha** | with beautiful banks |
+| saṃ √ar | move, attain | **+ tha** | samat**tha** | skilled, able |
+| su pa √tir | cross | **+ tha** | supatit**tha** | with beautiful banks |
 
 **+ tha neuter nouns**
 
@@ -331,9 +331,9 @@ Suffix **āna**, as we saw last week, is used to form the **present participle**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| ā √har | to bring | **+ \*aṇa** | āh**ā**r**aṇa** | bringing |
-| ā √ruh | to climb | **+ \*aṇa** | ār**o**h**aṇa** | climbing |
-| ava √ruh | to climb | **+ \*aṇa** | or**o**h**aṇa** | descending |
+| ā √har | carry | **+ \*aṇa** | āh**ā**r**aṇa** | bringing |
+| ā √ruh | ascend, grow | **+ \*aṇa** | ār**o**h**aṇa** | climbing |
+| ava √ruh | ascend, grow | **+ \*aṇa** | or**o**h**aṇa** | descending |
 
 ## as
 
@@ -369,7 +369,7 @@ Suffix **āna**, as we saw last week, is used to form the **present participle**
 | --- | --- | --- | --- | --- |
 | √ñā | know | **+ ū** | ñ**ū** | who knows, knower |
 | √vid | know | **+ ū** | vid**ū** | who knows, wise man |
-| vi √ñā | to know | **+ ū** | viññ**ū** | who knows, sage |
+| vi √ñā | know | **+ ū** | viññ**ū** | who knows, sage |
 
 ## ika
 
@@ -383,8 +383,8 @@ Suffix **āna**, as we saw last week, is used to form the **present participle**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| ā √rādh | to succeed | **+ ika** | ārādh**ika** | successful |
-| ud √bādh | to oppress | **+ ika** | ubbādh**ika** | annoying |
+| ā √rādh | succeed, please | **+ ika** | ārādh**ika** | successful |
+| ud √bādh | press, oppress | **+ ika** | ubbādh**ika** | annoying |
 
 **+ ika masculine nouns**
 
@@ -407,7 +407,7 @@ Suffix **āna**, as we saw last week, is used to form the **present participle**
 | √likh | scratch, write | **+ \*ā** | l**e**kh**ā** | writing |
 | √vac | say, speak | **+ \*ā** | v**ā**c**ā** | speech |
 | √mitt | be friendly | **+ \*ā** | m**e**tt**ā** | lit. friendliness |
-| vi √his | to hurt, harm | **+ \*ā** | vih**e**s**ā** | irritation |
+| vi √his | hurt, harm | **+ \*ā** | vih**e**s**ā** | irritation |
 
 ## \*ikā
 
@@ -428,7 +428,7 @@ Suffix **āna**, as we saw last week, is used to form the **present participle**
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √nī | lead, carry | **+ \*ikā** | n**āyikā** | mistress |
-| pari √car | to walk | **+ \*ikā** | paric**ā**r**ikā** | female attendant |
+| pari √car | move, walk | **+ \*ikā** | paric**ā**r**ikā** | female attendant |
 
 ## \*anā
 
@@ -446,7 +446,7 @@ Suffix **āna**, as we saw last week, is used to form the **present participle**
 | √rus | be angry | **+ \*anā** | r**o**s**anā** | making angry |
 | √suc | grieve | **+ \*anā** | s**o**c**anā** | sorrow |
 | √vid | know, sense, feel | **+ \*anā** | v**e**d**anā** | feeling |
-| ni √vis | to enter | **+ \*anā** | niv**e**s**anā** | attachment |
+| ni √vis | enter | **+ \*anā** | niv**e**s**anā** | attachment |
 
 ## ara
 
@@ -468,7 +468,7 @@ Suffix **āna**, as we saw last week, is used to form the **present participle**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| pa √bhās | to shine | **+ ara** | pabhass**ara** | bright, brilliant |
+| pa √bhās | shine | **+ ara** | pabhass**ara** | bright, brilliant |
 | √ṭhā | stand | **+ ara** | thāv**ara** | stationary |
 
 ## yā
@@ -530,10 +530,10 @@ Suffix **tāvī** is used to form **active past participles**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| ā √ñā | to know | **+ tāvī** | aññā**tāvī** | has understood |
+| ā √ñā | know | **+ tāvī** | aññā**tāvī** | has understood |
 | √bhuj | use, eat, enjoy | **+ tāvī** | bhut**tāvī** | has eaten |
-| vi √ji | to conquer | **+ tāvī** | viji**tāvī** | has conquered |
-| abhi saṃ √i | to come | **+ tāvī** | abhisame**tāvī** | has realised |
+| vi √ji | conquer | **+ tāvī** | viji**tāvī** | has conquered |
+| abhi saṃ √i | come, go | **+ tāvī** | abhisame**tāvī** | has realised |
 
 ## tta
 
@@ -556,7 +556,7 @@ Suffix **tāvī** is used to form **active past participles**.
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √as | be | **+ tta** | sa**tta** | being |
-| ni √mā | to measure | **+ tta** | nimi**tta** | mark; sign |
+| ni √mā | measure | **+ tta** | nimi**tta** | mark; sign |
 
 ## \*tta
 
@@ -586,8 +586,8 @@ Suffix **tāvī** is used to form **active past participles**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| na √ram | to delight | **+ tī** | ara**tī** | dissatisfaction |
-| ud √sah | to overcome | **+ tī** | uss**oḷhī** | exertion; activity |
+| na √ram | delight, please | **+ tī** | ara**tī** | dissatisfaction |
+| ud √sah | overcome, prevail | **+ tī** | uss**oḷhī** | exertion; activity |
 | √tus | be content, be pleased | **+ tī** | tuṭ**ṭhī** | contentment |
 
 ## \*ta

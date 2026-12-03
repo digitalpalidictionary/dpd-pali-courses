@@ -39,9 +39,9 @@ Potential Participles are easy to recognise. The most common endings are **-tabb
 | √kar | do, make | kar**aṇīya** | done |
 | √vac | say, speak | vac**anīya** | said |
 | √chaḍḍ | discard, abandon | chaḍḍ**anīya** | discarded |
-| vi + ā + √kar | to answer | vyākar**aṇīya** | answered |
+| vi + ā + √kar | answer | vyākar**aṇīya** | answered |
 | √dā | give | dā**tabba** | given |
-| pa + √hā | to give up | pahā**tabba** | given up |
+| pa + √hā | abandon | pahā**tabba** | given up |
 | √khād | chew | khād**itabba** | eaten |
 | √dis | see | pass**itabba** | seen |
 | √pucch | ask, question | pucch**itabba** | asked |
@@ -57,11 +57,11 @@ The most common formation is equivalent to Sanskrit **-tavya**.
 
 | | | | | **should be/fit to be** |
 | --- | --- | --- | --- | --- |
-| abhi + √nand | to approve | + itabba | abhinanditabba | approved |
-| abhi + √vad | to welcome | + itabba | abhivaditabba | welcomed |
+| abhi + √nand | approve | + itabba | abhinanditabba | approved |
+| abhi + √vad | welcome | + itabba | abhivaditabba | welcomed |
 | √ādā | take, seize | + tabba | ādātabba | taken |
-| ā + √har | to bring | + itabba | āharitabba | brought |
-| ā + √nī | to fetch | + tabba | ān**e**tabba | fetched |
+| ā + √har | carry | + itabba | āharitabba | brought |
+| ā + √nī | lead, carry | + tabba | ān**e**tabba | fetched |
 | √bandh | bind, tie | + itabba | bandhitabba | bound |
 | √dā | give | + tabba | dātabba | given |
 | √es | seek, search | + itabba | esitabba | looked for |
