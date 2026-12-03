@@ -4,7 +4,7 @@ Regular updates ensure your decks stay in sync with the latest DPD improvements 
 
 ## Standard Update Method
 
-__! Important !__ Before updating, synchronize your collection across all devices. Go to **Tools > Preferences > Syncing** and enable "*On next sync force changes in one direction*". This creates a secure backup on AnkiWeb.
+__! Important !__ Before updating, synchronise your collection across all devices. Go to **Tools > Preferences > Syncing** and enable "*On next sync force changes in one direction*". This creates a secure backup on AnkiWeb.
 
 ![Anki Sync Settings](../assets/images/anki/sync-settings-b.png)
 

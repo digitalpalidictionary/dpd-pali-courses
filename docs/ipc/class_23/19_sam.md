@@ -8,7 +8,7 @@ with, along, **together**, well, fully, **perfectly**, intensely, by oneself, *a
 | √mud | to be happy | sammodati | greets; is friendly |
 | √var | to obstruct | saṃvarati | restrains, controls |
 | √vatt | to go on | saṃvattati | leads to |
-| √ñā | to know | sañjānāti | perceives, recognizes |
+| √ñā | to know | sañjānāti | perceives, recognises |
 | √nī | to lead | sanneti | mixes together |
 | √ṭhā | to stand | santiṭṭhati | remains still; stands still |
 | √lap | to chat | sallapati | talks, speaks |

@@ -1,6 +1,6 @@
 # Optative (sattamī)
 
-**Kaccāyana (416, 454)**: anumati-parikapp’atthesu sattamī.[^70]
+**Kaccāyana (416, 454)**: **anumati-parikapp’atthesu sattamī.**[^70]
 
 Please conjugate the word **gacchati** in the optative active voice.
 

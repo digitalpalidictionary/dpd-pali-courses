@@ -2,7 +2,7 @@
 
 For users with very old versions of the deck or those who have trouble updating with the `.apkg` file, this method is more reliable but complex.
 
-__! Important !__ Before updating, synchronize your collection across all devices. Go to **Tools > Preferences > Syncing** and enable "*On next sync force changes in one direction*". This creates a secure backup on AnkiWeb.
+__! Important !__ Before updating, synchronise your collection across all devices. Go to **Tools > Preferences > Syncing** and enable "*On next sync force changes in one direction*". This creates a secure backup on AnkiWeb.
 
 ## Step 1: Download the CSV Files
 

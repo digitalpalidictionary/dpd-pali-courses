@@ -5,7 +5,7 @@
 1. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
    so imam’eva kāyaṃ vivekajena pītisukhena **abhisandeti** **parisandeti** **paripūreti** parippharati
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | so | | | | |
 | imaṃ | | | | |
@@ -643,7 +643,7 @@
 1. [VIN PAT SA 6](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4)
    saññācikāya pana bhikkhunā kuṭiṃ kārayamānena, assāmikaṃ att'uddesaṃ, pamāṇikā kāretabbā
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | saññācikāya | | | | |
 | pana | | | | |

@@ -2,7 +2,7 @@
 
 (indeclinable-nature-compounds)
 
-**Kaccāyana (319, 330)**: upasagga-nipāta-pubbako abyayībhāvo.[^60]
+**Kaccāyana (319, 330)**: **upasagga-nipāta-pubbako abyayībhāvo.**[^60]
 
 1.  The first member of these compounds is an **adverb** or **preposition** or other **indeclinable particle**.
 

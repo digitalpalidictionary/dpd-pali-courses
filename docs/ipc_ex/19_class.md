@@ -47,7 +47,7 @@
 1. [DN2.19](https://s.dhamma.gift/dn/dn2/index.html)
    seyyathāpi, mahārāja, puriso iṇaṃ ādāya kammante payojeyya. tassa te kammantā samijjheyyuṃ.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | seyyathāpi | | | | |
 | mahārāja | | | | |
@@ -296,7 +296,7 @@
 1. [SN1.13](https://s.dhamma.gift/sn/sn1/index.html#sn1.13)
    sāvatthinidānaṃ. ekamantaṃ ṭhitā kho sā devatā bhagavato santike imaṃ gāthaṃ abhāsi.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | sāvatthinidānaṃ | | | | |
 | ekamantaṃ | | | | |

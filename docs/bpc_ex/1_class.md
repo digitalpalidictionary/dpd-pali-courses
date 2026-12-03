@@ -2,7 +2,7 @@
 
 1. namo tassa bhagavato arahato sammā-sambuddhassa
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | namo | | | | |
 | tassa | | | | |

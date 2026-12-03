@@ -1,6 +1,6 @@
 # Causative Verbs
 
-Kacc 438, 540. dhātūhi ṇe ṇaya ṇāpe ṇāpayā kāritāni hetvatthe.[^101]
+**Kaccāyana (438, 540)**: **dhātūhi ṇe ṇaya ṇāpe ṇāpayā kāritāni hetvatthe.**[^101]
 
 What does “ṇe” mean?
 

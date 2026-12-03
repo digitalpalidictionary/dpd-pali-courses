@@ -103,4 +103,4 @@ Similarly: asma, puma, bhasma, muddha, sakha etc.
 | 7.loc | rāj**ini** / ra**ññe** / rāj**amhi** / rāj**asmiṃ** | rāj**ūsu** / rāj**esu** |
 | 8.voc | rāj**a** / rāj**ā** | rāj**āno** |
 
-**In summary:** for the **mano-group**, learn to recognize the compound form in **-o** (manokamma), and the endings **-asā** (inst/abl), **-aso** (dat/gen) and **-asi** (loc). For **go**: gāvo, gavaṃ, gunnaṃ. For **atta**: attā, attānaṃ, attanā, attano, attani. For **rāja**: rājā, rājānaṃ, raññā, rañño, raññe, rājūnaṃ. The remaining forms are rare — recognize them from context.
+**In summary:** for the **mano-group**, learn to recognise the compound form in **-o** (manokamma), and the endings **-asā** (inst/abl), **-aso** (dat/gen) and **-asi** (loc). For **go**: gāvo, gavaṃ, gunnaṃ. For **atta**: attā, attānaṃ, attanā, attano, attani. For **rāja**: rājā, rājānaṃ, raññā, rañño, raññe, rājūnaṃ. The remaining forms are rare — recognise them from context.

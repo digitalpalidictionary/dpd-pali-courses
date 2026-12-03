@@ -43,21 +43,6 @@ Paths below are relative to `docs/ipc/`. In `Current`, `\|` is a table pipe in t
 
 Overall confidence: 9/10 that the quoted text is where the row says (scripted). 8/10 for categories D, E, F and G (visible in the source). 7/10 for A, B, C and H as a group: DPD was consulted for every form that looked doubtful, but no text edition was. Use the per-row score.
 
-## Decisions for the owner
-
-These are not decided in the audit; the rows say `owner decision`, or give both options:
-
-- `# Homeless work` as the title of all 13 home-work pages: intended or not.
-- `Pāli` (53 times) or `Pāḷi` (once, class 18) in running text.
-- One term for the `-tvā` / `-ya` form: `ger.` / gerund or `abs.` / absolutive. The key has the same drift (`ipc-key-audit.md`), so one decision serves both.
-- Kaccāyana citation style (three styles; counts in the F row of the cross slice).
-- UK or US spelling.
-- The right address for the dead link in `class_28/3_home_work.md:17`.
-- The two numbering series in `class_17/index.md`.
-- One fixed English rendering per sense for the terms that recur with several (`āsava`, `hirottappa`, `domanassa`, `bhagavā`, `tathāgata`); a short course glossary would hold them. The key audit asks the same for `bhagavā` and `tathāgata`.
-
-Settled since the audit: stacked table cells and right-aligned attributions — a spaced ` / ` in a table cell is a line break and an attribution starts with `— ` (`AGENTS.md` → Project Principles; `kamma/tech.md` → Clean markup conventions). The six course folders were converted on 2026-11-14; no raw layout markup is left in `docs/`.
-
 ## What the DPD round changed
 
 The old audit and the fresh read both judged Pāli forms from memory. The lookup of 436 lemmas showed how often that fails:
@@ -163,12 +148,11 @@ Fresh rows (no old id) that were written as "to confirm" during the read and dro
 
 ## Cross-check with the key audit
 
-The rows of this audit were compared with `ipc-key-audit.md` wherever both touch the same form, root or gloss. Two overlaps were aligned:
+The rows of this audit were compared with `ipc-key-audit.md` wherever both touch the same form, root or gloss. One overlap was aligned:
 
 - `gahetabba` (`class_27/2_kicca.md:35`) and the key's `gahetvā` (`ipc_key/23_class.md:570`): both now say that `gahe` is an irregular base, which the sign `ṇhā` does not produce. The row here (old B51) had been dropped in the DPD round and was restored at confidence 6.
-- `bhagavā` and `tathāgata`: the cross-slice C row here now names the key audit's rendering (`the Blessed One`, `ipc_key/24_class.md:209`).
 
-Agreeing without change: `ger` / `abs` and UK / US spelling are owner decisions in both audits; `pāva` is a perfect of `vadati` in both; the prefix is `nī` in `parinibbuta` and `niccheyya` (key) and in the verbs of class 23 (here); `veyaggha` is the derived adjective in both; `samādhiyati` is a passive in both.
+Agreeing without change: `ger` / `abs` is an owner decision in both audits; `pāva` is a perfect of `vadati` in both; the prefix is `nī` in `parinibbuta` and `niccheyya` (key) and in the verbs of class 23 (here); `veyaggha` is the derived adjective in both; `samādhiyati` is a passive in both.
 
 ## The GOLDEN RULE
 
@@ -205,14 +189,11 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | Location | Current | Problem | Suggested | Conf. |
 | --- | --- | --- | --- | --- |
 | class_23/4_adhi.md:10; class_23/5_anu.md:14; class_23/2_aa.md:14; class_23/15_pati.md:13; class_23/9_ava.md:10; class_23/20_mixed_pref.md:10 | `√sī \| to lie down` / `√sī \| to sleep` / `√mant \| to invite` / `√mant \| to counsel` / `√ikkh \| to see` / `√ikkh \| to look` | The same root has different meanings from file to file (also `√vatt` to go on / to proceed, `√gah` to grasp / to take, `√pucch` to ask / to question, `√var` to cover / to obstruct, `√sad` to sink / to sit, `√lok` to look / to see, `√vid` to feel, like / to sense) (old F90) | one root meaning each in all files; the headword lookup does not print root meanings: DPD lookup (roots table) for the wording | 6 |
-| class_23/22_dur_su_nir.md:11; class_19/5_dvanda.md:54 | `domanassa \| mental suffering` / `dukkhadomanassaṃ \| pain and stress` | `domanassa` is glossed two ways across classes | One gloss | 6 |
 | class_25/2_nouns.md:45 | `māra \| death` | In the agent-noun table ("a person who does the action") (old C46) | `killer; Māra`. DPD 2026-11-25: `māra` = death; Death; death personified (no "killer") | 7 |
 | class_25/5_taddh_2.md:19 | `from God Vishnu` | The gloss column gives "from" + the base word; the base is `vasudeva`, and Vishnu is the derivative `vāsudeva` (old C47) | `from Vasudeva; God Vishnu` (DPD: `vāsudeva` "God Vishnu", from `vasudeva`) | 6 |
-| class_24/5_caus_pass.md:65; class_20/2_bahub.md:245 | `the destruction of the defilements` / `whose effluents are destroyed` | `āsava` again glossed two ways (see the p01 and p04 rows) | One gloss | 7 |
 | class_24/1_pass.md:68 | `\| √tur \| to hurt \| īya \| turīya \| āturīyati \| is hurt \|` | The form is in DPD, with the meaning "becomes sick", not "is hurt" (old H38) | `becomes sick` (DPD: `āturīyati`, pass of `āturati`, "becomes sick; becomes hoarse") | 6 |
 | class_26/3_state.md:62 | `brahman state, celibacy` | `brahmañña` is brahmin-hood; celibacy is `brahmacariya` (old C49) | `brahmin state, holy life` (DPD: Brahmanhood; spiritual life; holy life) | 6 |
 | class_26/3_state.md:99 | `t**ā**pas**a** \| austere state, ascetic` | `tāpasa` is a person, listed under "state of" (old C50) | regloss as `ascetic` and move it out of the "state" table (DPD: masc, "ascetic; hermit", from `tapas`) | 7 |
-| class_26/3_state.md:64; class_23/22_dur_su_nir.md:11 | `d**o**mana**ssa** \| bad mind state, distress` / `domanassa \| mental suffering` | A further gloss of `domanassa` (see the p04 and p06 rows) | One gloss | 6 |
 | class_26/4_ind.md:111 | `atta**to** \| as oneself` | In the texts `attato` is "as self" (doctrinal), not "as oneself" | `as self` | 6 |
 | class_26/3_state.md:98 | `s**o**rat**a** \| mild state, politeness` | `sorata` is an adjective; the state is `soracca` (old H51) | regloss as `gentle, polite`, or replace the row with `sorata \| + \*ya \| soracca` (DPD: `sorata` adj; the state is `soracca`) | 7 |
 | class_28/2_kita_less.md:64, 75 | `\| √i \| to come \| **+ \*ana** \| **ayana** \| way \|` / `\| parā √i \| to go \| + **\*ana** \| par**āyana** \|` | The same root is glossed two ways (file 2: see p10) (old C55) | `to go` throughout | 7 |
@@ -224,8 +205,7 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_28/2_kita_less.md:412 | `m**e**tt**ā** \| lit. friendliness` | Only a "lit." gloss, with no primary meaning (compare `fire; lit. purifier`) (old C60) | `loving-kindness; lit. friendliness`. DPD 2026-11-25: `mettā` = goodwill; friendliness; benevolence (no "loving-kindness") | 7 |
 | class_28/1_kita_1.md:724; class_28/2_kita_less.md:279 | `\| √ghaṭ \| to strike, kill \|` / `\| √ghaṭ \| to harm \| **+ \*i** \| nigh**ā**t**i** \| defeat, loss \|` | The same root is glossed two ways in one file (class_22/3_root_groups.md:157 has `kills, slays` for the verb) | one gloss for `√ghaṭ` in the file (DPD confirms the same root, `√ghaṭ` 1, for `ghātetar` and `nighāti`; root meanings are not in the headword lookup) | 6 |
 | class_28/2_kita_less.md:43; class_27/2_kicca.md:125 | `dam**ma** \| young bull` / `da**mma** \| to be tamed, tamable` | Two meanings of `damma` with no cross-reference; the bold split also differs | Add `lit. to be tamed` | 5 |
-| class_16/3_vowel_1.md:47; class_19/4_tap.md:89; class_16/9_vowel_7.md:64 | `sensual pleasure \| effluent \| effluent of sensual pleasure` / `(destruction **of** the defilements)` / `honey \| extract \| honey liquor` | Course-wide list of words with more than one gloss; each has its own row in the class slices: `āsava` (effluent, defilement, extract), `hirottappa` (three glosses), `domanassa` (four), `senāsana`, `buddha`, `pajjhāyati`, `ruppati`, `eva`, `nu`, `māra`, `vyākaraṇa`, `damma`, and the root meanings of class 23 and class 28 | One fixed gloss per sense, not per word (`āsava` "effluent" vs "extract" in `madhvāsava`; the two senses of `vyākaraṇa`); a short course glossary would hold them | 7 |
-| class_21/9_aor.md:45; class_24/5_caus_pass.md:29; class_20/2_bahub.md:257 | `**addressed** the Blessed One in verse` / `in the community of monks by the Buddha”` / `Form is abandoned by the Realised One` | `bhagavā` is "the Blessed One" in class 21 and "the Buddha" in class 24; `tathāgata` is "Realised One" (twice) | One rendering each, the same as in the key: the key audit asks for `the Blessed One` (ipc_key 24_class.md:209) and one rendering of `tathāgata` (19_class.md:324). Checked 2026-11-25: class 21 already has `the Blessed One`; left: class_24/5_caus_pass.md:29 and class_20/2_bahub.md (owner decision) | 7 |
+| class_28/1_kita_1.md:514; class_16/8_vowel_6.md:35 | `vyākar**aṇa** \| answer` / `grammar *(byākaraṇa)*` | Course-wide list of words with more than one gloss; each has its own row in the class slices: `senāsana`, `buddha`, `pajjhāyati`, `ruppati`, `eva`, `nu`, `māra`, `vyākaraṇa`, `damma`, and the root meanings of class 23 and class 28 | One fixed gloss per sense, not per word (the two senses of `vyākaraṇa`); a short course glossary would hold them | 7 |
 
 
 ## F. Convention drift
@@ -237,9 +217,7 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_23/1_prefix.md:7, 19 | `**1. dhātv’atth’ānuvattaka**` / `**2. dhātv’atthabādhaka**` | Elision apostrophe before `ānuvattaka`, none before `bādhaka` / `visesaka` (correct as sandhi marks, but the three names look unlike) | Accept, or write all three without apostrophes | 5 |
 | class_23/21_nipata.md:1 | `# Some Adverbs (nipāta) used as Prefixes` | `used as` is lower case | `Used as`, or accept | 6 |
 | class_23/8_abhi.md:9; class_23/2_aa.md:7 | `offers; presents` / `plucks out, uproots` | Synonyms are separated by `;` in some rows and `,` in others (all files 2–20) | One separator | 6 |
-| class_23/15_pati.md:14; class_23/19_sam.md:11; class_23/22_dur_su_nir.md:14 | `practices` / `recognizes` / `discolored` | US spellings (UK elsewhere: class_18/2_as_ya.md:64 `analysing`) (old F91) | owner decision | 6 |
 | class_23/3_ati.md:3; class_23/18_vi.md:3 | `**beyond**, across, **over**` / `apart, away, without, separately` | Files 2–19 bold the commonest meanings; 18_vi.md (and 7_api.md apart from one word) has no bold | Bold the main meanings of `vi-` | 6 |
-| class_24/3_caus.md:3; class_24/2_irreg_pass.md:11, 64 | `Kacc 438, 540.` / `Kacc 502, 493` / `Kacc 487, 478.` | Abbreviated here, and with two numbers; classes 19–22 have `Kaccāyana 414.` (old F95) | owner decision (Kaccāyana citation style) | 8 |
 | class_24/2_irreg_pass.md:19; class_24/1_pass.md:58 | `Commentary example` / `These bases mostly exist in participle forms.` | A third wording for "commentary example" (class 17: `(commentary example)`, `comm word`) (old F96) | One wording | 8 |
 | class_24/1_pass.md:27; class_24/6_app.md:23, 40 | `## How to form Passive Verbs` / `## How To Construct Active Past Participle` / `## How to Decline Active Past Participle` | Heading case drift (`form`, `To`) (old F97) | One style | 8 |
 | class_24/6_app.md:46, 48; class_18/10_irreg_masc.md:11, 13 | `\| nom \|` / `\| instr \|` / `\| 1.nom \|` / `\| 3.inst \|` | The case labels differ between the declension tables (old F98) | One set | 8 |
@@ -248,7 +226,6 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_25/5_taddh_2.md:11, 181, 100, 146 | `from family of Gotama` / `son of ascetic` / `belonging to community` / `belonging to a sect` | Articles are dropped in most glosses and kept in some (old F103) | One style | 6 |
 | class_25/2_nouns.md:3, 39 | `1.  **concrete nouns** describe` / `4.  **agent noun** is a person` | Plural and singular mixed; lower-case list items (also lines 15, 26) (old F104) | One form | 7 |
 | class_24/1_pass.md:29, 31 | `1\. Root + ya \> Passive Base` / `2\. Root + iya \> Passive Base` | Escaped pseudo-list (also 3_caus.md:21, 31, 45); 7_home_work.md has a real list | One form | 7 |
-| class_24/6_app.md:38; class_25/5_taddh_2.md:79 | `has realized` / `traveler` | US spellings (see the p03 and p06 rows) | owner decision | 6 |
 | class_24/6_app.md:60; class_24/5_caus_pass.md:51 | `[SN3.13](https://s.dhamma.gift/sn/sn3/index.html#sn3.13) doṇapākasuttaṃ` / `([AN3.36](https://s.dhamma.gift/an/an3/index.html#an3.36) devadūtasuttaṃ)` | The reference stands before the text and without brackets in 6_app.md | One form | 7 |
 | class_25/5_taddh_2.md:234 | `## tā (multitude of, collection of) feminine nouns` | The only suffix heading with extra words after the bracket | `## tā (multitude of, collection of)` | 6 |
 | class_26/1_having.md:3, 5; class_25/4_taddh.md:29 | `(atthyattha)` / `(atthyatthataddhita)` / `atthy’attha` | Apostrophe drift (old F108) | One form. Checked 2026-11-25: class 26 already has the DPD headword `atthyattha`; left: class_25/4_taddh.md:29 `atthy’attha` | 7 |
@@ -261,12 +238,9 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_28/2_kita_less.md:522 | `\| √dar \| to split \| + \*u \| d**ā**r**u** \| m \| wood, timber \|` | The only table with a sixth (POS) column; it has `m` where the count tables have `masc` (old F116) | Split into two five-column tables, or `masc` | 8 |
 | class_28/1_kita_1.md:713; class_28/2_kita_less.md:171 | `\| **total** \| **94** \|` / `suffix **ikā** is used to form feminine nouns and feminine agent nouns` | File 2 has the POS table per suffix (since #7) but a description for three suffixes only; no intro paragraph (file 1: see p09) (old F119) | Accept as design, or level up | 6 |
 | class_28/2_kita_less.md:178, 321 | `fly (smearer)` / `bank; shore` | A literal meaning in brackets (elsewhere `; lit. …`); `;` beside `,` as gloss separator (file 1: see p09) (old F121) | Uniform | 6 |
-| class_28/2_kita_less.md:540; class_24/6_app.md:38 | `has realised` / `has realized` | The same gloss of `abhisametāvī` in UK and US spelling (also line 98 `memorizer`) | owner decision | 7 |
-| class_28/3_home_work.md:15; class_16/13_home_work.md:9 | `## How to progress with Pāli from here` / `## How to do the Homeless work` | Sentence-case headings beside `## Extra Reading` | Title Case | 6 |
-| class_16/3_vowel_1.md:27; class_21/4_pres.md:3; class_24/3_caus.md:3 | `In Kaccāyana this is called (12) **sarā sare lopaṃ**` / `Kaccāyana 414. vattamānā paccuppanne.` / `Kacc 438, 540.` | Kaccāyana is cited three ways across the course: `In Kaccāyana this is called (n)` 23 times (classes 16–17), `Kaccāyana n.` 13 times (classes 19–22, in italic, bold and plain variants), `Kacc n, n.` 3 times (class 24). Classes 18, 23, 25–28 cite no sutta | owner decision (Kaccāyana citation style) | 8 |
+| class_28/3_home_work.md:15; class_16/13_home_work.md:9 | `## How to progress with Pāḷi from here` / `## How to do the Homeless work` | Sentence-case headings beside `## Extra Reading` | Title Case | 6 |
 | class_24/3_caus.md:53; class_18/1_phonetic.md:47 | `\| abs \| **bhāve**tvā \| having developed \|` / `(ger. descending)` | The `-tvā` / `-ya` form has two names across the course: `ger.` 11 times (class 18: 10, class 17: 1) and `gerund` 4 times; `abs.` twice (classes 17, 18), `abs` once (class 24), `absolutive` once (class 18) | owner decision (one term) | 8 |
 | class_17/3_cons_1.md:21; class_24/2_irreg_pass.md:81; class_28/1_kita_1.md:45 | `masc. impurity` / `\| f \| **vu**ddhi \|` / `\| **masc** \| 77 \|` | Gender labels across the course: `masc.` 16 and `m.` 11, `fem.` 8 and `f.` 13 (class 17), bare `m` / `f` / `nt` (class 24), `masc` / `fem` / `nt` (class 28), `m.n.s` (class 16 homework) | One set of abbreviations | 7 |
-| class_20/2_bahub.md:135; class_25/5_taddh_2.md:79; class_27/3_kita.md:78; class_17/8_nig_1.md:35 | `(a traveller)` / `traveler` / `trained, practised` / `often practiced in this way` | UK and US spellings side by side. US: `practiced` (2), `practices` (verb), `recognize(s)` (5), `analyze`, `discolored`, `traveler`, `realized`, `memorizer`. UK: `practised` (4), `recognise`, `analysing`, `traveller` (2), `realised`, `criticises`, `organised`, `honour`, `flavour`, `skilful` | owner decision (UK or US) | 8 |
 | class_16/1_sandhi.md:13; class_21/2_voices.md:85; class_25/3_anub.md:15 | `**euphonic combination** — sounds merging` / `reflexive meaning - sometimes` / `Please note - when` | Sentence dashes are `—` in classes 16–18 (60 with the index titles), ` - ` in 37 places (classes 16–25) and `–` in 27 (classes 20, 21, 23) | One dash for each use | 7 |
 | class_23/23_home_work.md:24; class_24/7_home_work.md:19; class_16/13_home_work.md:40 | `Verbal Prefixes 514 - 522 (p118-122)` / `Passive Voice (481-490) / Causative Verbs (491-497)` / `Vowel Sandhi p6-12` | The Extra Reading tables give references seven ways (page, paragraph, chapter; `p6-12`, `p12 - 14`, `(para 405 - 438)`, `(481-490)`, `Chapter 12`); the Perniola and Māgadhabhāsā rows stop after classes 22 and 18 | One reference style; state page or paragraph | 6 |
 
@@ -282,7 +256,7 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_27/2_kicca.md:68, 76, 85, 93, 101, 110 | `## \*anīya (ptp) \~17` / `## anīya (ptp) \~73` / `## \*aniya (ptp) \~3` / `## aniya (ptp) \~25` / `## aṇīya (ptp) \~28` / `## aṇiya (ptp) \~2` | Unexplained numbers in the headings (frequency counts?) (old H45) | Explain or remove | 7 |
 | class_28/1_kita_1.md:32 | `**ta a ita nta \*a ana māna na ti aka ī aṇa ā anā \*ī \*aka i tar ya \*ana itar u ma ikā iya āna ra \*i tha \*aṇa as ū ika \*ā \*ikā \*anā ara yā ala \*u tāvī tta \*tta tī \*ta**` | The bold marks the 45 suffixes covered in the two files (18 + 27); it matches the headings and their order. The meaning of the bold, and of `\*`, is not stated in this class (old H55) | Add one line of explanation, or point to class_25/3_anub.md | 7 |
 | class_28/3_home_work.md:13 | `\| Duroiselle \| Primary Derivatives (574-578) \|` | The paragraph range is not confirmed against Duroiselle (the same range is given in class_27/4_home_work.md:14) (old H54) | verify | 5 |
-| class_16/10_vowel_8.md:15; class_19/5_dvanda.md:5 | `(35) **ya va ma da na ta ra lā c’āgamā**` / `Kaccāyana 329. nāmānaṃ samuccayo dvando.` | All Kaccāyana numbers and wordings in the course (12–22, 25–35, 37–40, 319, 324–329, 414–419, 421–430, 438, 487, 502) agree with the reader's memory except `asarūpo` (p01) and possibly `niggahitaṃ` (p02); none was checked against an edition | verify against a Kaccāyana edition | 6 |
+| class_16/10_vowel_8.md:13; class_19/5_dvanda.md:5 | `**Kaccāyana (35, 34)**: **ya va ma da na ta ra lā c’āgamā.**` / `**Kaccāyana (329, 357)**: **nāmānaṃ samuccayo dvando.**` | All Kaccāyana numbers and wordings in the course (12–22, 25–35, 37–40, 319, 324–329, 414–419, 421–430, 438, 487, 502) agree with the reader's memory except `asarūpo` (p01) and possibly `niggahitaṃ` (p02); none was checked against an edition | verify against a Kaccāyana edition | 6 |
 
 ## I. Further details on the material under review
 
@@ -290,7 +264,7 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | --- | --- | --- | --- | --- |
 | class_23/22_dur_su_nir.md:43 | `\| √van \| to desire \| nibbana \| without craving \|` | Short `nibbana` (adjective) is easily read as a typo for `nibbāna` | form confirmed by DPD (`nibbana` adj, `nir + √van + a`); add `(adj.)` so that it is not read as a typo for `nibbāna` | 5 |
 | class_23/13_nii.md:16; class_23/20_mixed_pref.md:10; class_23/22_dur_su_nir.md:14 | `\| √yā \| to go \| nīyati \| departs, leaves \|` / `\| anu + pa \| √ikkh \| to look \| anupekkhati \| inspects \|` / `\| √var \| to cover \| dubbaṇṇa \|` | The old audit called these three wrong; DPD supports the text in all three (Phase 0), so they are dropped | None | 9 |
-| class_24/2_irreg_pass.md:11; class_21/10_sum.md:5 | `Kacc 502, 493` / `423, 426.` | The double numbers look like Kaccāyana + Rūpasiddhi numbers (class_17/10_nig_3.md:9 names Rūpasiddhi once). If so, the p05 row on 10_sum.md is only a labelling problem | Name the second source once | 5 |
+| class_24/2_irreg_pass.md:11; class_21/10_sum.md:3 | `**Kaccāyana (502, 493)**` / `**Kaccāyana (423, 426)**:` | The double numbers look like Kaccāyana + Rūpasiddhi numbers (class_17/10_nig_3.md:9 names Rūpasiddhi once). If so, the p05 row on 10_sum.md is only a labelling problem | Name the second source once | 5 |
 | class_25/5_taddh_2.md:13; class_20/4_change_comp.md:15 | `\| jambu + nadī \| + \*a \| jamb**o**nad**a** \|` / `\| nadī \| river \| nada \| jambonada \|` | `jambonada` is explained as a taddhita in class 25 and as a change of `nadī` in compounds in class 20; both can stand, but neither refers to the other | Cross-reference | 5 |
 | class_24/4_irreg_caus.md:22; class_25/5_taddh_2.md:62 | `\| √nas \| to be lost \| \*e \| nessa \| nessati \| will destroy \|` / `\| apihā \| + ālu \| apih**ālu** \| not full of envy \|` | The old audit called these two wrong; DPD supports the text (Phase 0), so they are dropped | None | 9 |
 | class_26/1_having.md:95; class_27/2_kicca.md:108 | `\| sati \| + mant \| satī**mant** \| mindful \|` / `\| √raj \| + aṇīya \| sār**aṇīya** \| to be desired \|` | The old audit called these two wrong; DPD supports the text (Phase 0), so they are dropped | None | 9 |
@@ -329,7 +303,6 @@ No difference: every index link text equals its page H1.
 ### M5. Links
 
 - 44 external link occurrences, 39 unique. 37 are on `s.dhamma.gift` (23 pages); all pass `check_sutta_links.py`.
-- `https://sasanarakkha.github.io/study-tools/pali-class/pali-class-adv.html` (`class_28/3_home_work.md:17`) returns 404. Row in G.
 - The Google Form link in `class_28/3_home_work.md:21` was skipped.
 
 ### M6. DPD run
@@ -350,11 +323,10 @@ No difference: every index link text equals its page H1.
 | `{:` | 0 | none |
 | `...` / `…` | 0 / 20 | `…` classes 16, 20, 21, 24, 25 |
 | ` - ` / `–` / `—` | 13 / 51 / 64 | ` - ` classes 16, 18–20, 23, 25; `–` classes 17, 20–23; `—` classes 16–18, 20 and the index |
-| `Pāli` / `Pāḷi` | 54 / 1 | `Pāḷi` once, class 18 |
 | `\>` | 532 | classes 16–27; no `→` |
 | `lit.` / `lit:` | 41 / 0 | |
 
-The Kaccāyana citation styles, the `ger.` / `abs.` terms, the gender abbreviations and the UK / US spellings are counted in the F rows of the cross slice.
+The `ger.` / `abs.` terms and the gender abbreviations are counted in the F rows of the cross slice.
 
 ### M8. Conventions of class 28 (carried from the old audit)
 

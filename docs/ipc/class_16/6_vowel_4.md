@@ -16,7 +16,7 @@ the first **a** can be lengthened,
 
 and the second **i** can be elided.
 
-In Kaccāyana this is called (16, 18) **pubbo ca.**[^11]
+**Kaccāyana (16, 18)**: **pubbo ca.**[^11]
 
 **a![](../../assets/images/arrow.png)![](../../assets/images/pacman-forward.png)i \> ā**
 

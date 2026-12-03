@@ -1,6 +1,6 @@
 # Future Tense (bhavissantī)
 
-**Kaccāyana (421, 473)**: anāgate bhavissantī.[^85]
+**Kaccāyana (421, 473)**: **anāgate bhavissantī.**[^85]
 
 Please conjugate the word **gacchati** in the future tense active voice. What’s another form?
 

@@ -3,7 +3,7 @@
 1. [SN22.33](https://s.dhamma.gift/sn/sn22/index.html#sn22.33)
    viññāṇaṃ **na** **tumhākaṃ**, taṃ pajahatha.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | viññāṇaṃ | | nt.nom.sg | | |
 | na | | | | |
@@ -527,7 +527,7 @@
    jina kadariyaṃ dānena,
    jina saccena alikavādinaṃ.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | jina | | | | |
 | kadariyaṃ | | | | |

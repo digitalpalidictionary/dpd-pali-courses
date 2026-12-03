@@ -14,7 +14,7 @@
    appagabbho ajeguccho,
    pesuṇeyye ca no yuto.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | patilīno | | | | |
 | akuhako | | | | |
@@ -361,7 +361,7 @@
 1. [SN47.8](https://s.dhamma.gift/sn/sn47/index.html#sn47.8)
    ambilaggehipi, tittakaggehipi, kaṭukaggehipi, madhuraggehipi, khārikehipi, akhārikehipi, loṇikehipi, aloṇikehipi.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | ambilaggehipi | | | | |
 | tittakaggehipi | | | | |

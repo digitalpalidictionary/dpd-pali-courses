@@ -26,7 +26,7 @@ They are formed by adding the passive suffix -**ya** -**iya** or -**īya** onto 
 
 bhagavatā sikkhāpade **paññāpiyamāne** bhikkhusaṅghe ([MN65](https://s.dhamma.gift/mn/mn65/index.html) bhaddālisuttaṃ)
 
-“when the training rules were being regulated (lit. being caused to be known) in the community of monks by the Buddha”
+“when the training rules were being regulated (lit. being caused to be known) in the community of monks by the Blessed One”
 
 **√his (to hurt, harm)**
 
@@ -62,7 +62,7 @@ My good man, did you not see among men, a man or a woman very ill, suffering, ex
 
 cattārome, bhikkhave, kālā sammā **bhāviyamānā** sammā anuparivattiyamānā anupubbena āsavānaṃ khayaṃ pāpenti ([AN4.147](https://s.dhamma.gift/an/an4/index.html#an4.147) dutiyakālasuttaṃ)
 
-Monks, these four times **being** well **developed,** being well rotated, cause one to gradually reach the destruction of the defilements.
+Monks, these four times **being** well **developed,** being well rotated, cause one to gradually reach the destruction of the effluents.
 
 ## Irregular Causative Passive Bases
 

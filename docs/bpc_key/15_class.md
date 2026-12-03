@@ -10,7 +10,7 @@
 
 "pañcime, bhikkhave, caṅkame ānisaṃsā.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | pañca | card | x.nom.pl | five | |
 | ime | pron | masc.nom.pl | these | |
@@ -445,8 +445,8 @@ ete te, kaccāna, ubho ante anupagamma majjhena tathāgato dhammaṃ deseti.
 | ante | noun | masc.acc.pl | extremes | |
 | anupagamma | verb | abs (+acc) | avoiding; not adopting | √gam 1 a (go) |
 | majjhena | adj | masc.instr.sg | by means of the middle | |
-| tathāgato | noun | masc.nom.sg | the Tathāgata (the Thus-Gone; Such Become) | |
+| tathāgato | noun | masc.nom.sg | the Realised One (the Thus-Gone; Such Become) | |
 | dhammaṃ | noun | masc.acc.sg | the doctrine | √dhar 1 a (hold, carry, endure) |
 | deseti | verb | pr.3rd.sg | teaches | √dis 1 \*e (point out, explain) |
 
-**Avoiding both these extremes, Kaccāna, the Tathāgata teaches the doctrine by means of the middle.**
+**Avoiding both these extremes, Kaccāna, the Realised One teaches the doctrine by means of the middle.**

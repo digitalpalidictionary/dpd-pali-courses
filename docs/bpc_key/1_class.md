@@ -2,11 +2,11 @@
 
 1. namo tassa bhagavato arahato sammā-sambuddhassa
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | namo | ind | excl | homage; reverence |
 | tassa | pron | masc.dat.sg | to him |
-| bhagavato | noun | masc.dat.sg | to the Blessed One; to the Fortunate One |
+| bhagavato | noun | masc.dat.sg | to the Blessed One |
 | arahato | noun | masc.dat.sg | to the Worthy One |
 | sammā-[^1] | ind | adv | fully; completely |
 | -sambuddhassa | noun | masc.dat.sg | to the Enlightened One |

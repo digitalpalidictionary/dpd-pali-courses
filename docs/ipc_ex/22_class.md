@@ -8,7 +8,7 @@
    ete vitakke paridevaneyye,
    vinayetha sekho aniketacārī.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | kiṃsū | | | | |
 | asissāmi | | | | |
@@ -317,7 +317,7 @@
 1. [SN1.35](https://s.dhamma.gift/sn/sn1/index.html#sn1.35)
    atha kho tā devatāyo bhiyyosomattāya ujjhāyantiyo vehāsaṃ abbhuggañchuṃ.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | atha | | | | |
 | kho | | | | |

@@ -8,9 +8,7 @@ There are thousands of such examples.
 
 e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 
-In Kaccāyana this is called (28, 40) **para dvebhāvo ṭhāne**[^29] and
-
-(29) **vagge ghosāghosānaṃ tatiyapaṭhamā**.[^30]
+**Kaccāyana (28, 40)**: **para dvebhāvo ṭhāne**[^29]; (29) **vagge ghosāghosānaṃ tatiyapaṭhamā.**[^30]
 
 **vowel + k**
 

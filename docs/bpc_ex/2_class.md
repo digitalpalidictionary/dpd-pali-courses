@@ -3,7 +3,7 @@
 1. [SN10.8](https://s.dhamma.gift/sn/sn10/index.html#sn10.8)
    **buddho[^2]** kira **loke uppanno**
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | buddho | | | | |
 | kira | ind | adv | | |
@@ -321,7 +321,7 @@
 1. [SN12.1](https://s.dhamma.gift/sn/sn12/index.html#sn12.1)
    avijjāya tv'eva asesa-virāga-nirodhā saṅkhāra-nirodho, saṅkhāra-nirodhā viññāṇa-nirodho, viññāṇa-nirodhā nāmarūpa-nirodho, nāmarūpa-nirodhā saḷāyatana-nirodho, saḷāyatana-nirodhā phassa-nirodho, phassa-nirodhā vedanā-nirodho, vedanā-nirodhā taṇhā-nirodho, taṇhā-nirodhā upādāna-nirodho, upādāna-nirodhā bhava-nirodho, bhava-nirodhā jāti-nirodho, jāti-nirodhā jarā-maraṇaṃ soka-parideva-dukkha-domanass'upāyāsā nirujjhanti.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | avijjāya | | | | |
 | tv'eva | tu + eva | ind + ind | but thus; however | |

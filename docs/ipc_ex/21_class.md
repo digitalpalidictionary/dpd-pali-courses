@@ -6,7 +6,7 @@
    yaṃ buddhaseṭṭho parivaṇṇayī suciṃ,
    samādhimānantarikaññamāhu.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | yaṃ | | | | |
 | buddhaseṭṭho | | | | |
@@ -368,7 +368,7 @@
    sithilo hi paribbājo,
    bhiyyo ākirate rajaṃ.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | kayirā | | | | |
 | ce | | | | |

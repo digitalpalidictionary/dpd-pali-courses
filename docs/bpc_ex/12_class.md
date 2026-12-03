@@ -3,7 +3,7 @@
 1. [MN4](https://s.dhamma.gift/mn/mn4/index.html)
    anekavihitaṃ pubbenivāsaṃ anussarāmi, seyyathidaṃ - **ekam**’pi jātiṃ **dve**’pi jātiyo **tisso**’pi jātiyo **catasso**’pi jātiyo **pañca**’pi jātiyo **dasa**’pi jātiyo **vīsam**’pi jātiyo **tiṃsam**’pi jātiyo **cattālīsam**’pi jātiyo **paññāsam**’pi jātiyo jāti**satam**’pi jāti**sahassam**’pi jāti**satasahassam**’pi
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | anekavihitaṃ | | | | |
 | pubbenivāsaṃ | | | | |
@@ -473,7 +473,7 @@
 1. [SNP5](https://s.dhamma.gift/kn/snp/index.html#snp1.5)
    **caturo** samaṇā, na **pañcam**’atthi, te te āvikaromi sakkhipuṭṭho.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | caturo | | | | |
 | samaṇā | | | | |

@@ -3,7 +3,7 @@
 1. [DHP26](https://s.dhamma.gift/kn/dhp/index.html#dhp21) (simpl)
    bālā pamādaṃ **anuyuñjanti**
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | bālā | | | |
 | pamādaṃ | | | |
@@ -363,7 +363,7 @@
    vāṇijo kammunā **hoti**,
    pessako **hoti** kammunā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | kassako | | | |
 | kammunā | noun | nt.instr.sg | |

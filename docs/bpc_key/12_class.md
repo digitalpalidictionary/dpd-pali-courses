@@ -3,7 +3,7 @@
 1. [MN4](https://s.dhamma.gift/mn/mn4/index.html)
    anekavihitaṃ pubbenivāsaṃ anussarāmi, seyyathidaṃ - ekam'pi jātiṃ dve'pi jātiyo tisso'pi jātiyo catasso'pi jātiyo pañca'pi jātiyo dasa'pi jātiyo vīsam'pi jātiyo tiṃsam'pi jātiyo cattālīsam'pi jātiyo paññāsam'pi jātiyo jātisatam'pi jātisahassam'pi jātisatasahassam'pi
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | anekavihitaṃ | adj | masc.acc.sg | many different | |
 | pubbenivāsaṃ | noun | masc.acc.sg | previous lives, former existence | |
@@ -77,7 +77,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | ekaṃ samayaṃ | idiom | masc.acc.sg (card+noun) | at one time; on one occasion | |
-| bhagavā | noun | masc.nom.sg | Blessed One | √bhaj 1 a (divide, distribute) |
+| bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | sakkesu | noun | masc.loc.pl | among the Sakyans | √sak 4 ṇo (be able, be powerful) |
 | viharati | verb | pr.3rd.sg | he lives; dwells | √har 1 a (live) |
 
@@ -442,10 +442,10 @@
 | haññamāno | prp | masc.nom.sg | being struck | √han 1 ya (strike, kill) |
 | tatonidānaṃ | ind | adv | because of that; on that account | |
 | dukkhaṃ | noun | nt.acc.sg | suffering | √dukkh 1 a (be painful) |
-| domanassaṃ | noun | nt.acc.sg | distress | √man 3 ya (think) |
+| domanassaṃ | noun | nt.acc.sg | displeasure | √man 3 ya (think) |
 | paṭisaṃvediyeyya | verb | opt.3rd.sg | he would experience | √vid 8 \*aya (know, sense, feel) |
 
-**"What do you think? Wouldn't that man, being struck during the day with three hundred spears, experience suffering and distress on that account?"**
+**"What do you think? Wouldn't that man, being struck during the day with three hundred spears, experience suffering and displeasure on that account?"**
 
 20. [AN4.67](https://s.dhamma.gift/an/an4/index.html#an4.67)
     namo bhagavato, namo sattannaṃ sammāsambuddhānaṃ
@@ -539,11 +539,11 @@
 | maṇiratanaṃ | noun | nt.nom.sg | jewel treasure; precious gem | |
 | itthiratanaṃ | noun | nt.nom.sg | woman treasure | |
 | gahapatiratanaṃ | noun | nt.nom.sg | steward treasure | |
-| pariṇāyakaratanaṃ | noun | nt.nom.sg | counselor treasure | |
+| pariṇāyakaratanaṃ | noun | nt.nom.sg | counsellor treasure | |
 | eva | ind | emph | just | |
 | sattamaṃ | ordin | nt.nom.sg | the seventh | |
 
-**[A Wheel-turning Monarch] has these seven treasures, namely: the wheel treasure, the elephant treasure, the horse treasure, the jewel treasure, the woman treasure, the steward treasure, [and] as the seventh, the counselor treasure.**
+**[A Wheel-turning Monarch] has these seven treasures, namely: the wheel treasure, the elephant treasure, the horse treasure, the jewel treasure, the woman treasure, the steward treasure, [and] as the seventh, the counsellor treasure.**
 
 ## Class 12 Extra
 
@@ -551,7 +551,7 @@
    caturo samaṇā na pañcam'atthi,
    te te āvikaromi sakkhipuṭṭho.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | caturo | card | masc.nom.pl | four | |
 | samaṇā | noun | masc.nom.pl | ascetics | √sam 3 ya (exert, strive) |

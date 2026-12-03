@@ -3,7 +3,7 @@
 1. [VIN1.0](https://s.dhamma.gift/vin/tv/pli-tv-bu-vb-pj/index.html#pli-tv-bu-vb-pj1)
    āraddhaṃ kho pana me, brāhmaṇa, vīriyaṃ ahosi.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | āraddhaṃ | pp | nt.nom.sg | aroused, begun | √rabh 1 a (begin) |
 | kho | ind | emph | indeed, truly | |
@@ -381,7 +381,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | sugatiṃ | noun | fem.acc.sg | a good destination | √gam 1 a (go) |
 | saggaṃ | adj | masc.acc.sg | heavenly | √sar 1 a (shine) |
 | lokaṃ | noun | masc.acc.sg | world | √lok 8 \*e (look) |
-| upapajjeyya | verb | opt.3rd.sg | would be reborn (lit. would go toward) | √pad 3 ya (go, step) |
+| upapajjeyya | verb | opt.3rd.sg | would be reborn (lit. would go towards) | √pad 3 ya (go, step) |
 
 **But, Venerable Sir, is the Blessed One, the Arahant, the Perfectly Enlightened One able to act in such a way that the whole world, after the breaking up of the body, after death, would be reborn in a good destination, in a heavenly world?**
 
@@ -534,7 +534,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
    adhicitte ca āyogo,
    etaṃ buddhānaṃ sāsanaṃ.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | mattaññutā | noun | fem.nom.sg (+loc) | moderation | |
 | ca | ind | conj | and | |

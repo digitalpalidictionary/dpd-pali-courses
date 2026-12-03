@@ -3,7 +3,7 @@
 1. [VIN1.0](https://s.dhamma.gift/vin/tv/pli-tv-bu-vb-pj/index.html#pli-tv-bu-vb-pj1)
    **āraddhaṃ** kho pana me, brāhmaṇa, **vīriyaṃ** ahosi.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | āraddhaṃ | adj | | | |
 | kho pana | idiom | | | |
@@ -496,7 +496,7 @@
    adhicitte ca āyogo,
    etaṃ buddhānaṃ sāsanaṃ.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | mattaññutā | | | | |
 | ca | | | | |

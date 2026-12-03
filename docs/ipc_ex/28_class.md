@@ -16,7 +16,7 @@
    kālena dhammassavanaṃ,
    etaṃ maṅgalamuttamaṃ.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | gāravo | | | | |
 | ca | | | | |

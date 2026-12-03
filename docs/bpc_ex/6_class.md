@@ -3,7 +3,7 @@
 1. [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
    **bhagavā** **bhikkhū** āmantesi, **bhikkhavo**’ti.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | bhagavā | | | | |
 | bhikkhū | | | | |
@@ -46,7 +46,7 @@
 | etadahosi | | | | |
 | |
 
-[^11]: This is a common Pāli idiom.
+[^11]: This is a common Pāḷi idiom.
 
 5. **[VIN PAT SA 12](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4)**
 
@@ -474,7 +474,7 @@ taṃ naraṃ ekavihārī iti ahaṃ brūmi
    mātāpitu upaṭṭhānaṃ,
    puttassa ca dārassa saṅgaho[^12]
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | mātāpitu | | | | |
 | upaṭṭhānaṃ | noun | nt.nom.sg | | |

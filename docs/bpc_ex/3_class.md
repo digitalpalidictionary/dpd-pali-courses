@@ -3,7 +3,7 @@
 1. [MN4](https://s.dhamma.gift/mn/mn4/index.html)
    ahaṃ bhavantaṃ gotamaṃ saraṇaṃ **gacchāmi**
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ahaṃ | pron | | |
 | bhavantaṃ | | | |
@@ -346,7 +346,7 @@
 1. [MN30](https://s.dhamma.gift/mn/mn30/index.html) (simpl)
    brāhmaṇa, puggalaṃ vadāmi.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | brāhmaṇa | | | |
 | puggalaṃ | | | |

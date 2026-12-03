@@ -2,7 +2,7 @@
 
 “madhouse”
 
-**Kaccāyana (326, 341)**: ubhe tappurisā.[^57] ; (327. 351) am’ādayo parapadebhi.[^58]
+**Kaccāyana (326, 341)**: **ubhe tappurisā.**[^57]; **(327, 351)**: **am’ādayo parapadebhi.**[^58]
 
 In these compounds, the **first member** is in any **case** (except nominative and vocative) qualifying the second member.
 

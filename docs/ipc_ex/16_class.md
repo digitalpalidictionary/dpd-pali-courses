@@ -67,7 +67,7 @@
 1. [MN48](https://s.dhamma.gift/mn/mn48/index.html)
    idha, bhikkhave, bhikkhuno mettaṃ kāyakammaṃ paccupaṭṭhitaṃ hoti sabrahmacārīsu āvi ceva raho ca.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | idha | | | | |
 | bhikkhave | | | | |
@@ -474,7 +474,7 @@
    dhī brāhmaṇassa hantāraṃ,
    tato dhī yassa muñcati.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | na | | | | |
 | brāhmaṇassa | | | | |

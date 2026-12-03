@@ -3,7 +3,7 @@
 1. [MN152](https://s.dhamma.gift/mn/mn152/index.html)
    **jivhāya** rasaṃ sāyitvā uppajjati manāpaṃ
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | jivhāya | n | f.instr.s | by the t | |
 | rasaṃ | n | nt.ac.s | flavour | |
@@ -384,7 +384,7 @@
 1. [MN104](https://s.dhamma.gift/mn/mn104/index.html)
    ime ce tumhe cha sāraṇīye dhamme samādāya vatteyyātha, passatha no tumhe taṃ vacanapathaṃ, aṇuṃ vā thūlaṃ vā, yaṃ tumhe n’ādhivāseyyātha?
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | ime | pron | masc.acc.pl | | |
 | ce | ind | cond | | |

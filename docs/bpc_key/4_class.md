@@ -3,7 +3,7 @@
 1. [DHP26](https://s.dhamma.gift/kn/dhp/index.html#dhp21) (simpl)
    bālā pamādaṃ anuyuñjanti
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | bālā | noun | masc.nom.pl | fools |
 | pamādaṃ | noun | masc.acc.sg | carelessness; negligence |
@@ -61,7 +61,7 @@
 | | | | |
 | --- | --- | --- | --- |
 | atha kho | ind | adv | and then |
-| bhagavā | noun | masc.nom.sg | Blessed One |
+| bhagavā | noun | masc.nom.sg | the Blessed One |
 | bhikkhū | noun | masc.acc.pl | monks |
 | āmantesi | verb | aor.3rd.sg | he spoke to, addressed |
 
@@ -378,7 +378,7 @@
    vāṇijo kammunā hoti,
    pessako hoti kammunā.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | kassako | noun | masc.nom.sg | farmer |
 | kammunā | noun | nt.instr.sg | by action |

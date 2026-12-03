@@ -1,6 +1,6 @@
 # Traditional Parassapada & Attanopada Conjugations
 
-From **Kaccāyana (423, 426)**:
+**Kaccāyana (423, 426)**:
 
 **Vattamānā**[^76] ti anti, si tha, mi ma, te ante, se vhe, e mhe.
 

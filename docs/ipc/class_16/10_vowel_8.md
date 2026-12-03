@@ -10,7 +10,7 @@ This means:
 
 **y** may be inserted between two vowels
 
-In Kaccāyana this is called (35, 34) **ya va ma da na ta ra lā c’āgamā.**[^23]
+**Kaccāyana (35, 34)**: **ya va ma da na ta ra lā c’āgamā.**[^23]
 
 **y (common)**
 

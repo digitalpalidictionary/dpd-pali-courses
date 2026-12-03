@@ -10,7 +10,7 @@
 
 pañcime, bhikkhave, caṅkame ānisaṃsā.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | pañca | | | | |
 | ime | | | | |

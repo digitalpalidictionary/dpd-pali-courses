@@ -3,7 +3,7 @@
 1. [AN10.176](https://s.dhamma.gift/an/an10/index.html#an10.176)
    so ajānaṃ vā āha jānāmī'ti, jānaṃ vā āha na jānāmī'ti, apassaṃ vā āha passāmī'ti, passaṃ vā āha na passāmī'ti
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he | |
 | ajānaṃ | prp | masc.nom.sg | not knowing | √ñā 5 nā (know) |
@@ -75,7 +75,7 @@
 | lohitena | noun | nt.instr.sg | with blood | |
 | gaḷantena | prp | nt.instr.sg | with dripping | √gal 1 a (drip, flow) |
 | yena | ind | adv | where | |
-| bhagavā | noun | masc.nom.sg | Blessed One | √bhaj 1 a (divide, distribute) |
+| bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | tena | ind | adv | there | |
 | upasaṅkami | verb | aor.3rd.sg | he approached | √kam 1 a (go) |
 
@@ -427,14 +427,14 @@
 | jānato | prp | masc.gen.sg / or / masc.dat.sg | who knows / or / for one knowing | √ñā 5 nā (know) |
 | evaṃ | ind | adv | thus | |
 | passato | prp | masc.gen.sg / or / masc.dat.sg | who sees / or / for one seeing | √dis 1 a (see) |
-| kām'āsavā | noun | masc.abl.sg | from the effluent/taint of sensual pleasure | |
+| kām'āsavā | noun | masc.abl.sg | from the effluent of sensual pleasure | |
 | api | ind | ind | too; also; as well | |
 | cittaṃ | noun | nt.nom.sg | [his] mind | √cit 8 \*e (think, intend) |
 | vimuccati | verb | pr.3rd.sg | is released | √muc 2 ya (release, free) |
 
-**The mind of him who knows thus, who sees thus, is released from the taint of sensual pleasure too.**
+**The mind of him who knows thus, who sees thus, is released from the effluent of sensual pleasure too.**
 **(or)**
-**The mind for him who knows thus, who sees thus, is released from the taint of sensual pleasure too.**
+**The mind for him who knows thus, who sees thus, is released from the effluent of sensual pleasure too.**
 
 24. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
     ye kho te bhikkhū sekkhā apattamānasā anuttaraṃ yogakkhemaṃ patthayamānā viharanti tesu me ayaṃ evarūpī anusāsanī hoti.
@@ -501,7 +501,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| sametu | verb | imp.3rd.sg | he should agree (with); let him harmonize (with) | √i 1 a (come, go) |
+| sametu | verb | imp.3rd.sg | he should agree (with); let him harmonise (with) | √i 1 a (come, go) |
 | āyasmā | noun | masc.nom.sg | the venerable | √i 1 a (come, go) |
 | saṅghena | noun | masc.instr.sg | with the community of monks | √ghaṭ 1 a (join together) |
 | samaggo | adj | masc.nom.sg | unified; in concord | |
@@ -671,7 +671,7 @@
 1. [MN10](https://s.dhamma.gift/mn/mn10/index.html)
    idha, bhikkhave, bhikkhu santaṃ vā ajjhattaṃ kāmacchandaṃ, atthi me ajjhattaṃ kāmacchando'ti pajānāti
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | idha | ind | adv | here; in this regard | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |

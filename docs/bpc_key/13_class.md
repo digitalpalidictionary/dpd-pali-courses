@@ -3,7 +3,7 @@
 1. [DN30](https://s.dhamma.gift/dn/dn30/index.html)
    samaṃ pādaṃ bhūmiyaṃ nikkhipati, samaṃ uddharati, samaṃ sabbāvantehi pādatalehi bhūmiṃ phusati.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | samaṃ | ind | adv | evenly | |
 | pādaṃ | noun | masc.acc.sg | foot | √pad 3 ya (go, step) |
@@ -62,7 +62,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| bhagavā | noun | masc.nom.sg | Blessed One | √bhaj 1 a (divide, distribute) |
+| bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | āyasmantaṃ | noun | masc.acc.sg | venerable | √i 1 a (come, go) |
 | rāhulaṃ | noun | masc.acc.sg | Rāhula | |
 | imāhi | pron | fem.instr.pl | with these | |
@@ -251,11 +251,11 @@
 | pañcavaggiyānaṃ | adj | masc.gen.pl | of belonging to a group of five | |
 | bhikkhūnaṃ | noun | masc.gen.pl | of monks | √bhikkh 1 a (beg) |
 | anupādāya | verb | abs | not grasping onto; detaching from | √ādā 3 ya (take, seize) |
-| āsavehi | noun | masc.abl.pl | from taints; effluents | √su 1 a (flow) |
+| āsavehi | noun | masc.abl.pl | from effluents | √su 1 a (flow) |
 | cittāni | noun | nt.nom.pl | minds | √cit 8 \*e (think, intend) |
 | vimucciṃsū'ti | verb.pass | aor.3rd.pl | freed" | √muc 2 ya (release, free) |
 
-**"And so, while this detailed exposition was being spoken, the minds of the group of five monks, by not grasping, were freed from taints."**
+**"And so, while this detailed exposition was being spoken, the minds of the group of five monks, by not grasping, were freed from effluents."**
 
 13. [MN75](https://s.dhamma.gift/mn/mn75/index.html)
     aññe satte passāmi kāmesu avītarāge kāmataṇhāhi khajjamāne kāmapariḷāhena pariḍayhamāne kāme paṭisevante.
@@ -374,7 +374,7 @@
    na munī gāmam'āgamma,
    kulesu sahasā care
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | na | ind | neg | not | |
 | munī | noun | masc.nom.sg (metrical) | sage, monk | √mun 5 nā (think, know) |

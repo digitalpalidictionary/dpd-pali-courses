@@ -454,7 +454,7 @@
 | -gāhino | adj | masc.nom.pl | grasping after; grabbing hold | |
 | ahuvattha | verb | aor.2nd.pl | you all (don't) be, lit. you all were | |
 | mā | ind | prohib | do not | |
-| anubyañjanaggāhino | adj | masc.nom.pl | enticed by the details; focussing on the secondary characteristics | dutiyā tappurisa |
+| anubyañjanaggāhino | adj | masc.nom.pl | enticed by the details; focusing on the secondary characteristics | dutiyā tappurisa |
 | anubyañjanāni- | noun | nt.acc.pl | secondary characteristic; detail; feature; lit. differentiating | |
 | -gāhino | adj | masc.nom.pl | grasping after; grabbing hold | |
 | yatv'ādhikaraṇam'enaṃ | sandhi | | on account of which this | |
@@ -466,9 +466,9 @@
 | -indriyaṃ | noun | nt.acc.sg | faculty | |
 | asaṃvutaṃ | adj | nt.acc.sg | unrestrained | |
 | viharantaṃ | prp | masc.acc.sg | living; remaining | |
-| abhijjhādomanassā | noun | masc.nom.pl | covetousness and grief | dvanda |
+| abhijjhādomanassā | noun | masc.nom.pl | covetousness and displeasure | dvanda |
 | abhijjhā- [ca] | noun | fem. | greed, covetousness | |
-| -domanassa [ca] | noun | nt. | grief, distress | |
+| -domanassa [ca] | noun | nt. | displeasure | |
 | pāpakā | adj | masc.nom.pl | evil | |
 | akusalā | adj | masc.nom.pl | unhealthy | |
 | dhammā | noun | masc.nom.pl | mental states | |
@@ -492,7 +492,7 @@
 
 **√su 1 a (to flow) > sava. anu + ā + sava + eyyuṃ**
 
-**Having seen a form with the eye, do not grasp at [its] signs and features. Since, if you were to leave the eye-faculty unguarded, evil unwholesome states of covetousness and grief might invade you.**
+**Having seen a form with the eye, do not grasp at [its] signs and features. Since, if you were to leave the eye-faculty unguarded, evil unwholesome states of covetousness and displeasure might invade you.**
 
 14. [AN5.23](https://s.dhamma.gift/an/an5/index.html#an5.23)
     so sace ākaṅkhati, anekavihitaṃ iddhividhaṃ paccanubhaveyyaṃ, eko'pi hutvā bahudhā assaṃ, bahudhā'pi hutvā eko assaṃ, āvibhāvaṃ tirobhāvaṃ
@@ -883,7 +883,7 @@
 | -gāhino | adj | masc.nom.pl | grasping after; grabbing hold | |
 | ahuvattha | verb | aor.2nd.pl | you all (don't) be, lit. you all were | |
 | mā | ind | prohib | do not | |
-| anubyañjanaggāhino | adj | masc.nom.pl | enticed by the details; focussing on the secondary characteristics | dutiyā tappurisa |
+| anubyañjanaggāhino | adj | masc.nom.pl | enticed by the details; focusing on the secondary characteristics | dutiyā tappurisa |
 | anubyañjanāni- | noun | nt.acc.pl | secondary characteristic; detail; feature; lit. differentiating | |
 | -gāhino | adj | masc.nom.pl | grasping after; grabbing hold | |
 | yatv'ādhikaraṇam'enaṃ | sandhi | | on account of which this | |
@@ -895,9 +895,9 @@
 | -indriyaṃ | noun | nt.acc.sg | faculty | |
 | asaṃvutaṃ | adj | nt.acc.sg | unrestrained | |
 | viharantaṃ | prp | masc.acc.sg | living; remaining | |
-| abhijjhādomanassā | noun | masc.nom.pl | covetousness and grief | dvanda |
+| abhijjhādomanassā | noun | masc.nom.pl | covetousness and displeasure | dvanda |
 | abhijjhā- [ca] | noun | fem. | greed, covetousness | |
-| -domanassa [ca] | noun | nt. | grief, distress | |
+| -domanassa [ca] | noun | nt. | displeasure | |
 | pāpakā | adj | masc.nom.pl | evil | |
 | akusalā | adj | masc.nom.pl | unhealthy | |
 | dhammā | noun | masc.nom.pl | mental states | |
@@ -921,7 +921,7 @@
 
 **√su 1 a (to flow) > sava. anu + ā + sava + eyyuṃ**
 
-**Having seen a form with the eye, do not grasp at [its] signs and features. Since, if you were to leave the eye-faculty unguarded, evil unwholesome states of covetousness and grief might invade you.**
+**Having seen a form with the eye, do not grasp at [its] signs and features. Since, if you were to leave the eye-faculty unguarded, evil unwholesome states of covetousness and displeasure might invade you.**
 
 11. [SN22.26](https://s.dhamma.gift/sn/sn22/index.html#sn22.26)
     yāvakīvañ'c'āhaṃ, bhikkhave, imesaṃ pañcannaṃ upādānakkhandhānaṃ evaṃ assādañ'ca assādato ādīnavañ'ca ādīnavato nissaraṇañ'ca nissaraṇato yathābhūtaṃ n'ābbhaññāsiṃ, n'eva tāv'āhaṃ, bhikkhave ... anuttaraṃ sammāsambodhiṃ abhisambuddho'ti paccaññāsiṃ

@@ -51,7 +51,7 @@
 1. [MN105](https://s.dhamma.gift/mn/mn105/index.html)
    evameva kho, sunakkhatta, ṭhānametaṃ vijjati yaṃ idhekacco purisapuggalo lokāmisādhimutto assa.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | evameva | | | | |
 | kho | | | | |
@@ -378,7 +378,7 @@
 1. [SN12.25](https://s.dhamma.gift/sn/sn12/index.html#sn12.25)
    sāmaṃ vā taṃ, ānanda, kāyasaṅkhāraṃ abhisaṅkharoti, yaṃpaccayāssa taṃ uppajjati ajjhattaṃ sukhadukkhaṃ
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | sāmaṃ | | | | |
 | vā | | | | |

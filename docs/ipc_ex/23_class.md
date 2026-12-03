@@ -2,7 +2,7 @@
 
 **Break up the following words in suitable ways.**
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | eg. patiggaṇhāti | | | pati + √gah + ṇhā + ti / or classical: / √gah 6 (to grasp) + ṇhā > gaṇhā / pati + gaṇhā + ti |
 | mamaccayena | | | |
@@ -389,7 +389,7 @@
 1. [MN20](https://s.dhamma.gift/mn/mn20/index.html)
    seyyathāpi, bhikkhave, balavā puriso **dubbalataraṃ** purisaṃ sīse vā gale vā khandhe vā gahetvā **abhiniggaṇheyya** **abhinippīḷeyya** **abhisantāpeyya**
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | seyyathāpi | | | | |
 | bhikkhave | | | | |

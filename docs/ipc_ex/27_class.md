@@ -16,7 +16,7 @@
    tathūpamaṃ sappurisaṃ vadāmi,
    yo ariyasaccāni avecca passati.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | yathindakhīlo | | | | |
 | pathaviṃ | | | | |
@@ -264,7 +264,7 @@
 1. [SN35.95](https://s.dhamma.gift/sn/sn35/index.html#sn35.95)
    ye te kāyaviññeyyā phoṭṭhabbā asamphuṭṭhā asamphuṭṭhapubbā, na ca phusasi, na ca te hoti phuseyyanti?
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | ye | | | | |
 | te | | | | |

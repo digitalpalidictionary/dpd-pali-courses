@@ -6,7 +6,7 @@ When **ti** is followed by a vowel, it becomes **cc**
 
 e.g. ati \> aty \> acc + anta \> accanta
 
-In Kaccāyana this is called (19, 22) **sabbo caṃ ti**[^37]
+**Kaccāyana (19, 22)**: **sabbo caṃ ti**[^37]
 
 and (28) **para dvebhāvo ṭhāne**.[^38]
 

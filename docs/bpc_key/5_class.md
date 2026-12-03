@@ -3,7 +3,7 @@
 1. [SN22.33](https://s.dhamma.gift/sn/sn22/index.html#sn22.33)
    viññāṇaṃ na tumhākaṃ, taṃ pajahatha.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | viññāṇaṃ | noun | nt.nom.sg | consciousness, awareness | √ñā 5 nā (know) |
 | na | ind | neg | not | |
@@ -567,7 +567,7 @@
    jina kadariyaṃ dānena,
    jina saccena alikavādinaṃ.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | jina | verb | imp.2nd.sg | you must win, conquer, defeat | √ji 5 nā (conquer) |
 | kadariyaṃ | noun | nt.acc.sg | stinginess | |

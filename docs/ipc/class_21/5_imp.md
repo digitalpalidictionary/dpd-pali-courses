@@ -1,6 +1,6 @@
 # Imperative (pañcamī)
 
-**Kaccāyana (415, 451)**: āṇaty’āsiṭṭhe’nuttakāle pañcamī.[^69]
+**Kaccāyana (415, 451)**: **āṇaty’āsiṭṭhe’nuttakāle pañcamī.**[^69]
 
 Please conjugate the word **gacchati** in the imperative active voice.
 

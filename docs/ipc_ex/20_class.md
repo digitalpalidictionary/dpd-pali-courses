@@ -5,7 +5,7 @@
 1. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
    byāpādapadosaṃ pahāya abyāpannacitto viharati sabbapāṇabhūtahitānukampī
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | byāpādapadosaṃ | | | | |
 | pahāya | | | | |
@@ -281,7 +281,7 @@
 1. [DN22.18](https://s.dhamma.gift/dn/dn22/index.html)
    sukhassa ca pahānā dukkhassa ca pahānā, pubbeva somanassadomanassānaṃ atthaṅgamā, adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | sukhassa | | | | |
 | ca | | | | |

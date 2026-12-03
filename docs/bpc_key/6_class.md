@@ -3,9 +3,9 @@
 1. [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
    bhagavā bhikkhū āmantesi, bhikkhavo'ti.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
-| bhagavā | noun | masc.nom.sg | Blessed One | √bhaj 1 a (divide, distribute) |
+| bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | bhikkhū | noun | masc.acc.pl | the monks | √bhikkh 1 a (beg) |
 | āmantesi | verb | aor.3rd.sg | he spoke to, addressed | √mant 8 \*e (counsel, invite) |
 | bhikkhavo'ti | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
@@ -32,7 +32,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | esa | pron | masc.nom.sg | this | |
-| bhagavato | noun | masc.gen.sg | of the Blessed One, Buddha's | √bhaj 1 a (divide, distribute) |
+| bhagavato | noun | masc.gen.sg | of the Blessed One | √bhaj 1 a (divide, distribute) |
 | sāvakasaṅgho | noun | masc.nom.sg | community of disciples | |
 | āhuneyyo | adj | masc.nom.sg | worthy of offerings | √hu 1 a (pour, offer as oblation) |
 
@@ -140,7 +140,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| bhagavā | noun | masc.nom.sg | Blessed One | √bhaj 1 a (divide, distribute) |
+| bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | tuṇhī | ind | adv | silent | |
 | ahosi | verb | aor.3rd.sg | he was | √hū 1 a (be) |
 
@@ -475,7 +475,7 @@
    mātāpitu upaṭṭhānaṃ,
    puttassa ca dārassa saṅgaho[^5]
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | mātāpitu | noun | masc.gen.sg | of mother and father | |
 | upaṭṭhānaṃ | noun | nt.nom.sg | the looking after | √ṭhā 1 a (stand) |
@@ -615,5 +615,5 @@
 
 **There is no bargaining with that death, with [his] great army.**
 
-[^4]: This is a common Pāli idiom.
+[^4]: This is a common Pāḷi idiom.
 [^5]: Originally puttadārassa saṅgaho

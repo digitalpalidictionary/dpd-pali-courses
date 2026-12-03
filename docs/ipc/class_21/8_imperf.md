@@ -1,6 +1,6 @@
 # Imperfect Past Tense (hiyyattanī)
 
-**Kaccāyana (418, 456)**: hiyyopabhuti paccakkhe hiyyattanī.[^73]
+**Kaccāyana (418, 456)**: **hiyyopabhuti paccakkhe hiyyattanī.**[^73]
 
 As the name implies, **hiyyo** means “yesterday”, this past tense was used for events which happened from yesterday backwards, but were seen by the speaker.
 

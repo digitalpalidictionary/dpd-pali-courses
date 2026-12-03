@@ -64,7 +64,6 @@ These recur through the folder. The audit lists where they occur and does not de
 - Three references without links: `17_class.md:637` (`VV 52`), `27_class.md:42` (`VIN PAT NID`), `27_class.md:252` (`VIN PAT SA`).
 - Editorial footnotes in the first person (classes 20, 24, 25, 27) and footnotes that argue against the analysis in their own row (53 and 55 in class 29).
 - Reflexive forms translated literally ("I myself", "oneself") in class 21, and the tag for `-eyyaṃ` (`opt.1st.sg` or `opt.reflx.1st.sg`).
-- UK or US spelling. - UK always!
 - Bold target words and supplied verbs (`(passati)`, `(addasa)`) in the sentence: in the key, the exercise, or both.
 - Class 23 extra example 10 repeats item 13 word for word (key and exercise).
 - The old root column (classes 16–22) and the construction column (classes 23–29): keep both systems or bring one through.
@@ -87,12 +86,11 @@ None. All 703 old ids have a row here.
 
 ## Cross-check with the ipc audit
 
-The rows here were compared with `ipc-audit.md` wherever both touch the same form, root or gloss. Two overlaps were aligned, both by changing the ipc row:
+The rows here were compared with `ipc-audit.md` wherever both touch the same form, root or gloss. One overlap was aligned, by changing the ipc row:
 
 - `gahetvā` (`23_class.md:570`) and the lesson's `gahetabba` (`ipc/class_27/2_kicca.md:35`): both audits now say that `gahe` is an irregular base, which the sign `ṇhā` does not produce.
-- `bhagavā` and `tathāgata` (`24_class.md:209`, `19_class.md:324`, and the C rows of classes 16 and 17): the ipc audit now names the same rendering, `the Blessed One`.
 
-Agreeing without change: UK spelling is owner decisions in both audits; `pāva` is a perfect of `vadati` in both; the prefix is `nī` in `parinibbuta` and `niccheyya` here and in the verbs of ipc class 23; `veyaggha` is the derived adjective in both; `samādhiyati` is a passive in both; `√ādā` (in `anādiya`, `23_class.md:749`) is a DPD root, and the ipc audit no longer reports it.
+Agreeing without change: `pāva` is a perfect of `vadati` in both; the prefix is `nī` in `parinibbuta` and `niccheyya` here and in the verbs of ipc class 23; `veyaggha` is the derived adjective in both; `samādhiyati` is a passive in both; `√ādā` (in `anādiya`, `23_class.md:749`) is a DPD root, and the ipc audit no longer reports it.
 
 ## The GOLDEN RULE
 
@@ -167,7 +165,6 @@ One row per move, kept after it is applied. Item numbers are the ones at the tim
 
 | Location | Current | Problem | Suggested | Conf. |
 | --- | --- | --- | --- | --- |
-| 23_class.md:414, 419 | `tathāgatassa \| noun \| masc.gen.sg \| of the Thus-Become-One` / `cover the body of the Tathagata, in worship of the Tathagata.**` | Row gloss and translation differ; `Tathagata` without diacritics (old C51) | One rendering; verify | 7 |
 | 23_class.md:464 | `akusalā \| adj \| masc.nom.pl \| unhealthy` | "unhealthy" in the row (also 841), "unwholesome" in the translation (457), "unskillful" for the same word at 247 (old C52) | One rendering; verify | 7 |
 | 23_class.md:590 | `-api \| ind \| \| only; just` | In `attabyābādhāyapi` `api` is "also; even" ("could lead also to my own harm"); the translation (547) leaves it out. Same gloss in `seyyathā'pi` at 558 (old C54) | "also; even"; verify. Done 2026-11-25 in ipc_key/23_class.md (attabyābādhāyapi -api now also; even); left: seyyathā'pi -api (DPD seyyathāpi = just as) not changed | 7 |
 | 23_class.md:978 | `the satisfaction as satisfaction, the danger as the danger, and the escape as the escape` | Article in two of three; "danger" for a word glossed "disadvantage" (884–887); "unsurpassed perfect enlightenment" against "the highest enlightenment" (904); `evaṃ` not translated (old C58) | Align; verify | 6 |
@@ -192,13 +189,11 @@ One row per move, kept after it is applied. Item numbers are the ones at the tim
 | Location | Current | Problem | Suggested | Conf. |
 | --- | --- | --- | --- | --- |
 | 23_class.md:335 | `jhāyinomhāti \| sandhi \| \| we are meditators" \|` | Closing quotation mark with no opening one; also `I will sit"` at 732 (old D64) | Remove or pair | 9 |
-| 23_class.md:443, 448 | `focusing on prominent features` / `focussing on the secondary characteristics` | Two spellings five rows apart (again at 820, 825); `misbehavior` (667, 670, 673) beside `realised` (907) (old D68) | (UK) | 8 |
 | 23_class.md:607 | `[and] torture [him]....**` | Four dots; translations without a final full stop at 600; `" ...` at 547 (old D69) | `…` | 8 |
 | 23_class.md:915 | `and as long as I, lit. how long - that long – and - I` | Hyphens and an en dash mixed in one gloss (old D70) | One dash | 8 |
 | 24_class.md:181 | `ima designates what is nearest, accantasamipa, either physically or in thought` | `accantasamipa` for `accantasamīpa`; first person editorial note ("I did not note this earlier") (old D74) | `accantasamīpa`; owner decision on the voice. Done 2026-11-25 in ipc_key/24_class.md (accantasamīpa); left: owner decision on the first-person voice | 8 |
 | 25_class.md:578 | `brāhmaṇo \| noun \| masc.nom.sg \| Brahman` | "Brahman" here and at 549; "brahmin" at 536 and in class 24 (old D90) | One spelling; verify | 7 |
 | 26_class.md:291 | `who has entered a unalterable fixed course, entered the level of the superior man` | "a unalterable"; "superior man" for a compound glossed "honourable man" (258) (old D94) | "an unalterable"; one rendering. Done 2026-11-25 in ipc_key/26_class.md (an unalterable); left: one rendering for superior / honourable man | 9 |
-| 27_class.md:133, 135 | `when practiced (lit: like gone along)` / `for (those who are) practising; lit. gone along` | "practiced" and "practising" in adjacent rows; "practice" as a verb at 138 (old D98) | (UK) | 8 |
 | 27_class.md:146 | `ko jaññā maraṇaṃ suve,` | Quotation ends with a comma (old D99) | Full stop or `?` | 8 |
 | 27_class.md:238 | `should be made to do by one of three rules[^44]:` | Not English (footnote 44 gives the readable version); the third of three parallel phrases drops the brackets: `according to a case` (old D100) | Use the footnote wording; verify | 7 |
 | 28_class.md:308 | `tirelessly throughout the day and night, – it is, indeed, he` | Comma followed by a dash (old D106) | One mark | 8 |
@@ -317,7 +312,6 @@ Formatting drift between the two folders: bold target words only in the key at 5
 | `\>` | 106 | No `→` |
 | Root notation ` ` / `×` | 1 160 / 58 | Classes 16–22 give `√root group sign (gloss)` in column 5; from class 23 on the column holds constructions (`pa + √vis + a + ti`), with 10 leftovers of the old style in classes 23–25 and 28 |
 | `ger` / `abs` in tag cells | 32 / 56 | Per class (ger/abs): 16 3/5, 17 1/5, 18 0/5, 19 4/5, 20 5/2, 21 2/6, 22 0/1, 23 3/11, 24 1/8, 25 1/5, 26 0/1, 27 2/1, 28 0/0, 29 10/1 |
-| `Pāli` / `Pāḷi` | 0 / 0 | The word is not used in the key |
 | Translation lines without final punctuation | 8 of 326 | `17:256`, `19:462`, `19:626`, `22:230`, `22:386`, `23:600`, `24:440`, `28:467`. Not counted: class 29 verse lines and the part-translations of split tables (`18_class.md:452–479`, class 24 items 12–15) |
 
 ### M4. Advisory DPD form check (`verify_key.py --course ipc --dpd`)

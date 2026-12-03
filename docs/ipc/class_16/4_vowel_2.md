@@ -16,7 +16,7 @@ the **i** can be elided,
 
 and only the **u** will remain.
 
-In Kaccāyana this is called (13, 15) **vā paro asarūpo.**[^7]
+**Kaccāyana (13, 15)**: **vā paro asarūpo.**[^7]
 
 **a![](../../assets/images/pacman-forward.png)i \> a**
 

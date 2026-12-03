@@ -11,7 +11,7 @@ against, **back to**, return, oppositely, *towards*, personally, similarly, *nea
 | √ñā | to know | paṭijānāti | agrees, admits |
 | √kar | to do | paṭikaroti | makes amends; fixes |
 | √mant | to counsel | paṭimanteti | argues, debates |
-| √pad | to go | paṭipajjati | practices |
+| √pad | to go | paṭipajjati | practises |
 | √pucch | to question | paṭipucchati | asks about |
 | √vidh | to pierce | paṭivijjhati | penetrates through |
 | √rūp | to form | patirūpaka | resembling |

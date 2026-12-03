@@ -151,7 +151,7 @@ The working rule describes what is usual. It is not a law, and no teaching shoul
 
 ‘**hoti** tathāgato paraṃ maraṇā’ ([MN63](https://s.dhamma.gift/mn/mn63/index.html))
 
-“A Tathāgata **exists** after death.”
+“A Realised One **exists** after death.”
 
 **3. *hoti* is not only for ideas and general statements.** It also describes what is present right now, as in *sati paccupaṭṭhitā hoti* above.
 

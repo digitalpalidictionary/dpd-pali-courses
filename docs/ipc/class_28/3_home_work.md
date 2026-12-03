@@ -12,9 +12,9 @@
 | --- | --- |
 | Duroiselle | Primary Derivatives (574-578) |
 
-## How to progress with Pāli from here
+## How to progress with Pāḷi from here
 
-Please check out our recommendation on [**Advanced Pāli**](https://sasanarakkha.github.io/study-tools/6-pali-class/1-pali-class-adv/)
+Please check out our recommendation on [**Advanced Pāḷi**](https://sasanarakkha.github.io/study-tools/6-pali-class/1-pali-class-adv/)
 
 ## Feedback
 

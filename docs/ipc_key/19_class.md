@@ -109,11 +109,11 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | puggalo | noun | masc.nom.sg | a person; an individual | |
-| āsavānaṃ | noun | masc.gen.pl | of the effluents; of the taints | √su 1 a (flow) |
+| āsavānaṃ | noun | masc.gen.pl | of the effluents | √su 1 a (flow) |
 | khayā | noun | masc.abl.sg | from the wearing away | √khī 1 a (exhaust) |
-| anāsavaṃ | adj | fem.acc.sg | free from the effluents; taints | kammadhāraya |
+| anāsavaṃ | adj | fem.acc.sg | free from the effluents | kammadhāraya |
 | na- | prefix | neg | not; without | |
-| -āsavaṃ | noun | masc.acc.sg | effluents; taints | √su 1 a (flow) |
+| -āsavaṃ | noun | masc.acc.sg | effluents | √su 1 a (flow) |
 | cetovimuttiṃ | noun | fem.acc.sg | liberation of the mind | kammadhāraya |
 | ceto- | noun | masc. | the mind | √cit 8 \*e (think, intend) |
 | -vimuttiṃ | noun | fem.acc.sg | liberation; release | √muc 2 ṃa (release, free) |
@@ -133,7 +133,7 @@
 | upasampajja | verb | ger | reaching; attaining | √pad 3 ya (go, step) |
 | viharati | verb | pr.3rd.sg | he dwells | √har 1 a (live) |
 
-**With the exhaustion of the taints, an individual dwells having reached, in this very life, the liberation of the mind without taints and the liberation by wisdom, having experienced it for himself by direct knowledge.**
+**With the exhaustion of the effluents, an individual dwells having reached, in this very life, the liberation of the mind without effluents and the liberation by wisdom, having experienced it for himself by direct knowledge.**
 
 [^23]: Abhiññā is analysed here as a gerund, "directly knowing". Some read it as the instrumental singular of the noun abhiññā, "by direct knowledge".
 

@@ -30,7 +30,7 @@ The most frequent type. A word that is not declined joins *karoti* (does, makes)
 
 | | | |
 | --- | --- | --- |
-| sacchikaroti | sacchi + karoti | personally experiences; realizes |
+| sacchikaroti | sacchi + karoti | personally experiences; realises |
 | pātukaroti | pātu + karoti | displays; manifests |
 | pātubhavati | pātu + bhavati | appears; becomes evident |
 | tuṇhībhavati | tuṇhī + bhavati | keeps silence |

@@ -76,7 +76,7 @@ In traditional grammars, these fall under many categories, such as living-in, wo
 | | | | |
 | --- | --- | --- | --- |
 | abbhokāsa | + \*ika | abbh**o**kās**ika** | open air ascetic |
-| addhā | + \*ika | **a**ddh**ika** | traveler |
+| addhā | + \*ika | **a**ddh**ika** | traveller |
 | ārāma | + \*ika | **ā**rām**ika** | monastery worker |
 | arañña | + \*ika | **ā**raññ**ika** | forest dweller |
 | bhatta | + \*ika | bh**a**tt**ika** | eater |

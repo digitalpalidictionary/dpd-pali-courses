@@ -3,7 +3,7 @@
 1. [SN10.8](https://s.dhamma.gift/sn/sn10/index.html#sn10.8)
    buddho kira loke uppanno
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | buddho | noun | masc.nom.sg | the Awakened One |
 | kira | ind | adv | it is said; reportedly |
@@ -230,10 +230,10 @@
 | sokehi | noun | masc.instr.pl / masc.abl.pl | with griefs / from griefs |
 | paridevehi | noun | masc.instr.pl / masc.abl.pl | with lamentations / from lamentations |
 | dukkhehi | noun | nt.instr.pl / nt.abl.pl | with sufferings, pains / from sufferings, pains |
-| domanassehi | noun | nt.instr.pl / nt.abl.pl | with distresses / from distresses |
+| domanassehi | noun | nt.instr.pl / nt.abl.pl | with displeasures / from displeasures |
 | upāyāsehi | noun | masc.instr.pl / masc.abl.pl | with afflictions / from afflictions |
 
-**[Burning] with griefs, lamentations, pains, distresses, afflictions.**
+**[Burning] with griefs, lamentations, pains, displeasures, afflictions.**
 
 21. dhammo vinayo
 
@@ -340,7 +340,7 @@
 1. [SN12.1](https://s.dhamma.gift/sn/sn12/index.html#sn12.1)
    avijjāya tv'eva asesa-virāga-nirodhā saṅkhāra-nirodho, saṅkhāra-nirodhā viññāṇa-nirodho, viññāṇa-nirodhā nāmarūpa-nirodho, nāmarūpa-nirodhā saḷāyatana-nirodho, saḷāyatana-nirodhā phassa-nirodho, phassa-nirodhā vedanā-nirodho, vedanā-nirodhā taṇhā-nirodho, taṇhā-nirodhā upādāna-nirodho, upādāna-nirodhā bhava-nirodho, bhava-nirodhā jāti-nirodho, jāti-nirodhā jarā-maraṇaṃ soka-parideva-dukkha-domanass'upāyāsā nirujjhanti.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | avijjāya | noun | fem.gen.sg | of ignorance |
 | tv'eva | sandhi (tu + eva) | ind + ind | but thus; however |

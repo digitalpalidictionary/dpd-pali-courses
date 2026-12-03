@@ -61,7 +61,7 @@
 | bahu + suta | + \*ya | b**ā**husa**cca** | well learned state |
 | brāhmaṇa | + \*ya | br**a**hma**ñña** | brahman state, celibacy |
 | bāla | + \*ya | bāl**ya** | foolishness |
-| dur + manas | + \*ya | d**o**mana**ssa** | bad mind state, distress |
+| dur + manas | + \*ya | d**o**mana**ssa** | bad mind state, displeasure |
 | dur + medha | + \*ya | d**u**mme**jjha** | stupid state, stupidity |
 | dussīla | + \*ya | d**u**ssīl**ya** | immoral state, immorality |
 | kusīta | + \*ya | k**o**sa**jja** | lazy state, laziness |

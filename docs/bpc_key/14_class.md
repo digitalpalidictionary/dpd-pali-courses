@@ -3,7 +3,7 @@
 1. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
    so imam'eva kāyaṃ vivekajena pītisukhena abhisandeti parisandeti paripūreti parippharati
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he | |
 | imaṃ | pron | masc.acc.sg | this | |
@@ -288,11 +288,11 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | anupubbena | ind | adv | gradually, step-by-step | |
-| āsavānaṃ | noun | masc.gen.pl | of effluents; taints | √su 1 a (flow) |
+| āsavānaṃ | noun | masc.gen.pl | of effluents | √su 1 a (flow) |
 | khayaṃ | noun | masc.acc.sg | the wearing away | √khī 1 a (exhaust, destroy) |
 | pāpenti | verb.caus | pr.3rd.pl | they lead to | √ap 4 \*e (reach, attain) |
 
-**They lead gradually to the destruction of the taints.**
+**They lead gradually to the destruction of the effluents.**
 
 17. [VIN PAT PC 20](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
     yo pana bhikkhu jānaṃ sappāṇakaṃ udakaṃ tiṇaṃ vā mattikaṃ vā siñceyya vā siñcāpeyya vā, pācittiyaṃ.
@@ -643,15 +643,15 @@
 | --- | --- | --- | --- | --- |
 | anuppannā | pp | masc.nom.pl | are unarisen | √pad 3 ya (go, step) |
 | c'eva | ind | ind+emph | both | |
-| āsavā | noun | masc.nom.pl | effluents; taints | √su 1 a (flow) |
+| āsavā | noun | masc.nom.pl | effluents | √su 1 a (flow) |
 | na | ind | neg | not | |
 | uppajjanti | verb | pr.3rd.pl | arise | √pad 3 ya (go, step) |
 | uppannā | pp | masc.nom.pl | have arisen | √pad 3 ya (go, step) |
 | ca | ind | conj | and | |
-| āsavā | noun | masc.nom.pl | effluents; taints | √su 1 a (flow) |
+| āsavā | noun | masc.nom.pl | effluents | √su 1 a (flow) |
 | pahīyanti | verb.pass | pr.3rd.pl | are abandoned | √hā 1 ya (abandon) |
 
-**Both unarisen taints do not arise and arisen taints are abandoned.**
+**Both unarisen effluents do not arise and arisen effluents are abandoned.**
 
 32. [SN1.28](https://s.dhamma.gift/sn/sn1/index.html#sn1.28)
     hitvā agāraṃ pabbajitā,
@@ -678,13 +678,13 @@
 | avijjaṃ | noun | fem.acc.sg | ignorance | √vid 3 ya (know, understand) |
 | ca | ind | conj | and | |
 | virājiya | verb | abs | removing; cleansing | √raj 1 \*e (colour) |
-| khīṇ'āsavā | adj | masc.nom.pl | who have destroyed the effluents/taints | |
+| khīṇ'āsavā | adj | masc.nom.pl | who have destroyed the effluents | |
 | arahanto | noun | masc.nom.pl | enlightened beings (lit. worthy ones) | √arah 1 a (deserve, be worthy) |
 | te | pron | masc.nom.pl | they | |
 | lokasmiṃ | noun | masc.loc.sg | in the world | √lok 8 \*e (look) |
 | anussukā | adj | masc.nom.pl | not zealously desiring; unagitated | |
 
-**"Having abandoned the household life [and] gone forth, having left their dear child[ren] and livestock, having left behind passion and ill-will, removing ignorance, enlightened beings who have destroyed the taints, they are unagitated in the world."**
+**"Having abandoned the household life [and] gone forth, having left their dear child[ren] and livestock, having left behind passion and ill-will, removing ignorance, enlightened beings who have destroyed the effluents, they are unagitated in the world."**
 
 33. [AN4.180](https://s.dhamma.gift/an/an4/index.html#an4.180)
     anabhinanditvā appaṭikkositvā tāni padabyañjanāni sādhukaṃ uggahetvā, sutte otāretabbāni vinaye sandassetabbāni.
@@ -749,7 +749,7 @@
 1. [VIN PAT SA 6](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4)
    saññācikāya pana bhikkhunā kuṭiṃ kārayamānena, assāmikaṃ att'uddesaṃ, pamāṇikā kāretabbā
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | saññācikāya | noun | fem.instr.sg | by one's own begging | |
 | pana | ind | conj | but again (not translated) | |
@@ -825,10 +825,10 @@
 | vuccati | verb.pass | pr.3rd.sg | is said to be; is called | √vac 1 ya (say, speak) |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | bhikkhu | noun | masc.nom.sg | monk | √bhikkh 1 a (beg) |
-| sabb'āsavasaṃvarasaṃvuto | adj | masc.nom.sg | who is restrained with regard to all the effluents/taints | |
+| sabb'āsavasaṃvarasaṃvuto | adj | masc.nom.sg | who is restrained with regard to all the effluents | |
 | viharati | verb | pr.3rd.sg | he dwells | √har 1 a (live) |
 
-**Monks, this one is called: "A monk who dwells restrained with regard to all the taints,**
+**Monks, this one is called: "A monk who dwells restrained with regard to all the effluents,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |

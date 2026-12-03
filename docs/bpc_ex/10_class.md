@@ -3,7 +3,7 @@
 1. [AN10.176](https://s.dhamma.gift/an/an10/index.html#an10.176)
    **so** **ajānaṃ** vā āha jānāmi iti, **jānaṃ** vā āha na jānāmi iti, **apassaṃ** vā āha passāmi iti, **passaṃ** vā āha na passāmi iti
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | so | | | | |
 | ajānaṃ | | | | |
@@ -597,7 +597,7 @@ yena bhagavā tena-upasaṅkami
 1. [MN10](https://s.dhamma.gift/mn/mn10/index.html)
    idha, bhikkhave, bhikkhu **santaṃ** vā ajjhattaṃ kāmacchandaṃ, atthi me ajjhattaṃ kāmacchando’ti pajānāti
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | bhikkhu | | | | |
 | santaṃ | | | | |

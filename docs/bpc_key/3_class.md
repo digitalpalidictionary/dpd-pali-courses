@@ -3,7 +3,7 @@
 1. [MN4](https://s.dhamma.gift/mn/mn4/index.html)
    ahaṃ bhavantaṃ gotamaṃ saraṇaṃ gacchāmi
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | ahaṃ | pron | 1st.nom.sg | I |
 | bhavantaṃ | noun | masc.acc.sg | the master, sir |
@@ -29,11 +29,11 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| tathāgate | noun | masc.loc.sg | in the Tathāgata |
+| tathāgate | noun | masc.loc.sg | in the Realised One |
 | saddhaṃ | noun | fem.acc.sg | faith; confidence |
 | paṭilabhati | verb | pr.3rd.sg (+acc) | obtains; receives |
 
-**He obtains faith in the Tathāgata.**
+**He obtains faith in the Realised One.**
 
 4. [MN64](https://s.dhamma.gift/mn/mn64/index.html)
    so tattha ṭhito āsavānaṃ khayaṃ pāpuṇāti.
@@ -43,11 +43,11 @@
 | so | pron | masc.nom.sg | he |
 | tattha | ind | adv | there |
 | ṭhito | pp | masc.nom.sg | stood, standing, remaining |
-| āsavānaṃ | noun | masc.gen.pl | of the effluents, defilements |
+| āsavānaṃ | noun | masc.gen.pl | of the effluents |
 | khayaṃ | noun | masc.acc.sg | destruction |
 | pāpuṇāti | verb | pr.3rd.sg | he reaches, he attains |
 
-**Remaining there, he reaches the destruction of the defilements.**
+**Remaining there, he reaches the destruction of the effluents.**
 
 5. [DHP354](https://s.dhamma.gift/kn/dhp/index.html#dhp334)
    sabbarasaṃ dhammaraso jināti
@@ -139,7 +139,7 @@
 | | | | |
 | --- | --- | --- | --- |
 | paṭipadā | noun | fem.nom.sg | path of practice; way |
-| upasamāya | noun | masc.dat.sg | for calmness/tranquility |
+| upasamāya | noun | masc.dat.sg | for calmness/tranquillity |
 | sambodhāya | noun | masc.dat.sg | for full awakening |
 | nibbānāya | noun | nt.dat.sg | for total emancipation |
 | saṃvattati | verb | pr.3rd.sg | is conducive |
@@ -352,7 +352,7 @@
 1. [MN30](https://s.dhamma.gift/mn/mn30/index.html) (simpl)
    brāhmaṇa, puggalaṃ vadāmi.
 
-| Pāli | POS | Grammar | English |
+| Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | brāhmaṇa | noun | masc.voc.sg | O brahmin |
 | puggalaṃ | noun | masc.acc.sg | a person/individual |

@@ -95,7 +95,7 @@ Suffix **\*ana** is used to form a large group of **neuter nouns** and a few **a
 | upa saṃ √kam | to go | **+ itar** | upasaṅkam**itar** | visitor, guest |
 | √katth | to boast | **+ itar** | katth**itar** | boaster, braggart |
 | √pucch | to ask | **+ itar** | pucch**itar** | questioner, asker |
-| anu √sar | to remember | **+ itar** | anussar**itar** | memorizer |
+| anu √sar | to remember | **+ itar** | anussar**itar** | memoriser |
 | √sikkh | to learn | **+ itar** | sikkh**itar** | practitioner |
 
 ## u

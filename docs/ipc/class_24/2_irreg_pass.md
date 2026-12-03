@@ -8,7 +8,7 @@
 
 ## Roots ending in -ā change to -ī
 
-Kacc 502, 493. **yamhi dā dhā mā ṭhā hā pā maha-math’ādīnam’ī**.[^97]
+**Kaccāyana (502, 493)**: **yamhi dā dhā mā ṭhā hā pā maha-math’ādīnam’ī.**[^97]
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ These bases (marked with \*) mostly exist in participle forms.
 
 ## Some roots with va- change to vu- or u-
 
-Kacc 487, 478. vaca vasa vah’ādīnam’ukāro vassa ye.[^100]
+**Kaccāyana (487, 478)**: **vaca vasa vah’ādīnam’ukāro vassa ye.**[^100]
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |

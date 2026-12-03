@@ -5,7 +5,7 @@
 1.  [DN30](https://s.dhamma.gift/dn/dn30/index.html)
    **samaṃ** pādaṃ bhūmiyaṃ nikkhipati, **samaṃ** uddharati, **samaṃ** sabbāvantehi pādatalehi bhūmiṃ phusati.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | samaṃ | | | | |
 | pādaṃ | | | | |
@@ -319,7 +319,7 @@
    na munī gāmam’āgamma,
    kulesu **sahasā** care
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | na | | | | |
 | munī | | | | |

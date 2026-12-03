@@ -8,7 +8,7 @@
 
 **example:**
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | abhinimmitaṃ | pp | masc.acc.sg | created; produced | abhi + nī + √mā 5 nā (measure) + ta |
 | |

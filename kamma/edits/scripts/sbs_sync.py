@@ -531,7 +531,7 @@ def parse_key(text: str) -> list[Sentence]:
                     len(cells) >= 2
                     and cells[0]
                     and not set(cells[0]) <= {"-", " ", ":"}
-                    and cells[0] != "Pāli"
+                    and cells[0] not in ("Pāli", "Pāḷi")
                 ):
                     gram = cells[2] if len(cells) > 2 else ""
                     word = cells[0].replace("\\#", "").lstrip("#").strip("-")

@@ -3,7 +3,7 @@
 1. [AN8.30](https://s.dhamma.gift/an/an8/index.html#an8.30)
    nisajja kho bhagavā bhikkhū āmantesi
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | nisajja | verb | abs | sitting down; having sat down | √sad 1 a (sink, sit, settle) |
 | kho | ind | emph | indeed | |
@@ -143,9 +143,9 @@
 | --- | --- | --- | --- | --- |
 | vineyya | verb | abs | having removed, removing | √nī 1 a (lead, carry) |
 | loke | noun | masc.loc.sg | in the world | √lok 8 \*e (look) |
-| abhijjhādomanassaṃ | noun | masc.acc.sg | craving and mental suffering | |
+| abhijjhādomanassaṃ | noun | masc.acc.sg | craving and displeasure | |
 
-**Removing craving and mental suffering towards the world.**
+**Removing craving and displeasure towards the world.**
 
 9. [UD45](https://s.dhamma.gift/kn/ud/index.html#ud5.5)
    āyasmā ānando uṭṭhāya āsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca.
@@ -160,7 +160,7 @@
 | uttarāsaṅgaṃ | noun | masc.acc.sg | upper robe, outer robe | |
 | karitvā | verb | abs | having made | √kar 7 o (do, make) |
 | yena | ind | adv | where | |
-| bhagavā | noun | masc.nom.sg | Blessed One | √bhaj 1 a (divide, distribute) |
+| bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | tena | ind | adv | there | |
 | añjaliṃ | noun | masc.acc.sg | palms together | √añj 1 a (pay respect) |
 | paṇāmetvā | verb | abs | having stretched out | √nam 1 \*e (bend) |
@@ -531,7 +531,7 @@
    pariyodapeyya attānaṃ,
    cittaklesehi paṇḍito.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | tatra | ind | adv | there; in that place | |
 | abhiratiṃ | noun | fem.acc.sg | pleasure; delight | √ram 1 a (delight, please) |

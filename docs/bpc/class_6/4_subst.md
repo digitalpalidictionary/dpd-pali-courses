@@ -38,7 +38,7 @@ When a possessive stands alone it **can** function as a noun.
 
 sā devatā **bhagavantaṃ** etad’avoca ([SN1.1](https://s.dhamma.gift/sn/sn1/index.html#sn1.1))
 
-That deity said this to the **Fortunate One**.
+That deity said this to the **Blessed One**.
 
 **cakkhumanto** rūpāni dakkhanti. ([DN3](https://s.dhamma.gift/dn/dn3/index.html))
 

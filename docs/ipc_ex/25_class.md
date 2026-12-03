@@ -11,7 +11,7 @@
 1. [SN56.11](https://s.dhamma.gift/sn/sn56/index.html#sn56.11)
    cātummahārājikānaṃ devānaṃ saddaṃ sutvā tāvatiṃsā devā saddamanussāvesuṃ
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | cātummahārājikānaṃ | | | | |
 | devānaṃ | | | | |
@@ -276,7 +276,7 @@
 1. [VIN PAT PC 59](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
    yo pana bhikkhu bhikkhussa vā bhikkhuniyā vā sikkhamānāya vā sāmaṇerassa vā sāmaṇeriyā vā sāmaṃ cīvaraṃ vikappetvā appaccuddhāraṇaṃ paribhuñjeyya, pācittiyaṃ.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | yo | | | | |
 | pana | | | | |

@@ -509,9 +509,9 @@
 | pubb'eva | sandhi | | just before | |
 | pubbe- | ind (or adj) | adv | previously; in the past | |
 | -eva | ind | emph | just; only | |
-| somanassadomanassānaṃ | noun | nt.gen.pl | of satisfaction and dissatisfaction | dvanda |
+| somanassadomanassānaṃ | noun | nt.gen.pl | of satisfaction and displeasure | dvanda |
 | somanassa- [ca] | noun | nt. | mental pleasure; satisfaction of mind, joy [and] | √man 3 ya (think) |
-| -domanassānaṃ [ca] | noun | nt.gen.pl | of distress; dissatisfaction; dejection [and] | √man 3 ya (think) |
+| -domanassānaṃ [ca] | noun | nt.gen.pl | of displeasure [and] | √man 3 ya (think) |
 | atthaṅ'gamā | noun | masc.abl.sg (+gen)[^40] | from the passing away (of); with the disappearance (of) | alutta dutiyā tappurisa |
 | atthaṃ- | noun | masc.acc.sg | home; rest | |
 | -gamā | adj | masc.abl.sg | going | √gam 1 a (go) |
@@ -532,7 +532,7 @@
 | upasampajja | verb | ger | entering | √pad 3 ya (go, step) |
 | viharati | verb | pr.3rd.sg | he dwells; abides | √har 1 a (live) |
 
-**With the abandoning of pleasure and pain, and with the passing away of joy and dejection already before, he dwells having entered into the fourth stage of meditation, which has no pleasure and no pain, [but] has purification of awareness due to equanimity.**
+**With the abandoning of pleasure and pain, and with the passing away of joy and displeasure already before, he dwells having entered into the fourth stage of meditation, which has no pleasure and no pain, [but] has purification of awareness due to equanimity.**
 
 2. [MN91](https://s.dhamma.gift/mn/mn91/index.html)
    dvīsu mahāpurisalakkhaṇesu kaṅkhati vicikicchati n'ādhimuccati na sampasīdati, kos'ohite ca vatthaguyhe, pahūtajivhatāya ca.

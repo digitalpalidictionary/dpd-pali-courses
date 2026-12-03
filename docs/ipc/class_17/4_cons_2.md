@@ -8,7 +8,7 @@ and the following **consonant** **reduplicated**.
 
 **ā** + **kh**āta \> **akkh**āta
 
-In Kaccāyana this is called (28, 40) **para dvebhāvo ṭhāne**[^32]
+**Kaccāyana (28, 40)**: **para dvebhāvo ṭhāne**[^32]
 
 and (26) **rassaṃ**.[^33]
 

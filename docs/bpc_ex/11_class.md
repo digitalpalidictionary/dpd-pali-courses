@@ -3,7 +3,7 @@
 1. [SN22.43](https://s.dhamma.gift/sn/sn22/index.html#sn22.43)
    **attadīpā**, bhikkhave, viharatha **attasaraṇā** **anaññasaraṇā**, **dhammadīpā** **dhammasaraṇā** **anaññasaraṇā**.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | attadīpā | | | | |
 | viharatha | | | | |
@@ -460,7 +460,7 @@
    te sāraṃ adhigacchanti,
    sammāsaṅkappe gocarā.[^15]
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | sāraṃ | | | | |
 | ca | | | | |

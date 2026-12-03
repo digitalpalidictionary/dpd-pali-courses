@@ -3,7 +3,7 @@
 1. [AN8.30](https://s.dhamma.gift/an/an8/index.html#an8.30)
    **nisajja** kho bhagavā bhikkhū āmantesi
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | nisajja | | | | |
 | kho | ind | emph | indeed | |
@@ -126,7 +126,7 @@
 | satimā | adj | m.n.s | m | |
 | vineyya | v | ger | removing / having removed | nii |
 | loke | n | [m.ac.pl](http://m.ac.pl) / m.l.s | worlds / in the world | |
-| abhijjhādomanassaṃ | n | m.ac.s | **wanting and unhappiness** | |
+| abhijjhādomanassaṃ | n | m.ac.s | **craving and displeasure** | |
 | |
 
 9. [UD45](https://s.dhamma.gift/kn/ud/index.html#ud5.5)
@@ -490,7 +490,7 @@
    pariyodapeyya attānaṃ,
    cittaklesehi paṇḍito.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | tatra | | | | |
 | abhiratiṃ | | | | |

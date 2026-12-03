@@ -8,10 +8,10 @@ Three otherwise common prefixes, **dur-** **su- nir-** as well as **sa- kā- kad
 
 | | | | |
 | --- | --- | --- | --- |
-| √man | to think | domanassa | mental suffering |
+| √man | to think | domanassa | displeasure |
 | √vac | to speak | dubbacana | harsh words, abuse |
 | √bal | to be strong | dubbala | frail, weak, feeble |
-| √var | to cover | dubbaṇṇa | ugly, discolored |
+| √var | to cover | dubbaṇṇa | ugly, discoloured |
 | √bhar | to support | dubbhara | difficult to support |
 | √bhikkh | to beg | dubbhikkha | famine |
 | √car | to act | duccarita | misconduct |

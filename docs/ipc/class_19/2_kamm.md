@@ -4,7 +4,7 @@
 
 (lit. kamma “object” + dhāraya “bearer”)
 
-**Kaccāyana (324, 339)**: dvipade tuly’ādhikaraṇe kammadhārayo.[^54]
+**Kaccāyana (324, 339)**: **dvipade tuly’ādhikaraṇe kammadhārayo.**[^54]
 
 Kammadhāraya compounds normally consist of two members in the **same case** which modify the meaning of each other. The resulting samāsa can be a **noun**, an **adjective** or an **adverb**.
 
@@ -74,7 +74,7 @@ Some of the above examples can be classified as *tappurisa* compounds.
 
 noun “is like” noun
 
-tathāgato sīho *viya* \> tathāgatasīha (Realised One like a lion \> lion-like Buddha)
+tathāgato sīho *viya* \> tathāgatasīha (Realised One like a lion \> lion-like Realised One)
 
 buddho nāgo *viya* \> buddhanāgo (Buddha Nāga-like)
 

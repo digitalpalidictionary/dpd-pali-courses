@@ -2,7 +2,7 @@
 
 “twin compounds” or “copulative compounds”
 
-**Kaccāyana (329, 357)**: nāmānaṃ samuccayo dvando.[^59]
+**Kaccāyana (329, 357)**: **nāmānaṃ samuccayo dvando.**[^59]
 
 This is the easiest type of compound, where two or more nouns, adjectives or adverbs are joined by **ca** and become one word.
 
@@ -51,7 +51,7 @@ tiṇa + kaṭṭha + sākhā + palāsa \> tiṇakaṭṭhasākhāpalās**aṃ**
 | ahorattaṃ | day and night |
 | anayabyasanaṃ | misfortune and disaster |
 | bhattavetanaṃ | food and wages |
-| dukkhadomanassaṃ | pain and distress |
+| dukkhadomanassaṃ | pain and displeasure |
 | hirottappaṃ | conscience and concern |
 | jarāmaraṇaṃ | old age and death |
 | jātarūparajataṃ | gold and silver |

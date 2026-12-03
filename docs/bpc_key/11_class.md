@@ -3,7 +3,7 @@
 1. [SN22.43](https://s.dhamma.gift/sn/sn22/index.html#sn22.43)
    **attadīpā**, bhikkhave, viharatha **attasaraṇā** **anaññasaraṇā**, **dhammadīpā** **dhammasaraṇā** **anaññasaraṇā**.
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | attadīpā | adj | masc.nom.pl | self-reliant (lit. own island) | |
 | viharatha | verb | imp.2nd.pl | you should dwell | √har 1 a (live) |
@@ -549,7 +549,7 @@
    te sāraṃ adhigacchanti,
    sammāsaṅkappe gocarā.[^8]
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | sāraṃ | adj | nt.acc.sg | essential | √sar 1 a (go, flow) |
 | ca | ind | conj | and | |

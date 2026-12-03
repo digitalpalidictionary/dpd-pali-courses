@@ -3,7 +3,7 @@
 1. [MN152](https://s.dhamma.gift/mn/mn152/index.html)
    jivhāya rasaṃ sāyitvā uppajjati manāpaṃ
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | jivhāya | noun | fem.instr.sg | by, with the tongue | |
 | rasaṃ | noun | masc.acc.sg | flavour, taste | |
@@ -19,12 +19,12 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he | |
-| tathāgataṃ | noun | masc.acc.sg | Such Become; Realised | |
+| tathāgataṃ | noun | masc.acc.sg | the Realised One | |
 | pūjeti | verb | pr.3rd.sg | he honours | √pūj 8 \*e (honour, venerate) |
 | paramāya | adj | fem.instr.sg | with highest | |
 | pūjāya | noun | fem.instr.sg | with veneration | √pūj 8 \*e (honour, venerate) |
 
-**He honours the Buddha with the highest veneration.**
+**He honours the Realised One with the highest veneration.**
 
 3. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
    assosuṃ mallā, bhagavā kusinārāyaṃ parinibbuto'ti
@@ -414,7 +414,7 @@
 1. [MN104](https://s.dhamma.gift/mn/mn104/index.html)
    ime ce tumhe cha sāraṇīye dhamme samādāya vatteyyātha, passatha no tumhe taṃ vacanapathaṃ, aṇuṃ vā thūlaṃ vā, yaṃ tumhe n'ādhivāseyyātha?
 
-| Pāli | POS | Grammar | English | Root |
+| Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | ime | pron | masc.acc.pl | these | |
 | ce | ind | cond | if | |

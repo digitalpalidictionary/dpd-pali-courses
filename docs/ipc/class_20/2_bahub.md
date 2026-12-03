@@ -270,4 +270,4 @@ aññapad’atthesu bahubbīhi.[^64][^65]
 
 [^64]: When the meaning is another word - *bahubbīhi*. (or) When the meaning of another (i.e. external) word (*ya*, *ima*, etc.) (is predominant) - it is called *bahubbīhi samāsa*.
 
-[^65]: Some grammatical sources recognize a complete *bahubbīhi* only when it is a noun.
+[^65]: Some grammatical sources recognise a complete *bahubbīhi* only when it is a noun.

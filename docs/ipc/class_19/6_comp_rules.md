@@ -10,7 +10,7 @@ missa + bhāva \> miss**ī**bhāva (mixed state = mixing)
 
 yāna + kata \> yān**ī**kata (made a vehicle = mastered)
 
-bahula + kata \> bahul**ī**kata (frequent made = practiced a lot)
+bahula + kata \> bahul**ī**kata (frequent made = practised a lot)
 
 4.  The long final **-ū, -ā, -ī** of masculine stems and of numerals get shortened to **-u, -a, -i**.
 

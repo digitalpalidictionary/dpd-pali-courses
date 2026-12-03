@@ -1,6 +1,6 @@
 # Present Tense (vattamānā)
 
-**Kaccāyana (414, 428)**: vattamānā paccuppanne.[^67]
+**Kaccāyana (414, 428)**: **vattamānā paccuppanne.**[^67]
 
 Please conjugate the word **gacchati** in the present tense active voice (*parassapada*).
 
