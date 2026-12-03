@@ -54,20 +54,20 @@ Three otherwise common prefixes, **dur-** **su- nir-** as well as **sa- kā- kad
 
 | | | | |
 | --- | --- | --- | --- |
-| kā | lavaṇa | kālavaṇa[^93] | pinch of salt |
+| kā | lavaṇa | kālavaṇa[^94] | pinch of salt |
 | kā | purisa | kāpurisa | evil man |
 | kad | ariya | kadariya | miserly, stingy |
 | kad | anna | kadanna | rotten food |
-| kad | asana | kadasana[^94] | little food |
+| kad | asana | kadasana[^95] | little food |
 | ku | √sad + ya | kosajja | laziness, inactivity |
 | ku | √kar + ta + ya | kukkucca | misbehaviour, remorse |
 | ku | magga | kummagga | wrong road, bad way |
 | ku | nadī | kunnadī | small stream |
 | ku | sobbha | kusobbha | small pool |
 
-[^93]: Not a textual example
-
 [^94]: Not a textual example
+
+[^95]: Not a textual example
 
 ## sa-
 

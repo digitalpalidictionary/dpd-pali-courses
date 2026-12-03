@@ -1,4 +1,4 @@
-# Summary of Parassapada & Attanopada Conjugations
+# Traditional Parassapada & Attanopada Conjugations
 
 From **Kaccāyana (423, 426)**:
 
@@ -18,7 +18,7 @@ From **Kaccāyana (423, 426)**:
 
 430, 373. **Kālātipatti**[^83] ssā ssaṃsu, sse ssatha, ssaṃ ssāmhā, ssatha ssisu, ssase ssavhe, ssiṃ ssāmhase.
 
-Here’s a large table of the full set of parassapada and attanopada verbal endings.
+Here’s a large table of the full set of parassapada and attanopada verbal endings as given in Kaccāyana.[^84]
 
 **Parassapada**
 
@@ -65,3 +65,5 @@ Here’s a large table of the full set of parassapada and attanopada verbal endi
 [^82]: The future.
 
 [^83]: The conditional.
+
+[^84]: Actual Pāḷi texts show more forms.

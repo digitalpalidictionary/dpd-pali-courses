@@ -9,5 +9,5 @@
 - [Perfect Past Tense (parokkhā)](7_perf.md)
 - [Imperfect Past Tense (hiyyattanī)](8_imperf.md)
 - [Aorist (ajjatanī)](9_aor.md)
-- [Summary of Parassapada & Attanopada Conjugations](10_sum.md)
+- [Traditional Parassapada & Attanopada Conjugations](10_sum.md)
 - [Homeless work](11_home_work.md)

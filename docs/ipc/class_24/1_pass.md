@@ -50,12 +50,12 @@ Passive Base + Verbal Ending \> Passive Verb
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| √dhar + \*e | to carry | iya | dh**ā**riya | dhāriyati[^95] | is carried |
+| √dhar + \*e | to carry | iya | dh**ā**riya | dhāriyati[^96] | is carried |
 | √pūj | to honour | iya | pūjiya | pūjiyati | is worshipped |
 | √cud | to accuse | iya | c**o**diya | codiyati | is accused |
 | √add | to afflict | iya | a**ṭṭ**iya | aṭṭiyati | is troubled |
 
-[^95]: These bases mostly exist in participle forms.
+[^96]: These bases mostly exist in participle forms.
 
 ## Root + īya
 

@@ -73,7 +73,7 @@
 - [Perfect Past Tense (parokkhā)](class_21/7_perf.md)
 - [Imperfect Past Tense (hiyyattanī)](class_21/8_imperf.md)
 - [Aorist (ajjatanī)](class_21/9_aor.md)
-- [Summary of Parassapada & Attanopada Conjugations](class_21/10_sum.md)
+- [Traditional Parassapada & Attanopada Conjugations](class_21/10_sum.md)
 
 ## [Class 22](class_22/index.md)
 - [Future Tense (bhavissantī)](class_22/1_fut.md)

@@ -14,7 +14,7 @@ These roots **end in a consonant** and the conjugational sign **-a-** is added d
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| √gam[^87] | a | **gaccha** | gacchati | goes |
+| √gam[^88] | a | **gaccha** | gacchati | goes |
 | √dis | a | **passa** | passati | sees |
 | √kam | a | kama | kamati | goes, enters |
 | √as | a | **as**, **sa** | atthi | is |
@@ -34,7 +34,7 @@ These roots **end in a consonant** and the conjugational sign **-a-** is added d
 | √labh | a | labha | labhati | gets |
 | √vis | a | visa | nivisati | settles down; lit. enters down |
 
-[^87]: All the roots that follow are in order from most common to least common
+[^88]: All the roots that follow are in order from most common to least common
 
 **Group 1.2**
 
@@ -137,12 +137,12 @@ There are few roots in this group, but some are very common.
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √gah | ṇhā | gaṇhā | gaṇhāti | grabs |
-| √tas | ṇhā | (taṇhā) | (taṇhāti)[^88] | thirsts |
+| √tas | ṇhā | (taṇhā) | (taṇhāti)[^89] | thirsts |
 | √us | ṇhā | (uṇhā) | (uṇhāti) | heats |
 
-## 7. tanādigaṇa (-o- *-yira-*)[^89]
+## 7. tanādigaṇa (-o- *-yira-*)[^90]
 
-[^88]: The forms in brackets are theoretical: they are not found as verbs. The sign ṇhā is only seen in words such as taṇhā (craving) and uṇha (hot).
+[^89]: The forms in brackets are theoretical: they are not found as verbs. The sign ṇhā is only seen in words such as taṇhā (craving) and uṇha (hot).
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -166,4 +166,4 @@ There are few roots in this group, but some are very common.
 | √dhar | aya | dhāraya | dhārayati | holds, keeps, carries |
 | √atth | aya | atthaya | patthayati | wishes, wants |
 
-[^89]: It’s in the traditional grammar books, but it’s actually a more passive form.
+[^90]: It’s in the traditional grammar books, but it’s actually a more passive form.

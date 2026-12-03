@@ -24,7 +24,7 @@ Let’s look at the aorist **reflexive** **voice** and **passive voice**.
 | | **sg** | **pl** |
 | 3 paṭhama | adad**ā** | adad**ū** |
 | 2 majjhima | adad**ise** | adad**ivhaṃ** |
-| 1 uttama | adad**aṃ** | adad**imhe** |
+| 1 uttama | adad**aṃ** | adad**imhe** / adad**imhase** |
 
 **Aorist Passive Attanopada “was cut (by oneself)”**
 **(√chid + ya \> chijja)**
@@ -34,7 +34,7 @@ Let’s look at the aorist **reflexive** **voice** and **passive voice**.
 | | **sg** | **pl** |
 | 3 paṭhama | *chijj**ā*** | *chijj**ū*** |
 | 2 majjhima | *chijj**ise*** | *chijj**ivhaṃ*** |
-| 1 uttama | *chijj**aṃ*** | *chijj**imhe*** |
+| 1 uttama | *chijj**aṃ*** | *chijj**imhe*** / *chijj**imhase*** |
 
 The Passive Aorist with Attanopada endings exists in theory. If you find an example of it, please let us know :)
 

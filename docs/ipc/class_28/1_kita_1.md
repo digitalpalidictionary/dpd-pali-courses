@@ -1,8 +1,8 @@
 # More Primary Derivatives
 
-In DPD there are more than 160 suffixes of primary derivatives that are used to form more than 9000 nouns, adjectives and participles.[^101]
+In DPD there are more than 160 suffixes of primary derivatives that are used to form more than 9000 nouns, adjectives and participles.[^102]
 
-[^101]: All counts on this page are from DPD. This data is relevant for the year 2026.
+[^102]: All counts on this page are from DPD. This data is relevant for the year 2026.
 
 The **first 18** account for **89%** of the words formed by *kita* suffixes, so these are the most important to know.
 
@@ -189,7 +189,7 @@ Suffix **ita** is most often used to form **past participles**, but is also used
 | | | | | |
 | --- | --- | --- | --- | --- |
 | dur √car | to act | **+ ita** | duccar**ita** | bad; immoral |
-| su √bhū | to be | **+ ita** | subhāv**ita**[^102] | well cultivated |
+| su √bhū | to be | **+ ita** | subhāv**ita**[^103] | well cultivated |
 
 ## nta
 
@@ -428,7 +428,7 @@ Suffix **aka** is used to form a large group of **masculine agent nouns** and a 
 | √bhikkh | to beg | **+ aka** | bhikkh**aka** | beggar |
 | √dā | to give | **+ aka** | dā**yaka** | donor |
 | √kass | to drag | **+ aka** | kass**aka** | farmer |
-| √nhā | to bathe | **+ aka** | nhāp**aka**[^103] | bath attendant |
+| √nhā | to bathe | **+ aka** | nhāp**aka**[^104] | bath attendant |
 | √pāl | to protect | **+ aka** | pāl**aka** | guard |
 | √pucch | to question | **+ aka** | pucch**aka** | questioner |
 | √raj | to dye | **+ aka** | raj**aka** | dyer, painter |
@@ -447,7 +447,7 @@ Suffix **aka** is used to form a large group of **masculine agent nouns** and a 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | vi √sajj | to let loose | **+ aka** | vissajj**aka** | distributing |
-| vi √dis | to see | **+ aka** | vipass**aka**[^104] | insightful |
+| vi √dis | to see | **+ aka** | vipass**aka**[^105] | insightful |
 
 ## ī
 
@@ -467,7 +467,7 @@ Suffix **ī** (Sanskrit -in) is used to form **agent adjectives** which are ofte
 | √jhā | to meditate | **+ ī** | jhā**yī** | meditator |
 | √sukh | to please | **+ ī** | sukh**ī** | happy one |
 | √gaves | to seek | **+ ī** | gaves**ī** | seeker |
-| √dus | to be corrupt | **+ ī** | dūs**ī**[^105] | corrupter |
+| √dus | to be corrupt | **+ ī** | dūs**ī**[^106] | corrupter |
 
 **+ ī feminine nouns**
 
@@ -578,7 +578,7 @@ Suffix **ā** is only used to form **feminine nouns**, many of them **abstract**
 | ā √rādh | to succeed | **+ anā** | ārādh**anā** | accomplishment |
 | ati √yāc | to beg | **+ anā** | atiyāc**anā** | asking too much |
 | pa √atth | to wish for | **+ anā** | patth**anā** | aspiration, intention, wish |
-| √ar | to move, attain | **+ anā** | app**anā**[^106] | absorption |
+| √ar | to move, attain | **+ anā** | app**anā**[^107] | absorption |
 
 ## \*ī
 
@@ -716,23 +716,23 @@ Suffix **i** is used to form a large group of **feminine and masculine nouns** a
 | √ādā | to take, seize | **+ tar** | ādā**tar** | taker, who takes |
 | √bhar | to support | **+ tar** | bhat**tar** | master, husband |
 | √bhid | to break, split | **+ tar** | bhet**tar** | breaker, divider |
-| √dis | to see | **+ tar** | dasse**tar**[^107] | guide |
+| √dis | to see | **+ tar** | dasse**tar**[^108] | guide |
 | √gam | to go | **+ tar** | gan**tar** | traveller, visitor |
-| √ghaṭ | to strike, kill | **+ tar** | ghāte**tar**[^108] | killer |
+| √ghaṭ | to strike, kill | **+ tar** | ghāte**tar**[^109] | killer |
 | √han | to smite, kill | **+ tar** | han**tar** | striker, killer |
 | ā √khā | to tell | **+ tar** | akkhā**tar** | speaker, who tells |
 | √man | to think | **+ tar** | man**tar** | thinker |
 
-[^102]: √bhū + \*e > bhāve
+[^103]: √bhū + \*e > bhāve
 
-[^103]: √nhā + \*āpe > nhāpe (caus)
+[^104]: √nhā + \*āpe > nhāpe (caus)
 
-[^104]: √dis + a > passa
+[^105]: √dis + a > passa
 
-[^105]: √dus + \*e > dūse (caus)
+[^106]: √dus + \*e > dūse (caus)
 
-[^106]: √ar + \*āpe > appe (caus)
+[^107]: √ar + \*āpe > appe (caus)
 
-[^107]: √dis + e > dise > dasse (caus, irreg)
+[^108]: √dis + e > dise > dasse (caus, irreg)
 
-[^108]: √ghaṭ + \*e > ghāte
+[^109]: √ghaṭ + \*e > ghāte

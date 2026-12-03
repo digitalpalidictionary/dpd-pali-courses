@@ -26,7 +26,7 @@ Let’s look at the present tense **reflexive** **voice** (*attanopada*) and **p
 | | **sg** | **pl** |
 | 3 paṭhama | hañña**te** | hañña**nte** / hañña**re** |
 | 2 majjhima | hañña**se** | hañña**vhe** |
-| 1 uttama | haññ**e** | haññ**āmhe** |
+| 1 uttama | haññ**e** | haññ**āmhe** / hañña**mhase** |
 
 [^67]: Present tense when present-time.
 

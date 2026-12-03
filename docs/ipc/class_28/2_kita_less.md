@@ -1,8 +1,8 @@
 # Less Frequent kita
 
-All counts on this page are from DPD.[^109]
+All counts on this page are from DPD.[^110]
 
-[^109]: This data is relevant for the year 2026.
+[^110]: This data is relevant for the year 2026.
 
 ## ya
 
