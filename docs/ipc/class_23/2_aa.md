@@ -1,6 +1,6 @@
 # ā-
 
-up to, upwards, towards, near to, at, **backwards**, away, all round, **intensely**, *until*, *as far as*[^91]
+up to, upwards, towards, near to, at, forward, ahead, **backwards**, away, all round, **intensely**, *until*, *as far as*[^91]
 
 | | | | |
 | --- | --- | --- | --- |

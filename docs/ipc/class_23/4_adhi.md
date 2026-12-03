@@ -1,6 +1,6 @@
 # adhi- ajjh-
 
-**over**, above, on, upon, at, to, in, great, superiority, excessively, completely, *regarding*, within; inside
+**over**, above, higher, on, upon, at, to, in, great, superiority, excessively, completely, *regarding*, within; inside
 
 | | | | |
 | --- | --- | --- | --- |

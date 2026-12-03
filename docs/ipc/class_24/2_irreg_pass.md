@@ -39,6 +39,8 @@
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
+| √dā | give | īya | d**īy**a | dīyati | is given |
+| √dā | give | īya | d**iyy**a | diyyati | is given |
 | √hā | decrease | īya | h**īy**a | hīyati | is decreased |
 | √hā | decrease | īya | h**iyy**a | hiyyati\* | is decreased |
 | √mar | die | īya | m**īy**a | mīyati | is killed, dies |
