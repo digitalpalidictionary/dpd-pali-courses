@@ -10,6 +10,6 @@
 
 | | |
 | --- | --- |
-| Duroiselle | Assimilation p20 |
-| Perniola | External Sandhi p285 |
-| Māgadhabhāsā (pāḷi) | Assimilation p37 |
+| Duroiselle | Assimilation (Chapter 3, para 51–102, p16–22) |
+| Perniola | External Sandhi (p285) |
+| Māgadhabhāsā (pāḷi) | Assimilation (p37) |

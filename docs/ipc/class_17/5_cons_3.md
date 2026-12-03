@@ -24,7 +24,7 @@ diṭṭhe sute sīlavate mute vā
 
 lokassa antaṃ samitāvi ñatvā,
 
-nāsiṃsat**ī** lokamimaṃ parañ’cā’ti.
+nāsiṃsat**ī** lokamimaṃ parañ'cā'ti.
 
 ([AN4.45](https://s.dhamma.gift/an/an4/index.html#an4.45))
 
@@ -42,7 +42,7 @@ saṃvaccharaṃ yajetha puññapekkho.
 
 ([DHP108](https://s.dhamma.gift/kn/dhp/index.html#dhp100))
 
-pūj’ārahe pūjayato, buddhe yadi v**a** sāvake.
+pūj'ārahe pūjayato, buddhe yadi v**a** sāvake.
 
 papañcasamatikkante, tiṇṇasokapariddave.
 

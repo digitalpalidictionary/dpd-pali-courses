@@ -101,14 +101,14 @@
 | |
 
 9. [VIN PAT PC 57](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
-   yo pana bhikkhu oren’addhamāsaṃ nahāy**eyya**, pācittiyaṃ
+   yo pana bhikkhu oren'addhamāsaṃ nahāy**eyya**, pācittiyaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yo | pron | | | |
 | pana | ind | | | |
 | bhikkhu | noun | | | |
-| oren’addhamāsaṃ | ind | adv | | |
+| oren'addhamāsaṃ | ind | adv | | |
 | nahāyeyya | | | | |
 | pācittiyaṃ | | nt.nom.sg | | |
 | |
@@ -128,12 +128,12 @@
 | |
 
 11. [DN10](https://s.dhamma.gift/dn/dn10/index.html)
-    te tāvataken’eva attamanā assu
+    te tāvataken'eva attamanā assu
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | te | | | | |
-| tāvataken’eva | | | | |
+| tāvataken'eva | | | | |
 | attamanā | | | | |
 | assu | | | | |
 | |
@@ -189,14 +189,14 @@
 | |
 
 16. [MN107](https://s.dhamma.gift/mn/mn107/index.html) (simpl)
-    abhijjhaṃ loke pajaheyyuṃ vigat’ābhijjhena cetasā vihareyyuṃ; abhijjhāya cittaṃ parisodheyyuṃ
+    abhijjhaṃ loke pajaheyyuṃ vigat'ābhijjhena cetasā vihareyyuṃ; abhijjhāya cittaṃ parisodheyyuṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | abhijjhaṃ | | | | |
 | loke | | | | |
 | pajaheyyuṃ | | | | |
-| vigat’ābhijjhena | adj | | | |
+| vigat'ābhijjhena | adj | | | |
 | cetasā | noun | masc.instr.sg | | |
 | vihareyyuṃ | | | | |
 | abhijjhāya | | | | |
@@ -258,23 +258,23 @@
 | |
 
 21. [MN131](https://s.dhamma.gift/mn/mn131/index.html)
-    atītaṃ n’ānvāgameyya,
+    atītaṃ n'ānvāgameyya,
     nappaṭikaṅkhe anāgataṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | atītaṃ | noun | | | |
-| n’ānvāgameyya | | | | |
+| n'ānvāgameyya | | | | |
 | nappaṭikaṅkhe | | | | |
 | anāgataṃ | noun | | | |
 | |
 
 22. [SN22.80](https://s.dhamma.gift/sn/sn22/index.html#sn22.80)
-    n’atthi taṃ kiñci lokasmiṃ yaṃ ahaṃ upādiyamāno na vajjavā assaṃ.
+    n'atthi taṃ kiñci lokasmiṃ yaṃ ahaṃ upādiyamāno na vajjavā assaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| n’atthi | | | | |
+| n'atthi | | | | |
 | taṃ | pron | masc.acc.sg | | |
 | kiñci | pron | masc.acc.sg | | |
 | lokasmiṃ | | | | |
@@ -382,7 +382,7 @@
 ## Class 7 Extra
 
 1. [MN104](https://s.dhamma.gift/mn/mn104/index.html)
-   ime ce tumhe cha sāraṇīye dhamme samādāya vatteyyātha, passatha no tumhe taṃ vacanapathaṃ, aṇuṃ vā thūlaṃ vā, yaṃ tumhe n’ādhivāseyyātha?
+   ime ce tumhe cha sāraṇīye dhamme samādāya vatteyyātha, passatha no tumhe taṃ vacanapathaṃ, aṇuṃ vā thūlaṃ vā, yaṃ tumhe n'ādhivāseyyātha?
 
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -402,11 +402,11 @@
 | vā | | | | |
 | thūlaṃ | adj | masc.acc.sg | | |
 | yaṃ | pron | masc.acc.sg | that which | |
-| n’ādhivāseyyātha | | | | |
+| n'ādhivāseyyātha | | | | |
 | |
 
 2. [AN7.23](https://s.dhamma.gift/an/an7/index.html#an7.23)
-   bhikkhave, bhikkhū paccattaṃ satiṃ upaṭṭhāpessanti: “kin’ti anāgatā ca pesalā sabrahmacārī āgaccheyyuṃ, āgatā ca pesalā sabrahmacārī phāsuṃ vihareyyuṃ?” iti
+   bhikkhave, bhikkhū paccattaṃ satiṃ upaṭṭhāpessanti: “kin'ti anāgatā ca pesalā sabrahmacārī āgaccheyyuṃ, āgatā ca pesalā sabrahmacārī phāsuṃ vihareyyuṃ?” iti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -415,7 +415,7 @@
 | paccattaṃ | ind | adv | | |
 | satiṃ | | | | |
 | upaṭṭhāpessanti | | | | |
-| kin’ti | ind | interr | how then? | |
+| kin'ti | ind | interr | how then? | |
 | anāgatā | pp | | | |
 | ca | | | | |
 | pesalā | adj | | | |

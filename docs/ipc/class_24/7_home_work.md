@@ -16,4 +16,4 @@
 
 | | |
 | --- | --- |
-| Duroiselle | Passive Voice (481-490) / Causative Verbs (491-497) |
+| Duroiselle | Passive Voice (para 481–490, p110–112) / Causative Verbs (para 491–497, p112–114) |

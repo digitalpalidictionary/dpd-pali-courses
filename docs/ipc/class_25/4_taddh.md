@@ -22,11 +22,11 @@ Traditional grammarians divide *taddhita* suffixes into a few categories
 
 1.  sāmañña (general)
 
-    1.  apacc’attha (offspring / lineage / ancestry / descent)
+    1.  apacc'attha (offspring / lineage / ancestry / descent)
 
-    2.  anek’attha (various meanings)
+    2.  anek'attha (various meanings)
 
-    3.  atthy’attha (possession)
+    3.  atthy'attha (possession)
 
     4.  saṅkhyā (numerical)
 

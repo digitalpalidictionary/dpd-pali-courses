@@ -8,7 +8,7 @@ In the grammar column of DPD you will often see the tag **comp vb**, for example
 | sacchikatvā | abs of sacchikaroti, comp vb | sacchi + katvā | having personally experienced |
 | etadavoca | aor, comp vb | etad + avoca | said this (to) |
 
-DPD defines it as: **compound verb** – when a verb is combined with another word(s) to form a single unit.
+DPD defines it as: **compound verb** — when a verb is combined with another word(s) to form a single unit.
 
 ## How It Differs From the Other Compounds
 

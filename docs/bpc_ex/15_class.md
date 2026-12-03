@@ -220,24 +220,24 @@ imehi kho, bhikkhave, pañcahi aṅgehi samannāgatā vācā subhāsitā hoti, n
 
 
 
-“‘sammādiṭṭhi sammādiṭṭhī’ti, bhante, vuccati. kittāvatā nu kho, bhante, sammādiṭṭhi hotī”ti?
+“‘sammādiṭṭhi sammādiṭṭhī'ti, bhante, vuccati. kittāvatā nu kho, bhante, sammādiṭṭhi hotī”ti?
 
 
 
-“dvayanissito khvāyaṃ (kho + ayaṃ), kaccāna, loko yebhuyyena — atthitañceva (atthitaṃ + ca + eva) natthitañca (n’atthitaṃ + ca). lokasamudayaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke n’atthitā sā na hoti. lokanirodhaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke atthitā sā na hoti. upayupādānābhinivesavinibandho khvāyaṃ (kho + ayaṃ), kaccāna, loko yebhuyyena. tañcāyaṃ (taṃ + ca + ayaṃ) upayupādānaṃ cetaso adhiṭṭhānaṃ abhinivesānusayaṃ (abhinivesa + anusayaṃ) na upeti na upādiyati nādhiṭṭhāti (na + adhiṭṭhāti) — ‘attā me’ti. ‘dukkhameva (dukkhaṃ + eva) uppajjamānaṃ uppajjati, dukkhaṃ nirujjhamānaṃ nirujjhatī’ti na kaṅkhati na vicikicchati aparapaccayā ñāṇamevassa (ñāṇaṃ + eva + assa) ettha hoti. ettāvatā kho, kaccāna, sammādiṭṭhi hoti.
+“dvayanissito khvāyaṃ (kho + ayaṃ), kaccāna, loko yebhuyyena — atthitañceva (atthitaṃ + ca + eva) natthitañca (n'atthitaṃ + ca). lokasamudayaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke n'atthitā sā na hoti. lokanirodhaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke atthitā sā na hoti. upayupādānābhinivesavinibandho khvāyaṃ (kho + ayaṃ), kaccāna, loko yebhuyyena. tañcāyaṃ (taṃ + ca + ayaṃ) upayupādānaṃ cetaso adhiṭṭhānaṃ abhinivesānusayaṃ (abhinivesa + anusayaṃ) na upeti na upādiyati nādhiṭṭhāti (na + adhiṭṭhāti) — ‘attā me'ti. ‘dukkhameva (dukkhaṃ + eva) uppajjamānaṃ uppajjati, dukkhaṃ nirujjhamānaṃ nirujjhatī'ti na kaṅkhati na vicikicchati aparapaccayā ñāṇamevassa (ñāṇaṃ + eva + assa) ettha hoti. ettāvatā kho, kaccāna, sammādiṭṭhi hoti.
 
 
 
-“‘sabbamatthī’ti (sabbaṃ + atthī’ti) kho, kaccāna, ayameko (ayaṃ + eko) anto. ‘sabbaṃ n’atthī’ti ayaṃ dutiyo anto. ete te, kaccāna, ubho ante anupagamma majjhena tathāgato dhammaṃ deseti.
+“‘sabbamatthī'ti (sabbaṃ + atthī'ti) kho, kaccāna, ayameko (ayaṃ + eko) anto. ‘sabbaṃ n'atthī'ti ayaṃ dutiyo anto. ete te, kaccāna, ubho ante anupagamma majjhena tathāgato dhammaṃ deseti.
 
 
 
-“‘sammādiṭṭhi sammādiṭṭhī’ti, bhante, vuccati. kittāvatā nu kho, bhante, sammādiṭṭhi hotī”ti?
+“‘sammādiṭṭhi sammādiṭṭhī'ti, bhante, vuccati. kittāvatā nu kho, bhante, sammādiṭṭhi hotī”ti?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | sammādiṭṭhi | | | | |
-| sammādiṭṭhī’ti | | | | |
+| sammādiṭṭhī'ti | | | | |
 | bhante | | | | |
 | vuccati | | | | |
 | kittāvatā | | | | |
@@ -248,7 +248,7 @@ imehi kho, bhikkhave, pañcahi aṅgehi samannāgatā vācā subhāsitā hoti, n
 | hoti”ti | | | | |
 | |
 
-dvayanissito kho ayaṃ, kaccāna, loko yebhuyyena — atthitaṃ ca eva n’atthitaṃ ca.
+dvayanissito kho ayaṃ, kaccāna, loko yebhuyyena — atthitaṃ ca eva n'atthitaṃ ca.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -261,11 +261,11 @@ dvayanissito kho ayaṃ, kaccāna, loko yebhuyyena — atthitaṃ ca eva n’att
 | atthitaṃ | | | | |
 | ca | | | | |
 | eva | | | | |
-| n’atthitaṃ | | | | |
+| n'atthitaṃ | | | | |
 | ca | | | | |
 | |
 
-lokasamudayaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke n’atthitā sā na hoti.
+lokasamudayaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke n'atthitā sā na hoti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -277,7 +277,7 @@ lokasamudayaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke
 | passato | | | | |
 | yā | | | | |
 | loke | | | | |
-| n’atthitā | | | | |
+| n'atthitā | | | | |
 | sā | | | | |
 | na | | | | |
 | hoti | | | | |
@@ -319,7 +319,7 @@ vinibandho
 | yebhuyyena | | | | |
 | |
 
-taṃ ca ayaṃ upayupādānaṃ cetaso adhiṭṭhānaṃ abhinives’ānusayaṃ na upeti na upādiyati n’ādhiṭṭhāti — ‘attā me’ti.
+taṃ ca ayaṃ upayupādānaṃ cetaso adhiṭṭhānaṃ abhinives'ānusayaṃ na upeti na upādiyati n'ādhiṭṭhāti — ‘attā me'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -347,10 +347,10 @@ na adhiṭṭhāti
 | | | | | |
 | --- | --- | --- | --- | --- |
 | attā | | | | |
-| me’ti | | | | |
+| me'ti | | | | |
 | |
 
-‘dukkhaṃ eva uppajjamānaṃ uppajjati, dukkhaṃ nirujjhamānaṃ nirujjhatī’ti na kaṅkhati na vicikicchati aparapaccayā ñāṇaṃ eva assa ettha hoti.
+‘dukkhaṃ eva uppajjamānaṃ uppajjati, dukkhaṃ nirujjhamānaṃ nirujjhatī'ti na kaṅkhati na vicikicchati aparapaccayā ñāṇaṃ eva assa ettha hoti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -360,7 +360,7 @@ na adhiṭṭhāti
 | uppajjati | | | | |
 | dukkhaṃ | | | | |
 | nirujjhamānaṃ | | | | |
-| nirujjhatī’ti | | | | |
+| nirujjhatī'ti | | | | |
 | na | | | | |
 | kaṅkhati | | | | |
 | na | | | | |
@@ -384,12 +384,12 @@ ettāvatā kho, kaccāna, sammādiṭṭhi hoti.
 | hoti | | | | |
 | |
 
-sabbaṃ atthī’ti kho, kaccāna, ayaṃ eko anto.
+sabbaṃ atthī'ti kho, kaccāna, ayaṃ eko anto.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | sabbaṃ | | | | |
-| atthī’ti | | | | |
+| atthī'ti | | | | |
 | kho | | | | |
 | kaccāna | | | | (name) |
 | ayaṃ | | | | |
@@ -397,12 +397,12 @@ sabbaṃ atthī’ti kho, kaccāna, ayaṃ eko anto.
 | anto | | | | |
 | |
 
-‘sabbaṃ n’atthī’ti ayaṃ dutiyo anto.
+‘sabbaṃ n'atthī'ti ayaṃ dutiyo anto.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | sabbaṃ | | | | |
-| n’atthī’ti | | | | |
+| n'atthī'ti | | | | |
 | ayaṃ | | | | |
 | dutiyo | | | | |
 | anto | | | | |

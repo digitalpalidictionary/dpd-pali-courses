@@ -47,7 +47,7 @@
 | |
 
 3. [MN86](https://s.dhamma.gift/mn/mn86/index.html)
-   atha kho āyasmā aṅgulimālo lohitena **gaḷantena** yena bhagavā ten’upasaṅkami
+   atha kho āyasmā aṅgulimālo lohitena **gaḷantena** yena bhagavā ten'upasaṅkami
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -118,7 +118,7 @@ yena bhagavā tena-upasaṅkami
 | |
 
 8.  [SN35.234](https://s.dhamma.gift/sn/sn35/index.html#sn35.234)
-   **so** evaṃ **asamanupassanto** na ca kiñci loke upādiyati, **anupādiyaṃ** na paritassati, **aparitassaṃ** paccattaññ’eva parinibbāyati
+   **so** evaṃ **asamanupassanto** na ca kiñci loke upādiyati, **anupādiyaṃ** na paritassati, **aparitassaṃ** paccattaññ'eva parinibbāyati
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -155,8 +155,8 @@ yena bhagavā tena-upasaṅkami
 | |
 
 10.  [MN118](https://s.dhamma.gift/mn/mn118/index.html)
-    dīghaṃ vā assasanto dīghaṃ assasāmī’ti pajānāti
-    dīghaṃ vā passasanto dīghaṃ passasāmī’ti pajānāti
+    dīghaṃ vā assasanto dīghaṃ assasāmī'ti pajānāti
+    dīghaṃ vā passasanto dīghaṃ passasāmī'ti pajānāti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -164,13 +164,13 @@ yena bhagavā tena-upasaṅkami
 | vā | | | | |
 | assasanto | | | | |
 | dīghaṃ | | | | |
-| assasāmī’ti | | | | |
+| assasāmī'ti | | | | |
 | pajānāti | | | | |
 | dīghaṃ | | | | |
 | vā | | | | |
 | passasanto | | | | |
 | dīghaṃ | | | | |
-| passasāmī’ti | | | | |
+| passasāmī'ti | | | | |
 | pajānāti | | | | |
 | |
 
@@ -261,7 +261,7 @@ yena bhagavā tena-upasaṅkami
 | |
 
 17.  [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
-    ‘etaṃ mama, eso ahaṃ asmi, eso me attā’ti? “no hi etaṃ, bhante”.
+    ‘etaṃ mama, eso ahaṃ asmi, eso me attā'ti? “no hi etaṃ, bhante”.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -272,7 +272,7 @@ yena bhagavā tena-upasaṅkami
 | asmi | | | | |
 | eso | | | | |
 | me | | | | |
-| attā’ti | | | | |
+| attā'ti | | | | |
 | no | | | | |
 | hi | ind | | | |
 | etaṃ | | | | |
@@ -361,7 +361,7 @@ yena bhagavā tena-upasaṅkami
 | |
 
 23.  [MN39](https://s.dhamma.gift/mn/mn39/index.html)
-    tassa evaṃ jānato evaṃ passato kām’āsavā api cittaṃ vimuccati
+    tassa evaṃ jānato evaṃ passato kām'āsavā api cittaṃ vimuccati
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -370,7 +370,7 @@ yena bhagavā tena-upasaṅkami
 | jānato | | | | |
 | evaṃ | | | | |
 | passato | | | | |
-| kām’āsavā | | | | |
+| kām'āsavā | | | | |
 | api | | | | |
 | cittaṃ | | | | |
 | vimuccati | | | | |
@@ -434,7 +434,7 @@ yena bhagavā tena-upasaṅkami
 | |
 
 27.  [VIN PAT SA 10](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4)
-    sametu āyasmā saṅghena, samaggo hi saṅgho, sammodamāno avivadamāno ek’uddeso, phāsu viharati
+    sametu āyasmā saṅghena, samaggo hi saṅgho, sammodamāno avivadamāno ek'uddeso, phāsu viharati
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -446,7 +446,7 @@ yena bhagavā tena-upasaṅkami
 | saṅgho | | | | |
 | sammodamāno | | | | |
 | avivadamāno | | | | |
-| ek’uddeso | adj | | | |
+| ek'uddeso | adj | | | |
 | phāsu | ind | adv | | |
 | viharati | | | | |
 | |
@@ -468,7 +468,7 @@ yena bhagavā tena-upasaṅkami
 | |
 
 29.  [VIN PAT PC 68](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
-    ye ime antarāyikā dhammā vuttā bhagavatā te paṭisevato n’ālaṃ antarāyāya
+    ye ime antarāyikā dhammā vuttā bhagavatā te paṭisevato n'ālaṃ antarāyāya
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -480,7 +480,7 @@ yena bhagavā tena-upasaṅkami
 | bhagavatā | | | | |
 | te | | | | |
 | paṭisevato | | | | |
-| n’ālaṃ | | | | |
+| n'ālaṃ | | | | |
 | antarāyāya | | | | |
 | |
 
@@ -579,13 +579,13 @@ yena bhagavā tena-upasaṅkami
 | |
 
 35.  [SN22.79](https://s.dhamma.gift/sn/sn22/index.html#sn22.79)
-    sabbe ete pañc’upādānakkhandhe anussaranti etesaṃ vā aññataraṃ.
+    sabbe ete pañc'upādānakkhandhe anussaranti etesaṃ vā aññataraṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | sabbe | | | | |
 | ete | | | | |
-| pañc’upādānakkhandhe | | | | |
+| pañc'upādānakkhandhe | | | | |
 | anussaranti | | | | |
 | etesaṃ | | | | |
 | vā | | | | |
@@ -595,7 +595,7 @@ yena bhagavā tena-upasaṅkami
 ## Class 10 Extra
 
 1. [MN10](https://s.dhamma.gift/mn/mn10/index.html)
-   idha, bhikkhave, bhikkhu **santaṃ** vā ajjhattaṃ kāmacchandaṃ, atthi me ajjhattaṃ kāmacchando’ti pajānāti
+   idha, bhikkhave, bhikkhu **santaṃ** vā ajjhattaṃ kāmacchandaṃ, atthi me ajjhattaṃ kāmacchando'ti pajānāti
 
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -607,7 +607,7 @@ yena bhagavā tena-upasaṅkami
 | “atthi | | | | |
 | me | | | | |
 | ajjhattaṃ | | | | |
-| kāmacchando’ti | | | | |
+| kāmacchando'ti | | | | |
 | pajānāti | | | | |
 | |
 
@@ -615,7 +615,7 @@ yena bhagavā tena-upasaṅkami
    bahū devā manussā ca,
    maṅgalāni acintayuṃ,
    **ākaṅkhamānā** sotthānaṃ,
-   brūhi maṅgalam’uttamaṃ
+   brūhi maṅgalam'uttamaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -633,7 +633,7 @@ yena bhagavā tena-upasaṅkami
 | |
 
 3. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
-   **tiṭṭhaṃ** **caraṃ** nisinno vā **sayāno** vā yāvatā’ssa vigatamiddho
+   **tiṭṭhaṃ** **caraṃ** nisinno vā **sayāno** vā yāvatā'ssa vigatamiddho
 
 | | | | | |
 | --- | --- | --- | --- | --- |

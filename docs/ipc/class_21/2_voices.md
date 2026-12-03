@@ -80,4 +80,4 @@ after death, he **himself** does not get happiness
 
 after death, he **gets** no happiness.
 
-Please note! The Reflexive Voice is also sometimes used **just for the sake of the meter** of the verse, so you must judge for yourself when to apply the reflexive meaning – sometimes it will not make sense!
+Please note! The Reflexive Voice is also sometimes used **just for the sake of the meter** of the verse, so you must judge for yourself when to apply the reflexive meaning — sometimes it will not make sense!

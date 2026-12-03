@@ -1,8 +1,8 @@
 # Possessives (atthyattha)
 
-Possessives are formed by taking a noun and adding a suffix at the end.[^17]
+Possessives are formed by taking a noun and adding a suffix at the end.[^16]
 
-[^17]: Traditional grammar counts -vant / -mant among the *atthyattha* (possession) secondary derivatives. English grammars often call these words **possessive adjectives**. The term *guṇanāma* is used for ordinary adjectives (see class 11).
+[^16]: Traditional grammar counts -vant / -mant among the *atthyattha* (possession) secondary derivatives. English grammars often call these words **possessive adjectives**. The term *guṇanāma* is used for ordinary adjectives (see class 11).
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ bandh**u** + **mant** \> bandhumant (one with relatives)
 
 When a possessive stands alone it **can** function as a noun.
 
-sā devatā **bhagavantaṃ** etad’avoca ([SN1.1](https://s.dhamma.gift/sn/sn1/index.html#sn1.1))
+sā devatā **bhagavantaṃ** etad'avoca ([SN1.1](https://s.dhamma.gift/sn/sn1/index.html#sn1.1))
 
 That deity said this to the **Blessed One**.
 
@@ -67,7 +67,7 @@ At which time, monks, the **thieves** are **powerful** …
 | 7.loc | bhagav**ati** / bhagav**ante** / bhagav**antamhi** / bhagav**antasmiṃ** | bhagav**antesu** |
 | 8.voc | bhagav**aṃ** / bhagav**a** / bhagav**ā** | bhagav**anto** / bhagav**antā** |
 
-bhagavā 4614[^18]
+bhagavā 4614[^17]
 
 bhagavantaṃ 2021
 
@@ -75,5 +75,5 @@ bhagavatā 1100
 
 bhagavato 1934
 
-[^18]: In the Mūla part of the 4 Nikāyas. This data is relevant for the year 2026.
+[^17]: In the Mūla part of the 4 Nikāyas.
 

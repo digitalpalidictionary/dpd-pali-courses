@@ -21,7 +21,7 @@
 | |
 
 2.  [MN20](https://s.dhamma.gift/mn/mn20/index.html) (simpl)
-   kiṃ nu kho ahaṃ **sīghaṃ** gacchāmi? yaṃnūnāhaṃ **saṇikaṃ** gaccheyyāmī’ti. so **saṇikaṃ** gaccheyya
+   kiṃ nu kho ahaṃ **sīghaṃ** gacchāmi? yaṃnūnāhaṃ **saṇikaṃ** gaccheyyāmī'ti. so **saṇikaṃ** gaccheyya
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -56,7 +56,7 @@
 **passive verbs:**
 
 4.  [AN10.176](https://s.dhamma.gift/an/an10/index.html#an10.176)
-   ime sattā **haññantu** vā **bajjhantu** vā **ucchijjantu** vā vinassantu vā mā vā ahesun’ti
+   ime sattā **haññantu** vā **bajjhantu** vā **ucchijjantu** vā vinassantu vā mā vā ahesun'ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -111,7 +111,7 @@
 | |
 
 7.  [MN2](https://s.dhamma.gift/mn/mn2/index.html)
-   assutavā puthujjano na **parimuccati** jātiyā …, na **parimuccati** dukkhasmā’ti vadāmi
+   assutavā puthujjano na **parimuccati** jātiyā …, na **parimuccati** dukkhasmā'ti vadāmi
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -152,7 +152,7 @@
 | |
 
 10.  [VIN PAT PC 73](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
-    taṃ ce bhikkhuṃ aññe bhikkhū jāneyyuṃ nisinnapubbaṃ iminā bhikkhunā dvattikkhattuṃ pātimokkhe uddissamāne, ko pana vādo bhiyyo’ti
+    taṃ ce bhikkhuṃ aññe bhikkhū jāneyyuṃ nisinnapubbaṃ iminā bhikkhunā dvattikkhattuṃ pātimokkhe uddissamāne, ko pana vādo bhiyyo'ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -171,7 +171,7 @@
 | ko | | | | |
 | pana | | | | |
 | vādo | | | | |
-| bhiyyo’ti | | | | |
+| bhiyyo'ti | | | | |
 | |
 
 11.  [MN105](https://s.dhamma.gift/mn/mn105/index.html)
@@ -194,7 +194,7 @@
 | |
 
 12.  [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
-    imasmiṃ ca pana veyyākaraṇasmiṃ bhaññamāne pañcavaggiyānaṃ bhikkhūnaṃ anupādāya āsavehi cittāni vimucciṃsū’ti.
+    imasmiṃ ca pana veyyākaraṇasmiṃ bhaññamāne pañcavaggiyānaṃ bhikkhūnaṃ anupādāya āsavehi cittāni vimucciṃsū'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -316,7 +316,7 @@
 ## Class 13 Extra
 
 1. [SNP37](https://s.dhamma.gift/kn/snp/index.html#snp3.11)
-   na munī gāmam’āgamma,
+   na munī gāmam'āgamma,
    kulesu **sahasā** care
 
 | Pāḷi | POS | Grammar | English | Root |
@@ -331,7 +331,7 @@
 | |
 
 2. APA 3 (simpl)
-   jahanti purimaṃ nāmaṃ, buddhaputtā’ti **ñāyanti**
+   jahanti purimaṃ nāmaṃ, buddhaputtā'ti **ñāyanti**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -568,7 +568,7 @@
 | tato | | | | |
 | tvaṃ | | | | |
 | bāhiya | | | | (name) |
-| n’eva | | | | |
+| n'eva | | | | |
 | idha | | | | |
 | na | | | | |
 | huraṃ | | | | |

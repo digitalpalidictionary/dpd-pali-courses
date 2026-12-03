@@ -1,4 +1,6 @@
-# *a (dyed with)
+# Taddhita Suffixes
+
+## \*a (dyed with)
 
 | | | | |
 | --- | --- | --- | --- |
@@ -13,10 +15,10 @@
 | jambu + nadī | + \*a | jamb**o**nad**a** | from Jambu River |
 | janapada | + \*a | j**ā**napad**a** | from countryside, rural |
 | magadha | + \*a | m**ā**gadh**a** | from Magadha |
-| nagara | + \*a | n**ā**gar**a** | from a city, citizen |
+| nagara | + \*a | n**ā**gar**a** | from city, citizen |
 | tila | + \*a | t**e**l**a** | from sesame seed, oil |
 | uras | + \*a | **o**ras**a** | from breast, natural |
-| vasudeva | + \*a | v**ā**sudev**a** | from God Vishnu |
+| vasudeva | + \*a | v**ā**sudev**a** | from Vasudeva; God Vishnu |
 
 ## \*a (related to, regarding, connected with)
 
@@ -24,8 +26,8 @@
 | --- | --- | --- | --- |
 | hima + anta | + \*a | h**e**mant**a** | related to cold end, winter |
 | kumāra | + \*a | k**o**mār**a** | related to youth, youthful |
-| sarīra | + \*a | s**ā**rīr**a** | related to the body, physical |
-| usabha | + \*a | **ā**sabh**a** | related to the head bull |
+| sarīra | + \*a | s**ā**rīr**a** | related to body, physical |
+| usabha | + \*a | **ā**sabh**a** | related to head bull |
 | vyaggha | + \*a | v**e**yaggh**a** | related to tigers |
 
 ## \*a (studying, knowing)
@@ -45,7 +47,7 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| kati | + \*yāyana | ka**ccāyana** | from family of Kati |
+| kati | + \*yāyana | k**accāyana** | from family of Kati |
 
 ## \*yāna (lineage of)
 
@@ -91,14 +93,13 @@ In traditional grammars, these fall under many categories, such as living-in, wo
 | sūkara | + \*ika | s**ū**kar**ika** | pig butcher |
 | suttanta | + \*ika | s**u**ttant**ika** | sutta student |
 | urabbha | + \*ika | **o**rabbh**ika** | sheep farmer |
-| vinaya | + \*ika | v**e**nay**ika** | vinaya student |
 
 ## \*ika (belonging to)
 
 | | | | |
 | --- | --- | --- | --- |
 | saṅgha | + \*ika | s**a**ṅgh**ika** | belonging to community |
-| puthujjana | + \*ika | p**o**thujjan**ika** | belonging to the ordinary man |
+| puthujjana | + \*ika | p**o**thujjan**ika** | belonging to ordinary man |
 
 ## \*ika (relating to)
 
@@ -143,11 +144,11 @@ In traditional grammars, these fall under many categories, such as living-in, wo
 | --- | --- | --- | --- |
 | vagga | + iya | vagg**iya** | belonging to group |
 | udara | + iya | udar**iya** | belonging to stomach |
-| tittha | + iya | titth**iya** | belonging to a sect |
+| tittha | + iya | titth**iya** | belonging to sect |
 | senā | + iya | sen**iya** | belonging to army |
 | sakyaputta | + iya | sakyaputt**iya** | related to son of the Sakyan |
 | manāpa | + iya | manāp**iya** | pleasant |
-| agāra | + iya | agār**iya** | belonging to a house |
+| agāra | + iya | agār**iya** | belonging to house |
 | loka | + iya | lok**iya** | worldly |
 | bodhipakkha | + iya | bodhipakkh**iya** | related to awakening |
 
@@ -170,7 +171,7 @@ In traditional grammars, these fall under many categories, such as living-in, wo
 
 | | | | |
 | --- | --- | --- | --- |
-| kosa | + \*eyya | k**o**s**eyya** | from a cocoon, silk |
+| kosa | + \*eyya | k**o**s**eyya** | from cocoon, silk |
 | bhaginī | + \*eyya | bh**ā**gin**eyya** | from sister, nephew |
 | gaṅgā | + \*eyya | g**a**ṅg**eyya** | from Ganges River |
 
@@ -231,7 +232,9 @@ In traditional grammars, these fall under many categories, such as living-in, wo
 | rūpiya | + maya | rūpiya**maya** | made of silver |
 | veḷuriya | + maya | veḷuriya**maya** | made of cat’s-eye |
 
-## tā (multitude of, collection of) feminine nouns
+## tā (multitude of, collection of)
+
+**feminine nouns**
 
 | | | | |
 | --- | --- | --- | --- |

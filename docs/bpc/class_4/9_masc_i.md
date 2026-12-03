@@ -1,6 +1,6 @@
 # Masculine Nouns Ending in -i
 
-There are about 400 of these nouns in the DPD[^12].
+There are about 400 of these nouns in the DPD.
 
 ## Declension of -i masc
 
@@ -17,5 +17,3 @@ There are about 400 of these nouns in the DPD[^12].
 
 e.g. samādhi, gahapati, muni, gāmaṇi, isi, suci, ñāti, pāṇi, sārathi, añjali, upadhi, kāsi
 
-
-[^12]: This data is relevant for the year 2026.

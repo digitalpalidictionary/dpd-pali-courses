@@ -10,5 +10,5 @@
 
 | | |
 | --- | --- |
-| Duroiselle | Chapter 10 Verbs (para 354–404) |
-| Perniola | Chapter 6 The Verb (p83–101) |
+| Duroiselle | Verbs (Chapter 10, para 354–404, p80–93) |
+| Perniola | The Verb (Chapter 6, p83–101) |

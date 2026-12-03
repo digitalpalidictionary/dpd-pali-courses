@@ -4,5 +4,5 @@
 - [Types of Nouns](2_nouns.md)
 - [Anubandha](3_anub.md)
 - [Secondary Derivatives (taddhita)](4_taddh.md)
-- [*a (dyed with)](5_taddh_2.md)
+- [Taddhita Suffixes](5_taddh_2.md)
 - [Homeless work](6_home_work.md)

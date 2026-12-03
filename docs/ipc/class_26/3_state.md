@@ -1,6 +1,8 @@
 # State of Being (bhāvataddhita)
 
-## tā (state of) abstract feminine nouns
+## tā (state of)
+
+**abstract feminine nouns**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -15,7 +17,9 @@
 | subhara | + tā | subhara**tā** | being easy to support |
 | suñña | + tā | suñña**tā** | emptiness |
 
-## tta (state of) abstract neuter nouns
+## tta (state of)
+
+**abstract neuter nouns**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -31,7 +35,9 @@
 | dvi | + tta | dvi**tta** | state of two, reduplication |
 | eka | + tta | eka**tta** | state of one, solitude |
 
-## tha (state of) abstract masculine nouns
+## tha (state of)
+
+**abstract masculine nouns**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -40,7 +46,9 @@
 | kilama | + tha | kilama**tha** | fatigue, tiredness |
 | sama | + tha | sama**tha** | stillness, peace |
 
-## iya (state of) abstract neuter nouns
+## iya (state of)
+
+**abstract neuter nouns**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -50,7 +58,9 @@
 | paviveka | + iya | pavivek**iya** | state of solitude |
 | thāvara | + iya | thāvar**iya** | stability, order |
 
-## \*ya (state of) abstract neuter nouns
+## \*ya (state of)
+
+**abstract neuter nouns**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -59,7 +69,7 @@
 | anaṇa | + \*ya | **ā**ṇaṇ**ya** | debt free state |
 | aroga | + \*ya | **ā**rog**ya** | healthy state, healthiness |
 | bahu + suta | + \*ya | b**ā**husa**cca** | well learned state |
-| brāhmaṇa | + \*ya | br**a**hma**ñña** | brahman state, celibacy |
+| brāhmaṇa | + \*ya | br**a**hma**ñña** | brahmin state, holy life |
 | bāla | + \*ya | bāl**ya** | foolishness |
 | dur + manas | + \*ya | d**o**mana**ssa** | bad mind state, displeasure |
 | dur + medha | + \*ya | d**u**mme**jjha** | stupid state, stupidity |
@@ -74,7 +84,9 @@
 | su + manas | + \*ya | s**o**mana**ssa** | good mind state, happiness |
 | tatha | + \*ya | ta**ccha** | true state, truth |
 
-## \*eyya (state of) abstract neuter nouns
+## \*eyya (state of)
+
+**abstract neuter nouns**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -92,9 +104,6 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| dvi | + \*a | dv**aya** | two state, duality |
 | garu | + \*a | g**ā**rav**a** | respected state, esteem |
 | sahas | + \*a | s**ā**has**a** | violent state, violence |
-| surata | + \*a | s**o**rat**a** | mild state, politeness |
-| tapas | + \*a | t**ā**pas**a** | austere state, ascetic |
-| ti | + \*a | t**aya** | three state, triad |
+| aniñja | + \*a | **ā**n**e**ñj**a** | immovable state, imperturbability |

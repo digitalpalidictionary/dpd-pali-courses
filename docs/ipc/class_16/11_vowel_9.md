@@ -18,7 +18,7 @@ and the next word starts with **e**,
 
 and **e** becomes **ri**
 
-**Kaccāyana (22, 28)**: **ev’ādissa ri pubbo ca rasso.**[^25]
+**Kaccāyana (22, 28)**: **ev'ādissa ri pubbo ca rasso.**[^25]
 
 **What is Possibility #9?**[^26]
 

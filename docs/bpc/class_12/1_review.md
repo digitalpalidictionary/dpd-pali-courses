@@ -13,6 +13,6 @@
 — [AN5.57](https://s.dhamma.gift/an/an5/index.html#an5.57)
 
 4.  yo sukhaṃ dukkhato adassi, dukkhaṃ adassi sallato.
-    adukkham’asukhaṃ santaṃ, adassi taṃ aniccato.
+    adukkham'asukhaṃ santaṃ, adassi taṃ aniccato.
 
 — [SN36.5](https://s.dhamma.gift/sn/sn36/index.html#sn36.5) (simpl)

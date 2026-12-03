@@ -189,4 +189,4 @@ Please learn this table by heart. Why?
 
 That’s just dictionary forms … not to mention adjectives and participles with the same declensions.
 
-[^3]: All the frequency data in this document was collected from DPD. Each unique word is counted once, even when the dictionary lists several meanings under separate entries. This data is relevant for the year 2026.
+[^3]: All the frequency data in this document was collected from DPD. Each unique word is counted once, even when the dictionary lists several meanings under separate entries. All DPD counts and frequency data in this course are relevant for the year 2026.

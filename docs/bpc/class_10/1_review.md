@@ -4,7 +4,7 @@
 
 — *[SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1) ratana sutta*
 
-2.  kacci nu kho ahaṃ suññ’āgāre abhiramāmi iti
+2.  kacci nu kho ahaṃ suññ'āgāre abhiramāmi iti
 
 — *[AN10.48](https://s.dhamma.gift/an/an10/index.html#an10.48) pabbajitābhiṇha sutta*
 

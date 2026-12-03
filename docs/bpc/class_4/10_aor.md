@@ -26,9 +26,9 @@ bhuñja + **i** \> bhuñj**i** (he ate, enjoyed)
 
 ā + mantaya + **i** \> āmantayi (he addressed)
 
-What would **another form** of this verb be?[^13]
+What would **another form** of this verb be?[^12]
 
-[^13]: āmantesi
+[^12]: āmantesi
 
 **Sometimes the aorist takes an augment of “a”**
 

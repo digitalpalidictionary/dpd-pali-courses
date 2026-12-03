@@ -36,7 +36,7 @@ bhagavatā sikkhāpade **paññāpiyamāne** bhikkhusaṅghe ([MN65](https://s.d
 | √his + \*e | hese | viheseti | he harasses; causes to hurt |
 | √his + \*e + iya | hesiya | vihesiyati | is caused to be harmed |
 
-app’eva nāma tumhehi akkosiyamānānaṃ paribhāsiyamānānaṃ **rosiyamānānaṃ** **vihesiyamānānaṃ** siyā cittassa aññathattaṃ ([MN50](https://s.dhamma.gift/mn/mn50/index.html) māratajjanīyasuttaṃ)
+app'eva nāma tumhehi akkosiyamānānaṃ paribhāsiyamānānaṃ **rosiyamānānaṃ** **vihesiyamānānaṃ** siyā cittassa aññathattaṃ ([MN50](https://s.dhamma.gift/mn/mn50/index.html) māratajjanīyasuttaṃ)
 
 Hopefully there would be a change of mind for (them) being verbally abused, insulted, annoyed (**being caused to be angry**) and troubled (**being caused to be harmed**) by you.
 
@@ -64,6 +64,14 @@ cattārome, bhikkhave, kālā sammā **bhāviyamānā** sammā anuparivattiyamā
 
 Monks, these four times **being** well **developed,** being well rotated, cause one to gradually reach the destruction of the effluents.
 
+## More Causative Passive Bases
+
+| | | | | | |
+| --- | --- | --- | --- | --- | --- |
+| √dhar | wear, hold, carry | \*e + iya | dh**ā**riya | dhāriyati[^104] | is carried |
+
+[^104]: These bases mostly exist in participle forms.
+
 ## Irregular Causative Passive Bases
 
 | | | | | | |
@@ -71,3 +79,4 @@ Monks, these four times **being** well **developed,** being well rotated, cause 
 | √ṭhā | stand | \*āpe + īya | ṭhapiyya | ṭhapiyyati | is set aside; lit. is caused to stand |
 | √sad | sink, sit, settle | \*āpe + īya | sīdāpīya | nisīdāpīyati | is caused to sit down |
 | √ñā | know | \*āpe + iya | ñapiya | paññapiyamāna | being taught; lit. being caused to be known |
+| √dis | see | \*e + iya | dassiya | sandassiyamāna | being taught; being instructed |

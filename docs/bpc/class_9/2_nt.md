@@ -1,8 +1,6 @@
 # Neuter Nouns
 
-These are very common, more than 10000 words in the current DPD database[^21].
-
-[^21]: This data is relevant for the year 2026.
+These are very common, more than 10000 words in the current DPD database.
 
 | | |
 | --- | --- |
@@ -89,9 +87,7 @@ These are very rare; there are only a few of them in the Tipiṭaka.
 
 ## Neuter Nouns Ending in -u
 
-These are less common, about 200 in the current DPD database[^22].
-
-[^22]: This data is relevant for the year 2026.
+These are less common, about 200 in the current DPD database.
 
 | | |
 | --- | --- |

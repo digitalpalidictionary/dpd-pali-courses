@@ -4,7 +4,7 @@ A few adverbs are used very much in the same way as the verbal prefixes, but the
 
 ## alaṃ-
 
-**fit for, suitable**
+**fit for**, suitable
 
 | | | | |
 | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ A few adverbs are used very much in the same way as the verbal prefixes, but the
 
 ## antara- antarā-
 
-**inside, between**
+**inside**, between
 
 | | | | |
 | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ A few adverbs are used very much in the same way as the verbal prefixes, but the
 
 ## āvi-
 
-**in full view, in sight, in view, manifestly, visibly**
+**in full view**, in sight, in view, manifestly, visibly
 
 | | | | |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ A few adverbs are used very much in the same way as the verbal prefixes, but the
 
 ## pātu- pātur-
 
-**in front, manifestly, evidently**
+**in front**, manifestly, evidently
 
 | | | | |
 | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ A few adverbs are used very much in the same way as the verbal prefixes, but the
 
 ## pura- puro-
 
-**in front, before, forward**
+**in front**, before, forward
 
 | | | | |
 | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ A few adverbs are used very much in the same way as the verbal prefixes, but the
 
 ## tiro- tero-
 
-**out of sight, across, beyond**
+**out of sight**, across, beyond
 
 | | | | |
 | --- | --- | --- | --- |
@@ -89,7 +89,7 @@ A few adverbs are used very much in the same way as the verbal prefixes, but the
 
 ## vinā-
 
-**without, devoid (of); apart from**
+**without**, devoid (of); apart from
 
 | | | | |
 | --- | --- | --- | --- |
@@ -98,9 +98,11 @@ A few adverbs are used very much in the same way as the verbal prefixes, but the
 
 [^93]: Not a textual example
 
-## sat-
+## Participle Used as a Prefix
 
-**being, existing, good, right**
+### sat-
+
+**being**, existing, good, right
 
 | | | | |
 | --- | --- | --- | --- |

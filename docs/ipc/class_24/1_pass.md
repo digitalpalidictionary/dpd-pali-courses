@@ -10,7 +10,7 @@ In what case is the object of the verb?
 
 In what case is the agent of a passive verb?
 
-dissati, bhikkhave, kāyassa ācayo’pi apacayo’pi ādānam’pi nikkhepanam’pi (purisena) ([SN12.61](https://s.dhamma.gift/sn/sn12/index.html#sn12.61) assutavāsuttaṃ)
+dissati, bhikkhave, kāyassa ācayo'pi apacayo'pi ādānam'pi nikkhepanam'pi (purisena) ([SN12.61](https://s.dhamma.gift/sn/sn12/index.html#sn12.61) assutavāsuttaṃ)
 
 Monks, increase and decrease, taking (food) and elimination is seen for this body (by the man).
 
@@ -24,13 +24,13 @@ What is the object?
 
 What is the agent?
 
-## How to form Passive Verbs
+## How to Form Passive Verbs
 
-1\. Root + ya \> Passive Base
+1. Root + ya \> Passive Base
 
-2\. Root + iya \> Passive Base
+2. Root + iya \> Passive Base
 
-3\. Root + īya \> Passive Base
+3. Root + īya \> Passive Base
 
 Passive Base + Verbal Ending \> Passive Verb
 
@@ -50,12 +50,9 @@ Passive Base + Verbal Ending \> Passive Verb
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| √dhar + \*e | to carry | iya | dh**ā**riya | dhāriyati[^96] | is carried |
 | √pūj | honour, venerate | iya | pūjiya | pūjiyati | is worshipped |
 | √cud | impel, accuse | iya | c**o**diya | codiyati | is accused |
 | √add | afflict | iya | a**ṭṭ**iya | aṭṭiyati | is troubled |
-
-[^96]: These bases mostly exist in participle forms.
 
 ## Root + īya
 
@@ -65,7 +62,7 @@ Passive Base + Verbal Ending \> Passive Verb
 | √jīr | grow old, decay | īya | jīrīya | jīrīyati | is aged |
 | √kar | do, make | īya | karīya | karīyati | is done |
 | √mah | venerate | īya | mahīya | mahīyati | is honoured |
-| √tur | hurt, be sick | īya | turīya | āturīyati | is hurt |
+| √tur | hurt, be sick | īya | turīya | āturīyati | becomes sick |
 | √add | afflict | īya | a**ṭṭ**īya | aṭṭīyati | is troubled |
 
 Please remember that these passive bases apply to all forms of the verb and even nouns.

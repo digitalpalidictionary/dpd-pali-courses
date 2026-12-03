@@ -54,9 +54,9 @@ kareyya \> ka**r**i**y**ā \> ka**y**i**r**ā (should do)
 
 4.  **Epenthesis** is the **insertion** of a letter in the middle of a word.
 
-śrī (sk) \> s**i**rī (f. good luck)
+śrī (sk) \> s**i**rī (fem. good luck)
 
-hrī (sk) \> h**i**rī (f. conscience)
+hrī (sk) \> h**i**rī (fem. conscience)
 
 √nhā + ta \> n**a**hāta (pp. bathed)
 

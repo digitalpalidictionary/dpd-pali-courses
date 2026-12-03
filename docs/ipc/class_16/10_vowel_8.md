@@ -10,7 +10,7 @@ This means:
 
 **y** may be inserted between two vowels
 
-**Kaccāyana (35, 34)**: **ya va ma da na ta ra lā c’āgamā.**[^23]
+**Kaccāyana (35, 34)**: **ya va ma da na ta ra lā c'āgamā.**[^23]
 
 **y (common)**
 
@@ -29,7 +29,7 @@ This means:
 | --- | --- | --- |
 | s**u** | **a**tthi | su**v**atthi |
 | (well) | there is | well-being |
-| kālass’ev**a** | **u**ṭṭhahanto | kālass’ev**a v**uṭṭhahanto |
+| kālass'ev**a** | **u**ṭṭhahanto | kālass'ev**a v**uṭṭhahanto |
 | early morning | rising | rising early |
 | s**u** | **u**ṭṭhita | su**v**uṭṭhita |
 | (good) | stood up | good wake up |

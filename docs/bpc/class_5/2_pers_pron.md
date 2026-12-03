@@ -14,9 +14,9 @@ The various declensions of *ahaṃ* “I” and *tvaṃ* “you” are extensive
 | 6.gen | mama / mayhaṃ / mamaṃ / **me** | amhaṃ / amhākaṃ / **no** |
 | 7.loc | mayi | amhesu |
 
-**Frequency[^14]**
+**Frequency[^13]**
 
-[^14]: In the Mūla part of the 4 Nikāyas. This data is relevant for the year 2026.
+[^13]: In the Mūla part of the 4 Nikāyas.
 
 | | | |
 | --- | --- | --- |
@@ -44,9 +44,9 @@ The various declensions of *ahaṃ* “I” and *tvaṃ* “you” are extensive
 | 6.gen | tava / tuyhaṃ / **te** | tumhaṃ / tumhākaṃ / **vo** |
 | 7.loc | tayi | tumhesu |
 
-**Frequency[^15]**
+**Frequency[^14]**
 
-[^15]: In the Mūla part of the 4 Nikāyas. This data is relevant for the year 2026.
+[^14]: In the Mūla part of the 4 Nikāyas.
 
 | | | |
 | --- | --- | --- |

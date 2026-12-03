@@ -28,7 +28,7 @@ Please note in many of the examples that follow just the **root** or **base** + 
 | √cud | \*e | c**o**de | + tabba | code**tabba** | to be accused |
 | √dis | \*e | d**e**se | + tabba | dese**tabba** | to be taught |
 | √dhar | \*e | dh**ā**re | + tabba | dhāre**tabba** | to be worn |
-| √gah | ṇhā | gahe | + tabba | gahe**tabba** | to be held |
+| √gah | ṇhā | gahe[^106] | + tabba | gahe**tabba** | to be held |
 
 What do you notice about all these words?
 
@@ -61,7 +61,7 @@ What do you notice about all these words?
 
 What do you notice about these words?
 
-## \*anīya (ptp) \~17
+## \*anīya (ptp)
 
 | | | | |
 | --- | --- | --- | --- |
@@ -69,7 +69,7 @@ What do you notice about these words?
 | √muh | + \*anīya | moh**anīya** | able to cause delusion |
 | √vid | + \*anīya | ved**anīya** | to be felt |
 
-## anīya (ptp) \~73
+## anīya (ptp)
 
 | | | | |
 | --- | --- | --- | --- |
@@ -78,7 +78,7 @@ What do you notice about these words?
 | √vac | + anīya | vac**anīya** | to be said |
 | √vajj | + anīya | vajj**anīya** | to be avoided |
 
-## \*aniya (ptp) \~3
+## \*aniya (ptp)
 
 | | | | |
 | --- | --- | --- | --- |
@@ -86,7 +86,7 @@ What do you notice about these words?
 | saṃ + √ghaṭ | + \*aniya | saṅghāt**aniya** | to be joined together |
 | √bhaj | + \*aniya | bhāj**aniya** | to be divided |
 
-## aniya (ptp) \~25
+## aniya (ptp)
 
 | | | | |
 | --- | --- | --- | --- |
@@ -94,7 +94,7 @@ What do you notice about these words?
 | √pūj | + aniya | pūj**aniya** | to be honoured |
 | √ṭhā | + aniya | ṭh**āniya** | to be stood |
 
-## aṇīya (ptp) \~28
+## aṇīya (ptp)
 
 | | | | |
 | --- | --- | --- | --- |
@@ -103,7 +103,7 @@ What do you notice about these words?
 | √tar | + aṇīya | tar**aṇīya** | to be crossed |
 | saṃ + √raj | + aṇīya | sār**aṇīya** | to be desired |
 
-## aṇiya (ptp) \~2
+## aṇiya (ptp)
 
 | | | | |
 | --- | --- | --- | --- |
@@ -169,3 +169,5 @@ After roots ending in vowels, \***ya** becomes **eyya**
 | √lajj | + itāya | lajj**itāya** | to be ashamed |
 | √ghaṭ + \*e | + tāya | ghāte**tāya** | to be caused to be slain |
 | na + √bhuj | + \*aneyya | abhoj**aneyya** | not to be eaten |
+
+[^106]: **gahe** is an irregular base of **√gah**.

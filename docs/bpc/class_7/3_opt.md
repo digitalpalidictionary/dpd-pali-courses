@@ -64,11 +64,11 @@ Very frequently used!
 
 Some examples:
 
-te tāvataken’eva attamanā **assu** ([DN10](https://s.dhamma.gift/dn/dn10/index.html))
+te tāvataken'eva attamanā **assu** ([DN10](https://s.dhamma.gift/dn/dn10/index.html))
 
 **They could be** pleased with just that much.
 
-evaṃrūpo **siyaṃ** anāgatam’addhānaṃ ([SN22.3](https://s.dhamma.gift/sn/sn22/index.html#sn22.3))
+evaṃrūpo **siyaṃ** anāgatam'addhānaṃ ([SN22.3](https://s.dhamma.gift/sn/sn22/index.html#sn22.3))
 
 **I could be** of such a form in the future.
 

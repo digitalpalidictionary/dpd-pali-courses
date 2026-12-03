@@ -16,7 +16,7 @@ together they become **ya**
 
 **Kaccāyana (21, 22)**: **ivaṇṇo yaṃ navā.**[^16]
 
-and (17) **yam’edantass’ādeso.**[^17]
+and (17) **yam'edantass'ādeso.**[^17]
 
 **i![](../../assets/images/arrow.png)a \> ya**
 

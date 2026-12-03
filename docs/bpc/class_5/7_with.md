@@ -16,8 +16,8 @@ Another preposition which is similarly used is “**saha**” which also has the
 
 aṭṭhi tac**ena** onaddhaṃ,
 
-**saha** vatth**ehi**[^16] sobhati. ([MN82](https://s.dhamma.gift/mn/mn82/index.html))
+**saha** vatth**ehi**[^15] sobhati. ([MN82](https://s.dhamma.gift/mn/mn82/index.html))
 
-[^16]: In another edition it occurs as vatth**ebhi**
+[^15]: In another edition it occurs as vatth**ebhi**
 
 A bone covered with skin; it looks beautiful with clothes.

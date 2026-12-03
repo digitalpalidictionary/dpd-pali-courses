@@ -1,6 +1,6 @@
 # Causative Verbs
 
-**Kaccāyana (438, 540)**: **dhātūhi ṇe ṇaya ṇāpe ṇāpayā kāritāni hetvatthe.**[^101]
+**Kaccāyana (438, 540)**: **dhātūhi ṇe ṇaya ṇāpe ṇāpayā kāritāni hetvatthe.**[^103]
 
 What does “ṇe” mean?
 
@@ -56,7 +56,7 @@ Please remember a whole family of related words can be built from one causal bas
 | pp | **bhāv**ita | developed |
 | ptp | **bhāve**tabba | should be developed |
 | inf | **bhāve**tuṃ | to develop |
-| f | **bhāv**anā | development |
+| fem | **bhāv**anā | development |
 | nt | **bhāv**itatta | developed state |
 
-[^101]: After roots, (there are) **ṇe**, **ṇaya**, **ṇāpe**, **ṇāpaya**, (called) causatives, when the meaning is cause.
+[^103]: After roots, (there are) **ṇe**, **ṇaya**, **ṇāpe**, **ṇāpaya**, (called) causatives, when the meaning is cause.

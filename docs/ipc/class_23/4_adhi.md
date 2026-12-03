@@ -4,11 +4,11 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| √gam | go | adhigacchati | attains, gets, discovers |
-| √gah | grasp | adhiggaṇhāti | possesses, owns |
-| √muc | release, free | adhimuccati | is intent on, fixes on |
+| √gam | go | adhigacchati | attains; gets; discovers |
+| √gah | grasp | adhiggaṇhāti | possesses; owns |
+| √muc | release, free | adhimuccati | is intent on; fixes on |
 | √sī | lie, sleep | adhiseti | lies flat on |
-| √ṭhā | stand | adhiṭṭhahati | resolves, determines |
-| √vas | live | adhivāsayati | endures, tolerates |
-| √is | wish for | ajjhesati | requests, invites |
+| √ṭhā | stand | adhiṭṭhahati | resolves; determines |
+| √vas | live | adhivāsayati | endures; tolerates |
+| √is | wish for | ajjhesati | requests; invites |
 | atta | self | ajjhattaṃ | internally |

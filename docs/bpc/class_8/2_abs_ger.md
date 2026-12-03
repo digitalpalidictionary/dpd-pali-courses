@@ -38,7 +38,7 @@ What are the **subordinate clauses**?
 
 Absolutives ending in **tvā** are very common and extensively used.
 
-7700 times in Vinaya[^19]
+7700 times in Vinaya[^18]
 
 1800 times in Dīgha Nikāya
 
@@ -50,7 +50,7 @@ Absolutives ending in **tvā** are very common and extensively used.
 
 5600 times in Khuddaka Nikāya
 
-[^19]: In the Mūla part of the Vinaya and Sutta Piṭaka. This data is relevant for the year 2026.
+[^18]: In the Mūla part of the Vinaya and Sutta Piṭaka.
 
 ## How to form pubbakiriyā
 
@@ -136,14 +136,14 @@ These forms mostly occur in poetry, often for metrical reasons, but occasionally
 
 | | **-tvāna** | **-tūna** | **-(i)yāna** |
 | --- | --- | --- | --- |
-| VIN[^20] | 41 | 0 | 0 |
+| VIN[^19] | 41 | 0 | 0 |
 | DN | 34 | 0 | 1 |
 | MN | 15 | 0 | 0 |
 | SN | 48 | 0 | 0 |
 | AN | 51 | 0 | 0 |
 | KN | \>1000 | 3 | 6 |
 
-[^20]: In the Mūla part of the Vinaya and Sutta Piṭaka. This data is relevant for the year 2026.
+[^19]: In the Mūla part of the Vinaya and Sutta Piṭaka.
 
 Examples: **disvāna; vatvāna; sutvāna; ovariyāna; akātūna**
 

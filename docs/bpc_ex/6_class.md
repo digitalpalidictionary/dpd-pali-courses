@@ -1,7 +1,7 @@
 # Class 6 Exercises
 
 1. [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
-   **bhagavā** **bhikkhū** āmantesi, **bhikkhavo**’ti.
+   **bhagavā** **bhikkhū** āmantesi, **bhikkhavo**'ti.
 
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@
 | |
 
 4. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
-   atha kho **āyasmato** ānandassa etad’ahosi[^11]
+   atha kho **āyasmato** ānandassa etad'ahosi[^11]
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -146,7 +146,7 @@ bhagavā tuṇhī ahosi.
 
 11. [SN1.1](https://s.dhamma.gift/sn/sn1/index.html#sn1.1)
 
-sā devatā bhagavantaṃ etad’avoca
+sā devatā bhagavantaṃ etad'avoca
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -199,13 +199,13 @@ yasmiṃ, bhikkhave, samaye corā balavanto honti..
 
 15. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
 
-upekkhako satimā sukhavihārī’ti
+upekkhako satimā sukhavihārī'ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | upekkhako | | | | |
 | satimā | | | | |
-| sukhavihārī’ti | | | | |
+| sukhavihārī'ti | | | | |
 | |
 
 16. [AN5.81](https://s.dhamma.gift/an/an5/index.html#an5.81)

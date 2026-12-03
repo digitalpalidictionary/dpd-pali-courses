@@ -4,11 +4,10 @@
 | --- | --- | --- | --- | --- | --- |
 | √jan | be born, produce | ya | janya \> jāya | jāyati | is born |
 | √kar | do, make | iya | kariya \> kayira | kayirati | is done |
-| √dis | see | iya | disiya \> dassiya | sandassiyamāna | being taught; being instructed |
 
 ## Roots ending in -ā change to -ī
 
-**Kaccāyana (502, 493)**: **yamhi dā dhā mā ṭhā hā pā maha-math’ādīnam’ī.**[^97]
+**Kaccāyana (502, 493)**: **yamhi dā dhā mā ṭhā hā pā maha-math'ādīnam'ī.**[^97]
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
@@ -27,7 +26,7 @@
 | √lu | cut, reap, mow | ya | l**ū**ya | lūyati | is reaped |
 | √su | hear | ya | s**ū**ya | sūyati | is heard |
 
-## Group 2 rudhādigaṇa roots sometimes keep their conjugational sign ṃa
+## Group 2 rudhādigaṇa roots sometimes keep their conjugational sign ṃa[^99]
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
@@ -35,8 +34,6 @@
 | √muc + ṃa | to free | īya | mu**ñ**cīya | muñcīyati\* | is freed |
 | √rudh + ṃa | to obstruct | īya | ru**n**dhīya | rundhīyati\* | is obstructed |
 | √yuj + ṃa | to yoke | iya | yu**ñ**jiya | samanuyuñjiyati\* | is cross-questioned |
-
-These bases (marked with \*) mostly exist in participle forms.
 
 ## Some passive verbs have two forms
 
@@ -55,13 +52,17 @@ These bases (marked with \*) mostly exist in participle forms.
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| √yaj | honour, sacrifice | ya | ijja | ijjati[^99] | is sacrificed |
+| √yaj | honour, sacrifice | ya | ijja | ijjati[^100] | is sacrificed |
 
 [^98]: Example from Kaccāyana
 
+[^99]: Bases marked with \* mostly exist in participle forms.
+
+[^102]: In **phuṭa** and **pabhuti** the change is **pha \> phu** and **bha \> bhu**.
+
 ## Some roots with va- change to vu- or u-
 
-**Kaccāyana (487, 478)**: **vaca vasa vah’ādīnam’ukāro vassa ye.**[^100]
+**Kaccāyana (487, 478)**: **vaca vasa vah'ādīnam'ukāro vassa ye.**[^101]
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
@@ -78,7 +79,7 @@ While on the topic, **va \> vu** is a very common phonetic change in Pāḷi, es
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √**va**c | say, speak | pp | **vu**tta | said, spoken |
-| √**va**ddh | grow, increase | f | **vu**ddhi | growth, increase |
+| √**va**ddh | grow, increase | fem | **vu**ddhi | growth, increase |
 | √**va**ḍḍh | grow, increase | adj | **vu**ḍḍha | old, senior |
 | √**va**p | sow, shave | pp | pa**vu**tta | cast off |
 | √**va**r | cover, dress, restrain | pp | saṃ**vu**ta | covered, restrained |
@@ -87,12 +88,12 @@ While on the topic, **va \> vu** is a very common phonetic change in Pāḷi, es
 | √**va**s | live | pp | vippa**vu**ttha | gone abroad |
 | √**va**s | live | pp | **vu**sita | lived, completed |
 | √**va**ss | rain | pp | **vu**ṭṭha | rained |
-| √**va**ss | rain | f | **vu**ṭṭhi | rain |
-| √**va**tt | be, proceed | f | **vu**tti | way of life |
+| √**va**ss | rain | fem | **vu**ṭṭhi | rain |
+| √**va**tt | be, proceed | fem | **vu**tti | way of life |
 | √**va**tt | be, proceed | adj | **vu**ttika | living (in comps) |
-| √**pha**r | suffuse, pervade | pp | **phu**ṭa | pervaded |
+| √**pha**r | suffuse, pervade | pp | **phu**ṭa[^102] | pervaded |
 | √**bha**r | carry, support | adj | pa**bhu**ti | beginning with |
 
-[^99]: Not a textual example
+[^100]: Not a textual example
 
-[^100]: Before **ya**, for (the roots) **vaca, vasa, vah** etc., (there is) the **u**-vowel (in place) of **va**.
+[^101]: Before **ya**, for (the roots) **vaca, vasa, vah** etc., (there is) the **u**-vowel (in place) of **va**.

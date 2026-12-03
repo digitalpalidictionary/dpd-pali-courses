@@ -6,7 +6,7 @@ the **ṃ** may be **transformed** into the nasal of the vagga to which that con
 
 e.g. kāla**ṃ** + **k**ata \> kāla**ṅ**kata
 
-**Kaccāyana (31, 49)**: **vagg’antaṃ vā vagge.**[^41]
+**Kaccāyana (31, 49)**: **vagg'antaṃ vā vagge.**[^41]
 
 Please take note of the nasal of each group:
 
@@ -74,4 +74,4 @@ ta**ṃ k**ammaṃ \> ta**ṃ** kammaṃ
 
 sa**ṃ k**hitta \> sa**ṃ**khitta
 
-[^42]: commentary example
+[^42]: Commentary example

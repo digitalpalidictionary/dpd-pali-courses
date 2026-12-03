@@ -279,11 +279,11 @@
 | okkanto | pp | masc.nom.sg | entered | |
 | sammattaniyāmaṃ | noun | masc.acc.sg | fixed correct course | |
 | sammatta- | noun | nt. | rightness | taddhita |
-| -niyāma | noun | masc. | fixed course; certainty | |
+| -niyāmaṃ | noun | masc.acc.sg | fixed course; certainty | |
 | sappurisabhūmiṃ | noun | fem.acc.sg | level of the honourable man | chaṭṭhī tappurisa |
 | sappurisānaṃ- | noun | masc.gen.pl | of honourable men | kammadhāraya |
 | sat-- | ind | | good; right; true | |
-| --purisa | noun | masc. | man | |
+| --purisānaṃ | noun | masc.gen.pl | of men | |
 | -bhūmiṃ | noun | fem. | plane; level; stage; sphere | |
 | okkanto | pp | masc.nom.sg | entered | |
 | vītivatto | pp | masc.nom.sg | transcended | |

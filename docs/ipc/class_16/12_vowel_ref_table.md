@@ -97,15 +97,15 @@ when **i** meets **u** the result can be **o**, but when **u** meets **i** the r
 
 ## Some Common Punctuation Related to Sandhi
 
-In many chanting books, **conjunction** of words is denoted with a **dash ( - )**, and **elision** is denoted with an **apostrophe ( ’ )**. This can make reading and pronunciation easier. Also note the use of the **ṁ**, **ṃ** or **ŋ**.
+In many chanting books, **conjunction** of words is denoted with a **dash ( - )**, and **elision** is denoted with an **apostrophe ( ' )**. This can make reading and pronunciation easier. Also note the use of the **ṁ**, **ṃ** or **ŋ**.
 
-karaṇīyam’attha-kusalena
+karaṇīyam'attha-kusalena
 
 yaṁ taṁ santaṁ padaṁ abhisamecca
 
 sakko ujū ca suhujū ca
 
-suvaco c’assa mudu an-atimānī
+suvaco c'assa mudu an-atimānī
 
 In most Roman script texts, a **macron** **( ¯ )** is used to denote all long vowels. In older texts, and in the **PTS** dictionary, when two vowels are joined to form a long vowel, they are denoted with **a circumflex ( \^ )** over the long vowel instead of a macron ( ¯ ). The circumflex means the long vowel is a result of sandhi.
 

@@ -12,14 +12,14 @@
 | anu + vi | √lok | look | anuviloketi | looks around |
 | pari + nī | √vā | blow, emit odour | parinibbāyati | is extinguished |
 | pati + ā | √gam | go | paccāgacchati | returns |
-| pati + anu | √bhū | be, become | paccanubhavati | enjoys, undergoes |
+| pati + anu | √bhū | be, become | paccanubhavati | enjoys; undergoes |
 | pati + saṃ | √har | carry | paṭisaṃharati | withdraws |
 | pati + saṃ | √vid | know, sense, feel | paṭisaṃvedayati | experiences |
 | pati + vi | √gam | go | paṭivigacchati | disappears |
 | saṃ + adhi | √gam | go | samadhigacchati | attains |
 | saṃ + anu | √dis | see | samanupassati | considers as |
 | saṃ + pa | √yuj | yoke, join | sampayojeti | quarrels |
-| saṃ + pati | √is | wish for | sampaṭicchati | accepts, receives |
+| saṃ + pati | √is | wish for | sampaṭicchati | accepts; receives |
 | saṃ + ud | √chid | cut, divide | samucchindati | eradicates |
 | upa + ni | √bandh | bind, tie | upanibandhati | ties down onto |
 | upa + pari | √ikkh | see, mark | upaparikkhati | investigates |

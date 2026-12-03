@@ -12,13 +12,13 @@ saṃ + ā + dhiya + te \> samādhiyate
 
 In theory passive voice with an **attanopada** verbal ending can be translated into English with a reflexive pronoun.
 
-cittaṃ samādhiya**te** – the mind becomes settled **by itself**.
+cittaṃ samādhiya**te** — the mind becomes settled **by itself**.
 
 But practically the meaning is the same.
 
-cittaṃ samādhiya**te** – the mind becomes settled.
+cittaṃ samādhiya**te** — the mind becomes settled.
 
-cittaṃ samādhiya**ti** – the mind becomes settled.
+cittaṃ samādhiya**ti** — the mind becomes settled.
 
 As usual with a few exceptions.
 
@@ -26,9 +26,9 @@ In Sanskrit, passive verbs **must** take the attanopada endings e.g.
 
 “is said to be; is called”:
 
-Pāḷi – vucca**ti**
+Pāḷi — vucca**ti**
 
-Sanskrit – ucya**te**
+Sanskrit — ucya**te**
 
 In Pāḷi this is more flexible and either **parassapada** or **attanopada** verbal endings can be used.
 

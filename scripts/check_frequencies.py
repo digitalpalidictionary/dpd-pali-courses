@@ -33,14 +33,16 @@ suffix s and pos p; ktotal(s) is the sum of kpos over the six POS (so a word wit
 counts twice, as in the course's method). All 45 ``## <suffix>`` sections of IPC class 28
 are ranked by ktotal (ties keep their current order): ranks 1-18 live in 1_kita_1.md, the
 rest in 2_kita_less.md. The POS table of each section, the ranking table and the two
-suffix lists of the first page are rebuilt from the counts; section text is otherwise moved
-verbatim and a content guard aborts the write if any other line would change.
+suffix lists of the first page (both plain, not bold) are rebuilt from the counts; section
+text is otherwise moved verbatim and a content guard aborts the write if any other line would change.
 
 Precision: exact; round10 (v+5)//10*10; round100 (v+50)//100*100; floor10; floor1000;
 pct(a, b) = (100*a + b//2)//b. A number after "about", "around" or "more than" is rounded.
 
-Footnotes: every data footnote ends with ``This data is relevant for the year YYYY.``;
-``--write`` sets YYYY to the current calendar year and renumbers footnotes.
+Year: only ``bpc/class_2/3_decl_nouns.md`` and ``ipc/class_21/8_imperf.md`` carry the sentence
+``All DPD counts and frequency data in this course are relevant for the year YYYY.`` (every
+other file must not have a "relevant for the year" sentence); ``--write`` sets YYYY to the
+current calendar year and renumbers footnotes.
 """
 
 import argparse
@@ -99,12 +101,15 @@ KITA_WHERE = (
 KITA1 = "ipc/class_28/1_kita_1.md"
 KITA2 = "ipc/class_28/2_kita_less.md"
 
-YEAR_RE = re.compile(r"This data is relevant for the year \d{4}\.")
+YEAR_FILES = ("bpc/class_2/3_decl_nouns.md", "ipc/class_21/8_imperf.md")
+YEAR_TEXT = "All DPD counts and frequency data in this course are relevant for the year"
+YEAR_RE = re.compile(re.escape(YEAR_TEXT) + r" \d{4}\.")
+STRAY_YEAR_RE = re.compile(r"relevant for the year \d{4}")
 TOTAL_RE = re.compile(r"^\| (\*\*)?total(\*\*)? \| (\*\*)?(?P<n>\d+)(\*\*)? \|$")
 POS_ROW_RE = re.compile(r"^\| (\*\*)?(?P<p>pp|prp|adj|masc|nt|fem)(\*\*)? \| \d+ \|$")
 SEP_RE = re.compile(r"^\| --- \| --- \|$")
 RANK_ROW_RE = re.compile(r"^\| \d+ \| \*\*\+ .+\*\* \| \d+ \|$")
-SUFFIX_INTRO = "Here are most of *kita* suffixes in DPD"
+SUFFIX_INTRO = "Here are most of the *kita* suffixes in DPD"
 
 
 # --------------------------------------------------------------------------- precision
@@ -293,14 +298,14 @@ def _build_claims() -> list[Claim]:
         Claim(
             "bpc/class_10/2_prp.md",
             "prp -āna",
-            r"DPD has only about (?P<n>\d+)\[\^",
+            r"DPD has only about (?P<n>\d+) of these",
             "PRP_ANA",
             "round10",
         ),
         Claim(
             "bpc/class_14/4_ptp.md",
             "ptp",
-            r"DPD has around (?P<n>\d+)\[\^\d+\] unique entries",
+            r"DPD has around (?P<n>\d+) unique entries",
             "PTP",
             "round100",
         ),
@@ -586,11 +591,8 @@ def update_pos_table(
     return head + table + [""] + sec[i:]
 
 
-def _sort_tokens(
-    line: str, key_of: dict[str, int] | None, kt: dict[str, int], bold: bool
-) -> str:
-    body = line[2:-2] if bold else line
-    tokens = body.split(" ")
+def _sort_tokens(line: str, key_of: dict[str, int] | None, kt: dict[str, int]) -> str:
+    tokens = line.split(" ")
     if key_of is not None:
         missing = [t for t in tokens if unesc(t) not in key_of]
         if missing:
@@ -598,8 +600,7 @@ def _sort_tokens(
         tokens.sort(key=lambda t: key_of[unesc(t)])
     else:
         tokens.sort(key=lambda t: -kt.get(unesc(t), 0))
-    out = " ".join(tokens)
-    return f"**{out}**" if bold else out
+    return " ".join(tokens)
 
 
 @dataclass
@@ -684,12 +685,10 @@ def _rebuild_preamble(
     if intro is None:
         raise ValueError("suffix list intro line not found")
     lists = [i for i in range(intro + 1, len(out)) if out[i].strip()][:2]
-    if len(lists) != 2 or not (
-        out[lists[0]].startswith("**") and out[lists[0]].endswith("**")
-    ):
+    if len(lists) != 2:
         raise ValueError("suffix lists not found after intro")
-    out[lists[0]] = _sort_tokens(out[lists[0]], rank_of, kt, True)
-    out[lists[1]] = _sort_tokens(out[lists[1]], None, kt, False)
+    out[lists[0]] = _sort_tokens(out[lists[0]], rank_of, kt)
+    out[lists[1]] = _sort_tokens(out[lists[1]], None, kt)
     return out
 
 
@@ -724,7 +723,7 @@ def guard_kita(old1: str, old2: str, new1: str, new2: str) -> list[str]:
 
 
 def rewrite_years(text: str, year: int) -> str:
-    return YEAR_RE.sub(f"This data is relevant for the year {year}.", text)
+    return YEAR_RE.sub(f"{YEAR_TEXT} {year}.", text)
 
 
 def current_year() -> int:
@@ -802,11 +801,16 @@ def process(
             out[KITA1], out[KITA2] = plan2.new1, plan2.new2
 
     for f in claim_files(claims):
+        if f not in YEAR_FILES:
+            if STRAY_YEAR_RE.search(out[f]):
+                res.errors.append(
+                    f"{f}: must not have a 'relevant for the year' sentence"
+                    f" (only {', '.join(YEAR_FILES)})"
+                )
+            continue
         found = YEAR_RE.findall(out[f])
         if not found:
-            res.errors.append(
-                f"{f}: no 'This data is relevant for the year YYYY.' sentence"
-            )
+            res.errors.append(f"{f}: no '{YEAR_TEXT} YYYY.' sentence")
             continue
         old_years = sorted({m[-5:-1] for m in found})
         status = "OK" if old_years == [str(year)] else "CHANGED"
@@ -863,7 +867,9 @@ def _kita_rows(
     res.rows.append(Row(KITA1, first, "kita ranking table", "-", "-", status))
     intro = next(i for i, ln in enumerate(old_pre) if SUFFIX_INTRO in ln)
     lists = [i for i in range(intro + 1, len(old_pre)) if old_pre[i].strip()][:2]
-    for label, i in zip(("kita suffix list (bold)", "kita suffix list (plain)"), lists):
+    for label, i in zip(
+        ("kita suffix list (ranked)", "kita suffix list (by count)"), lists
+    ):
         res.rows.append(
             Row(
                 KITA1,

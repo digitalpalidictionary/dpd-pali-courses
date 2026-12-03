@@ -4,9 +4,9 @@ Prefixes are attached to the beginning of nouns, verbs & adjectives. They can mo
 
 Traditional grammarians consider there to be three types of prefixes.
 
-**1. dhātv’atth’ānuvattaka**
+**1. dhātv'atth'ānuvattaka**
 
-(root – meaning – following along)
+(root — meaning — following along)
 
 These prefixes don’t change the meaning of the root at all.
 
@@ -16,9 +16,9 @@ bhāti (shines)
 
 **ā**bhāti (shines)
 
-**2. dhātv’atthabādhaka**
+**2. dhātv'atthabādhaka**
 
-(root – meaning – obstructing)
+(root — meaning — obstructing)
 
 These prefixes completely change or even reverse the meaning of the root.
 
@@ -28,9 +28,9 @@ rajjati (is attached)
 
 **vi**rajjati (is detached)
 
-**3. dhātv’atthavisesaka**
+**3. dhātv'atthavisesaka**
 
-(root – meaning – enhancer)
+(root — meaning — enhancer)
 
 These prefixes add some flavour and nuance to the meaning of the root.
 

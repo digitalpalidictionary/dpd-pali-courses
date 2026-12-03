@@ -8,7 +8,7 @@
 | 2nd | asi | you are | attha | you all are |
 | 1st | amhi / asmi | I am | amha / amhā / asma | we are |
 
-n’eso’ham’asmi
+n'eso'ham'asmi
 
 na + eso + ahaṃ + **asmi**
 

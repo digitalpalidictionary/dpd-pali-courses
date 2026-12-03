@@ -11,6 +11,6 @@
 
 | | |
 | --- | --- |
-| Duroiselle | Consonant Sandhi p12–14 / Niggahita Sandhi p14–15 |
-| Perniola | Consonant Sandhi p13–28 |
-| Māgadhabhāsā (pāḷi) | Consonant Sandhi p34 / Niggahita Sandhi p35 |
+| Duroiselle | Consonant Sandhi (para 29–36, p12–14) / Niggahita Sandhi (para 37–46, p14–15) |
+| Perniola | Consonant Sandhi (p13–28) |
+| Māgadhabhāsā (pāḷi) | Consonant Sandhi (p34) / Niggahita Sandhi (p35) |

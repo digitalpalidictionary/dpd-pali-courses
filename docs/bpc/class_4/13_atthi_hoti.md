@@ -27,11 +27,11 @@ In short: *atthi* says **that** something is there. *hoti* says **what** somethi
 
 ### Presence here and now
 
-‘**atthi** me ajjhattaṃ kāmacchando’ti pajānāti ([MN10](https://s.dhamma.gift/mn/mn10/index.html))
+‘**atthi** me ajjhattaṃ kāmacchando'ti pajānāti ([MN10](https://s.dhamma.gift/mn/mn10/index.html))
 
 He knows: “**There is** sensual desire in me.”
 
-‘**natthi** me ajjhattaṃ kāmacchando’ti pajānāti ([MN10](https://s.dhamma.gift/mn/mn10/index.html))
+‘**natthi** me ajjhattaṃ kāmacchando'ti pajānāti ([MN10](https://s.dhamma.gift/mn/mn10/index.html))
 
 He knows: “**There is no** sensual desire in me.”
 
@@ -91,7 +91,7 @@ At that time the wanderer Poṭṭhapāda **was** sitting together with a large 
 
 ## Both Verbs in One Sentence
 
-‘**atthi** kāyo’ti vā panassa sati paccupaṭṭhitā **hoti** ([MN10](https://s.dhamma.gift/mn/mn10/index.html))
+‘**atthi** kāyo'ti vā panassa sati paccupaṭṭhitā **hoti** ([MN10](https://s.dhamma.gift/mn/mn10/index.html))
 
 Or his mindfulness that “**there is** a body” **is** established.
 
@@ -119,15 +119,15 @@ The two roots also work together as one verb “to be”. √as has no future te
 
 One sutta names the three times with exactly these three words:
 
-yaṃ, bhikkhave, rūpaṃ atītaṃ niruddhaṃ vipariṇataṃ ‘**ahosī**’ti tassa saṅkhā ([SN22.62](https://s.dhamma.gift/sn/sn22/index.html#sn22.62))
+yaṃ, bhikkhave, rūpaṃ atītaṃ niruddhaṃ vipariṇataṃ ‘**ahosī**'ti tassa saṅkhā ([SN22.62](https://s.dhamma.gift/sn/sn22/index.html#sn22.62))
 
 Monks, form that is past, ceased and changed is called “**it was**”.
 
-yaṃ, bhikkhave, rūpaṃ jātaṃ pātubhūtaṃ, ‘**atthī**’ti tassa saṅkhā ([SN22.62](https://s.dhamma.gift/sn/sn22/index.html#sn22.62))
+yaṃ, bhikkhave, rūpaṃ jātaṃ pātubhūtaṃ, ‘**atthī**'ti tassa saṅkhā ([SN22.62](https://s.dhamma.gift/sn/sn22/index.html#sn22.62))
 
 Monks, form that is born and has appeared is called “**it is**”.
 
-yaṃ, bhikkhave, rūpaṃ ajātaṃ apātubhūtaṃ, ‘**bhavissatī**’ti tassa saṅkhā ([SN22.62](https://s.dhamma.gift/sn/sn22/index.html#sn22.62))
+yaṃ, bhikkhave, rūpaṃ ajātaṃ apātubhūtaṃ, ‘**bhavissatī**'ti tassa saṅkhā ([SN22.62](https://s.dhamma.gift/sn/sn22/index.html#sn22.62))
 
 Monks, form that is not born and has not appeared is called “**it will be**”.
 
@@ -143,7 +143,7 @@ The working rule describes what is usual. It is not a law, and no teaching shoul
 
 **There is** this world, **there is** another world.
 
-‘sabbaṃ **atthī**’ti kho, kaccāna, ayameko anto ([SN12.15](https://s.dhamma.gift/sn/sn12/index.html#sn12.15))
+‘sabbaṃ **atthī**'ti kho, kaccāna, ayameko anto ([SN12.15](https://s.dhamma.gift/sn/sn12/index.html#sn12.15))
 
 “Everything **exists**”: this, Kaccāna, is one extreme.
 
@@ -155,7 +155,7 @@ The working rule describes what is usual. It is not a law, and no teaching shoul
 
 **3. *hoti* is not only for ideas and general statements.** It also describes what is present right now, as in *sati paccupaṭṭhitā hoti* above.
 
-**4. In the first and second person √as is a simple “am” and “are”.** There is no sense of “there is” in *n’eso’ham’asmi*, “I am not this” (see [Irregular verb √as (be)](11_root_as.md)).
+**4. In the first and second person √as is a simple “am” and “are”.** There is no sense of “there is” in *n'eso'ham'asmi*, “I am not this” (see [Irregular verb √as (be)](11_root_as.md)).
 
 **5. *atthi* does not always follow the number of its subject.** “There are” should be *santi*, but *atthi* is often used with a plural subject, as in *puttā matthi* above.
 

@@ -83,9 +83,7 @@ There are 3 ways to form present participles.
 
 **Present participles ending in -āna**
 
-DPD has only about 40[^24] of these so far, mostly in the verses of the Dhammapada and Sutta Nipāta.
-
-[^24]: This data is relevant for the year 2026.
+DPD has only about 40 of these so far, mostly in the verses of the Dhammapada and Sutta Nipāta.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -186,7 +184,7 @@ What do you notice?
 
 One thing to notice about present participles is the fact that they are verbs. Like other verbs, they can take an object in the accusative case.
 
-**abhippamodayaṃ** **cittaṃ** assasissāmī’ti sikkhati, **abhippamodayaṃ** **cittaṃ** passasissāmī’ti sikkhati.
+**abhippamodayaṃ** **cittaṃ** assasissāmī'ti sikkhati, **abhippamodayaṃ** **cittaṃ** passasissāmī'ti sikkhati.
 
 “I will breathe in **gladdening** the **mind**” he trains,
 

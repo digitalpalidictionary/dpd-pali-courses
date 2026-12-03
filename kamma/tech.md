@@ -50,7 +50,7 @@ The six English course folders hold plain Markdown only: no raw `<br>` and no kr
 - **Unique-words rule:** a DPD count is distinct `clean(lemma_1)` over rows with `meaning_1 != ''` (`clean` strips the homonym number); roots are counted directly.
 - **Corpus counts:** exact-form counts from `cst_file_freq.json` over the Mūla files of a section (`NIK4`, `VIN`, `DN`…`KN`); absolutive counts keep only forms that are DPD `abs`/`ger` headwords.
 - **Kita (IPC class 28):** primary-derivative rows only (`suffix`, `root_key`, one-line `construction`, six POS); a section total is the sum of its POS rows. `--write` ranks all 45 sections, keeps the top 18 on `1_kita_1.md`, and gives every section the same POS table with a bold total row (adding it where missing), and rebuilds the ranking table and the suffix lists; a content guard aborts if any other line would change.
-- **Year footnotes:** every data footnote ends with `This data is relevant for the year YYYY.`; `--write` sets the current year and renumbers footnotes.
+- **Year footnotes:** only `docs/bpc/class_2/3_decl_nouns.md` and `docs/ipc/class_21/8_imperf.md` carry `All DPD counts and frequency data in this course are relevant for the year YYYY.`; `--write` sets the current year there and renumbers footnotes.
 
 ## Resources
 - Original course materials from Google Docs (as reference).

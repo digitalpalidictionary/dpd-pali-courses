@@ -22,9 +22,9 @@
 
 mahāsuññate sutte majjhimanikāye:
 
-> kathañcānanda, satthāraṃ sāvakā mittavatāya samudācaranti, no sapattavatāya? idhānanda, satthā sāvakānaṃ dhammaṃ deseti anukampako hitesī anukampaṃ upādāya — ‘idaṃ vo hitāya, idaṃ vo sukhāyā’ti. tassa sāvakā sussūsanti, sotaṃ odahanti, aññā cittaṃ upaṭṭhapenti, na ca vokkamma satthusāsanā vattanti. evaṃ kho, ānanda, satthāraṃ sāvakā mittavatāya samudācaranti, no sapattavatāya.
+> kathañcānanda, satthāraṃ sāvakā mittavatāya samudācaranti, no sapattavatāya? idhānanda, satthā sāvakānaṃ dhammaṃ deseti anukampako hitesī anukampaṃ upādāya — ‘idaṃ vo hitāya, idaṃ vo sukhāyā'ti. tassa sāvakā sussūsanti, sotaṃ odahanti, aññā cittaṃ upaṭṭhapenti, na ca vokkamma satthusāsanā vattanti. evaṃ kho, ānanda, satthāraṃ sāvakā mittavatāya samudācaranti, no sapattavatāya.
 
-att’atthaṃ ca par’atthaṃ ca sampassamānā mayaṃ hitesikuṭiyā sāsanarakkhe sabbesaṃ sattānaṃ hitesī anukampakā anukampaṃ upādāya appamādena sampādema!
+att'atthaṃ ca par'atthaṃ ca sampassamānā mayaṃ hitesikuṭiyā sāsanarakkhe sabbesaṃ sattānaṃ hitesī anukampakā anukampaṃ upādāya appamādena sampādema!
 
 —
 

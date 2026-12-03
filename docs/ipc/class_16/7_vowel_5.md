@@ -22,7 +22,7 @@ and the next word starts with **i**,
 
 together they become **e**
 
-**Kaccāyana (14, 16)**: **kvac’āsavaṇṇaṃ lutte.**[^13]
+**Kaccāyana (14, 16)**: **kvac'āsavaṇṇaṃ lutte.**[^13]
 
 **a![](../../assets/images/arrow.png)i \> e**
 

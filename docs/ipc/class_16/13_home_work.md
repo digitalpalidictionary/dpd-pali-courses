@@ -6,7 +6,7 @@
 4.  Learn the sandhi using Anki Deck “Grammar Pāli Class”
 5.  Learn roots and try to understand phonetic changes using any of the available decks.
 
-## How to do the Homeless work
+## How to Do the Homeless Work
 
 1.  Find the suttas in DPR and use the translations available there to help you. Also use Buddha’s Words or SuttaCentral
 
@@ -18,20 +18,20 @@
     | --- | --- | --- | --- |
     | nāhaṃ | sandhi | | I not |
     | **na-** | ind | neg | not[^27] |
-    | **-ahaṃ** | pn | 1.n.s | I |
-    | bhikkhave | n | m.v.pl | monks |
-    | aññaṃ | pron | m.ac.s | other |
+    | **-ahaṃ** | pn | 1st.nom.sg | I |
+    | bhikkhave | n | masc.voc.pl | monks |
+    | aññaṃ | pron | masc.acc.sg | other |
     | ekadhammampi | sandhi | | even one single thing |
-    | **ekadhammaṃ-** | n | m.ac.s | one single thing |
+    | **ekadhammaṃ-** | n | masc.acc.sg | one single thing |
     | **-api** | ind | emph | even |
-    | samanupassāmi | v | pr.1.s | I see |
-    | yaṃ | pron | nt.n.s | which |
+    | samanupassāmi | v | pr.1st.sg | I see |
+    | yaṃ | pron | nt.nom.sg | which |
     | evaṃ | ind | adv | so |
-    | lahuparivattaṃ | adj | nt.n.s | quickly changing |
+    | lahuparivattaṃ | adj | nt.nom.sg | quickly changing |
     | yathayidaṃ | sandhi | | such as this |
     | **yathā-** | ind | adv | as |
-    | **-idaṃ** | pron | nt.n.s | this |
-    | cittaṃ | n | nt.n.s | mind |
+    | **-idaṃ** | pron | nt.nom.sg | this |
+    | cittaṃ | n | nt.nom.sg | mind |
 
     **I do not see, monks, even one other thing that changes so quickly as the mind.**
 
@@ -43,8 +43,8 @@
 
 | | |
 | --- | --- |
-| Duroiselle | Vowel Sandhi p6-12 |
-| Perniola | Vowel Sandhi p7-12 |
-| Māgadhabhāsā (pāḷi) | Vowel Sandhi p31 |
+| Duroiselle | Vowel Sandhi (para 17–27, p7–11) |
+| Perniola | Vowel Sandhi (p7–12) |
+| Māgadhabhāsā (pāḷi) | Vowel Sandhi (p31) |
 
 [^27]: This can be none after the sentences, because the exercise document does not include a space after the actual sandhi, but it does have an empty space after each sentence. This is done to prevent giving students hints about where the sandhi occurs.

@@ -1,6 +1,6 @@
 # Conditional Tense (kālātipatti)
 
-**Kaccāyana (422, 475)**: **kriy’ātipanne’tīte kālātipatti.**[^86]
+**Kaccāyana (422, 475)**: **kriy'ātipanne'tīte kālātipatti.**[^86]
 
 “The Conditional[^87], expressing future time relatively to something that is past, and an action unable to be performed on account of some difficulty in the way of its execution.” (Charles Duroiselle)
 

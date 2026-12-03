@@ -6,7 +6,7 @@
 
 67% of roots in Pāḷi (around 500) [^9] belong to the first root group.
 
-[^9]: Statistical numbers are based on DPD root analysis. This data is relevant for the year 2026.
+[^9]: Statistical numbers are based on DPD root analysis.
 
 √gam (go) √ṭhā (stand)
 

@@ -10,7 +10,7 @@ e.g. **yāva**. ind, prep. as long as, as far as
 
 2.  The second member is generally a **noun** or **adjective**
 
-e.g. **jīva**. m. life
+e.g. **jīva**. masc. life
 
 3.  The resulting compound is most commonly an **adverb with an accusative ending**.
 

@@ -11,4 +11,4 @@
 
 | | |
 | --- | --- |
-| Duroiselle | Primary Derivatives (574-578) |
+| Duroiselle | Primary Derivatives (para 575–578, p141–145) |

@@ -28,7 +28,7 @@ When used together with other nouns, they agree with the noun in **gender**, **c
 | asmā lokā | masc.abl.sg | from this world |
 | amukasmiṃ gāme | masc.loc.sg | in such and such a village |
 | etassa bhāsitassa | nt.gen.sg | of this speech |
-| etaṃ cakkhu’ndriyaṃ | nt.acc.sg | this faculty of sight |
+| etaṃ cakkhu'ndriyaṃ | nt.acc.sg | this faculty of sight |
 
 ## ta “he, that” masculine
 
@@ -257,7 +257,7 @@ The good news is that all the rest of the pronouns follow the same declension pa
 | ime | these |
 | asu | so and so |
 | sabbo | all, every |
-| ubho[^25] | both |
+| ubho[^21] | both |
 | kati | how many? |
 | yo | whoever |
 | ko | who? which? |
@@ -272,4 +272,4 @@ The good news is that all the rest of the pronouns follow the same declension pa
 | aparo | the next, the following |
 | kiṃ | what? which? |
 
-[^25]: It is always plural but often agrees with nouns in singular.
+[^21]: It is always plural but often agrees with nouns in singular.

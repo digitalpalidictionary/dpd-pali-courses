@@ -74,7 +74,7 @@ What part of speech is **paṃsukūlaṃ**?
 
 sobhati **paṃsukūlena**,
 
-sīho’va giri-gabbhare. ([TH261](https://s.dhamma.gift/kn/thag/index.html#thag18.1))
+sīho'va giri-gabbhare. ([TH261](https://s.dhamma.gift/kn/thag/index.html#thag18.1))
 
 How would you translate this?
 
@@ -122,55 +122,55 @@ What type of compound is this?[^63]
 
 Similarly …
 
-ādittasīso – (a man) whose head is on fire
+ādittasīso — (a man) whose head is on fire
 
-aññatitthiyo – (an ascetic) who belongs to another religion
+aññatitthiyo — (an ascetic) who belongs to another religion
 
-chinnapapañco – (a person) who has cut mental proliferation
+chinnapapañco — (a person) who has cut mental proliferation
 
-chinnasoto – (an arahant) who has cut the stream (of craving)
+chinnasoto — (an arahant) who has cut the stream (of craving)
 
-dassanasampanno – (a meditator) who has vision
+dassanasampanno — (a meditator) who has vision
 
-dhammadharo – (a monk) who bears the teaching
+dhammadharo — (a monk) who bears the teaching
 
-katapuñño – (a person) who has made merit
+katapuñño — (a person) who has made merit
 
 2.  Using the prefix **sa- (with)**
 
-sahirañño – (a man) who has gold
+sahirañño — (a man) who has gold
 
-satiṇakaṭṭhodakaṃ – (a country) having grass, wood and water
+satiṇakaṭṭhodakaṃ — (a country) having grass, wood and water
 
-sadevamanussaṃ – (population) with gods and men
+sadevamanussaṃ — (population) with gods and men
 
-sadhano – (a man) with wealth
+sadhano — (a man) with wealth
 
-sadosaṃ – (a mind) with hatred
+sadosaṃ — (a mind) with hatred
 
-samoho – (a person) with delusion
+samoho — (a person) with delusion
 
-sakiñcano – (a person) who has possessions
+sakiñcano — (a person) who has possessions
 
-sappabhāsaṃ – (a mind) which is radiant
+sappabhāsaṃ — (a mind) which is radiant
 
 3.  The opposite of **sa-** is **a-** (without).
 
-adhano – (a person) without wealth
+adhano — (a person) without wealth
 
-arogo – (a person) without disease
+arogo — (a person) without disease
 
-averaṃ – (one) without hatred
+averaṃ — (one) without hatred
 
-acelo – (a person) without cloth
+acelo — (a person) without cloth
 
-aparisesaṃ – (something) without remainder
+aparisesaṃ — (something) without remainder
 
-anaṅgaṇo – (a man) without stains
+anaṅgaṇo — (a man) without stains
 
-avitakkaṃ – (state) free from thinking
+avitakkaṃ — (state) free from thinking
 
-avicāraṃ – (state) free from investigation
+avicāraṃ — (state) free from investigation
 
 4.  Sometimes the suffixes **-ka**, **-aka** or **-ika** are added to nouns to create adjectives.
 
@@ -210,13 +210,13 @@ satta + vassa + **ika** \> sattavassiko
 
 5.  Using **-ī** possessive adjectives and agent nouns (**one who**)
 
-bahubhāṇī – (a person) who speaks a lot
+bahubhāṇī — (a person) who speaks a lot
 
-cirappavāsī – (a traveller) who has long lived abroad
+cirappavāsī — (a traveller) who has long lived abroad
 
-ekavihārī – (a monk) who lives alone
+ekavihārī — (a monk) who lives alone
 
-kālavādī – (a person) who speaks at the proper time
+kālavādī — (a person) who speaks at the proper time
 
 In bahubbīhi compounds, **feminine nouns** take their **masculine forms** when they become adjectives
 
@@ -264,10 +264,10 @@ The most important thing to remember with bahubbīhi compounds is that often the
 
 Perhaps you can understand what **Kaccāyana (328, 352)** means now:
 
-aññapad’atthesu bahubbīhi.[^64][^65]
+aññapad'atthesu bahubbīhi.[^64][^65]
 
 [^63]: It is a *bahubbīhi*: *āraddha* (aroused) + *vīriya* (energy) describes someone else, “one whose energy is aroused”.
 
-[^64]: When the meaning is another word - *bahubbīhi*. (or) When the meaning of another (i.e. external) word (*ya*, *ima*, etc.) (is predominant) - it is called *bahubbīhi samāsa*.
+[^64]: When the meaning is another word — *bahubbīhi*. (or) When the meaning of another (i.e. external) word (*ya*, *ima*, etc.) (is predominant) — it is called *bahubbīhi samāsa*.
 
 [^65]: Some grammatical sources recognise a complete *bahubbīhi* only when it is a noun.

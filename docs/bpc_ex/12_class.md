@@ -1,7 +1,7 @@
 # Class 12 Exercises
 
 1. [MN4](https://s.dhamma.gift/mn/mn4/index.html)
-   anekavihitaṃ pubbenivāsaṃ anussarāmi, seyyathidaṃ - **ekam**’pi jātiṃ **dve**’pi jātiyo **tisso**’pi jātiyo **catasso**’pi jātiyo **pañca**’pi jātiyo **dasa**’pi jātiyo **vīsam**’pi jātiyo **tiṃsam**’pi jātiyo **cattālīsam**’pi jātiyo **paññāsam**’pi jātiyo jāti**satam**’pi jāti**sahassam**’pi jāti**satasahassam**’pi
+   anekavihitaṃ pubbenivāsaṃ anussarāmi, seyyathidaṃ - **ekam**'pi jātiṃ **dve**'pi jātiyo **tisso**'pi jātiyo **catasso**'pi jātiyo **pañca**'pi jātiyo **dasa**'pi jātiyo **vīsam**'pi jātiyo **tiṃsam**'pi jātiyo **cattālīsam**'pi jātiyo **paññāsam**'pi jātiyo jāti**satam**'pi jāti**sahassam**'pi jāti**satasahassam**'pi
 
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@
 | |
 
 4.  [SN1.37](https://s.dhamma.gift/sn/sn1/index.html#sn1.37)
-   **ekaṃ** samayaṃ bhagavā sakkesu viharati bhikkhusaṅghena saddhiṃ **pañca**mattehi bhikkhu**satehi** sabbeh’eva arahantehi
+   **ekaṃ** samayaṃ bhagavā sakkesu viharati bhikkhusaṅghena saddhiṃ **pañca**mattehi bhikkhu**satehi** sabbeh'eva arahantehi
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -82,7 +82,7 @@
 | |
 
 5.  [AN1.12](https://s.dhamma.gift/an/an1/index.html#an1.12)
-   nāhaṃ, bhikkhave, aññaṃ **eka**dhammam’pi samanupassāmi yena anuppanno vā byāpādo uppajjati uppanno vā …, yatha’y’idaṃ, bhikkhave, paṭighanimittaṃ
+   nāhaṃ, bhikkhave, aññaṃ **eka**dhammam'pi samanupassāmi yena anuppanno vā byāpādo uppajjati uppanno vā …, yatha'y'idaṃ, bhikkhave, paṭighanimittaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -471,7 +471,7 @@
 ## Class 12 Extra
 
 1. [SNP5](https://s.dhamma.gift/kn/snp/index.html#snp1.5)
-   **caturo** samaṇā, na **pañcam**’atthi, te te āvikaromi sakkhipuṭṭho.
+   **caturo** samaṇā, na **pañcam**'atthi, te te āvikaromi sakkhipuṭṭho.
 
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -550,20 +550,20 @@
 | |
 
 5.  [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1)
-   vanappagumbe yathā phussit’agge,
+   vanappagumbe yathā phussit'agge,
    gimhāna-māse paṭhamasmiṃ gimhe.
-   tath’ūpamaṃ dhamma-varaṃ adesayi,
+   tath'ūpamaṃ dhamma-varaṃ adesayi,
    nibbāna-gāmiṃ paramaṃ hitāya.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | vanappagumbe | | | | |
 | yathā | | | | |
-| phussit’agge | | | | |
+| phussit'agge | | | | |
 | gimhāna-māse | | | | |
 | paṭhamasmiṃ | | | | |
 | gimhe | | | | |
-| tath’ūpamaṃ | | | | |
+| tath'ūpamaṃ | | | | |
 | dhamma-varaṃ | | | | |
 | adesayi | | | | |
 | nibbāna-gāmiṃ | | | | |

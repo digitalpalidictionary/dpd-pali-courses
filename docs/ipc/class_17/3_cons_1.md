@@ -175,7 +175,7 @@ after a vowel, **v** can become **bb**
 
 | | | | |
 | --- | --- | --- | --- |
-| s**e** | **y**athā’pi | se**yy**athā’pi | ind. just like |
+| s**e** | **y**athā'pi | se**yy**athā'pi | ind. just like |
 
 **vowel + l**
 
@@ -201,4 +201,4 @@ p**a** + **d**āleti \> pa**d**āleti
 
 [^30]: In a class (of consonants), the third and the first (letters) (are doubled) for voiced and unvoiced (consonants) respectively.
 
-[^31]: commentary example
+[^31]: Commentary example

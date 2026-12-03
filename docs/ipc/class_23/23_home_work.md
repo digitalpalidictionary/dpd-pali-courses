@@ -18,4 +18,4 @@ pati + gaṇhā + mi
 
 | | |
 | --- | --- |
-| Duroiselle | Verbal Prefixes 514 - 522 (p118-122) |
+| Duroiselle | Verbal Prefixes (para 514–522, p118–122) |

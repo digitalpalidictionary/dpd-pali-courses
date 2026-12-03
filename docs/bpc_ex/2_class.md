@@ -41,7 +41,7 @@
 | |
 
 4. [AN10.48](https://s.dhamma.gift/an/an10/index.html#an10.48)
-   **uttari** **manussassa** **dhammo** **alam’ariyo** **ñāṇadassanassa** **viseso[^5]**
+   **uttari** **manussassa** **dhammo** **alam'ariyo** **ñāṇadassanassa** **viseso[^5]**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -79,11 +79,11 @@
 | |
 
 7. [SN55.7](https://s.dhamma.gift/sn/sn55/index.html#sn55.7)
-   iti’pi so bhagavā arahaṃ **sammāsambuddho** vijjācaraṇasampanno **sugato** lokavidū anuttaro purisadammasārathi satthā **devamanussānaṃ** **buddho** bhagavā’ti
+   iti'pi so bhagavā arahaṃ **sammāsambuddho** vijjācaraṇasampanno **sugato** lokavidū anuttaro purisadammasārathi satthā **devamanussānaṃ** **buddho** bhagavā'ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| iti’pi | iti + api | ind + ind | | |
+| iti'pi | iti + api | ind + ind | | |
 | so | pron | | | |
 | bhagavā | | | | |
 | arahaṃ | | | | |
@@ -310,7 +310,7 @@
 [^2]: Please pay attention to the bolded words, as they are related to the topic studied in the corresponding class. For every class, the first few sentences will contain some bold words.
 [^3]: Here and in other examples, this means that the sutta sentences have been insignificantly simplified to fit the topic covered in the current class.
 [^4]: For simplicity, the comp rukkhamūlesu is broken into two parts.
-[^5]: Original compounds are uttarimanussadhammo alam’ariyañāṇadassanaviseso
+[^5]: Original compounds are uttarimanussadhammo alam'ariyañāṇadassanaviseso
 [^6]: Original compound is pānīyathālakaṃ
 [^7]: In some sentences in first class, we provide a few words that may help you understand the context.
 

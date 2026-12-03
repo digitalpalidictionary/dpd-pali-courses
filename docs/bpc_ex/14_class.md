@@ -3,7 +3,7 @@
 **Causative verbs**
 
 1. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
-   so imam’eva kāyaṃ vivekajena pītisukhena **abhisandeti** **parisandeti** **paripūreti** parippharati
+   so imam'eva kāyaṃ vivekajena pītisukhena **abhisandeti** **parisandeti** **paripūreti** parippharati
 
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -79,7 +79,7 @@
 | |
 
 6. [SN47.10](https://s.dhamma.gift/sn/sn47/index.html#sn47.10)
-   so paṭisaṃharati c’eva na ca vitakketi na ca **vicāreti**
+   so paṭisaṃharati c'eva na ca vitakketi na ca **vicāreti**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -113,11 +113,11 @@
 **Potential Participles**
 
 8. [AN3.83](https://s.dhamma.gift/an/an3/index.html#an3.82)
-   tasmā’t’iha, bhikkhave, evaṃ **sikkhitabbaṃ**
+   tasmā't'iha, bhikkhave, evaṃ **sikkhitabbaṃ**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| tasmā’t’iha | | | | |
+| tasmā't'iha | | | | |
 | bhikkhave | | | | |
 | evaṃ | | | | |
 | sikkhitabbaṃ | | | | |
@@ -153,7 +153,7 @@
 | |
 
 11.  [SN12.63](https://s.dhamma.gift/sn/sn12/index.html#sn12.63)
-    kathañ’ca, bhikkhave, kabaḷīkāro āhāro **daṭṭhabbo**?
+    kathañ'ca, bhikkhave, kabaḷīkāro āhāro **daṭṭhabbo**?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -187,7 +187,7 @@
 | |
 
 13.  [MN20](https://s.dhamma.gift/mn/mn20/index.html)
-    adhicittam’anuyuttena, bhikkhave, bhikkhunā pañca nimittāni kālena kālaṃ manasi **kātabbāni**.
+    adhicittam'anuyuttena, bhikkhave, bhikkhunā pañca nimittāni kālena kālaṃ manasi **kātabbāni**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -312,7 +312,7 @@
 | |
 
 20.  [MN18](https://s.dhamma.gift/mn/mn18/index.html)
-    so vata āvuso, cakkhusmiṃ sati rūpe sati cakkhuviññāṇe sati phassapaññattiṃ paññāpessatī’ti — ṭhānaṃ etaṃ vijjati.
+    so vata āvuso, cakkhusmiṃ sati rūpe sati cakkhuviññāṇe sati phassapaññattiṃ paññāpessatī'ti — ṭhānaṃ etaṃ vijjati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -326,7 +326,7 @@
 | cakkhuviññāṇe | | | | |
 | sati | | | | |
 | phassapaññattiṃ | | | | |
-| paññāpessatī’ti | | | | |
+| paññāpessatī'ti | | | | |
 | ṭhānaṃ | | | | |
 | etaṃ | | | | |
 | vijjati | | | | |
@@ -392,11 +392,11 @@
 | |
 
 24.  [AN7.23](https://s.dhamma.gift/an/an7/index.html#an7.23)
-    yāvakīvañ’ca bhikkhave bhikkhū apaññattaṃ na paññāpessanti, paññattaṃ na samucchindissanti, yathāpaññattesu sikkhāpadesu samādāya vattissanti
+    yāvakīvañ'ca bhikkhave bhikkhū apaññattaṃ na paññāpessanti, paññattaṃ na samucchindissanti, yathāpaññattesu sikkhāpadesu samādāya vattissanti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| yāvakīvañ’ca | | | | |
+| yāvakīvañ'ca | | | | |
 | bhikkhave | | | | |
 | bhikkhū | | | | |
 | apaññattaṃ | | | | |
@@ -439,16 +439,16 @@
 | |
 
 26.  [SN56.11](https://s.dhamma.gift/sn/sn56/index.html#sn56.11)
-    taṃ kho pan’idaṃ dukkhasamudayaṃ ariyasaccaṃ pahātabban’ti
+    taṃ kho pan'idaṃ dukkhasamudayaṃ ariyasaccaṃ pahātabban'ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | taṃ | | | | |
 | kho | | | | |
-| pan’idaṃ | | | | |
+| pan'idaṃ | | | | |
 | dukkhasamudayaṃ | | | | |
 | ariyasaccaṃ | | | | |
-| pahātabban’ti | | | | |
+| pahātabban'ti | | | | |
 | |
 
 27.  [VIN PAT PA 3](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm3)
@@ -476,7 +476,7 @@
 | |
 
 28.  [VIN PAT SA 13](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4)
-    tādisikāya āpattiyā ekaccaṃ pabbājenti ekaccaṃ na pabbājentī’ti, so bhikkhu bhikkhūhi evaṃ assa vacanīyo
+    tādisikāya āpattiyā ekaccaṃ pabbājenti ekaccaṃ na pabbājentī'ti, so bhikkhu bhikkhūhi evaṃ assa vacanīyo
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -486,7 +486,7 @@
 | pabbājenti | | | | |
 | ekaccaṃ | | | | |
 | na | | | | |
-| pabbājentī’ti | | | | |
+| pabbājentī'ti | | | | |
 | so | | | | |
 | bhikkhu | | | | |
 | bhikkhūhi | | | | |
@@ -657,7 +657,7 @@
 | |
 
 2. [VIN PAT NP 22](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm6)
-   tena bhikkhunā so patto bhikkhuparisāya nissajjitabbo, yo ca tassā bhikkhuparisāya pattapariyanto, so tassa bhikkhuno padātabbo, ‘‘ayaṃ te bhikkhu patto yāva bhedanāya dhāretabbo’ti, ayaṃ tattha sāmīci.
+   tena bhikkhunā so patto bhikkhuparisāya nissajjitabbo, yo ca tassā bhikkhuparisāya pattapariyanto, so tassa bhikkhuno padātabbo, ‘‘ayaṃ te bhikkhu patto yāva bhedanāya dhāretabbo'ti, ayaṃ tattha sāmīci.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -682,7 +682,7 @@
 | patto | | | | |
 | yāva | | | | |
 | bhedanāya | | | | |
-| dhāretabbo’ti | | | | |
+| dhāretabbo'ti | | | | |
 | ayaṃ | | | | |
 | tattha | | | | |
 | sāmīci | | | | |

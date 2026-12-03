@@ -94,11 +94,11 @@
 | |
 
 7. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
-   seyyathā’pi puriso **ābādhiko** assa **dukkhito** **bāḷhagilāno**
+   seyyathā'pi puriso **ābādhiko** assa **dukkhito** **bāḷhagilāno**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| seyyathā’pi | | | | |
+| seyyathā'pi | | | | |
 | puriso | | | | |
 | ābādhiko | | | | |
 | assa | | | | |
@@ -193,7 +193,7 @@
 | |
 
 13. [DN14](https://s.dhamma.gift/dn/dn14/index.html)
-    seyyathā’pi suddhaṃ vatthaṃ apagataṃ kāḷakā …
+    seyyathā'pi suddhaṃ vatthaṃ apagataṃ kāḷakā …
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -345,7 +345,7 @@
 | |
 
 20. [MN137](https://s.dhamma.gift/mn/mn137/index.html) (simpl)
-    cakkhuviññeyyānaṃ rūpānaṃ iṭṭhānaṃ kantānaṃ manāpānaṃ manoramānaṃ lok’āmisena[^14] paṭisaṃyuttānaṃ paṭilābhaṃ paṭilābhato samanupassato …
+    cakkhuviññeyyānaṃ rūpānaṃ iṭṭhānaṃ kantānaṃ manāpānaṃ manoramānaṃ lok'āmisena[^14] paṭisaṃyuttānaṃ paṭilābhaṃ paṭilābhato samanupassato …
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -355,7 +355,7 @@
 | kantānaṃ | | | | |
 | manāpānaṃ | | | | |
 | manoramānaṃ | | | | |
-| lok’āmisena | | | | |
+| lok'āmisena | | | | |
 | paṭisaṃyuttānaṃ | | | | |
 | paṭilābhaṃ | | | | |
 | paṭilābhato | | | | |
@@ -380,11 +380,11 @@
 | |
 
 22. [MN51](https://s.dhamma.gift/mn/mn51/index.html) (simpl)
-    evam’eva kho bhikkhu santuṭṭho hoti kāyaṃ parihārikena cīvarena kucchiṃ parihārikena piṇḍapātena.
+    evam'eva kho bhikkhu santuṭṭho hoti kāyaṃ parihārikena cīvarena kucchiṃ parihārikena piṇḍapātena.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| evam’eva kho | idiom | | | |
+| evam'eva kho | idiom | | | |
 | bhikkhu | | | | |
 | santuṭṭho | | | | |
 | hoti | | | | |
@@ -397,7 +397,7 @@
 | |
 
 23. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
-    evaṃ samāhite citte parisuddhe pariyodāte anaṅgaṇe vigat’ūpakkilese mudubhūte kammaniye ṭhite āneñjappatte pubbenivās'ānussatiñāṇāya cittaṃ abhininnāmeti.
+    evaṃ samāhite citte parisuddhe pariyodāte anaṅgaṇe vigat'ūpakkilese mudubhūte kammaniye ṭhite āneñjappatte pubbenivās'ānussatiñāṇāya cittaṃ abhininnāmeti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -418,7 +418,7 @@
 | |
 
 24. [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
-    nibbindaṃ virajjati; virāgā vimuccati. vimuttasmiṃ vimuttam’iti ñāṇaṃ hoti. khīṇā jāti vusitaṃ brahmacariyaṃ
+    nibbindaṃ virajjati; virāgā vimuccati. vimuttasmiṃ vimuttam'iti ñāṇaṃ hoti. khīṇā jāti vusitaṃ brahmacariyaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -427,7 +427,7 @@
 | virāgā | | | | |
 | vimuccati | | | | |
 | vimuttasmiṃ | | | | |
-| vimuttam’iti | | | | |
+| vimuttam'iti | | | | |
 | ñāṇaṃ | | | | |
 | hoti | | | | |
 | khīṇā | | | | |
@@ -544,7 +544,7 @@
 4. [SN6.2](https://s.dhamma.gift/sn/sn6/index.html#sn6.2)
    ye ca atītā sambuddhā,
    ye ca buddhā anāgatā.
-   yo ca eta’r’ahi sambuddho,
+   yo ca eta'r'ahi sambuddho,
    bahunnaṃ sokanāsano.
 
 | | | | | |
@@ -559,7 +559,7 @@
 | anāgatā | | | | |
 | yo | | | | |
 | ca | | | | |
-| eta’r’ahi | ind | adv | | |
+| eta'r'ahi | ind | adv | | |
 | sambuddho | | | | |
 | bahunnaṃ | | | | |
 | sokanāsano | | | | |
@@ -594,7 +594,7 @@
    phuṭṭhassa lokadhammehi,
    cittaṃ yassa na kampati.
    asokaṃ virajaṃ khemaṃ,
-   etaṃ maṅgalam’uttamaṃ.
+   etaṃ maṅgalam'uttamaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -614,7 +614,7 @@
 
 7. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
     **sakko** **ujū** ca **suhujū** ca
-    **suvaco** c’assa **mudu** **anatimānī**
+    **suvaco** c'assa **mudu** **anatimānī**
 
 | | | | | |
 | --- | --- | --- | --- | --- |

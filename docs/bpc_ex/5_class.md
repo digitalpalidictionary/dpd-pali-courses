@@ -59,11 +59,11 @@
 | |
 
 6. [MN2](https://s.dhamma.gift/mn/mn2/index.html)
-   **n’eva** davāya, **na** madāya, **na** maṇḍanāya, **na** vibhūsanāya
+   **n'eva** davāya, **na** madāya, **na** maṇḍanāya, **na** vibhūsanāya
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| n’eva | | | | |
+| n'eva | | | | |
 | davāya | | | | |
 | na | | | | |
 | madāya | | | | |
@@ -451,7 +451,7 @@
 | |
 
 36. [MN74](https://s.dhamma.gift/mn/mn74/index.html)
-    n'eva tasmiṃ samaye dukkhaṃ vedanaṃ vedeti, na adukkham’asukhaṃ vedanaṃ vedeti
+    n'eva tasmiṃ samaye dukkhaṃ vedanaṃ vedeti, na adukkham'asukhaṃ vedanaṃ vedeti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -462,7 +462,7 @@
 | vedanaṃ | | | | |
 | vedeti | | | | |
 | na | | | | |
-| adukkham’asukhaṃ | adj | | | |
+| adukkham'asukhaṃ | adj | | | |
 | vedanaṃ | | | | |
 | vedeti | | | | |
 | |

@@ -1,8 +1,8 @@
 # More Secondary Derivatives
 
-Today we will look at the other categories of secondary derivatives, starting with possessing, having (atthyattha).
+Today we will look at the other categories of secondary derivatives, starting with possessing, having (atthy'attha).
 
-## Having & Possessing (atthyatthataddhita)
+## Having & Possessing (atthy'atthataddhita)
 
 ### \*a (having, possessing)
 
@@ -28,10 +28,14 @@ Today we will look at the other categories of secondary derivatives, starting wi
 
 | | | | |
 | --- | --- | --- | --- |
-| kumbha | + ila | kumbh**īla** | crocodile; lit. having a pot (belly) |
+| kumbha | + ila | kumbh**īla**[^105] | crocodile; lit. having a pot (belly) |
 | pheṇa | + ila | pheṇ**ila** | soap plant |
 
-### ī (having, possessing) agent nouns
+[^105]: In **kumbhīla** the **i** of the suffix is lengthened.
+
+### ī (having, possessing)
+
+**agent nouns**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -41,15 +45,6 @@ Today we will look at the other categories of secondary derivatives, starting wi
 | daṇḍa + pāṇi | + ī | daṇḍapāṇ**ī** | having staff in hand |
 | māyā | + (v)ī | māyāv**ī** | magician |
 | medhā | + (v)ī | medhāv**ī** | wise person |
-
-### tana (belonging to) adjectives
-
-| | | | |
-| --- | --- | --- | --- |
-| ajja | + tana | ajja**tana** | belonging to today |
-| purā | + tana | purā**tana** | ancient, of old |
-| sanaṃ | + tana | sanan**tana** | ancient, of old |
-| sve | + tana | svā**tana** | belonging to tomorrow |
 
 ### ka (having, possessing)
 
@@ -62,27 +57,6 @@ Today we will look at the other categories of secondary derivatives, starting wi
 | na + gandha | + ka | agandha**ka** | having no scent |
 | anukampā | + ka | anukampa**ka** | having compassion |
 | na + pāṇa | + ka | appāṇa**ka** | having no beings |
-
-### tara (comparative adjectives)
-
-| | | | |
-| --- | --- | --- | --- |
-| abhikkanta | + tara | abhikkanta**tara** | more wonderful |
-| bahu | + tara | bahu**tara** | more |
-| balavant | + tara | balava**tara** | more powerful |
-| mahanta | + tara | mahanta**tara** | greater, bigger |
-| mahapphala | + tara | mahapphala**tara** | more fruitful |
-| mala | + tara | mala**tara** | more impure, dirtier |
-| paṇīta | + tara | paṇīta**tara** | more refined |
-| sādu | + tara | sādu**tara** | sweeter |
-| sīgha | + tara | sīgha**tara** | faster |
-
-### tama (superlative adjectives)
-
-| | | | |
-| --- | --- | --- | --- |
-| ud | + tama | ut**tama** | highest, ultimate |
-| pa | + tama | pa**ṭhama** | first; prime |
 
 ### mant (having, possessing, having quality)
 
@@ -122,5 +96,41 @@ Today we will look at the other categories of secondary derivatives, starting wi
 | --- | --- | --- | --- |
 | tapas | + sī | tapa**ssī** | ascetic; lit. having burns |
 | yasas | + sī | yasa**ssī** | famous |
+
+## Belonging To
+
+### tana (belonging to)
+
+**adjectives**
+
+| | | | |
+| --- | --- | --- | --- |
+| ajja | + tana | ajja**tana** | belonging to today |
+| purā | + tana | purā**tana** | ancient, of old |
+| sanaṃ | + tana | sanan**tana** | ancient, of old |
+| sve | + tana | svā**tana** | belonging to tomorrow |
+
+## Comparison
+
+### tara (comparative adjectives)
+
+| | | | |
+| --- | --- | --- | --- |
+| abhikkanta | + tara | abhikkanta**tara** | more wonderful |
+| bahu | + tara | bahu**tara** | more |
+| balavant | + tara | balava**tara** | more powerful |
+| mahanta | + tara | mahanta**tara** | greater, bigger |
+| mahapphala | + tara | mahapphala**tara** | more fruitful |
+| mala | + tara | mala**tara** | more impure, dirtier |
+| paṇīta | + tara | paṇīta**tara** | more refined |
+| sādu | + tara | sādu**tara** | sweeter |
+| sīgha | + tara | sīgha**tara** | faster |
+
+### tama (superlative adjectives)
+
+| | | | |
+| --- | --- | --- | --- |
+| ud | + tama | ut**tama** | highest, ultimate |
+| pa | + tama | pa**ṭhama** | first; prime |
 
 What do you notice about these words?

@@ -196,7 +196,7 @@
 | brāhmaṇo | | | | |
 | yena | | | | |
 | bhagavā | | | | |
-| ten’upasaṅkami | | | | |
+| ten'upasaṅkami | | | | |
 | upasaṅkamitvā | | | | |
 | bhagavatā | | | | |
 | saddhiṃ | | | | |
@@ -226,11 +226,11 @@
 | |
 
 14. [MN27](https://s.dhamma.gift/mn/mn27/index.html) (simpl)
-    yan’nūn’āhaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajeyyāmi
+    yan'nūn'āhaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajeyyāmi
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| yan’nūn’āhaṃ | idiom | | | |
+| yan'nūn'āhaṃ | idiom | | | |
 | kesamassuṃ | noun | nt. | | |
 | ohāretvā | | | | |
 | kāsāyāni | adj | | | |

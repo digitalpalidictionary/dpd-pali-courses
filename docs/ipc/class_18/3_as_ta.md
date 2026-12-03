@@ -11,7 +11,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | | | |
 | --- | --- | --- |
 | vi + √muc + ta | vimu**tt**a | pp. freed |
-| pa + √vac + tar | pava**tt**ar | m. preacher |
+| pa + √vac + tar | pava**tt**ar | masc. preacher |
 | √ric + ta | ri**tt**a | pp. emptied |
 | vi + √vic + ta | vivi**tt**a | pp. separated |
 
@@ -67,7 +67,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 
 | | | |
 | --- | --- | --- |
-| ā + √pad + ti | āpa**tt**i | f. offence |
+| ā + √pad + ti | āpa**tt**i | fem. offence |
 | √mad + ta | ma**tt**a | pp. intoxicated |
 | √vad + tuṃ | va**tt**uṃ | inf. to speak |
 
@@ -110,7 +110,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | ā + √rabh + ta | āra**ddh**a | pp. aroused |
 | √labh + ta | la**ddh**a | pp. obtained |
 | √lubh + ta | lu**ddh**a | adj. greedy |
-| pa + √sambh + ti | passa**ddh**i | f. calmness |
+| pa + √sambh + ti | passa**ddh**i | fem. calmness |
 
 **m + t \> nt**
 
@@ -118,16 +118,16 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | --- | --- | --- |
 | abhi + √kam + ta | abhikka**nt**a | pp. gone forward |
 | √dam + ta | da**nt**a | pp. tamed |
-| √kham + ti | kha**nt**i | f. patience |
-| √sam + ti | sa**nt**i | f. peace |
+| √kham + ti | kha**nt**i | fem. patience |
+| √sam + ti | sa**nt**i | fem. peace |
 
 **m + t \> t**
 
 | | | |
 | --- | --- | --- |
 | √gam + ta | ga**t**a | pp. gone |
-| √ram + ti | ra**t**i | f. delight |
-| √nam + ti | na**t**i | f. inclination, bend |
+| √ram + ti | ra**t**i | fem. delight |
+| √nam + ti | na**t**i | fem. inclination, bend |
 
 **r + t \> t**
 
@@ -159,7 +159,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 
 | | | |
 | --- | --- | --- |
-| √dis + ti | di**ṭṭh**i | f. view |
+| √dis + ti | di**ṭṭh**i | fem. view |
 | √dus + ta | du**ṭṭh**a | pp. corrupted |
 | saṃ + √kilis + ta | saṃkili**ṭṭh**a | pp. dirtied |
 | √is + ta | i**ṭṭh**a | pp. wished |
@@ -172,7 +172,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | √sas + ta | sa**tth**a | nt. weapon |
 | √vas + ta | vu**tth**a | pp. lived |
 | √as + ti | a**tth**i | pr. is |
-| √sās + tar | sa**tth**ar | m. teacher |
+| √sās + tar | sa**tth**ar | masc. teacher |
 
 **h + t \> ḷh**
 

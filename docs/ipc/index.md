@@ -118,7 +118,7 @@
 - [Types of Nouns](class_25/2_nouns.md)
 - [Anubandha](class_25/3_anub.md)
 - [Secondary Derivatives (taddhita)](class_25/4_taddh.md)
-- [*a (dyed with)](class_25/5_taddh_2.md)
+- [Taddhita Suffixes](class_25/5_taddh_2.md)
 
 ## [Class 26](class_26/index.md)
 - [More Secondary Derivatives](class_26/1_having.md)

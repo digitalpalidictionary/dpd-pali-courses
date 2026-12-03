@@ -46,6 +46,8 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 
 **Supplied words in square brackets (owner rule).** In an English translation, words added for the English that are not in the Pāḷi go in square brackets (`[he speaks words that are] reasoned`), in every key of every course (`bpc_key`, `ipc_key`). Round brackets are only for notes and alternatives (`(lit.)`, `(thus said …)`). The copula of a "this is that" sentence (implied `hoti`) takes no brackets.
 
+**Grammar abbreviations (owner rule).** Grammar labels (gender, case, POS, verb forms) use the abbreviations of `docs/generated/abbreviations.md` (`masc`, `fem`, `nt`, `instr`, …) from dpd-pali-courses (courses).
+
 **Literal marker (owner rule).** Write `lit.`, never `lit:` or `lit.:`; before a literal or figurative translation write `(lit.)` / `(fig.)`.
 
 **UK spelling (owner rule).** All English is UK spelling (`tranquillity`, `quarrelled`, `skilful`, `realised`), never US.

@@ -40,7 +40,7 @@ Three otherwise common prefixes, **dur-** **su- nir-** as well as **sa- kā- kad
 
 | | | | |
 | --- | --- | --- | --- |
-| √van | like, desire | nibbana | without craving |
+| √van | like, desire | nibbana (adj)[^94] | without craving |
 | √chā | be hungry | nicchāta | satisfied, not hungry |
 | √dar | fear | niddara | carefree, fearless |
 | √ghus | shout, make noise | nigghosa | silent |
@@ -54,20 +54,20 @@ Three otherwise common prefixes, **dur-** **su- nir-** as well as **sa- kā- kad
 
 | | | | |
 | --- | --- | --- | --- |
-| kā | lavaṇa | kālavaṇa[^94] | pinch of salt |
+| kā | lavaṇa | kālavaṇa[^95] | pinch of salt |
 | kā | purisa | kāpurisa | evil man |
 | kad | ariya | kadariya | miserly, stingy |
 | kad | anna | kadanna | rotten food |
-| kad | asana | kadasana[^95] | little food |
+| kad | asana | kadasana[^96] | little food |
 | ku | √sad + ya | kosajja | laziness, inactivity |
 | ku | √kar + ta + ya | kukkucca | misbehaviour, remorse |
 | ku | magga | kummagga | wrong road, bad way |
 | ku | nadī | kunnadī | small stream |
 | ku | sobbha | kusobbha | small pool |
 
-[^94]: Not a textual example
-
 [^95]: Not a textual example
+
+[^96]: Not a textual example
 
 ## sa-
 
@@ -79,3 +79,5 @@ Three otherwise common prefixes, **dur-** **su- nir-** as well as **sa- kā- kad
 | kaṇṭaka | thorn | sakaṇṭaka | problematic; with thorns |
 | bala | strength | sabala | with strength; having power |
 | dukkha | pain | sadukkha | afflicted; with pain |
+
+[^94]: It is not a typo for **Nibbāna** ;)

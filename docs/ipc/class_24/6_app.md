@@ -20,7 +20,7 @@ katamo ca, bhikkhave, **pariññātāvī** puggalo?
 
 Monks, who is the person **who has completely understood**?
 
-## How To Construct Active Past Participle
+## How to Construct Active Past Participle
 
 root + āvī \> app
 
@@ -39,25 +39,12 @@ base + āvī \> app
 
 ## How to Decline Active Past Participle
 
-Active Past Participles are declined in all three genders. They are very regular. The **masculine declension** is like **pakkhī**, the **feminine** like **nadī** and the **neuter** like **aṭṭhi**.
+Active Past Participles are declined in all three genders. They decline exactly like adjectives ending in -ī: see [Adjectives ending in -ī](../../bpc/class_11/3_adj.md#how-to-form-an-adjective) in the Beginner Pāḷi Course.
 
-| | **Masculine** | | **Feminine** | | **Neuter** | |
-| --- | --- | --- | --- | --- | --- | --- |
-| | sg | pl | sg | pl | sg | pl |
-| nom | dass**āvī** | dass**āvino** | dass**āvinī** | dass**āviniyo** | dass**āvi** / dass**āviṃ** | dass**āvīni** / dass**āvī** |
-| acc | dass**āviṃ** / dass**āvinaṃ** | dass**āvino** | dass**āviniṃ** | dass**āviniyo** | dass**āvi** / dass**āviṃ** | dass**āvīni** / dass**āvī** |
-| instr | dass**āvinā** | dass**āvihi** / dass**āvīhi** | dass**āviniyā** | dass**āvinīhi** | dass**āvinā** | dass**āvihi** / dass**āvīhi** |
-| dat | dass**āvino** | dass**āvinaṃ** / dass**āvīnaṃ** | dass**āviniyā** | dass**āvinīnaṃ** | dass**āvino** | dass**āvinaṃ** / dass**āvīnaṃ** |
-| abl | dass**āvinā** / dass**āvismā** / dass**āvimhā** | dass**āvihi** / dass**āvīhi** | dass**āviniyā** | dass**āvinīhi** | dass**āvinā** / dass**āvito** / dass**āvismā** / dass**āvimhā** | dass**āvihi** / dass**āvīhi** |
-| gen | dass**āvino** | dass**āvinaṃ** / dass**āvīnaṃ** | dass**āviniyā** | dass**āvinīnaṃ** | dass**āvino** / dass**āvissa** | dass**āvinaṃ** / dass**āvīnaṃ** |
-| loc | dass**āvini** / dass**āvismiṃ** / dass**āvimhi** | dass**āvisu** / dass**āvīsu** | dass**āviniyā** / dass**āviniyaṃ** | dass**āvinīsu** | dass**āvismiṃ** / dass**āvimhi** | dass**āvisu** / dass**āvīsu** |
-
-**In summary:** the forms that actually occur are almost always masculine nominative: dassāvī (sg) and dassāvino (pl). Learn those two; recognise the rest from the pakkhī pattern.
+**In summary:** the forms that actually occur are almost always masculine nominative: dassāvī (sg) and dassāvino (pl). Learn those two; recognise the rest from the -ī adjective pattern.
 
 Please translate and highlight the syntax of the following:
 
-[SN3.13](https://s.dhamma.gift/sn/sn3/index.html#sn3.13) doṇapākasuttaṃ
-
 tena kho pana samayena rājā pasenadi kosalo doṇapākaṃ sudaṃ bhuñjati.
 
-atha kho rājā pasenadi kosalo bhuttāvī mahassāsī yena bhagavā tena upasaṅkami.
+atha kho rājā pasenadi kosalo bhuttāvī mahassāsī yena bhagavā tena upasaṅkami. ([SN3.13](https://s.dhamma.gift/sn/sn3/index.html#sn3.13) doṇapākasuttaṃ)

@@ -66,12 +66,12 @@
 **√ji 5 nā (conquer) ; √ji + nā \> jinā ; jinā + ti \> jināti**
 
 6. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
-   so ‘idaṃ dukkhan’ti yathābhūtaṃ **pajānāti**
+   so ‘idaṃ dukkhan'ti yathābhūtaṃ **pajānāti**
 
 | | | | |
 | --- | --- | --- | --- |
 | so | pron | | |
-| ‘idaṃ dukkhan’ti | | nt.nom.sg + nt.nom.sg | |
+| ‘idaṃ dukkhan'ti | | nt.nom.sg + nt.nom.sg | |
 | yathābhūtaṃ | ind | adv | |
 | pajānāti | | | |
 | |

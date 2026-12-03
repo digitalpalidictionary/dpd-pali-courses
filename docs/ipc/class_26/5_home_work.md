@@ -10,4 +10,4 @@
 
 | | |
 | --- | --- |
-| Duroiselle | Secondary Derivatives (579-581) |
+| Duroiselle | Secondary Derivatives (para 579–581, p146–150) |

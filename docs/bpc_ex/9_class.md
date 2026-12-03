@@ -60,7 +60,7 @@
 | |
 
 5. [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
-   **yaṃ** aniccaṃ dukkhaṃ vipariṇāmadhammaṃ, **kallaṃ** nu **taṃ** **samanupassituṃ**, etaṃ mama, esohamasmi, eso me attā’ti?
+   **yaṃ** aniccaṃ dukkhaṃ vipariṇāmadhammaṃ, **kallaṃ** nu **taṃ** **samanupassituṃ**, etaṃ mama, esohamasmi, eso me attā'ti?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@
 | nu | | | | |
 | taṃ | pron | | | |
 | samanupassituṃ | | | | |
-| etaṃ mama, esohamasmi, eso me attā’ti? | | | | |
+| etaṃ mama, esohamasmi, eso me attā'ti? | | | | |
 | |
 
 6. [AN4.42](https://s.dhamma.gift/an/an4/index.html#an4.42)
@@ -203,7 +203,7 @@
 | |
 
 14. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
-    taṃ assa bahujanahitāya bahujanasukhāya lok’ānukampāya atthāya hitāya sukhāya devamanussānaṃ
+    taṃ assa bahujanahitāya bahujanasukhāya lok'ānukampāya atthāya hitāya sukhāya devamanussānaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -211,7 +211,7 @@
 | assa | | | | |
 | bahujanahitāya | | | | |
 | bahujanasukhāya | | | | |
-| lok’ānukampāya | | | | |
+| lok'ānukampāya | | | | |
 | atthāya | | | | |
 | hitāya | | | | |
 | sukhāya | | | | |
@@ -219,7 +219,7 @@
 | |
 
 15. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
-    sakkā nu kho, bho gotama, imasmiṃ dhammavinaye evam’eva anupubbasikkhā anupubbakiriyā anupubbapaṭipadā paññapetuṃ?
+    sakkā nu kho, bho gotama, imasmiṃ dhammavinaye evam'eva anupubbasikkhā anupubbakiriyā anupubbapaṭipadā paññapetuṃ?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -229,7 +229,7 @@
 | gotama | | | | |
 | imasmiṃ | pron | | | |
 | dhammavinaye | | | | |
-| evam’eva | idiom | adv+ind | | |
+| evam'eva | idiom | adv+ind | | |
 | anupubbasikkhā | | | | |
 | anupubbakiriyā | | | | |
 | anupubbapaṭipadā | | | | |
@@ -237,7 +237,7 @@
 | |
 
 16. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
-    seyyathidaṃ — cattāro satipaṭṭhānā cattāro sammappadhānā cattāro iddhipādā pañc’indriyāni pañca balāni satta bojjh'aṅgā ariyo aṭṭh’aṅgiko maggo.
+    seyyathidaṃ — cattāro satipaṭṭhānā cattāro sammappadhānā cattāro iddhipādā pañc'indriyāni pañca balāni satta bojjh'aṅgā ariyo aṭṭh'aṅgiko maggo.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -248,13 +248,13 @@
 | sammappadhānā | | | | |
 | cattāro | card | masc.nom.pl | | |
 | iddhipādā | | | | |
-| pañc’indriyāni | | | | |
+| pañc'indriyāni | | | | |
 | pañca | card | x.nom.pl | | |
 | balāni | | | | |
 | satta | card | x.nom.pl | | |
 | bojjh'aṅgā | | | | |
 | ariyo | adj | | | |
-| aṭṭh’aṅgiko | adj | | | |
+| aṭṭh'aṅgiko | adj | | | |
 | maggo | | | | |
 | |
 
@@ -297,7 +297,7 @@
 | |
 
 19. [MN27](https://s.dhamma.gift/mn/mn27/index.html)
-    na sukaraṃ agāraṃ ajjhāvasatā ek’antaparipuṇṇaṃ ek’antaparisuddhaṃ saṅkhalikhitaṃ brahmacariyaṃ carituṃ.
+    na sukaraṃ agāraṃ ajjhāvasatā ek'antaparipuṇṇaṃ ek'antaparisuddhaṃ saṅkhalikhitaṃ brahmacariyaṃ carituṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -305,8 +305,8 @@
 | sukaraṃ | adj | | | |
 | agāraṃ | | | | |
 | ajjhāvasatā | | | | |
-| ek’antaparipuṇṇaṃ | adj | | | |
-| ek’antaparisuddhaṃ | adj | | | |
+| ek'antaparipuṇṇaṃ | adj | | | |
+| ek'antaparisuddhaṃ | adj | | | |
 | saṅkhalikhitaṃ | adj | | | |
 | brahmacariyaṃ | | | | |
 | carituṃ | | | | |
@@ -339,7 +339,7 @@
 | |
 
 21. [SN22.33](https://s.dhamma.gift/sn/sn22/index.html#sn22.33)
-    yaṃ, bhikkhave, na tumhākaṃ, taṃ pajahatha. taṃ vo pahīnaṃ hitāya sukhāya bhavissati. kiñ’ca, bhikkhave, na tumhākaṃ?
+    yaṃ, bhikkhave, na tumhākaṃ, taṃ pajahatha. taṃ vo pahīnaṃ hitāya sukhāya bhavissati. kiñ'ca, bhikkhave, na tumhākaṃ?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -355,7 +355,7 @@
 | hitāya | | | | |
 | sukhāya | | | | |
 | bhavissati | | | | |
-| kiñ’ca | | | | |
+| kiñ'ca | | | | |
 | bhikkhave | | | | |
 | na | | | | |
 | tumhākaṃ | | | | |
@@ -462,37 +462,37 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| evam’eva | idiom | | | |
+| evam'eva | idiom | | | |
 | kho | | | | |
 | bhikkhave | | | | |
-| kull’ūpamo | adj | | | |
+| kull'ūpamo | adj | | | |
 | mayā | | | | |
 | dhammo | | | | |
 | desito | pp | | | |
-| nittharaṇ’atthāya | | | | |
+| nittharaṇ'atthāya | | | | |
 | no | | | | |
-| gahaṇ’atthāya | | | | |
+| gahaṇ'atthāya | | | | |
 | |
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| evam’eva | idiom | | | |
+| evam'eva | idiom | | | |
 | kho | | | | |
 | bhikkhave | | | | |
-| kull’ūpamo | adj | | | |
+| kull'ūpamo | adj | | | |
 | mayā | | | | |
 | dhammo | | | | |
 | desito | pp | | | |
-| nittharaṇ’atthāya | | | | |
+| nittharaṇ'atthāya | | | | |
 | no | | | | |
-| gahaṇ’atthāya | | | | |
+| gahaṇ'atthāya | | | | |
 | |
 
 ## Class 9 Extra
 
 1. [DHP185](https://s.dhamma.gift/kn/dhp/index.html#dhp179)
    mattaññutā ca bhattasmiṃ,
-   pantaṃ ca sayan’āsanaṃ,
+   pantaṃ ca sayan'āsanaṃ,
    adhicitte ca āyogo,
    etaṃ buddhānaṃ sāsanaṃ.
 
@@ -503,7 +503,7 @@
 | bhattasmiṃ | | | | |
 | pantaṃ | adj | | | |
 | ca | | | | |
-| sayan’āsanaṃ | | | | |
+| sayan'āsanaṃ | | | | |
 | adhicitte | | | | |
 | ca | | | | |
 | āyogo | | | | |
@@ -515,7 +515,7 @@
 2. [TH251](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (simpl)
    tasmā hi paññā eva dhanena seyyā,
    yāya vosānaṃ idha adhigacchati.
-   abyositattā hi bhav’ābhavesu,
+   abyositattā hi bhav'ābhavesu,
    pāpāni kammāni karoti mohā.
 
 | | | | | |
@@ -532,7 +532,7 @@
 | adhigacchati | | | | |
 | abyositattā | | | | |
 | hi | ind | emph | | |
-| bhav’ābhavesu | | | | |
+| bhav'ābhavesu | | | | |
 | pāpāni | adj | | | |
 | kammāni | | | | |
 | karoti | | | | |

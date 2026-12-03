@@ -41,4 +41,4 @@ agam**ā** rājagahaṃ buddho ([SNP27](https://s.dhamma.gift/kn/snp/index.html#
 
 the Buddha **went** to Rājagaha
 
-[^74]: This data is relevant for the year 2026.
+[^74]: All DPD counts and frequency data in this course are relevant for the year 2026.

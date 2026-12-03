@@ -8,7 +8,7 @@
 
 — [AN4.180](https://s.dhamma.gift/an/an4/index.html#an4.180)
 
-3.  cattāro satipaṭṭhānā satta bojjh’aṅge **paripūrenti**
+3.  cattāro satipaṭṭhānā satta bojjh'aṅge **paripūrenti**
 
 — [MN118](https://s.dhamma.gift/mn/mn118/index.html) (simpl)
 

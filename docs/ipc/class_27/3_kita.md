@@ -36,12 +36,12 @@ Kita are a large group of suffixes which include present and past participles, a
 | √as | sa | + māna | sa**māna** | being |
 | √bhaj | bhaja | + māna | bhaja**māna** | associating |
 | √cu | cava | + māna | cava**māna** | falling, dying |
-| √dā | dadā | + māna | dada**māna** | giving |
+| √dā | dada[^107] | + māna | dada**māna** | giving |
 | √es | esa | + māna | esa**māna** | seeking |
 | √gajj | gajja | + māna | gajja**māna** | roaring |
 | √kamp | kampa | + māna | kampa**māna** | shaking |
 | √man | ma**ññ**a | + māna | mañña**māna** | imagining |
-| √ñā | jānā | + māna | jāna**māna** | knowing |
+| √ñā | jāna | + māna | jāna**māna** | knowing |
 | √tar | tara | + māna | tara**māna** | crossing, hurrying |
 | √vaḍḍh | vaḍḍha | + māna | vaḍḍha**māna** | growing |
 | √yaj | yaja | + māna | yaja**māna** | sacrificing |
@@ -101,3 +101,5 @@ Kita are a large group of suffixes which include present and past participles, a
 | nī + √tar | + na | nitthi**ṇṇa** | crossed over |
 
 Please **review** all the **sandhi** and **assimilation rules** in the first lessons of this course so that you understand these morphological changes!
+
+[^107]: **dada** and **jāna** are irregular bases: the final vowel of **dadā** and **jānā** is shortened before **māna**.

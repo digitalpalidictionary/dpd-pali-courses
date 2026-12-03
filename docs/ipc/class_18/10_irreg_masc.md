@@ -17,7 +17,7 @@ Today we will look at **manas**, **go**, **atta** and **rāja**.
 | 7.loc | man**asi** / man**e** / man**amhi** / man**asmiṃ** | man**esu** |
 | 8.voc | man**a** / man**ā** | man**ā** |
 
-[^53]: *mano*-group nouns, while neuter in Sanskrit, are considered to be masculine by classical Pāḷi grammars such as Saddanīti. The example given is *mano anicco, mano dukkho’ti*. Counter-examples are *amoghaṃ tapo* and *paramaṃ tapo*.
+[^53]: *mano*-group nouns, while neuter in Sanskrit, are considered to be masculine by classical Pāḷi grammars such as Saddanīti. The example given is *mano anicco, mano dukkho'ti*. Counter-examples are *amoghaṃ tapo* and *paramaṃ tapo*.
 
 Similarly:
 
@@ -62,7 +62,7 @@ The main feature of this group of nouns is they take an **-o** ending in compoun
 | tej**o**dhātu | fire element |
 | vay**o**anuppatto | reached old age |
 
-**Declension of go (masc) - cow, cattle**
+**Declension of go (masc) — cow, cattle**
 
 | | | |
 | --- | --- | --- |
@@ -75,7 +75,7 @@ The main feature of this group of nouns is they take an **-o** ending in compoun
 | 7.loc | gāv**e** / gāv**asmiṃ** / gāv**amhi** / gav**e** / gav**asmiṃ** / gav**amhi** | gāv**esu** / gav**esu** / go**su** |
 | 8.voc | g**o** | gāv**o** / gav**o** |
 
-**Declension of atta (masc) - self**
+**Declension of atta (masc) — self**
 
 | | | |
 | --- | --- | --- |
@@ -90,7 +90,7 @@ The main feature of this group of nouns is they take an **-o** ending in compoun
 
 Similarly: asma, puma, bhasma, muddha, sakha etc.
 
-**Declension of rāja (masc) - king**
+**Declension of rāja (masc) — king**
 
 | | | |
 | --- | --- | --- |

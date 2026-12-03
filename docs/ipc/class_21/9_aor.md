@@ -1,6 +1,6 @@
 # Aorist (ajjatanī)
 
-**Kaccāyana (419, 469)**: **samīpe’jjatanī.**[^75]
+**Kaccāyana (419, 469)**: **samīpe'jjatanī.**[^75]
 
 Ajja means “today” in Pāḷi. As the name implies, this past tense was originally only used for the recent past, things that happened earlier today.
 
@@ -40,7 +40,7 @@ The Passive Aorist with Attanopada endings exists in theory. If you find an exam
 
 A practical example of the aorist attanopada:
 
-imam’atthaṃ dhaniyo **abhāsatha** ([SNP2](https://s.dhamma.gift/kn/snp/index.html#snp1.2))
+imam'atthaṃ dhaniyo **abhāsatha** ([SNP2](https://s.dhamma.gift/kn/snp/index.html#snp1.2))
 
 Dhaniya **said** this
 
