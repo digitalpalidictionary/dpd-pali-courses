@@ -3,7 +3,8 @@
 - **Origin:** owner request, 2026-11-29: the lesson pages in `docs/bpc/` and `docs/ipc/` have matching grammar TSVs that are the source of the Anki "Grammar Pali Class" deck; the two must be in sync.
 - **Status:**
   - BPC is done (applied 2026-11-30) as thread `kamma/threads/20261129_grammar_tsv_sync_bpc/` (or its archived copy under `kamma/archive/`). **That thread is the reference for the IPC pass:** read its `spec.md`, `plan.md`, `handoff.md`, `decisions.md`, `scratch/brief.md` and the BPC map at the top of `proposals.md`.
-  - IPC is the next pass: not started. Start it after the IPC audit fixes are applied.
+  - IPC classes 16–22 (subdecks 16–22) are done (applied 2026-12-03) as thread `kamma/archive/20261202_grammar_tsv_sync_ipc/`: `decisions.md` (owner verdicts B1, B2, D1–D11), `scratch/build_changes.py` (checks every `old` value, then applies with `--apply`), `scratch/changes.md` (the applied list).
+  - Next pass: IPC classes 23–28 (`upasagga`, `irr_base` class-24 rows, `app`, `taddhita`, `kitaka`), after their audit fixes are applied.
 - **Standing rule:** `kamma/edits/guide.md` → Rules → Grammar TSV sync.
 
 ## Owner decisions (2026-11-29, apply to IPC too)
@@ -83,6 +84,13 @@ What worked in BPC (5 phases: updater fix → compare and propose → owner revi
 - **Updater fix (BPC Phase 1, dpd-db, uncommitted on 2026-11-30):** new notes now get their note type from the CSV (`GRAMMAR_CSV_MODELS` in `scripts/export/sbs_anki_deck_config.py`: `cl_sum_gramm.csv` → `pali class Grammar`, `cl_sum_sandhi.csv` → `pali class Sandhi`, `cl_sum_abbr.csv` → `pali class abbrev`), and a missing model is reported with `pr.red`. Before the fix, every new grammar or sandhi row became an abbrev card. **Correction to the old note here:** the Sandhi fields `sandhi`, `details`, `result` and `meeting` were already in the grammar `field_map` (since commit b06df5474, April 2026), so existing Sandhi cards did sync. Only *new* sandhi rows were broken. Before IPC, confirm that the owner has committed the fix and run `update_decks.sh` once.
 - **Subdecks are manual.** New cards land in the parent deck "Grammar Pali Class"; hand the owner the new-id list grouped by TSV.
 - The deck build drops `upasagga` rows with an empty `example` (30 rows). Don't count them as missing cards.
+- **From IPC 16–22 (2026-12-03):**
+  - Sandhi- and abbreviation-layout TSVs have no `native` column. `cond` has a `native` column, but it is empty in every old row; only the new rows have Russian.
+  - `alph` cells hold quoted newlines after `<br>` (48048, 4808); the `csv` round-trip was still byte-exact.
+  - Rare verb slots from the lesson tables (reflexive, perfect, imperfect, conditional): add a row only for a form attested in Sutta/Vinaya mūla, and record the mūla example (owner ruling D9).
+  - DPD and the lesson can disagree (e.g. `lokānukampā`): the lesson is the source of truth, but report the conflict to the owner.
+  - Subagents can hit the usage limit mid-run: resume them with SendMessage, never restart.
+  - A short owner reply ("all approve") works when `decisions.md` lists the recommended option per item; then one script both asserts the `old` values and applies.
 
 ## Owner's open items (from BPC, 2026-11-30)
 
@@ -97,6 +105,13 @@ What worked in BPC (5 phases: updater fix → compare and propose → owner revi
   - the neuter voc pl tables in `class_10/2_prp.md`, `class_11/2_pp.md`, `class_11/3_adj.md` and `class_14/4_ptp.md` lack `-ā` (per the D1 ruling);
   - the -ī adjective table in `class_11/3_adj.md` is incomplete.
 - BPC topics with no TSV (passive, causative, `eta`, -ikā/-inī/-unī feminines, -i/-ū adjectives): table in the BPC `proposals.md` → "BPC grammar topics with no TSV". New TSVs would be a separate request.
+
+## Owner's open items (from IPC 16–22, 2026-12-03)
+
+- Committed in dpd-db (`9c3a05666`, 2026-12-03).
+- Run `update_decks.sh` (after an Anki backup), then move by hand (steps in `kamma/drafts/grammar-tsv-anki-rearrange.md`): the 14 new cards (`alph` 48901–48905 → 17; `m_sandhi` 47901 → 17; `reflx` 57901–57903 and `perf` 58901–58903 → 21; `cond` 59901–59902 → 22) and the 4 D11 cards (`mx_sandhi` 5012–5015 → 18).
+- Placement warnings: `v_sandhi` 4635, 4636 in 17 (taught in class 16); `irr_base` Causative, Passive, Causative Passive rows in 22 (taught in class 24).
+- Suspected lesson-page issues (not fixed): `class_19/4_tap.md` catutthī examples `lokānukampā` (DPD: sattamī) and `rājāraha` (DPD: chaṭṭhī); alphabet pages disagree ("8 Ungrouped (avagga)" in IPC `class_17/1_alphabet_analys.md` vs "8 Other Consonants & Semi-vowels" in BPC `class_2/2_alphabet.md`).
 
 ## In the end
 
