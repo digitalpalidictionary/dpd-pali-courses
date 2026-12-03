@@ -18,7 +18,7 @@ A few adverbs are used very much in the same way as the verbal prefixes, but the
 | | | | |
 | --- | --- | --- | --- |
 | √dhā | dhāyati | antaradhāyati | disappears |
-| √dhā | dhāpeti | antaradhāpeti | makes vanish |
+| √kath | kathā | antarākathā | conversation; discussion; lit. in-between talk |
 
 ## atthaṃ-
 
@@ -64,8 +64,8 @@ A few adverbs are used very much in the same way as the verbal prefixes, but the
 
 | | | | |
 | --- | --- | --- | --- |
-| √kar | khatvā | purakkhatvā | having put in front |
 | √kar | khata | purakkhata | preferred |
+| √dhā | hita | purohita | lit. placed in front |
 
 ## sacchi-
 

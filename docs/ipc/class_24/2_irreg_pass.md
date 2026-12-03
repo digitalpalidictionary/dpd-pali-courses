@@ -22,10 +22,10 @@
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| √ci | to gather | (ī)ya | c**ī**ya | cīyati | is collected |
+| √ci | to gather | (i)ya | c**ī**ya | cīyati | is collected |
 | √ji | to conquer | (ī)ya | j**ī**ya | jīyati | is defeated |
-| √lu | to reap | (i)ya | l**ū**ya | lūyati | is reaped |
-| √su | to hear | (i)ya | s**ū**ya | sūyati | is heard |
+| √lu | to reap | ya | l**ū**ya | lūyati | is reaped |
+| √su | to hear | ya | s**ū**ya | sūyati | is heard |
 
 ## Group 2 rudhādigaṇa roots sometimes keep their conjugational sign ṃa
 
@@ -57,7 +57,7 @@ These bases (marked with \*) mostly exist in participle forms.
 | --- | --- | --- | --- | --- | --- |
 | √yaj | to sacrifice | ya | ijja | ijjati[^99] | is sacrificed |
 
-[^98]: Commentary example
+[^98]: Example from Kaccāyana
 
 ## Some roots with va- change to vu- or u-
 
