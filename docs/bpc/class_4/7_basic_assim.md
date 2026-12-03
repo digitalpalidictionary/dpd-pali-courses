@@ -4,7 +4,7 @@ In order to understand how verbs from group 3 get formed, you need to understand
 
 **c + y \> cc**
 
-√mu**c** 3 ya (be free) + **y**a \> mu**cc**a
+√mu**c** 3 ya (release, free) + **y**a \> mu**cc**a
 
 mucca + ti \> mu**cc**ati (he is free) (sk mu**cy**ate)
 
@@ -12,21 +12,21 @@ mucca + ti \> mu**cc**ati (he is free) (sk mu**cy**ate)
 
 vi + √ra**j** (desire) + **y**a + ti \> vira**jj**ati (he is detached)
 
-√sa**j** (cling) + **y**a + ti \> sa**jj**ati (he is attached)
+√sa**j** (stick, cling) + **y**a + ti \> sa**jj**ati (he is attached)
 
 **d + y \> jj**
 
-√bhi**d** (break) + **y**a + ti \> bhi**jj**ati (it is broken)
+√bhi**d** (break, split) + **y**a + ti \> bhi**jj**ati (it is broken)
 
-√khā**d** (eat) + **y**a + ti \> kha**jj**ati (it is eaten)
+√khā**d** (chew) + **y**a + ti \> kha**jj**ati (it is eaten)
 
-√chi**d** (cut) + **y**a + ti \> chi**jj**ati (it is cut)
+√chi**d** (cut, divide) + **y**a + ti \> chi**jj**ati (it is cut)
 
-√ma**d** (be intoxicated) + **y**a + ti \> ma**jj**ati (he is intoxicated)
+√ma**d** (be mad, be intoxicated) + **y**a + ti \> ma**jj**ati (he is intoxicated)
 
 √vi**d** (be found, exist) + **y**a + ti \> vi**jj**ati (it exists; is found)
 
-ā + √pa**d** (step) + **y**a + ti \> āpa**jj**ati (he experiences)
+ā + √pa**d** (go, step) + **y**a + ti \> āpa**jj**ati (he experiences)
 
 **dh + y \> jjh**
 
@@ -34,25 +34,25 @@ vi + √ra**j** (desire) + **y**a + ti \> vira**jj**ati (he is detached)
 
 √gi**dh** (be greedy) + **y**a + ti \> gi**jjh**ati (he is greedy)
 
-√i**dh** (succeed) + **y**a + ti \> i**jjh**ati (he succeeds)
+√i**dh** (succeed, accomplish) + **y**a + ti \> i**jjh**ati (he succeeds)
 
-√ru**dh** (block) + **y**a + ti \> ru**jjh**ati (he is obstructed)
+√ru**dh** (obstruct) + **y**a + ti \> ru**jjh**ati (he is obstructed)
 
 vi + √su**dh** (be pure) + **y**a + ti \> visu**jjh**ati (he is purified)
 
 **n + y \> ññ**
 
-√ha**n** (kill) + **y**a + ti \> ha**ññ**ati (he is killed)
+√ha**n** (strike, kill) + **y**a + ti \> ha**ññ**ati (he is killed)
 
 √ma**n** (think) + **y**a + ti \> ma**ññ**ati (he thinks)
 
 **p + y \> pp**
 
-√dī**p** (shine) + **y**a + ti \> di**pp**ati (he shines)
+√dī**p** (shine, explain) + **y**a + ti \> di**pp**ati (he shines)
 
-√ku**p** (be angry) + **y**a + ti \> ku**pp**ati (he is angry)
+√ku**p** (shake, be angry) + **y**a + ti \> ku**pp**ati (he is angry)
 
-√ru**p** (be broken) + **y**a + ti \> ru**pp**ati (he is hurt)
+√ru**p** (be broken apart, hurt) + **y**a + ti \> ru**pp**ati (he is hurt)
 
 **bh + y \> bbh**
 
@@ -60,7 +60,7 @@ vi + √su**dh** (be pure) + **y**a + ti \> visu**jjh**ati (he is purified)
 
 **m + y \> mm**
 
-√sa**m** (be calm) + **y**a + ti \> sa**mm**ati (he is calmed)
+√sa**m** (be calm, be tired) + **y**a + ti \> sa**mm**ati (he is calmed)
 
 **v + y \> vv \> bb**
 
@@ -70,8 +70,8 @@ vi + √su**dh** (be pure) + **y**a + ti \> visu**jjh**ati (he is purified)
 
 **s + y \> ss**
 
-√du**s** (hate) + **y**a + ti \> du**ss**ati (he hates)
+√du**s** (hate, dislike) + **y**a + ti \> du**ss**ati (he hates)
 
-√kili**s** (be dirty) + **y**a + ti \> kili**ss**ati (he is dirtied)
+√kili**s** (be dirty, be molested) + **y**a + ti \> kili**ss**ati (he is dirtied)
 
 You will find more examples of the **assimilation of the letter y** when you study the [**passive voice**](../class_13/3_pass_verb.md#passive-verbs)**.**

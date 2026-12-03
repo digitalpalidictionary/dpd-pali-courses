@@ -6,11 +6,11 @@ These are some forms of verbal bases you may encounter in the exercises; they ar
 
 √ṭhā (stand) + ṭhā + a \> tiṭṭha + ti \> tiṭṭhati (reduplication)
 
-ni + √sad (sit) + a \> sīda + ti \> nisīdati (Sanskrit)
+ni + √sad (sink, sit, settle) + a \> sīda + ti \> nisīdati (Sanskrit)
 
 √gam (go) + a \> gaccha + ti \> gacchati (Sanskrit)
 
-√sī (sleep) + a \> saya + ti \> sayati (strengthening)
+√sī (lie, sleep) + a \> saya + ti \> sayati (strengthening)
 
 √ñā (know) + nā \> jānā + ti \> jānāti (Sanskrit)
 

@@ -31,7 +31,7 @@ Fresh-pass checklist (items the old audit had not applied): root spelling agains
 Not verified:
 
 - The DPD lookups were deferred to one run: the reader listed what looked suspicious, and only those 436 lemmas were looked up. A form that did not look suspicious rests on the reader's knowledge of the language. That knowledge proved weak here: DPD agreed with the course text in more than half of the doubts. Each row carries a confidence score (1–10). Below 8, check DPD or the text before changing anything.
-- `dpd_lookup.py` prints headwords: no inflection tables and no root meanings. Rows that say `DPD lookup` name a form, an inflection or a root gloss that the run could not settle.
+- `dpd_lookup.py` prints headwords: no inflection tables. Root meanings: `dpd_lookup.py --root <root>`. Rows that say `DPD lookup` name a form, an inflection or a root gloss that the run could not settle.
 - The number after a root in the lookup output is DPD's homonym number, not the root group.
 - Where DPD and the course agree, the row was dropped even if another grammar analyses the word differently (`√ādā` as a root, `vaṇṇa` from `√var`, `manda` from `√mad`). DPD is the course's reference.
 - Canonical wording was not compared with a text edition, and no Kaccāyana edition was consulted. Rows that depend on a reading say `verify`.
@@ -158,6 +158,7 @@ Agreeing without change: `ger` / `abs` is an owner decision in both audits; `pā
 
 Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live there).
 
+When need to find other/better example - find example from dpd-db which has columns meaning_1 is not empty, example_1 is not empty and idelly hight number in column ebt_count
 
 ## B. Tables, paradigms and lists that disagree with each other or themselves
 
@@ -181,23 +182,19 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_28/1_kita_1.md:587, 593 | `is used to form a large group of **adjectives** and some **masculine agent nouns**` / `\| **fem** \| 3 \|` | The description leaves out the feminine nouns that the count table lists | Add `and a few feminine nouns` | 6 |
 | class_28/2_kita_less.md:347; class_18/10_irreg_masc.md:7 | `**+ as mano group masculine nouns**` / `**Declension of manas (mano) (masc & nt[^6])**` | The mano group is "masculine" here and "masc & nt" in class 18 | One statement masc & nt and the same footnote as in class 18 | 6 |
 | class_28/2_kita_less.md:532 | `suffix **tāvī** is used to form **active past participles**` | The only table in the two files without a bold caption line (`**+ tāvī …**`); only three sections of file 2 have a description sentence (164, 221, 525) | Add the caption | 6 |
-| class_23/9_ava.md:11; class_27/3_kita.md:101 | `\| √dhu \| to shake \| odhunāti \|` / `\| √tir \| **+ na** \| nitthi**ṇṇa** \|` | Course-wide list of root spellings that differ from DPD; each has its own row in the class slices: `√dhu` (DPD `√dhū`), `√veth` (`√veṭh`), `√bruh` (`√brūh`), `√saṃk` (`√saṅk`), `√sikh` (`√sikkh`), `√bhu` (`√bhū`), `√thamb` (`√thambh`), `√pal` (`√palā`), `√ghaṇḍ` (`√ganth`), and `√sajj` in `visaṃsaṭṭha` (`√saj`). DPD has two separate roots for `√khan` / `√khaṇ`, `√saj` / `√sajj`, `√dah` / `√ḍah`, `√kas` / `√kass`, `√cit` / `√citt` and `√vaddh` / `√vaḍḍh`, and it confirms `√his`, `√ghaṭ` (for `ghāteti`), `√nadh`, `√badh`, `√ādā` and the split of `nī` (verbs) and `nir` (negative compounds): those stand | Correct the twelve in one pass. Done 2026-11-25 in classes 22, 23, 27, 28 (√dhū, √veṭh, √brūh, √palā, √saṅk, √sikkh, √bhū, √tar, √thambh, √puth, √ganth); left: `√sajj` in `visaṃsaṭṭha` (class_18/3_as_ta.md, row above at conf 7) | 8 |
 
 ## C. Translation and gloss problems
 
 | Location | Current | Problem | Suggested | Conf. |
 | --- | --- | --- | --- | --- |
-| class_23/4_adhi.md:10; class_23/5_anu.md:14; class_23/2_aa.md:14; class_23/15_pati.md:13; class_23/9_ava.md:10; class_23/20_mixed_pref.md:10 | `√sī \| to lie down` / `√sī \| to sleep` / `√mant \| to invite` / `√mant \| to counsel` / `√ikkh \| to see` / `√ikkh \| to look` | The same root has different meanings from file to file (also `√vatt` to go on / to proceed, `√gah` to grasp / to take, `√pucch` to ask / to question, `√var` to cover / to obstruct, `√sad` to sink / to sit, `√lok` to look / to see, `√vid` to feel, like / to sense) (old F90) | one root meaning each in all files; the headword lookup does not print root meanings: DPD lookup (roots table) for the wording | 6 |
 | class_25/2_nouns.md:45 | `māra \| death` | In the agent-noun table ("a person who does the action") (old C46) | let's find some other example which is better fit agent-noun | 7 |
 | class_25/5_taddh_2.md:19 | `from God Vishnu` | The gloss column gives "from" + the base word; the base is `vasudeva`, and Vishnu is the derivative `vāsudeva` (old C47) | `from Vasudeva; God Vishnu` (DPD: `vāsudeva` "God Vishnu", from `vasudeva`) | 6 |
 | class_24/1_pass.md:68 | `\| √tur \| to hurt \| īya \| turīya \| āturīyati \| is hurt \|` | The form is in DPD, with the meaning "becomes sick", not "is hurt" (old H38) | `becomes sick` (DPD: `āturīyati`, pass of `āturati`, "becomes sick; becomes hoarse") | 6 |
 | class_26/3_state.md:62 | `brahman state, celibacy` | `brahmañña` is brahmin-hood; celibacy is `brahmacariya` (old C49) | `brahmin state, holy life` (DPD: Brahmanhood; spiritual life; holy life) | 6 |
-| class_26/3_state.md:99 | `t**ā**pas**a** \| austere state, ascetic` | `tāpasa` is a person, listed under "state of" (old C50) | regloss as `ascetic` and move it out of the "state" table (DPD: masc, "ascetic; hermit", from `tapas`) | 7 |
+| class_26/3_state.md:99 | `t**ā**pas**a** \| austere state, ascetic` | `tāpasa` is a person, listed under "state of" (old C50) | remove from this table | 7 |
 | class_26/4_ind.md:111 | `atta**to** \| as oneself` | In the texts `attato` is "as self" (doctrinal), not "as oneself" | `as self` | 6 |
-| class_26/3_state.md:98 | `s**o**rat**a** \| mild state, politeness` | `sorata` is an adjective; the state is `soracca` (old H51) | regloss as `gentle, polite`, or replace the row with `sorata \| + \*ya \| soracca` (DPD: `sorata` adj; the state is `soracca`) | 7 |
-| class_28/2_kita_less.md:64, 75 | `\| √i \| to come \| **+ \*ana** \| **ayana** \| way \|` / `\| parā √i \| to go \| + **\*ana** \| par**āyana** \|` | The same root is glossed two ways (file 2: see p10) (old C55) | `to go` throughout | 7 |
+| class_26/3_state.md:98 | `s**o**rat**a** \| mild state, politeness` | `sorata` is an adjective; the state is `soracca` (old H51) | find better example with *a (state of) | 7 |
 | class_28/1_kita_1.md:669, 671, 672 | `\| ni √dhā \| to place \|` / `\| pa ni √dhā \| to support \|` / `\| upa √dhā \| to support \|` | The same root has two glosses in adjacent rows (also line 170 `to support`, 670 `to place`) (old C59) | One gloss | 7 |
-| class_28/1_kita_1.md:52, 401 | `\| √budh \| to wake up \| **+ ta** \| bud**dha** \|` / `\| √budh \| to know \| **+ ti** \| bud**dhi** \|` | Root gloss drift inside the file (also `√dis` to see / to point out, lines 403, 553; `√kuṭ` to be crooked / to be bent, 284, 687; `√pu` to purify / to cleanse, 636, 649; `√gaṇ` to add here, to calculate in class_25/2_nouns.md:46) | one gloss per root; root meanings are not in the headword lookup: DPD lookup (roots table) for the wording | 6 |
 | class_28/1_kita_1.md:260; class_25/2_nouns.md:45 | `m**ā**r**a** \| Death` / `māra \| death` | The agent noun is glossed `Death` here and `death` in class 25 (see the p07 row) | `Māra; lit. killer` in both | 6 |
 | class_28/1_kita_1.md:514; class_16/8_vowel_6.md:35 | `vyākar**aṇa** \| answer` / `grammar *(byākaraṇa)*` | Two glosses of `vyākaraṇa` across classes (both are meanings of the word) | Give both, or cross-reference | 5 |
 | class_28/2_kita_less.md:540 | `\| √i \| to come \| **+ tāvī** \| abhisame**tāvī** \| has realised \|` | `√i` is "to go" in file 2 line 75 and in class 23 (file 1: see p09) (old C55) | `to go` | 7 |
@@ -220,7 +217,6 @@ Applying approved fixes follows kamma/edits/guide.md (all course-edit rules live
 | class_24/2_irreg_pass.md:19; class_24/1_pass.md:58 | `Commentary example` / `These bases mostly exist in participle forms.` | A third wording for "commentary example" (class 17: `(commentary example)`, `comm word`) (old F96) | One wording | 8 |
 | class_24/1_pass.md:27; class_24/6_app.md:23, 40 | `## How to form Passive Verbs` / `## How To Construct Active Past Participle` / `## How to Decline Active Past Participle` | Heading case drift (`form`, `To`) (old F97) | One style | 8 |
 | class_24/6_app.md:46, 48; class_18/10_irreg_masc.md:11, 13 | `\| nom \|` / `\| instr \|` / `\| 1.nom \|` / `\| 3.inst \|` | The case labels differ between the declension tables (old F98) | One set | 8 |
-| class_24/2_irreg_pass.md:5; class_24/4_irreg_caus.md:5 | `\| √jan \| to produce \|` / `\| √jan \| to be born \|` | Root gloss drift (old F101) | one gloss in both files (root meanings are not in the headword lookup: DPD lookup for the wording) | 7 |
 | class_25/5_taddh_2.md:48, 54 | `ka**ccāyana**` / `k**accāna**` | The bold split differs (old F102) | One split | 8 |
 | class_25/5_taddh_2.md:11, 181, 100, 146 | `from family of Gotama` / `son of ascetic` / `belonging to community` / `belonging to a sect` | Articles are dropped in most glosses and kept in some (old F103) | One style | 6 |
 | class_25/2_nouns.md:3, 39 | `1.  **concrete nouns** describe` / `4.  **agent noun** is a person` | Plural and singular mixed; lower-case list items (also lines 15, 26) (old F104) | One form | 7 |

@@ -38,22 +38,22 @@ Passive Base + Verbal Ending \> Passive Verb
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| √dis | to see | ya | dissa | dissati | is seen |
-| √khād | to chew | ya | khajja | khajjati | is chewed |
-| √kilis | to dirty | ya | kilissa | kilissati | is dirtied |
-| √luj | to break | ya | lujja | lujjati | is broken |
-| √ñā | to know | ya | ñāya | ñāyati | is known |
-| √rup | to break | ya | ruppa | ruppati | is hurt; is afflicted |
-| √vad | to speak | ya | vajja | vajjati | is played (of a musical instrument) |
+| √dis | see | ya | dissa | dissati | is seen |
+| √khād | chew | ya | khajja | khajjati | is chewed |
+| √kilis | be dirty, be molested | ya | kilissa | kilissati | is dirtied |
+| √luj | be broken apart | ya | lujja | lujjati | is broken |
+| √ñā | know | ya | ñāya | ñāyati | is known |
+| √rup | be broken apart, hurt | ya | ruppa | ruppati | is hurt; is afflicted |
+| √vad | say, speak | ya | vajja | vajjati | is played (of a musical instrument) |
 
 ## Root + iya
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
 | √dhar + \*e | to carry | iya | dh**ā**riya | dhāriyati[^96] | is carried |
-| √pūj | to honour | iya | pūjiya | pūjiyati | is worshipped |
-| √cud | to accuse | iya | c**o**diya | codiyati | is accused |
-| √add | to afflict | iya | a**ṭṭ**iya | aṭṭiyati | is troubled |
+| √pūj | honour, venerate | iya | pūjiya | pūjiyati | is worshipped |
+| √cud | impel, accuse | iya | c**o**diya | codiyati | is accused |
+| √add | afflict | iya | a**ṭṭ**iya | aṭṭiyati | is troubled |
 
 [^96]: These bases mostly exist in participle forms.
 
@@ -61,12 +61,12 @@ Passive Base + Verbal Ending \> Passive Verb
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| √har | to carry | īya | harīya | harīyati | is carried |
-| √jīr | to get old | īya | jīrīya | jīrīyati | is aged |
-| √kar | to do | īya | karīya | karīyati | is done |
-| √mah | to honour | īya | mahīya | mahīyati | is honoured |
-| √tur | to hurt | īya | turīya | āturīyati | is hurt |
-| √add | to afflict | īya | a**ṭṭ**īya | aṭṭīyati | is troubled |
+| √har | carry | īya | harīya | harīyati | is carried |
+| √jīr | grow old, decay | īya | jīrīya | jīrīyati | is aged |
+| √kar | do, make | īya | karīya | karīyati | is done |
+| √mah | venerate | īya | mahīya | mahīyati | is honoured |
+| √tur | hurt, be sick | īya | turīya | āturīyati | is hurt |
+| √add | afflict | īya | a**ṭṭ**īya | aṭṭīyati | is troubled |
 
 Please remember that these passive bases apply to all forms of the verb and even nouns.
 

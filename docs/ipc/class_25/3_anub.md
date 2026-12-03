@@ -8,9 +8,9 @@ e.g. **ṇa** or **\*a**
 
 | | | | |
 | --- | --- | --- | --- |
-| √bh**u**j | to enjoy | + \*a (+ ṇa) | bh**o**g**a** |
-| √c**a**r | to walk | + \*a (+ ṇa) | c**ā**r**a** |
-| √c**a**j | to give up | + \*a (+ ṇa) | c**ā**g**a** |
+| √bh**u**j | use, eat, enjoy | + \*a (+ ṇa) | bh**o**g**a** |
+| √c**a**r | move, walk | + \*a (+ ṇa) | c**ā**r**a** |
+| √c**a**j | give up, let go | + \*a (+ ṇa) | c**ā**g**a** |
 
 Please note - when there is an *anubandha* (\*), the first vowel is strengthened, e.g. magadha + \*a \> m**ā**gadh**a**, except when …
 

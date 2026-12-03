@@ -4,7 +4,7 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| √bhū | to be | parābhavati | suffers downfall |
-| √ji | to conquer | parājeti | defeats, conquers |
-| √kam | to go | parakkamati | strives, makes effort |
-| √mas | to touch | parāmasati | strokes, fondles |
+| √bhū | be, become | parābhavati | suffers downfall |
+| √ji | conquer | parājeti | defeats, conquers |
+| √kam | go | parakkamati | strives, makes effort |
+| √mas | touch, rub | parāmasati | strokes, fondles |

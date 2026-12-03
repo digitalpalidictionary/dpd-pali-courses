@@ -14,7 +14,7 @@
 
 √kam (go) √i (come, go)
 
-√bhū (be) √car (act, go)
+√bhū (be, become) √car (move, walk; act, behave)
 
 This group has the conjugational sign **a**. All these verbs get formed like this:
 
@@ -26,10 +26,10 @@ This group has the conjugational sign **a**. All these verbs get formed like thi
 
 kama + ti \> kamati (he goes)
 
-√dhāv (run) + **a** \> dhāva
+√dhāv (run, flow) + **a** \> dhāva
 
 pari + dhāva + ti \> paridhāvati (he runs around)
 
-√car (walk) + **a** \> cara
+√car (move, walk) + **a** \> cara
 
 pari + cara + ti \> paricarati (he walks around)

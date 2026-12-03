@@ -4,7 +4,7 @@
 
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
-| eg. patiggaṇhāti | | | pati + √gah + ṇhā + ti / or classical: / √gah 6 (to grasp) + ṇhā > gaṇhā / pati + gaṇhā + ti |
+| eg. patiggaṇhāti | | | pati + √gah + ṇhā + ti / or classical: / √gah 6 (grasp) + ṇhā > gaṇhā / pati + gaṇhā + ti |
 | mamaccayena | | | |
 | accagamā | | | |
 | ajjhabhāsi | | | |
@@ -34,7 +34,7 @@
 
 **or the classic way:**
 
-**√gah 6 (to grasp) + ṇhā > gaṇhā**
+**√gah 6 (grasp) + ṇhā > gaṇhā**
 
 **pati + gaṇhā + mi**
 
@@ -372,7 +372,7 @@
 
 **or the classic way:**
 
-**√gah 6 (to grasp) + ṇhā > gaṇhā**
+**√gah 6 (grasp) + ṇhā > gaṇhā**
 
 **pati + gaṇhā + mi**
 

@@ -1,6 +1,6 @@
 # Edit skill: shared rules
 
-Shared by the `edit-all` skill in two repos: dpd-pali-courses (courses) and study-tools (pali-class). This file lives in dpd-pali-courses and is symlinked into study-tools; each repo has its own `kamma/edits/guide.md` (scope, places, commands) that says "Read `common.md` first".
+Shared by the `edit-all` skill in two repos: dpd-pali-courses (courses) and study-tools (pali-class). These live in dpd-pali-courses and are symlinked into study-tools (edit them here): `kamma/edits/common.md` (this file), `learnings.md`, `improvements.md` and the whole `kamma/edits/scripts/` folder. Local to each repo: `kamma/edits/guide.md` (scope, places, commands; it says "Read `common.md` first"), `handoff.md`, `history/`, `backups/` and the `edit-all` skill.
 
 **Sibling-skill note.** The skill exists in two repos. When you improve either skill (its local `guide.md` too, not only this file), consider whether the sibling needs the same change, and log it in `kamma/edits/improvements.md`.
 
@@ -51,6 +51,12 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 **UK spelling (owner rule).** All English is UK spelling (`tranquillity`, `quarrelled`, `skilful`, `realised`), never US.
 
 **Fixed renderings (owner rule).** `bhagavā` is always "the Blessed One" and `tathāgata` always "Realised One", in glosses and translations.
+
+**Root meanings (owner rule).** Wherever the text gives a root with a meaning (a table cell `√sad | sink, sit, settle`, a bracketed gloss `√gam (go)`, a key analysis, prose, a footnote), the meaning is that root's `root_meaning` in the `dpd_roots` table of dpd-db, character for character: no leading `to`, no sense left out, no synonym, the same order. A root given without a meaning needs none. Look up a root with `uv run python kamma/edits/scripts/dpd_lookup.py --root <root>` (with or without `√`); it prints every homonym row with its group, sign and meaning. Check the whole text with `uv run python kamma/edits/scripts/verify_roots.py` (default: the six course folders; `--folder <dir>` for another): it writes a TSV report (`temp/root_meanings_report.tsv`) with a suggested text per difference. Its suggestions are not final: a row it picked by gloss rather than by word (column `how` not `BY-WORD`) must be checked against the word in DPD, and it does not see a bracketed gloss that starts with `see`, `seek`, `lit` or `from` (`√dis (see)`); check those by hand.
+- **Which row (homonyms).** `dpd_roots` has separate rows for roots of the same spelling (`√har 1` carry, `√har 2` take, seize, `√har 3` live, `√har 4` be ashamed). When the root is linked to a word (the word in the same table row, key analysis or sentence), take the row from the word: `dpd_lookup.py <word>` prints the headword's root with its number (`vihāra 1` → `√har 3`). Never pick the row because its meaning resembles the gloss already in the text; the word decides (`kalla` "proper" is `√kal 2` accomplish, not `√kal 3` calculate, add). Only when DPD gives the word two possible roots does the context decide; ask the owner if it is not clear.
+- **Root group is not the homonym number.** The number written after a root in the text (`√har 1 a`) is the root group; with the sign it may narrow the rows, but it never names the homonym.
+- **Spelling.** Write the root exactly as `dpd_roots` spells it (`√dhū`, not `√dhu`).
+- **Literal and figurative sense.** When the word is in DPD under that root, use DPD's root meaning even if the word's sense differs from it (`√kas` drag, draw for `kasī` farming). Tell the owner only when the word is not in DPD, or when DPD's root for the word looks wrong (a DPD change is only a suggestion, see top of this file).
 
 **Reference labels (owner rule).** References to SNP, UD, TH, THI and ITI use the running number of the text (`SNP7`, `UD45`, `TH206`), never vagga.sutta (`UD5.10`). The link target keeps its own form (`#ud5.5`).
 

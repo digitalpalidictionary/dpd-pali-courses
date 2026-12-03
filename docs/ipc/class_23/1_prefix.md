@@ -10,7 +10,7 @@ Traditional grammarians consider there to be three types of prefixes.
 
 These prefixes don’t change the meaning of the root at all.
 
-e.g. √bhā (to shine)
+e.g. √bhā (shine, speak)
 
 bhāti (shines)
 
@@ -34,7 +34,7 @@ rajjati (is attached)
 
 These prefixes add some flavour and nuance to the meaning of the root.
 
-e.g. √har (to carry)
+e.g. √har (carry)
 
 harati (carries)
 

@@ -44,42 +44,42 @@ There are 3 ways to form present participles.
 
 | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | √gam | to go | gaccha | + nta | gaccha**nta** | going |
-| 2 | √gam | to go | gaccha | + māna | gaccha**māna** | going |
-| 3 | √gam | to go | gaccha | + āna | gacch**āna** | going |
+| 1 | √gam | go | gaccha | + nta | gaccha**nta** | going |
+| 2 | √gam | go | gaccha | + māna | gaccha**māna** | going |
+| 3 | √gam | go | gaccha | + āna | gacch**āna** | going |
 
 **Present participles ending in -nta**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| √as | to be | sa | sa**nta** | existing |
-| √bhaṇ | to speak | bhaṇa | bhaṇa**nta** | speaking |
-| √bhū | to be | bhava | bhava**nta** | being |
-| √car | to walk | cara | cara**nta** | walking |
-| √dis | to point out | dese | dese**nta** | explaining |
-| √dis | to see | passa | passa**nta** | seeing |
-| √kar | to do | karo | karo**nta** | doing |
-| √kath | to tell | kathe | kathe**nta** | telling |
-| √khād | to chew | khāda | khāda**nta** | chewing |
-| √ñā | to know | jāna | jāna**nta** | knowing |
-| √rud | to cry | ruda | ruda**nta** | crying |
-| √sak | to be able | sakko | sakko**nta** | being able |
-| √vass | to rain | vassa | vassa**nta** | raining |
+| √as | be | sa | sa**nta** | existing |
+| √bhaṇ | talk, speak | bhaṇa | bhaṇa**nta** | speaking |
+| √bhū | be, become | bhava | bhava**nta** | being |
+| √car | move, walk | cara | cara**nta** | walking |
+| √dis | point out, explain | dese | dese**nta** | explaining |
+| √dis | see | passa | passa**nta** | seeing |
+| √kar | do, make | karo | karo**nta** | doing |
+| √kath | speak, narrate | kathe | kathe**nta** | telling |
+| √khād | chew | khāda | khāda**nta** | chewing |
+| √ñā | know | jāna | jāna**nta** | knowing |
+| √rud | cry | ruda | ruda**nta** | crying |
+| √sak | be able, be powerful | sakko | sakko**nta** | being able |
+| √vass | rain | vassa | vassa**nta** | raining |
 
 **Present participles ending in -māna**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| √as | to be | sa | sa**māna** | being |
-| √bhaj | to associate | bhaja | bhaja**māna** | associating |
-| √budh | to know | bujjha | bujjha**māna** | knowing |
-| √car | to walk | cara | cara**māna** | walking |
-| √dā | to give | dada | dada**māna** | giving |
-| √namass | to worship | namassa | namassa**māna** | worshipping |
-| √dis | to see | passa | passa**māna** | seeing |
-| √ṭhā | to stand | tiṭṭha | tiṭṭha**māna** | standing |
-| √vad | to speak | vada | vada**māna** | speaking |
-| √yaj | to sacrifice | yaja | yaja**māna** | sacrificing |
+| √as | be | sa | sa**māna** | being |
+| √bhaj | associate, keep company | bhaja | bhaja**māna** | associating |
+| √budh | know, wake up | bujjha | bujjha**māna** | knowing |
+| √car | move, walk | cara | cara**māna** | walking |
+| √dā | give | dada | dada**māna** | giving |
+| √namass | bow, worship | namassa | namassa**māna** | worshipping |
+| √dis | see | passa | passa**māna** | seeing |
+| √ṭhā | stand | tiṭṭha | tiṭṭha**māna** | standing |
+| √vad | say, speak | vada | vada**māna** | speaking |
+| √yaj | honour, sacrifice | yaja | yaja**māna** | sacrificing |
 
 **Present participles ending in -āna**
 
@@ -89,12 +89,12 @@ DPD has only about 40[^24] of these so far, mostly in the verses of the Dhammapa
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| √ādā | to take | ādiya | ādiy**āna** | grasping |
-| √es | to seek | esa | es**āna** | seeking |
-| √īr | to move | iriya | iriy**āna** | going around |
-| √kam | to desire | kāmaya | kāmay**āna** | desiring |
-| √sī | to lie down | saya | say**āna** | lying down |
-| √vad | to speak | vada | vad**āna** | saying |
+| √ādā | take, seize | ādiya | ādiy**āna** | grasping |
+| √es | seek, search | esa | es**āna** | seeking |
+| √īr | move, shake | iriya | iriy**āna** | going around |
+| √kam | desire | kāmaya | kāmay**āna** | desiring |
+| √sī | lie, sleep | saya | say**āna** | lying down |
+| √vad | say, speak | vada | vad**āna** | saying |
 
 ## Declension of Present Participles
 

@@ -12,14 +12,14 @@ It has the conjugational sign **ṃa** / ṃ-a.
 
 **[prefix(es)] + base + verbal ending \> verb**
 
-√bhuj (eat) + ṃa \> bhujṃa \> bhuṃja \> bhuñja
+√bhuj (use, eat, enjoy) + ṃa \> bhujṃa \> bhuṃja \> bhuñja
 
 bhuñja + ti \> bhuñjati (he eats, enjoys)
 
-√his (hurt) + ṃa \> hisṃa \> hiṃsa
+√his (hurt, harm) + ṃa \> hisṃa \> hiṃsa
 
 hiṃsa + ti \> hiṃsati (he hurts, harms)
 
-√yuj (join) + ṃa \> yujṃa \> yuṃja \> yuñja
+√yuj (yoke, join) + ṃa \> yujṃa \> yuṃja \> yuñja
 
 yuñja + ti \> yuñjati (he engages in, joins with)

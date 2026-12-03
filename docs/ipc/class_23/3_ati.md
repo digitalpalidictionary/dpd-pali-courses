@@ -4,12 +4,12 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| √i | to go | accayati | goes beyond |
-| √car | to walk | aticarati | transgresses |
-| √dhāv | to run | atidhāvati | runs past |
-| √kam | to go | atikkamati | oversteps, transgresses |
-| √man | to think | atimaññati | despises |
-| √nam | to bend | atināmeti | spends time |
-| √ruc | to shine | atirocati | outshines |
-| √vass | to rain | ativassati | soaks |
-| √vatt | to go on | ativattati | exceeds, surpasses |
+| √i | come, go | accayati | goes beyond |
+| √car | act, behave | aticarati | transgresses |
+| √dhāv | run, flow | atidhāvati | runs past |
+| √kam | go | atikkamati | oversteps, transgresses |
+| √man | think | atimaññati | despises |
+| √nam | bend | atināmeti | spends time |
+| √ruc | shine, like | atirocati | outshines |
+| √vass | rain | ativassati | soaks |
+| √vatt | be, proceed | ativattati | exceeds, surpasses |

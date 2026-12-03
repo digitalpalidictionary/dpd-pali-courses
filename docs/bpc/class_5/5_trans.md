@@ -38,7 +38,7 @@ He meditates at the foot of a tree.
 
 ## Di-transitive Verbs (dvikammaka “two objects”)
 
-These verbs take **two objects** in the **accusative case**. They are quite rare. √yāc (beg) √pucch (ask) √pis (send) are the most common ones.
+These verbs take **two objects** in the **accusative case**. They are quite rare. √yāc (beg) √pucch (ask, question) √pis (send) are the most common ones.
 
 kuṭṭhī nar**aṃ** odan**aṃ** yācati
 

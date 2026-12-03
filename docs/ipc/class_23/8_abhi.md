@@ -4,12 +4,12 @@ to, unto, towards, beyond, against, in the direction of, very, reverently, compl
 
 | | | | |
 | --- | --- | --- | --- |
-| √dham | to blow | abhidhamati | fans, blows on |
-| √gajj | to roar | abhigajjati | roars, thunders |
-| √har | to carry | abhiharati | offers; presents |
-| √ñā | to know | abhijānāti | directly knows |
-| √japp | to mumble | abhijappati | prays for |
-| √kaṅkh | to wish | abhikaṅkhati | yearns for, longs for |
-| √nand | to delight | abhinandati | rejoices |
-| √vad | to speak | abhivadati | welcomes |
-| √vand | to worship | abhivandati | pays the highest respect |
+| √dham | blow, sound | abhidhamati | fans, blows on |
+| √gajj | roar, thunder | abhigajjati | roars, thunders |
+| √har | carry | abhiharati | offers; presents |
+| √ñā | know | abhijānāti | directly knows |
+| √japp | mutter, pray | abhijappati | prays for |
+| √kaṅkh | wish for | abhikaṅkhati | yearns for, longs for |
+| √nand | delight, enjoy | abhinandati | rejoices |
+| √vad | say, speak | abhivadati | welcomes |
+| √vand | bow, honour | abhivandati | pays the highest respect |

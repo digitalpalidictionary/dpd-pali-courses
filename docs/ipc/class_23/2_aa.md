@@ -4,15 +4,15 @@ up to, upwards, towards, near to, at, **backwards**, away, all round, **intensel
 
 | | | | |
 | --- | --- | --- | --- |
-| √buh | to pluck | abbuhati | plucks out, uproots |
-| √lok | to look | āloketi | looks at, looks forward |
-| √vaṭṭ | to turn | āvaṭṭati | reverts (to) |
-| √bhā | to shine | ābhāti | shines, glows |
-| √gam | to go | āgacchati | comes back |
-| √har | to carry | āharati | brings back |
-| √ñā | to know | ājānāti | knows, understands |
-| √mant | to invite | āmantayati | calls, summons |
-| √pucch | to ask | āpucchati | asks permission |
-| √vah | to carry | āvahati | brings, transfers |
+| √buh | pluck out, uproot | abbuhati | plucks out, uproots |
+| √lok | look | āloketi | looks at, looks forward |
+| √vaṭṭ | turn | āvaṭṭati | reverts (to) |
+| √bhā | shine, speak | ābhāti | shines, glows |
+| √gam | go | āgacchati | comes back |
+| √har | carry | āharati | brings back |
+| √ñā | know | ājānāti | knows, understands |
+| √mant | counsel, invite | āmantayati | calls, summons |
+| √pucch | ask, question | āpucchati | asks permission |
+| √vah | carry, bring | āvahati | brings, transfers |
 
 [^91]: The most common meanings are shown in **bold**, while meanings that have not been seen in the text but are mentioned in some grammar books are shown in *italics*.

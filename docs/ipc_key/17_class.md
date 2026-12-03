@@ -162,7 +162,7 @@
 | bālo- | noun | masc.nom.sg | a fool | |
 | -asi | verb | pr.2nd.sg | you are | √as 1 a (be) |
 | mūḷho'si | sandhi | | you are a deluded man | |
-| mūḷho- | noun | masc.nom.sg | a deluded man | √muh 3 ya (be deluded, confused) |
+| mūḷho- | noun | masc.nom.sg | a deluded man | √muh 3 ya (be deluded, be confused) |
 | -asi | verb | pr.2nd.sg | you are | √as 1 a (be) |
 | theno'sī'ti | sandhi | | you are a thief" | |
 | theno- | noun | masc.nom.sg | a thief | √then 8 \*e (steal) |
@@ -330,7 +330,7 @@
 | sutvā | verb | abs | having heard | √su 4 ṇā (hear) |
 | ekā | adj | fem.nom.sg | alone | |
 | vūpakaṭṭhā | adj | fem.nom.sg | secluded, in solitude | √kas 1 \*e (drag, draw) |
-| appamattā | adj | fem.nom.sg | diligent, heedful | √mad 3 ya (be mad, intoxicated) |
+| appamattā | adj | fem.nom.sg | diligent, heedful | √mad 3 ya (be mad, be intoxicated) |
 | ātāpinī | adj | fem.nom.sg | ardent, lit. burning | √tap 1 a (burn, radiate heat) |
 | pahitattā | adj | fem.nom.sg | resolute; determined; applying oneself; lit. applied self | kammadhāraya > bahubbīhi |
 | pahita- | pp | | applied; directed; exercised; lit. placed forward | √dhā 1 a (place, support) |
@@ -623,7 +623,7 @@
 | -pamāṇena | adj | masc.instr.sg | with measuring by | √mā 5 nā (measure) |
 | averena | adj | masc.instr.sg | with friendly; free of ill-will | kammadhāraya > bahubbīhi |
 | na- | prefix | neg | not | |
-| -verena | noun | nt.instr.sg | with ill-will; hatred | √vīr 8 \*e (be heroic, hostile) |
+| -verena | noun | nt.instr.sg | with ill-will; hatred | √vīr 8 \*e (be heroic, be hostile) |
 | abyāpajjhena | adj | masc.instr.sg | free from ill-will | kammadhāraya |
 | na- | prefix | neg | not | |
 | -byāpajjhena | noun | masc.instr.sg | with malevolence | √bādh 1 a (press, oppress) |
@@ -642,7 +642,7 @@
 | ve | ind | emph | truly; definitely | |
 | vitakkāni | noun | nt.acc.pl | thoughts | √takk 8 \*e (think) |
 | vicāritāni | pp caus | nt.acc.pl | examined (lit. caused to move about) | √car 1 \*e (move, walk) |
-| sameti | verb | pr.caus.3rd.sg | calms down | √sam 3 \*e (be calm, tired) |
+| sameti | verb | pr.caus.3rd.sg | calms down | √sam 3 \*e (be calm, be tired) |
 | vuṭṭhī'va | sandhi | | like rainfall | |
 | vuṭṭhi- | noun | fem.nom.sg | rain; rainfall | √vass 1 a (rain) |
 | -iva | ind | | like; as | |

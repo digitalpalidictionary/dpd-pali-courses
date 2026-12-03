@@ -187,7 +187,7 @@
 | -api | ind | ind | even | |
 | yo | pron | masc.nom.sg | who | |
 | mano | noun | masc.acc.sg | mind | √man 3 ya (think) |
-| padūseyya | verb | opt.3rd.sg | would corrupt; would cause to [be] corrupt | √dus 3 \*e (be angry, corrupt) |
+| padūseyya | verb | opt.3rd.sg | would corrupt; would cause to [be] corrupt | √dus 3 \*e (be angry, be corrupt) |
 | na | ind | neg | not | |
 | me | pron | 1st.gen.sg | my | |
 | so | pron | masc.nom.sg | he | |
@@ -278,7 +278,7 @@
 | pahīno | pp | masc.nom.sg | abandoned; eliminated; removed | √hā 1 a (abandon) |
 | hoti | verb | pr.3rd.sg | it is | √hū 1 a (be) |
 | ucchinnamūlo | adj | masc.nom.sg | cut off at the root; eradicated at the source | kammadhāraya > bahubbīhi |
-| ucchinna- | pp | masc | has been cut off | √chid 2 ṃa (cut, steal) |
+| ucchinna- | pp | masc | has been cut off | √chid 2 ṃa (cut, divide) |
 | -mūlo | noun | masc.nom.sg | the root | √mūl 1 a (support) |
 | tāl'āvatthukato | adj | masc.nom.sg | uprooted like a palm tree (lit. made without a base [like] a palm tree) | kammadhāraya > bahubbīhi |
 | tāla- | noun | masc | palm tree | √tal 8 \*e (support, rest on) |
@@ -618,7 +618,7 @@
 | te- | pron | 2nd.gen.sg | of you; your | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
 | brāhmaṇa | noun | masc.voc.sg | Brahmin | √brah 1 a (increase) |
-| anumodāmi | verb | pr.1st.sg | I applaud; I approve (of); am pleased (with) | √mud 1 \*a (be soft, happy) |
+| anumodāmi | verb | pr.1st.sg | I applaud; I approve (of); am pleased (with) | √mud 1 \*a (be soft, be happy) |
 | na | ind | neg | nor | |
 | paṭikkosāmi | verb | pr.1st.sg | I reject; I disapprove | √kus 1 \*a (call, insult) |
 
@@ -736,7 +736,7 @@
 | -upaddave | noun | masc.loc.sg | accident; misfortune | √du 1 a (burn, torment) |
 | daḷhe | adj | nt.loc.sg | when strong; firm | √dah 1 a (be strong) |
 | chinno'pi | sandhi | | even if cut off; severed | |
-| chinno- | pp | masc.nom.sg | cut off | √chid 2 ṃa (cut, steal) |
+| chinno- | pp | masc.nom.sg | cut off | √chid 2 ṃa (cut, divide) |
 | -api | ind | | even if | |
 | rukkho | noun | masc.nom.sg | a tree | |
 | puna'r'eva[^9] | sandhi | | just again | |
@@ -774,7 +774,7 @@
 | -yācitāya > yācikāya | pp | fem.instr.sg | begged goods; begged requisites | √yāc 1 a (beg) |
 | pana | ind | | but (not translated) | |
 | bhikkhunā | noun | masc.instr.sg | by a monk | √bhikkh 1 a (beg) |
-| kuṭiṃ | noun | fem.acc.sg | a hut | √kuṭ 1 a (be crooked, bent) |
+| kuṭiṃ | noun | fem.acc.sg | a hut | √kuṭ 1 a (be crooked, be bent) |
 | kārayamānena | prp caus | masc.instr.sg | having built; lit. causing to build | √kar 7 \*aya (do, make) |
 | assāmikaṃ | adj | fem.acc.sg | without an owner | kammadhāraya |
 | na- | prefix | neg | not; without | |
@@ -821,7 +821,7 @@
 | ca | ind | conj | and | |
 | doso | noun | masc.nom.sg | ill-will; aversion | √dus 3 ya (hate, dislike) |
 | māno | noun | masc.nom.sg | pride; conceit; comparing oneself | √man 3 ya (think) |
-| makkho | noun | masc.nom.sg | denigrating (lit. smearing) | √makkh 8 \*e (smear) |
+| makkho | noun | masc.nom.sg | denigrating (lit. smearing) | √makkh 8 \*e (rub, erase) |
 | ca | ind | conj | and | |
 | pātito | pp caus | masc.nom.sg | dropped (lit. caused to fall) | √pat 1 \*e (fall) |
 | sāsapo'r'iva[^10] | sandhi | | like a mustard seed | |

@@ -64,14 +64,14 @@
 | -ce | ind | cond | if | |
 | samanubhāsiyamāno | prp pass | masc.nom.sg | being admonished (by) | √bhās 1 iya (speak) |
 | taṃ | pron | nt.acc.sg | that | |
-| paṭinissajjeyya | verb | opt.3rd.sg | should relinquish | √sajj 1 a (relinquish) |
+| paṭinissajjeyya | verb | opt.3rd.sg | should relinquish | √sajj 1 a (relinquish, let loose) |
 | icc'etaṃ | sandhi | | thus this | |
 | iti- | ind | adv | thus | |
 | -etaṃ | pron | nt.nom.sg | this | |
 | kusalaṃ | noun | nt.nom.sg | good | |
 | no | ind | neg | not | |
 | ce | ind | cond | if | |
-| paṭinissajjeyya | verb | opt.3rd.sg | should relinquish; give up | √sajj 1 a (relinquish) |
+| paṭinissajjeyya | verb | opt.3rd.sg | should relinquish; give up | √sajj 1 a (relinquish, let loose) |
 | saṅghādiseso | noun | masc.nom.sg | offence requiring communal rehabilitation | sattamī tappurisa |
 | saṅgha- | noun | masc | the community | √ghaṭ 1 a (join together) |
 | -ādi- | noun | masc | beginning | |
@@ -274,7 +274,7 @@
 | āpo- | noun | masc | water, liquid | √āp 4 uṇā (be wet) |
 | -dhātu | noun | fem.nom.sg | state, element | √dhā 1 a (place, support) |
 | tejodhātu | noun | fem.nom.sg | fire state | kammadhāraya |
-| tejo- | noun | masc | fire, heat | √tij 8 \*e (be sharp, hot) |
+| tejo- | noun | masc | fire, heat | √tij 8 \*e (be sharp, be hot) |
 | -dhātu | noun | fem.nom.sg | state, element | √dhā 1 a (place, support) |
 | vāyodhātū'ti | sandhi | | gaseous state | |
 | vāyodhātu- | noun | fem.nom.sg | gaseous state | kammadhāraya |
@@ -447,7 +447,7 @@
 | dvi- > di | card | masc.nom.pl | two | |
 | -aḍḍho | adj | masc.nom.sg | half | |
 | māso | noun | masc.nom.sg | month | √mā 5 nā (measure) |
-| seso | noun | masc.nom.sg | [what] remains, (is) remaining | √sis 8 \*e (remain) |
+| seso | noun | masc.nom.sg | [what] remains, (is) remaining | √sis 8 \*e (remain, distinguish) |
 | gimhānan'ti | sandhi | | "…hot season and so" | |
 | gimhānaṃ- | noun | masc.gen.pl | of the hot [months] | |
 | -iti | ind | quotation mark[^19] | this is; and so; thus | |

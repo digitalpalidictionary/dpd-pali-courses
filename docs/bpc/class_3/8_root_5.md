@@ -8,7 +8,7 @@ This group has only about 20 roots which are very commonly used.
 
 It has the conjugational sign **nā**.
 
-e.g. √ci (collect) + **nā** \> cinā
+e.g. √ci (gather, accumulate) + **nā** \> cinā
 
 cinā + ti \> cināti (he collects)
 

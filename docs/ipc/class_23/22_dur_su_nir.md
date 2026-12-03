@@ -8,17 +8,17 @@ Three otherwise common prefixes, **dur-** **su- nir-** as well as **sa- kā- kad
 
 | | | | |
 | --- | --- | --- | --- |
-| √man | to think | domanassa | displeasure |
-| √vac | to speak | dubbacana | harsh words, abuse |
-| √bal | to be strong | dubbala | frail, weak, feeble |
-| √var | to cover | dubbaṇṇa | ugly, discoloured |
-| √bhar | to support | dubbhara | difficult to support |
-| √bhikkh | to beg | dubbhikkha | famine |
-| √car | to act | duccarita | misconduct |
-| √chad | to hide | ducchanna | badly thatched |
-| √dam | to tame | duddama | hard to tame |
-| √dis | to see | duddasa | difficult to see |
-| √gam | to go | duggati | hell, bad place |
+| √man | think | domanassa | displeasure |
+| √vac | say, speak | dubbacana | harsh words, abuse |
+| √bal | be strong, live | dubbala | frail, weak, feeble |
+| √var | cover, dress, restrain | dubbaṇṇa | ugly, discoloured |
+| √bhar | carry, support | dubbhara | difficult to support |
+| √bhikkh | beg | dubbhikkha | famine |
+| √car | act, behave | duccarita | misconduct |
+| √chad | cover, conceal | ducchanna | badly thatched |
+| √dam | be tame | duddama | hard to tame |
+| √dis | see | duddasa | difficult to see |
+| √gam | go | duggati | hell, bad place |
 
 ## su-
 
@@ -26,13 +26,13 @@ Three otherwise common prefixes, **dur-** **su- nir-** as well as **sa- kā- kad
 
 | | | | |
 | --- | --- | --- | --- |
-| √man | to think | somanassa | happiness, good mind |
-| √bhar | to support | subhara | easy to support |
-| √bhās | to speak | subhāsita | well spoken |
-| √bhū | to be | subhāvita | fully developed |
-| √car | to act | sucarita | good conduct |
-| √dam | to tame | sudanta | well tamed |
-| √dis | to see | sudiṭṭha | well-seen |
+| √man | think | somanassa | happiness, good mind |
+| √bhar | carry, support | subhara | easy to support |
+| √bhās | speak | subhāsita | well spoken |
+| √bhū | be, become | subhāvita | fully developed |
+| √car | act, behave | sucarita | good conduct |
+| √dam | be tame | sudanta | well tamed |
+| √dis | see | sudiṭṭha | well-seen |
 
 ## nir-
 
@@ -40,13 +40,13 @@ Three otherwise common prefixes, **dur-** **su- nir-** as well as **sa- kā- kad
 
 | | | | |
 | --- | --- | --- | --- |
-| √van | to desire | nibbana | without craving |
-| √chā | to be hungry | nicchāta | satisfied, not hungry |
-| √dar | to fear | niddara | carefree, fearless |
-| √ghus | to shout | nigghosa | silent |
-| √kaṅkh | to doubt | nikkaṅkha | doubtless, confident |
-| √mal | to stain | nimmala | spotless |
-| √pī | to love | nippītika | without delight |
+| √van | like, desire | nibbana | without craving |
+| √chā | be hungry | nicchāta | satisfied, not hungry |
+| √dar | fear | niddara | carefree, fearless |
+| √ghus | shout, make noise | nigghosa | silent |
+| √kaṅkh | doubt | nikkaṅkha | doubtless, confident |
+| √mal | dirty, stain | nimmala | spotless |
+| √pī | love, please | nippītika | without delight |
 
 ## kā- kad- ku-
 

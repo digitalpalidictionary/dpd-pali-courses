@@ -36,18 +36,18 @@ Potential Participles are easy to recognise. The most common endings are **-tabb
 
 | | | | **should be/fit to be** |
 | --- | --- | --- | --- |
-| √kar | to do | kar**aṇīya** | done |
-| √vac | to say | vac**anīya** | said |
-| √chaḍḍ | to discard | chaḍḍ**anīya** | discarded |
+| √kar | do, make | kar**aṇīya** | done |
+| √vac | say, speak | vac**anīya** | said |
+| √chaḍḍ | discard, abandon | chaḍḍ**anīya** | discarded |
 | vi + ā + √kar | to answer | vyākar**aṇīya** | answered |
-| √dā | to give | dā**tabba** | given |
+| √dā | give | dā**tabba** | given |
 | pa + √hā | to give up | pahā**tabba** | given up |
-| √khād | to chew | khād**itabba** | eaten |
-| √dis | to see | pass**itabba** | seen |
-| √pucch | to ask | pucch**itabba** | asked |
-| √sikkh | to train | sikkh**itabba** | trained |
-| √vand | to worship | vand**itabba** | worshipped |
-| √vid | to know | ved**itabba** | known |
+| √khād | chew | khād**itabba** | eaten |
+| √dis | see | pass**itabba** | seen |
+| √pucch | ask, question | pucch**itabba** | asked |
+| √sikkh | learn, train | sikkh**itabba** | trained |
+| √vand | bow, honour | vand**itabba** | worshipped |
+| √vid | know, sense, feel | ved**itabba** | known |
 
 ## How to Form the Potential Participle
 
@@ -59,25 +59,25 @@ The most common formation is equivalent to Sanskrit **-tavya**.
 | --- | --- | --- | --- | --- |
 | abhi + √nand | to approve | + itabba | abhinanditabba | approved |
 | abhi + √vad | to welcome | + itabba | abhivaditabba | welcomed |
-| √ādā | to take | + tabba | ādātabba | taken |
+| √ādā | take, seize | + tabba | ādātabba | taken |
 | ā + √har | to bring | + itabba | āharitabba | brought |
 | ā + √nī | to fetch | + tabba | ān**e**tabba | fetched |
-| √bandh | to bind | + itabba | bandhitabba | bound |
-| √dā | to give | + tabba | dātabba | given |
-| √es | to seek | + itabba | esitabba | looked for |
-| √han | to kill | + tabba | hantabba | killed |
+| √bandh | bind, tie | + itabba | bandhitabba | bound |
+| √dā | give | + tabba | dātabba | given |
+| √es | seek, search | + itabba | esitabba | looked for |
+| √han | strike, kill | + tabba | hantabba | killed |
 
 ### 2. root + -anīya
 
 | | | | | **should be/fit to be** |
 | --- | --- | --- | --- | --- |
-| √bandh | to bind | + anīya | bandhanīya | bound, tied |
-| √chaḍḍ | to discard | + anīya | chaḍḍanīya | discarded |
-| √dis | to see | + anīya | dassanīya | seen |
-| √kham | to endure | + anīya | khamanīya | endured |
-| √pūj | to worship | + anīya | pūjanīya | worshipped |
-| √vac | to say | + anīya | vacanīya | said |
-| √vajj | to avoid | + anīya | vajjanīya | avoided |
+| √bandh | bind, tie | + anīya | bandhanīya | bound, tied |
+| √chaḍḍ | discard, abandon | + anīya | chaḍḍanīya | discarded |
+| √dis | see | + anīya | dassanīya | seen |
+| √kham | tolerate, endure | + anīya | khamanīya | endured |
+| √pūj | honour, venerate | + anīya | pūjanīya | worshipped |
+| √vac | say, speak | + anīya | vacanīya | said |
+| √vajj | turn, avoid | + anīya | vajjanīya | avoided |
 
 ### 3. √root + -ya or -iya
 
@@ -87,13 +87,13 @@ They can be used as nt. nouns.
 
 | | | | | **should be/fit to be** |
 | --- | --- | --- | --- | --- |
-| √bhuj | to eat | + \*ya | bhojja | eaten (food) |
-| √has | to laugh | + ya | hassa | laughed at (joke) |
-| √gah | to take | + ya | ga**yh**a | taken |
-| √kar | to do | + \*iya | kāriya | done |
-| √ji | to conquer | + \*ya | jeyya | conquered |
-| √lih | to lick | + \*ya | leyya | licked |
-| √nī | to lead | + \*ya | neyya | led |
+| √bhuj | use, eat, enjoy | + \*ya | bhojja | eaten (food) |
+| √has | elate, laugh | + ya | hassa | laughed at (joke) |
+| √gah | grasp | + ya | ga**yh**a | taken |
+| √kar | do, make | + \*iya | kāriya | done |
+| √ji | conquer | + \*ya | jeyya | conquered |
+| √lih | lick, lap | + \*ya | leyya | licked |
+| √nī | lead, carry | + \*ya | neyya | led |
 
 ## How to Decline Potential Participles
 

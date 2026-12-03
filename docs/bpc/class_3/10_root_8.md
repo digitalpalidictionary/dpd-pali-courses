@@ -24,11 +24,11 @@ coraya + ti \> corayati (he steals)
 
 [^11]: We use symbol **\*** or traditionally **ṇa** (sign for strengthening)
 
-1.  √mant (counsel) + \*e \> mante
+1.  √mant (counsel, invite) + \*e \> mante
 
 mante + ti \> manteti (he advises)
 
-2.  √mant (counsel) + \*aya \> mantaya
+2.  √mant (counsel, invite) + \*aya \> mantaya
 
 mantaya + ti \> mantayati (he advises)
 

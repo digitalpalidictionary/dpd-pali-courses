@@ -164,10 +164,10 @@ Some causative verbs have natural English equivalents.
 
 he causes to die = **he kills**
 
-√dis (point out) + \*e \> dese \> **deseti**
+√dis (point out, explain) + \*e \> dese \> **deseti**
 
 he causes to point out = **he teaches, he preaches**
 
-√bhū (be) + \*e \> bhāve \> **bhāveti**
+√bhū (be, become) + \*e \> bhāve \> **bhāveti**
 
 he causes to be = **he develops, he cultivates**

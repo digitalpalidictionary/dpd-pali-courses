@@ -89,7 +89,7 @@
 | --- | --- | --- | --- | --- |
 | passaddho | pp | masc.nom.sg | calmed, tranquil | √sambh 1 a (be calm, be confident) |
 | kāyo | noun | masc.nom.sg | body | √ci 5 nā (gather, accumulate) |
-| asāraddho | pp | masc.nom.sg | not excited; unagitated | √rabh 1 a (begin) |
+| asāraddho | pp | masc.nom.sg | not excited; unagitated | √rabh 1 a (be aroused, be violent) |
 
 **The body is calm and not excited.**
 

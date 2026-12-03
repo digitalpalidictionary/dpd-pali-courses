@@ -22,7 +22,7 @@ The meaning **should / could / may / might** will be clear from the context.
 
 labha + **eyya** \> labheyya (he could get)
 
-√bhuj 2 ṃa (eat) \> bhuñja
+√bhuj 2 ṃa (use, eat, enjoy) \> bhuñja
 
 bhuñja + **eyyuṃ** \> bhuñjeyyuṃ (they might eat)
 
@@ -30,7 +30,7 @@ bhuñja + **eyyuṃ** \> bhuñjeyyuṃ (they might eat)
 
 nahāya + **eyyāsi** \> nahāyeyyāsi (you could bathe)
 
-√kath 8 \*e (tell) \> kathe
+√kath 8 \*e (speak, narrate) \> kathe
 
 kathe + **eyyātha** \> katheyyātha (you all might tell)
 

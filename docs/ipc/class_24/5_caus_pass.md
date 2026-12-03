@@ -16,7 +16,7 @@ They are formed by adding the passive suffix -**ya** -**iya** or -**īya** onto 
 
 **Here are some sutta examples**
 
-**√ñā (to know)**
+**√ñā (know)**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ bhagavatā sikkhāpade **paññāpiyamāne** bhikkhusaṅghe ([MN65](https://s.d
 
 “when the training rules were being regulated (lit. being caused to be known) in the community of monks by the Blessed One”
 
-**√his (to hurt, harm)**
+**√his (hurt, harm)**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ app’eva nāma tumhehi akkosiyamānānaṃ paribhāsiyamānānaṃ **rosiyamān
 
 Hopefully there would be a change of mind for (them) being verbally abused, insulted, annoyed (**being caused to be angry**) and troubled (**being caused to be harmed**) by you.
 
-**√ṭhā (to stand)**
+**√ṭhā (stand)**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ ambho purisa, na tvaṃ addasa manussesu itthiṃ vā purisaṃ vā ābādhika�
 
 My good man, did you not see among men, a man or a woman very ill, suffering, extremely sick, sleeping immersed in their own urine and excrement, **being made to stand up** and **being put to bed (being caused to enter)** by others?
 
-**√bhū (to be)**
+**√bhū (be, become)**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -68,6 +68,6 @@ Monks, these four times **being** well **developed,** being well rotated, cause 
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| √ṭhā | to stand | \*āpe + īya | ṭhapiyya | ṭhapiyyati | is set aside; lit. is caused to stand |
-| √sad | to sink, sit | \*āpe + īya | sīdāpīya | nisīdāpīyati | is caused to sit down |
-| √ñā | to know | \*āpe + iya | ñapiya | paññapiyamāna | being taught; lit. being caused to be known |
+| √ṭhā | stand | \*āpe + īya | ṭhapiyya | ṭhapiyyati | is set aside; lit. is caused to stand |
+| √sad | sink, sit, settle | \*āpe + īya | sīdāpīya | nisīdāpīyati | is caused to sit down |
+| √ñā | know | \*āpe + iya | ñapiya | paññapiyamāna | being taught; lit. being caused to be known |

@@ -33,6 +33,10 @@ Check every place for every edit.
 
 **Grammar TSV sync, lesson pages.** The grammar tables of the lesson pages (`docs/bpc/`, `docs/ipc/`) and the grammar TSVs in `../dpd-db/shared_data/pali_class/grammar/` (the Anki grammar deck) must agree. When an edit changes a grammar fact in a lesson page (an ending, a form, a grammar tag, a gloss, a sandhi rule), check the TSV of that topic (lesson page ↔ TSV: `grammar-tsv-map.md`) and propose the matching TSV change in the same proposal; when it changes a TSV row, check the lesson page. The TSVs live in dpd-db: edit them only after approval, keep the column layout, existing `id`s and row order of the file, and do not touch `sheet_order.txt` unless a file is added. An `eng` change comes with the matching Russian `native` change. A new row is appended with an `id` unique across all grammar TSVs; its card lands in the parent deck, so give the owner its id to move it into the subdeck by hand. Open work: `kamma/drafts/grammar-tsv-sync.md`.
 
+**Prefix + root cells (owner rule).** The root-meaning rule (`kamma/edits/common.md` → Rules, Root meanings) covers a bare root only. A table cell that gives a prefix with the root (`vi + ā + √kar | to answer`, `ā + √nī | to fetch`, `pa √as | to throw`) carries the meaning of the prefixed verb: leave it as it is, leading `to` included. `verify_roots.py` skips these cells. A root with its own bracketed gloss inside a derivation (`ni + √sad (sit) + a`) is a bare root and follows the rule.
+
+**`verify_roots.py` known false report.** `ipc_key/18_class.md` `-soto` (`√su` hear is right; the lookup key `soto` gives only `sota 1`).
+
 **Moving an item between main and Extra.** When an approved edit moves an exercise item from the main list to `## Class N Extra` or back (e.g. it turns out to be an irregular case):
 
 1. Move the whole item (header line with its link, Pāli line, table, bold translation) byte for byte, in the key and in the matching exercise folder (`docs/bpc_ex/` or `docs/ipc_ex/`) together; no line may be lost.

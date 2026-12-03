@@ -4,14 +4,14 @@ with, along, **together**, well, fully, **perfectly**, intensely, by oneself, *a
 
 | | | | |
 | --- | --- | --- | --- |
-| √iñj | to move | samiñjati | bends back |
-| √mud | to be happy | sammodati | greets; is friendly |
-| √var | to obstruct | saṃvarati | restrains, controls |
-| √vatt | to go on | saṃvattati | leads to |
-| √ñā | to know | sañjānāti | perceives, recognises |
-| √nī | to lead | sanneti | mixes together |
-| √ṭhā | to stand | santiṭṭhati | remains still; stands still |
-| √lap | to chat | sallapati | talks, speaks |
-| √bhū | to be | sambhavati | comes to be; happens |
-| √idh | to succeed | samijjhati | achieves, succeeds |
-| √raj | to desire | sārajjati | is infatuated (with) |
+| √iñj | move, shake | samiñjati | bends back |
+| √mud | be soft, be happy | sammodati | greets; is friendly |
+| √var | cover, dress, restrain | saṃvarati | restrains, controls |
+| √vatt | be, proceed | saṃvattati | leads to |
+| √ñā | know | sañjānāti | perceives, recognises |
+| √nī | lead, carry | sanneti | mixes together |
+| √ṭhā | stand | santiṭṭhati | remains still; stands still |
+| √lap | speak, chat | sallapati | talks, speaks |
+| √bhū | be, become | sambhavati | comes to be; happens |
+| √idh | succeed, accomplish | samijjhati | achieves, succeeds |
+| √raj | desire | sārajjati | is infatuated (with) |

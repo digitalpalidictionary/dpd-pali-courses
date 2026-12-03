@@ -14,7 +14,7 @@ dhāre + ti \> dhāreti
 
 **i \> e**
 
-√**i** 1 a (come)
+√**i** 1 a (come, go)
 
 **i** + a \> **e**
 
@@ -36,7 +36,7 @@ se + ti \> seti (he sleeps)
 
 **ī \> ay**
 
-√n**ī** 1 a (lead) \> nī + a \> n**ay**a
+√n**ī** 1 a (lead, carry) \> nī + a \> n**ay**a
 
 naya + ti \> nayati (he leads)
 
@@ -56,7 +56,7 @@ ruc + \*e \> r**o**ce (caus)
 
 **ū \> av \> āv**
 
-√bh**ū** 1 a (be) \> bhū + a \> bh**av**a \> bh**āv**a (state)
+√bh**ū** 1 a (be, become) \> bhū + a \> bh**av**a \> bh**āv**a (state)
 
 bhava + ti \> bhavati (it is)
 
@@ -75,7 +75,7 @@ saṃ + sara + ti \> saṃsarati (he wanders on; lit. flows together)
 
 saṃ + √sar + \*a \> saṃs**ā**ra
 
-√k**ṛ** (Sanskrit root, ‘make’) \> √k**ar** (do) \> karo
+√k**ṛ** (Sanskrit root, ‘make’) \> √k**ar** (do, make) \> karo
 
 karo + ti \> karoti (he does, makes)
 

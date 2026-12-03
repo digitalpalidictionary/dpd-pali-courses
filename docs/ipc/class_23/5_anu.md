@@ -4,13 +4,13 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| √bandh | to tie | anubandhati | follows |
-| √bhū | to be | anubhoti | experiences |
-| √brūh | to increase | anubrūhayati | nurtures, develops |
-| √dhāv | to run | anudhāvati | runs along |
-| √ñā | to know | anujānāti | agrees, permits |
-| √kar | to do | anukaroti | imitates, follows the example |
-| √mud | to be happy | anumodati | approves, appreciates |
-| √sī | to sleep | anuseti | underlies |
-| √sikkh | to learn | anusikkhati | trains |
-| √vatt | to proceed | anuvattati | follows |
+| √bandh | bind, tie | anubandhati | follows |
+| √bhū | be, become | anubhoti | experiences |
+| √brūh | increase | anubrūhayati | nurtures, develops |
+| √dhāv | run, flow | anudhāvati | runs along |
+| √ñā | know | anujānāti | agrees, permits |
+| √kar | do, make | anukaroti | imitates, follows the example |
+| √mud | be soft, be happy | anumodati | approves, appreciates |
+| √sī | lie, sleep | anuseti | underlies |
+| √sikkh | learn, train | anusikkhati | trains |
+| √vatt | be, proceed | anuvattati | follows |

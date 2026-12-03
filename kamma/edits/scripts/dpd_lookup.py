@@ -1,4 +1,4 @@
-"""Print every DPD headword row (pos, grammar, root, compound, construction, meaning) for the lemmas or inflected forms given as arguments; with --sentence, mark headwords whose DPD example quotes that sentence; read-only audit helper, DB path from $DPD_DB or the default below."""
+"""Print every DPD headword row (pos, grammar, root, compound, construction, meaning) for the lemmas or inflected forms given as arguments; with --sentence, mark headwords whose DPD example quotes that sentence; with --root, print the dpd_roots rows (group, sign, root_meaning) instead; read-only audit helper, DB path from $DPD_DB or the default below."""
 
 import argparse
 import os
@@ -15,9 +15,27 @@ ap.add_argument(
     "--sentence",
     help="key sentence (Pāli); headwords whose example_1/example_2 matches get an EXAMPLE prefix",
 )
+ap.add_argument(
+    "--root",
+    action="store_true",
+    help="treat the arguments as roots (with or without √) and print the dpd_roots rows",
+)
 args = ap.parse_args()
 
 con = sqlite3.connect(f"file:{DB}?mode=ro", uri=True)
+if args.root:
+    for w in args.words:
+        key = w if w.startswith("√") else "√" + w
+        rows = con.execute(
+            "select root, root_group, root_sign, root_meaning, sanskrit_root_meaning from dpd_roots"
+            " where root = ? or root like ? order by root",
+            (key, key + " %"),
+        ).fetchall()
+        if not rows:
+            print(f"-- {w}: no root")
+        for r in rows:
+            print(f"{r[0]} | group {r[1]} | sign {r[2]} | {r[3]} | sanskrit: {r[4]}")
+    raise SystemExit(0)
 for w in args.words:
     rows = con.execute(
         "select lemma_1, pos, grammar, root_key, root_sign, compound_type, compound_construction, construction, meaning_1, meaning_2, example_1, example_2 from dpd_headwords"

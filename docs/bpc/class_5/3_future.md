@@ -28,11 +28,11 @@ e.g.
 
 pa + √kam + issa + ti \> pakkamissati (he will go)
 
-√kar 7 o (do)
+√kar 7 o (do, make)
 
 √kar + issa + nti \> karissanti (they will do)
 
-√bhū 1 a (be) \> bhava
+√bhū 1 a (be, become) \> bhava
 
 bhava + issa + si \> bhavissasi (you will be)
 
@@ -58,11 +58,11 @@ vi + √har + issa + tha \> viharissatha (you all will live)
 
 For verbs with bases ending in **-e** from **group 8** and **causative verbs** etc, just add “ssa” between the base and the verbal ending.
 
-√dhar 8 \*e (hold, carry) \> dhāre
+√dhar 8 \*e (wear, hold, carry) \> dhāre
 
 dhār**e** + **ssa** + ti \> **dhāressati** (he will hold)
 
-√dis 8 \*e (point out) \> dese
+√dis 8 \*e (point out, explain) \> dese
 
 des**e** + **ssa** + āma \> des**essāma** (we will preach)
 

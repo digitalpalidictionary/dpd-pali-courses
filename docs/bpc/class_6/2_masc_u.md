@@ -30,25 +30,25 @@ They are collectively known as **agent nouns** because they describe a person wh
 
 | | | | |
 | --- | --- | --- | --- |
-| √sās | to teach | √sās + tar \> satthar | teacher |
-| √bhar | to support | √bhar + tar \> bhattar | lord |
-| √khā | to tell | ā + √khā + tar \> akkhātar | speaker |
-| √man | to think | √man + tar \> mantar | thinker |
-| √han | to kill | √han + tar \> hantar | killer |
-| √dā | to give | √dā + tar \> dātar | giver |
-| √bhās | to speak | √bhās + itar \> bhāsitar | speaker |
-| √gam | to go | √gam + tar \> gantar | traveller |
-| √kar | to do | √kar + tar \> kattar | doer, maker |
-| √vac | to say | pa + √vac + tar \> pavattar | proclaimer |
-| √dhar | to hold | √dhar + tar \> dhātar | upholder |
-| √su | to hear | √su \> so + tar \> sotar | hearer |
-| √vac | to say | √vac + tar \> vattar | speaker |
-| √pucch | to ask | √pucch + itar \> pucchitar | questioner |
-| √ñā | to know | ā + √ñā + tar \> aññātar | knower |
-| √sah | to overcome | √sah + itar \> sahitar | who endures |
-| √sar | to remember | √sar + itar \> saritar | who recollects |
-| √brūh | to increase | √brūh + \*e + tar \> brūhetar | who develops |
-| √vas | to live | adhi + ā + √vas + a + tar \> ajjhāvasatar | who lives in a home |
+| √sās | order, instruct | √sās + tar \> satthar | teacher |
+| √bhar | carry, support | √bhar + tar \> bhattar | lord |
+| √khā | tell, announce | ā + √khā + tar \> akkhātar | speaker |
+| √man | think | √man + tar \> mantar | thinker |
+| √han | strike, kill | √han + tar \> hantar | killer |
+| √dā | give | √dā + tar \> dātar | giver |
+| √bhās | speak | √bhās + itar \> bhāsitar | speaker |
+| √gam | go | √gam + tar \> gantar | traveller |
+| √kar | do, make | √kar + tar \> kattar | doer, maker |
+| √vac | say, speak | pa + √vac + tar \> pavattar | proclaimer |
+| √dhar | wear, hold, carry | √dhar + tar \> dhātar | upholder |
+| √su | hear | √su \> so + tar \> sotar | hearer |
+| √vac | say, speak | √vac + tar \> vattar | speaker |
+| √pucch | ask, question | √pucch + itar \> pucchitar | questioner |
+| √ñā | know | ā + √ñā + tar \> aññātar | knower |
+| √sah | overcome, prevail | √sah + itar \> sahitar | who endures |
+| √sar | remember | √sar + itar \> saritar | who recollects |
+| √brūh | increase | √brūh + \*e + tar \> brūhetar | who develops |
+| √vas | live | adhi + ā + √vas + a + tar \> ajjhāvasatar | who lives in a home |
 
 **Declension of -u / -ar (1)**
 

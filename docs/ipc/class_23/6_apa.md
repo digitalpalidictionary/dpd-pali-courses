@@ -4,9 +4,9 @@ off, **away**, away from, badly, negatively, wrongly, *forth*, *reverentially*, 
 
 | | | | |
 | --- | --- | --- | --- |
-| √ci | to collect | apacināti | discards, sheds |
-| √lok | to look | apaloketi | looks away |
-| √nam | to bend | apanāmeti | diverts, sidetracks |
-| √nī | to lead | apaneti | takes out, removes |
-| √sad | to sink | apasādeti | disparages, belittles |
-| √vad | to speak | apavadati | slanders, disrespects |
+| √ci | gather, accumulate | apacināti | discards, sheds |
+| √lok | look | apaloketi | looks away |
+| √nam | bend | apanāmeti | diverts, sidetracks |
+| √nī | lead, carry | apaneti | takes out, removes |
+| √sad | sink, sit, settle | apasādeti | disparages, belittles |
+| √vad | say, speak | apavadati | slanders, disrespects |

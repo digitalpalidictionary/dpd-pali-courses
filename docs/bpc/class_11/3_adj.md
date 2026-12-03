@@ -21,15 +21,15 @@ Adjectives are formed by adding various suffixes to the root. You’ll look at t
 
 | Root | Meaning | Form | Adj | Meaning |
 | --- | --- | --- | --- | --- |
-| √mā | to measure | sa + √mā + ana | samāna | same ; similar |
-| √kam | to desire | √kam + \*a + ka | kāmaka | willing |
-| √kudh | to be angry | √kudh + \*ana | kodhana | angry |
-| √tap | to burn | ā + √tap + \*ī | ātāpī | ardent |
-| √bhad | to be lucky | √bhad + ra | bhadra | fortunate |
-| √jan | to be born | √jan + ti + iya | jātiya | of nature; of type |
-| √bah | to increase | √bah + u | bahu | many |
-| √dhuv | to be stable | √dhuv + a | dhuva | eternal |
-| √div | to shine | √div + ya | dibba | divine |
+| √mā | measure | sa + √mā + ana | samāna | same ; similar |
+| √kam | desire | √kam + \*a + ka | kāmaka | willing |
+| √kudh | be angry | √kudh + \*ana | kodhana | angry |
+| √tap | burn, radiate heat | ā + √tap + \*ī | ātāpī | ardent |
+| √bhad | be good, be lucky | √bhad + ra | bhadra | fortunate |
+| √jan | be born, produce | √jan + ti + iya | jātiya | of nature; of type |
+| √bah | increase | √bah + u | bahu | many |
+| √dhuv | be firm, be solid | √dhuv + a | dhuva | eternal |
+| √div | shine | √div + ya | dibba | divine |
 
 
 **Adjectives ending in -a (singular)**

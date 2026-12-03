@@ -99,7 +99,7 @@
 | punakammāya | noun | nt.dat.sg | for further action | abyayībhāva |
 | puna- | ind | adv | further; again | |
 | -kammāya | noun | nt.dat.sg | for action | |
-| ukkoṭeyya | verb | opt.3rd.sg | should agitate; should re-open | √kuṭ 1 \*e (be crooked, bent) |
+| ukkoṭeyya | verb | opt.3rd.sg | should agitate; should re-open | √kuṭ 1 \*e (be crooked, be bent) |
 | pācittiyaṃ | noun | nt.nom.sg | [this is an offence] involving confession | |
 
 **If any monk should knowingly re-open for further action a legal issue which has been disposed of according to the rule, [this is an offence] involving confession.**
@@ -325,7 +325,7 @@
 | upari- | ind | prep | top | |
 | -pabbate | noun | masc.loc.sg | on the mountain | |
 | thullaphusitake | adj | masc.loc.sg (loc abs) | which has big drops | |
-| thulla- | adj | nt. | big | √thūl 8 \*e (be fat, coarse) |
+| thulla- | adj | nt. | big | √thūl 8 \*e (be fat, be coarse) |
 | -phusitake | noun | nt.loc.sg / (loc abs) | drops | √phus 1 a (sprinkle, splash) |
 | deve | noun | masc.loc.sg (loc abs) | when rain cloud | √div 3 ya (shine) |
 | vassante | prp | masc.loc.sg (loc abs) | when raining | √vass 1 a (rain) |
@@ -363,7 +363,7 @@
 | ehi | verb | imp.2nd.sg | come! | |
 | tvaṃ | pron | 2nd.nom.sg | you | |
 | bhadramukha | noun | masc.voc.sg | my dear, lit. lucky face (one whose face is lucky) | |
-| bhadra- | adj | masc | lucky | √bhad 1 a (be good, lucky) |
+| bhadra- | adj | masc | lucky | √bhad 1 a (be good, be lucky) |
 | -mukha | noun | masc.voc.sg | face | |
 | saṅghāṭiko | adj | masc.nom.sg | who wears an outer robe | √ghaṭ 1 a (join together) |
 | hohi | verb | imp.2nd.sg | be! | √hū 1 a (be) |
@@ -406,14 +406,14 @@
 | vimuttaṃ- | pp | masc.acc.sg | freed (from); liberated | √muc 2 ṃa (release, free) |
 | -attānaṃ | noun | masc.acc.sg | oneself | |
 | samanupassato | prp | masc.gen.sg (gen abs) | when seeing | √dis 1 a (see) |
-| pāmojjaṃ | noun | nt.nom.sg | happiness | √mud 1 a (be soft, happy) |
+| pāmojjaṃ | noun | nt.nom.sg | happiness | √mud 1 a (be soft, be happy) |
 | jāyati | verb | pr.3rd.sg | it is born, it arises | √jan 3 ya (be born, produce) |
 
 **When he sees himself pure and free from all these bad, unskilful mental states, happiness arises.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| pamuditassa | pp (as noun) | masc.dat.sg | for one who is happy | √mud 1 a (be soft, happy) |
+| pamuditassa | pp (as noun) | masc.dat.sg | for one who is happy | √mud 1 a (be soft, be happy) |
 | pīti | noun | fem.nom.sg | delight, joy, etc. | √pī 5 nā (love, please) |
 | jāyati | verb | pr.3rd.sg | it is born, it arises | √jan 3 ya (be born, produce) |
 
@@ -425,14 +425,14 @@
 | pīti- | noun | fem. | joy; delight | √pī 5 nā (love, please) |
 | -manassa | noun | nt.dat.sg | mind | √man 3 ya (think) |
 | kāyo | noun | masc.nom.sg | body | √ci 5 nā (gather, accumulate) |
-| passambhati | verb | pr.3rd.sg | it calms down, relaxes | √sambh 1 a (be calm, confident) |
+| passambhati | verb | pr.3rd.sg | it calms down, relaxes | √sambh 1 a (be calm, be confident) |
 
 **For one who has a joyful mind the body relaxes.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | passaddhakāyo | adj | masc.nom.sg | who has a calm body | |
-| passaddha- | pp | masc. | relaxed; calmed | √sambh 1 a (be calm, confident) |
+| passaddha- | pp | masc. | relaxed; calmed | √sambh 1 a (be calm, be confident) |
 | -kāyo | noun | masc.nom.sg | body | √ci 5 nā (gather, accumulate) |
 | sukhaṃ | noun | nt.acc.sg | ease | √sukh 1 a (please, be comfortable) |
 | vedeti | verb | pr.3rd.sg | experiences | √vid 8 \*e (know, sense, feel) |
@@ -473,12 +473,12 @@
 | udakorohakā | noun | masc.nom.pl | bathers; ritual bathers; lit. who descend into water | |
 | udake- | noun | nt.loc.sg | in water | √ud 2 ṃa (be wet) |
 | -orohakā | noun | masc.nom.pl | who descend | √ruh 1 \*a (ascend, grow) |
-| soceyyāni | noun | nt.acc.pl | purification rites | √suc 1 a (be pure, bright) |
+| soceyyāni | noun | nt.acc.pl | purification rites | √suc 1 a (be pure, be bright) |
 | paññapenti | verb | pr.3rd.pl | they preach; proclaim | √ñā 5 \*āpe (know) |
 | tes'āhaṃ | sandhi | | their I | |
 | tesaṃ- | pron | masc.gen.pl | their, of them | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
-| soceyyāni | noun | nt.acc.pl | purification rites | √suc 1 a (be pure, bright) |
+| soceyyāni | noun | nt.acc.pl | purification rites | √suc 1 a (be pure, be bright) |
 | rocemī'ti | sandhi | | I approve of | |
 | rocemi- | verb | pr.1st.sg | I approve of | √ruc 1 \*e (shine, like) |
 | -iti | ind | quotation mark | "" | |

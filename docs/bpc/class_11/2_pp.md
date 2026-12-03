@@ -27,15 +27,15 @@ There are, quite literally, thousands of examples…
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| bhavati | √bhū | to be | + ta | bhūta | become, been |
-| passati | √dis | to see | + ta | di**ṭṭ**ha | seen |
-| gacchati | √gam | to go | + ta | gata | gone |
-| hanati | √han | to kill | + ta | hata | killed |
-| karoti | √kar | to do | + ta | kata | done |
-| labhati | √labh | to get | + ta | la**dd**ha | received |
-| marati | √mar | to die | + ta | mata | dead |
-| mussati | √mus | to forget | + ta | mu**ṭṭ**ha | forgotten |
-| jānāti | √ñā | to know | + ta | ñāta | known |
+| bhavati | √bhū | be, become | + ta | bhūta | become, been |
+| passati | √dis | see | + ta | di**ṭṭ**ha | seen |
+| gacchati | √gam | go | + ta | gata | gone |
+| hanati | √han | strike, kill | + ta | hata | killed |
+| karoti | √kar | do, make | + ta | kata | done |
+| labhati | √labh | get | + ta | la**dd**ha | received |
+| marati | √mar | die | + ta | mata | dead |
+| mussati | √mus | lie, forget | + ta | mu**ṭṭ**ha | forgotten |
+| jānāti | √ñā | know | + ta | ñāta | known |
 
 When we study sandhi, we will study the rules related to the changes that happen with **ta**. Please refer to [IPC class 18](../../ipc/class_18/3_as_ta.md).
 
@@ -43,14 +43,14 @@ When we study sandhi, we will study the rules related to the changes that happen
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| bhāsati | √bhās | to speak | + ita | bhāsita | spoken |
-| carati | √car | to walk | + ita | carita | walked |
-| iñjati | √iñj | to move | + ita | iñjita | moved |
-| makkheti | √makkh | to smear | + ita | makkhita | smeared |
-| nandati | √nand | to delight | + ita | nandita | delighted |
-| pabbajati | √vaj | to go on | + ita | pabbajita | ordained |
-| vindati | √vid | to find | + ita | vidita | found |
-| yācati | √yāc | to beg | + ita | yācita | begged |
+| bhāsati | √bhās | speak | + ita | bhāsita | spoken |
+| carati | √car | move, walk | + ita | carita | walked |
+| iñjati | √iñj | move, shake | + ita | iñjita | moved |
+| makkheti | √makkh | rub, erase | + ita | makkhita | smeared |
+| nandati | √nand | delight, enjoy | + ita | nandita | delighted |
+| pabbajati | √vaj | go on | + ita | pabbajita | ordained |
+| vindati | √vid | get, find | + ita | vidita | found |
+| yācati | √yāc | beg | + ita | yācita | begged |
 
 ### 3. base + ita
 
@@ -68,14 +68,14 @@ When we study sandhi, we will study the rules related to the changes that happen
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| chindati | √chid | to cut | + na | chi**nn**a | cut |
-| jīrati | √jīr | to age | + na | ji**ṇṇ**a | aged |
-| khīyati | √khī | to destroy | + na | khī**ṇ**a | destroyed |
-| nisīdati | √sad | to sit | + na | nisi**nn**a | seated |
-| pajahati | √hā | to abandon | + na | pah**ī**na | abandoned |
-| pūrati | √pūr | to fill | + na | pu**ṇṇ**a | completed |
-| upapajjati | √pad | to go | + na | upapa**nn**a | appeared |
-| vikirati | √kir | to scatter | + na | viki**ṇṇ**a | scattered |
+| chindati | √chid | cut, divide | + na | chi**nn**a | cut |
+| jīrati | √jīr | grow old, decay | + na | ji**ṇṇ**a | aged |
+| khīyati | √khī | exhaust, destroy | + na | khī**ṇ**a | destroyed |
+| nisīdati | √sad | sink, sit, settle | + na | nisi**nn**a | seated |
+| pajahati | √hā | abandon | + na | pah**ī**na | abandoned |
+| pūrati | √pūr | fill, fulfil | + na | pu**ṇṇ**a | completed |
+| upapajjati | √pad | go, step | + na | upapa**nn**a | appeared |
+| vikirati | √kir | scatter, sprinkle | + na | viki**ṇṇ**a | scattered |
 
 Again, sandhi rules regarding the assimilation of **na** will be studied in detail later. Please refer to [IPC class 18](../../ipc/class_18/4_as_na.md).
 

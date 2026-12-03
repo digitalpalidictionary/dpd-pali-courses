@@ -4,14 +4,14 @@ against, **back to**, return, oppositely, *towards*, personally, similarly, *nea
 
 | | | | |
 | --- | --- | --- | --- |
-| √i | to go | pacceti | returns to |
-| √bhā | to shine | paṭibhāti | comes to mind; occurs |
-| √car | to walk | paṭicarati | avoids, evades, dodges |
-| √gah | to take | paṭiggaṇhāti | accepts, receives |
-| √ñā | to know | paṭijānāti | agrees, admits |
-| √kar | to do | paṭikaroti | makes amends; fixes |
-| √mant | to counsel | paṭimanteti | argues, debates |
-| √pad | to go | paṭipajjati | practises |
-| √pucch | to question | paṭipucchati | asks about |
-| √vidh | to pierce | paṭivijjhati | penetrates through |
-| √rūp | to form | patirūpaka | resembling |
+| √i | come, go | pacceti | returns to |
+| √bhā | shine, speak | paṭibhāti | comes to mind; occurs |
+| √car | move, walk | paṭicarati | avoids, evades, dodges |
+| √gah | grasp | paṭiggaṇhāti | accepts, receives |
+| √ñā | know | paṭijānāti | agrees, admits |
+| √kar | do, make | paṭikaroti | makes amends; fixes |
+| √mant | counsel, invite | paṭimanteti | argues, debates |
+| √pad | go, step | paṭipajjati | practises |
+| √pucch | ask, question | paṭipucchati | asks about |
+| √vidh | throw, pierce | paṭivijjhati | penetrates through |
+| √rūp | form, produce | patirūpaka | resembling |

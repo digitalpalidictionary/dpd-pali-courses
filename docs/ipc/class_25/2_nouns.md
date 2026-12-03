@@ -6,11 +6,11 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| √nad | to roar | + ī | nadī | river |
-| √akkh | to see | + i | akkhi | eye |
-| √añc | to bend | + a | aṅka | lap |
-| √ad | to eat | + na | anna | food |
-| √ās | to sit | + ana | āsana | seat |
+| √nad | roar | + ī | nadī | river |
+| √akkh | see | + i | akkhi | eye |
+| √añc | bend | + a | aṅka | lap |
+| √ad | eat | + na | anna | food |
+| √ās | sit | + ana | āsana | seat |
 
 2.  **process / action noun** is the action of doing the root, often translated with -ing
 
@@ -19,9 +19,9 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | pa + √vatt | to be, proceed | + ana | pavattana | happening |
-| √bhar | to support | + aṇa | bharaṇa | supporting |
-| √cud | to impel, accuse | + \*anā | c**o**danā | prompting |
-| √ādā | to take, eat | + ana | ādāna | eating |
+| √bhar | carry, support | + aṇa | bharaṇa | supporting |
+| √cud | impel, accuse | + \*anā | c**o**danā | prompting |
+| √ādā | take, seize | + ana | ādāna | eating |
 
 3.  **abstract noun** is a concept derived from the root
 
@@ -30,11 +30,11 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | pa + √sad | to sink, sit, settle | + \*a | pasāda | brightness |
-| √day | to take pity | + ā | dayā | compassion |
-| √iss | to be envious | + ā | issā | jealousy |
-| √sar | to remember | + ti | sati | memory |
-| √sādh | to accomplish | + u | sādhu | goodness |
-| √kuh | to deceive | + anā | kuhanā | deception |
+| √day | be kind, have pity | + ā | dayā | compassion |
+| √iss | be envious, be jealous | + ā | issā | jealousy |
+| √sar | remember | + ti | sati | memory |
+| √sādh | accomplish | + u | sādhu | goodness |
+| √kuh | deceive | + anā | kuhanā | deception |
 
 4.  **agent noun** is a person who does the action described in the root
 
@@ -42,9 +42,9 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| √mar | to die | + \*a | māra | death |
-| √gaṇ | to calculate | + aka | gaṇaka | accountant |
-| √su | to hear | + \*aka | sāvaka | pupil; lit. hearer |
-| √cur | to steal | + \*a | cora | thief |
-| √kath | to speak | + ika | kathika | speaker |
-| √gam | to go | + tar | gantar | goer |
+| √mar | die | + \*a | māra | death |
+| √gaṇ | calculate, group | + aka | gaṇaka | accountant |
+| √su | hear | + \*aka | sāvaka | pupil; lit. hearer |
+| √cur | steal | + \*a | cora | thief |
+| √kath | speak, narrate | + ika | kathika | speaker |
+| √gam | go | + tar | gantar | goer |

@@ -10,7 +10,7 @@ This occurs mostly with group 1 roots.
 
 √har + **i** \> har**i** (he carried)
 
-√nand 1 a (be happy)
+√nand 1 a (delight, enjoy)
 
 abhi + √nand + **i** \> abhinand**i** (he was delighted)
 
@@ -18,7 +18,7 @@ abhi + √nand + **i** \> abhinand**i** (he was delighted)
 
 Just like the present tense.
 
-√bhuj 2 ṃa (eat, enjoy) \> bhuñja
+√bhuj 2 ṃa (use, eat, enjoy) \> bhuñja
 
 bhuñja + **i** \> bhuñj**i** (he ate, enjoyed)
 

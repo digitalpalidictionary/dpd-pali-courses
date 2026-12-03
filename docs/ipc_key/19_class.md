@@ -66,7 +66,7 @@
 | kamm'antā | noun | masc.nom.pl | business activities | chaṭṭhī tappurisa |
 | kammassa- | noun | nt.gen.sg | of the action; deed | √kar 7 o (do, make) |
 | -antā | noun | masc.nom.pl | the ends; the goals | |
-| samijjheyyuṃ | verb | opt.3rd.pl | they would achieve; succeed | √idh 3 ya (succeed) |
+| samijjheyyuṃ | verb | opt.3rd.pl | they would achieve; succeed | √idh 3 ya (succeed, accomplish) |
 
 **Imagine if, o great king, a man taking [out] a loan would engage in work. [And] these his business activities would succeed.**
 
@@ -85,7 +85,7 @@
 | piyaṃ- | adj | masc.acc.sg | dear; affection | √pī 5 nā (love, please) |
 | -karaṇā | adj | masc.nom.pl | causing; making | √kar 7 o (do, make) |
 | garukaraṇā | adj | masc.nom.pl | creating respect | dutiyā tappurisa |
-| garuṃ- | adj | masc.acc.sg | respect | √gar 1 a (esteem) |
+| garuṃ- | adj | masc.acc.sg | respect | √gar 1 a (esteem, be heavy) |
 | -karaṇā | adj | masc.nom.pl | creating; making | √kar 7 o (do, make) |
 | saṅgahāya | noun | masc.dat.sg | for maintaining relationships | √gah 6 ṇhā (grasp) |
 | avivādāya | noun | masc.dat.sg | not quarrelling; harmony | kammadhāraya |
@@ -110,7 +110,7 @@
 | --- | --- | --- | --- | --- |
 | puggalo | noun | masc.nom.sg | a person; an individual | |
 | āsavānaṃ | noun | masc.gen.pl | of the effluents | √su 1 a (flow) |
-| khayā | noun | masc.abl.sg | from the wearing away | √khī 1 a (exhaust) |
+| khayā | noun | masc.abl.sg | from the wearing away | √khī 1 a (exhaust, destroy) |
 | anāsavaṃ | adj | fem.acc.sg | free from the effluents | kammadhāraya |
 | na- | prefix | neg | not; without | |
 | -āsavaṃ | noun | masc.acc.sg | effluents | √su 1 a (flow) |
@@ -151,7 +151,7 @@
 | kulaputtena | noun | masc.instr.sg | by the son of a good family | chaṭṭhī tappurisa |
 | kulassa- | noun | nt.gen.sg | of a good family | √kul 1 a (be close) |
 | -puttena | noun | masc.instr.sg | by the son | |
-| vīriyaṃ | noun | nt.acc.sg | effort; energy | √vīr 8 \*e (be heroic, hostile) |
+| vīriyaṃ | noun | nt.acc.sg | effort; energy | √vīr 8 \*e (be heroic, be hostile) |
 | ārabhituṃ | verb | inf | to begin; to start; to undertake | √rabh 1 a (begin) |
 
 **It is quite enough for a respectable young man who ordained out of confidence to undertake the effort.**
@@ -164,7 +164,7 @@
 | --- | --- | --- | --- | --- |
 | sat'ādhipateyyā | adj | masc.nom.pl | ruled by mindfulness | kammadhāraya > bahubbīhi[^24] |
 | sati- [eva] | noun | fem. | mindfulness [just] | √sar 1 a (remember) |
-| -ādhipateyyā | noun | masc.nom.pl | authority; influence; power | √pat 3 ya (command) |
+| -ādhipateyyā | noun | masc.nom.pl | authority; influence; power | √pat 3 ya (command, control) |
 | sabbe | pron | masc.nom.pl | all | |
 | dhammā | noun | masc.nom.pl | things | √dhar 1 a (hold, carry, endure) |
 | paññ'uttarā | adj | masc.nom.pl | with wisdom as chief characteristic | kammadhāraya |
@@ -204,7 +204,7 @@
 | ayaṃ | pron | masc.nom.sg | this | |
 | paṭhamo | ordin | masc.nom.sg | first | √ṭhā 1 a (stand) |
 | puññ'ābhisando | noun | masc.nom.sg | outflow of merit | chaṭṭhī tappurisa |
-| puññassa- | noun | nt.gen.sg | of merit | √puṇ 1 a (be skilful, precise) |
+| puññassa- | noun | nt.gen.sg | of merit | √puṇ 1 a (be skilful, be precise) |
 | -abhisando | noun | masc.nom.sg | result; outcome; outflow | √sand 1 a (flow) |
 | kusal'ābhisando | noun | masc.nom.sg | outflow of the wholesome | chaṭṭhī tappurisa |
 | kusalassa- | noun | nt.gen.sg | of good; wholesome | |
@@ -299,7 +299,7 @@
 | dhammūpasaṃhitaṃ | adj | nt.acc.sg | connected with the teaching | tatiyā tappurisa |
 | dhammena- | noun | masc.instr.sg | (with) the teaching | √dhar 1 a (hold, carry, endure) |
 | -upasaṃhitaṃ | pp | nt.acc.sg | connected, accompanied | √dhā 1 a (place, support) |
-| pāmojjaṃ | noun | nt.acc.sg | joy; happiness; gladness | √mud 1 a (be soft, happy) |
+| pāmojjaṃ | noun | nt.acc.sg | joy; happiness; gladness | √mud 1 a (be soft, be happy) |
 
 **Monks, in this case, when the doctrine and discipline declared by the Realised One is being preached, a monk does not get inspiration from the meaning, he does not get inspiration from the teaching, he does not get the happiness connected with the teaching.**
 
@@ -368,7 +368,7 @@
 | akampittha- | verb | aor.reflx.3rd.sg | it shook itself | √kamp 1 a (shake, tremble) |
 | -iti | ind | quotation mark | "" | |
 
-**√bhaṇ (to speak) + ya + māna**
+**√bhaṇ (talk, speak) + ya + māna**
 
 **"And when this explanation was being spoken, the one-thousand-world system shook."**
 
@@ -388,7 +388,7 @@
 | abhisajjati | verb | pr.3rd.sg | he curses | √saj 3 ya (stick, cling) |
 | kuppati | verb | pr.3rd.sg | he gets angry | √kup 3 ya (shake, be angry) |
 | byāpajjati | verb | pr.3rd.sg | he is repelled (by) | √pad 3 ya (go, step) |
-| patitthīyati | verb | pr.3rd.sg | he is resistant, obstinate | √thī 1 ya (be dense, compact) |
+| patitthīyati | verb | pr.3rd.sg | he is resistant, obstinate | √thī 1 ya (stiffen, be compact) |
 | kopañ'ca | sandhi | | and anger | |
 | kopaṃ- | noun | masc.acc.sg | anger | √kup 3 ya (shake, be angry) |
 | -ca | ind | conj | and | |
@@ -583,7 +583,7 @@
 | -kāmā | adj | masc.nom.pl | desiring | √kam 8 \*e (desire) |
 | te | pron | masc.nom.pl | they | |
 | ujjhāyanti | verb | pr.3rd.pl | find fault | √jhā 3 ya (think, meditate) |
-| khiyyanti | verb | pr.3rd.pl | criticise; bring down | √khī 1 a (exhaust) |
+| khiyyanti | verb | pr.3rd.pl | criticise; bring down | √khī 1 a (exhaust, destroy) |
 | vipācenti | verb | pr.caus.3rd.pl | circulate; discuss widely | √vac 1 \*e (say, speak) |
 
 **Those monks who are of few wishes, content, conscientious, scrupulous, [and] desiring training, find fault, criticise and discuss widely [about Venerable Dhaniya].**
@@ -599,7 +599,7 @@
 | vitakkavicārānaṃ | noun | masc.gen.pl | of thinking and examining | dvanda |
 | vitakkā- [ca] | noun | masc.nom.pl | thinking [and] | √takk 8 \*e (think) |
 | -vicārānaṃ [ca] | noun | masc.gen.pl | of examining [and] | √car 1 \*e (move, walk) |
-| vūpasamā | noun | masc.abl.sg (+gen) | from the subsiding (of); settling (of) | √sam 3 ya (be calm, tired) |
+| vūpasamā | noun | masc.abl.sg (+gen) | from the subsiding (of); settling (of) | √sam 3 ya (be calm, be tired) |
 | ajjhattaṃ | ind | adv | internally | abyayībhāva |
 | adhi- | prefix | | towards | |
 | -attaṃ | noun | masc.acc.sg | oneself | |

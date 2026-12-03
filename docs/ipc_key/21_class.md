@@ -13,7 +13,7 @@
 | buddha- | noun | masc. | awakened one | √budh 3 ya (know, wake up) |
 | -seṭṭho | adj | masc.nom.sg | foremost; best | |
 | parivaṇṇayī | verb | aor.3rd.sg (+acc) | recommended; extolled (lit. praised all around) | √vaṇṇ 8 \*aya (praise) |
-| suciṃ | adj | masc.acc.sg | clean; pure | √suc 1 a (be pure, bright) |
+| suciṃ | adj | masc.acc.sg | clean; pure | √suc 1 a (be pure, be bright) |
 | samādhim'ānantarikañ'ñam'āhu | sandhi | | they say that stability of mind with immediate results | |
 | samādhiṃ- | noun | masc.acc.sg | (perfect) peace of mind; stillness of mind | √dhā 1 a (place, support) |
 | -ānantarikaṃ- | adj | masc.acc.sg | immediate; without delay; with immediate results | |
@@ -28,7 +28,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| khayaṃ | noun | masc.acc.sg | wearing away; exhaustion | √khī 1 a (destroy, exhaust) |
+| khayaṃ | noun | masc.acc.sg | wearing away; exhaustion | √khī 1 a (exhaust, destroy) |
 | virāgaṃ | noun | masc.acc.sg | dispassion; the fading of desire | √raj 3 ya (desire) |
 | amataṃ | noun | nt.acc.sg | deathless state | √mar 1 a (die) |
 | paṇītaṃ | adj (as noun) | nt.acc.sg | sublime; superior | √nī 1 a (lead, carry) |
@@ -319,7 +319,7 @@
 | kusalaṃ | noun | nt.acc.sg | the good, merit | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | bhāvetha | verb | imp.2nd.pl | you all must cultivate | √bhū 1 \*e (be, become) |
-| sakkā | ind | | it is possible | √sak 4 ṇo (be able, powerful) |
+| sakkā | ind | | it is possible | √sak 4 ṇo (be able, be powerful) |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | kusalaṃ | noun | nt.acc.sg | the good, merit | |
 | bhāvetuṃ | verb | inf | to cultivate; to develop | √bhū 1 \*e (be, become) |
@@ -328,7 +328,7 @@
 | ce- | ind | | if | |
 | -idaṃ | pron | nt.nom.sg | this | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
-| sakkā | ind | | possible | √sak 4 ṇo (be able, powerful) |
+| sakkā | ind | | possible | √sak 4 ṇo (be able, be powerful) |
 | abhavissa | verb | cond.3rd.sg | would be | √bhū 1 a (be, become) |
 | kusalaṃ | noun | nt.acc.sg | the good, merit | |
 | bhāvetuṃ | verb | inf | to cultivate | √bhū 1 \*e (be, become) |
@@ -428,7 +428,7 @@
 | ve | ind | | indeed, truly | |
 | vitakkāni | noun | nt.acc.pl | thoughts | √takk 8 \*e (think) |
 | vicāritāni | pp | nt.acc.pl | examined | √car 1 \*e (move, walk) |
-| sameti | verb | pr.caus.3rd.sg | he causes to be calm | √sam 3 \*e (be calm, tired) |
+| sameti | verb | pr.caus.3rd.sg | he causes to be calm | √sam 3 \*e (be calm, be tired) |
 | vuṭṭhī'va | sandhi | | like the rain | |
 | vuṭṭhi- | noun | fem.nom.sg | rain | |
 | -iva | ind | | like | |
@@ -438,7 +438,7 @@
 | ve | ind | | indeed, truly | |
 | vitakkūpasamena | noun | masc.instr.sg | with calming of thoughts; settling the mind | chaṭṭhī tappurisa |
 | vitakkassa- | noun | masc.gen.sg | of thoughts | √takk 8 \*e (think) |
-| -upasamena | noun | masc.instr.sg | with calmness (of); stillness (of) | √sam 3 ya (be calm, tired) |
+| -upasamena | noun | masc.instr.sg | with calmness (of); stillness (of) | √sam 3 ya (be calm, be tired) |
 | cetasā | noun | masc.instr.sg | with mind | √cit 8 \*e (think, intend) |
 | idh'eva | sandhi | | right here | |
 | idha- | ind | adv | here | |

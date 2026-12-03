@@ -16,11 +16,11 @@ How is **ya** used to form **gerunds**?
 
 prefixes + base + verbal ending \> verb
 
-√chi**d** (to cut) + ya \> chi**jj**a
+√chi**d** (cut, divide) + ya \> chi**jj**a
 
 chijja + ti \> chijjati (it is cut)
 
-√mu**c** (to free) + ya \> mu**cc**a
+√mu**c** (release, free) + ya \> mu**cc**a
 
 mucca + ti \> muccati (is freed)
 
@@ -30,9 +30,9 @@ prefixes + √root + ya \> ptp
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| | √guh | (to hide) | **+ ya** | guyha | could be hidden |
-| a + saṃ | √kup | (to shake) | **+ ya** | asaṃku**pp**a | could not be shaken |
-| | √vadh | (to kill) | **+ ya** | va**jjh**a | could be killed |
+| | √guh | (hide, conceal) | **+ ya** | guyha | could be hidden |
+| a + saṃ | √kup | (shake, be angry) | **+ ya** | asaṃku**pp**a | could not be shaken |
+| | √vadh | (hurt, slaughter) | **+ ya** | va**jjh**a | could be killed |
 
 **How is ya used to form gerunds?**
 
@@ -40,8 +40,8 @@ prefixes + √root + **ya** \> gerund
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| ā | √gam | (to go) | **+ ya** | āga**mm**a | coming |
-| vi | √sajj | (to relinquish) | **+ ya** | visajja | releasing |
+| ā | √gam | (go) | **+ ya** | āga**mm**a | coming |
+| vi | √sajj | (relinquish, let loose) | **+ ya** | visajja | releasing |
 
 **k + y \> kk**
 

@@ -100,7 +100,7 @@
 | ādittato'haṃ | sandhi | | as ablaze; I | |
 | ādittato- | ind | adv | as ablaze | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
-| samathehi | noun | masc.instr.pl | with stilling; calming; serenity | √sam 3 ya (be calm, tired) |
+| samathehi | noun | masc.instr.pl | with stilling; calming; serenity | √sam 3 ya (be calm, be tired) |
 | yutto | adj | masc.nom.sg (+instr) | yoked to; engaged in | |
 | paññāya | noun | fem.instr.sg | with knowing, wisdom | √ñā 5 nā (know) |
 | dacchaṃ | verb | fut.reflx.1st.sg | I myself will know; will see | √dis 1 a (see) |
@@ -228,7 +228,7 @@
 | damessāmi | verb | fut.1st.sg | I will tame | √dam 3 \*e (be tame) |
 | vīriyadhuraniggahito | pp | masc.nom.sg | reined in by the yoke of effort | tatiyā tappurisa |
 | vīriyadhurena- | noun | nt.instr.sg | by the yoke of effort | chaṭṭhī tappurisa |
-| vīriyassa-- | noun | nt.gen.sg | of effort | √vīr 8 \*e (be heroic, hostile) |
+| vīriyassa-- | noun | nt.gen.sg | of effort | √vīr 8 \*e (be heroic, be hostile) |
 | --dhurena | noun | nt.instr.sg | yoke(-pole) | √dhar 1 a (hold, carry, endure) |
 | -niggahito | pp | masc.nom.sg | restrained; reined in | √gah 6 ṇhā (grasp) |
 | na | ind | neg | not | |
@@ -309,7 +309,7 @@
 | sammā | ind | adv | thoroughly; completely | |
 | dukkhakkhayāya | noun | masc.dat.sg | for the destruction of suffering | chaṭṭhī tappurisa |
 | dukkhassa- | noun | nt.gen.sg | of suffering | √dukkh 1 a (be painful) |
-| -khayāya | noun | masc.dat.sg | for the destruction | √khī 1 a (destroy, exhaust) |
+| -khayāya | noun | masc.dat.sg | for the destruction | √khī 1 a (exhaust, destroy) |
 
 **Monk, even if there were this much personal existence that is permanent, stable, eternal, of unchanging nature, living this holy life for the complete destruction of suffering would not be evident.**
 
@@ -661,7 +661,7 @@
 | kho | ind | | | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | dve | card | x.nom.pl | two | |
-| sukkā | adj | masc.nom.pl | bright, white; wholesome | √suc 1 a (be pure, bright) |
+| sukkā | adj | masc.nom.pl | bright, white; wholesome | √suc 1 a (be pure, be bright) |
 | dhammā | noun | masc.nom.pl | principles | √dhar 1 a (hold, carry, endure) |
 | lokaṃ | noun | masc.acc.sg | world | √lok 8 \*e (look) |
 | na | ind | neg | not | |

@@ -32,7 +32,7 @@
 
 **or the classic way:**
 
-**√gah 6 (to grasp) + ṇhā > gaṇhā**
+**√gah 6 (grasp) + ṇhā > gaṇhā**
 
 **pati + gaṇhā + mi**
 
@@ -311,11 +311,11 @@
 
 **ava + √thar + \*a + ka**
 
-**√sam 3 e (to be calm) > same (caus). vi + upa + same + eyya > vūpasameyya**
+**√sam 3 e (be calm, be tired) > same (caus). vi + upa + same + eyya > vūpasameyya**
 
-**√ṭhā 1 āpe (to stand) > ṭhape (caus). ṭhape + tvā**
+**√ṭhā 1 āpe (stand) > ṭhape (caus). ṭhape + tvā**
 
-**√ṭhā 1 āpe (to stand) > ṭhape (caus). ṭhape + tvā**
+**√ṭhā 1 āpe (stand) > ṭhape (caus). ṭhape + tvā**
 
 **pati + saṃ + √yuj + ta**
 
@@ -349,15 +349,15 @@
 | nijjhāyanti | verb | pr.3rd.pl | they overthink; fret; worry; lit. under-meditate | |
 | avajjhāyanti | verb | pr.3rd.pl | they mis-meditate; stew (over); brew (over) | |
 
-**√sad 1 e (to sit, settle down) > sāde (caus). apa + sāde + nti**
+**√sad 1 e (sink, sit, settle) > sāde (caus). apa + sāde + nti**
 
-**√jhā 3 ya (to think) > jhāya. jhāya + nti**
+**√jhā 3 ya (think, meditate) > jhāya. jhāya + nti**
 
-**√jhā 3 ya (to think) > jhāya. pa + jhāya + nti**
+**√jhā 3 ya (think, meditate) > jhāya. pa + jhāya + nti**
 
-**√jhā 3 ya (to think) > jhāya. ni + jhāya + nti**
+**√jhā 3 ya (think, meditate) > jhāya. ni + jhāya + nti**
 
-**√jhā 3 ya (to think) > jhāya. ava + jhāya + nti**
+**√jhā 3 ya (think, meditate) > jhāya. ava + jhāya + nti**
 
 **Here friends, the monks devoted to the teaching belittle the meditator monks [saying], "These [monks say] 'We are meditators, we are meditators!' but they meditate, brood, overthink, mis-meditate."**
 
@@ -388,13 +388,13 @@
 | -sotaṃ | noun | masc.acc.sg | the stream | |
 | abandhano | adj | masc.nom.sg | without bonds, free, unchained | |
 
-**√tar 1 a (to cross). ati + a + √tar + i**
+**√tar 1 a (cross). ati + a + √tar + i**
 
 **dur + ati + √i + \*a**
 
-**√suc 1 a (to grieve) > soca. soca + ti**
+**√suc 1 a (grieve) > soca. soca + ti**
 
-**√jhā 3 ya (to think) > jhe. na + ā + jhe + ti**
+**√jhā 3 ya (think, meditate) > jhe. na + ā + jhe + ti**
 
 **na + √bandh + ana**
 
@@ -432,11 +432,11 @@
 
 **na + √kal + \*a**
 
-**√kir 1 a (to scatter, sprinkle) > kira. ava + kira + nti**
+**√kir 1 a (scatter, sprinkle) > kira. ava + kira + nti**
 
-**√kir 1 a (to scatter, sprinkle) > kira. adhi + ava + kira + nti**
+**√kir 1 a (scatter, sprinkle) > kira. adhi + ava + kira + nti**
 
-**√kir 1 a (to scatter, sprinkle) > kira. abhi + pa + kira + nti**
+**√kir 1 a (scatter, sprinkle) > kira. abhi + pa + kira + nti**
 
 **Ānanda, this pair of Sal trees is in full blossom with out of season flowers. They rain down, scatter down, completely cover the body of the Realised One, in worship of the Realised One.**
 
@@ -476,7 +476,7 @@
 
 **ni + √mā + tta**
 
-**√hū 1 a (to be) > huva. a + huva + ttha**
+**√hū 1 a (be) > huva. a + huva + ttha**
 
 **anu + vi + √añj + ana**
 
@@ -484,13 +484,13 @@
 
 **na + saṃ + √var + ta**
 
-**√har 1 a (to live) > hara. vi + hara + nta**
+**√har 1 a (live) > hara. vi + hara + nta**
 
 **abhi + √jhā + ā**
 
 **dur + √man + as + \*ya**
 
-**√su 1 a (to flow) > sava. anu + ā + sava + eyyuṃ**
+**√su 1 a (flow) > sava. anu + ā + sava + eyyuṃ**
 
 **Having seen a form with the eye, do not grasp at [its] signs and features. Since, if you were to leave the eye-faculty unguarded, evil unwholesome states of covetousness and displeasure might invade you.**
 
@@ -536,11 +536,11 @@
 
 **vi + √dhā + a**
 
-**√bhū 1 a (to be) > bhava. pati + anu + bhava + eyyaṃ**
+**√bhū 1 a (be, become) > bhava. pati + anu + bhava + eyyaṃ**
 
-**√hū 1 a (to be). √hū + tvā**
+**√hū 1 a (be). √hū + tvā**
 
-**√as 1 a (to be). √as + aṃ**
+**√as 1 a (be). √as + aṃ**
 
 **If he wishes, "I could manifest various kinds of psychic power. Having been one I could become many, having been many I could become one. [I could] appear and disappear."**
 
@@ -576,13 +576,13 @@
 | -api | ind | | also; even | |
 | saṃvatteyya | verb | opt.3rd.sg | it could lead | |
 
-**√ikkh 1 a (to see, mark) > ikkha. pati + ava + ikkha + māno**
+**√ikkh 1 a (see, mark) > ikkha. pati + ava + ikkha + māno**
 
-**√ñā 5 nā (to know) > jānā. jānā + eyyāsi**
+**√ñā 5 nā (know) > jānā. jānā + eyyāsi**
 
 **vi + ā + √bādh + a**
 
-**√vatt 1 a (to be, proceed) > vatta. saṃ + vatta + eyya**
+**√vatt 1 a (be, proceed) > vatta. saṃ + vatta + eyya**
 
 **Rāhula, if you know this while reflecting, "Whichever action that I wish to do by body, that physical action could lead to harm to myself" ...**
 
@@ -857,15 +857,15 @@
 | -api | ind | | as well; even | |
 | khādi | verb | aor.3rd.sg | it ate | |
 
-**√kam 1 a (to go). pa + a + √kam + i**
+**√kam 1 a (go). pa + a + √kam + i**
 
-**√gah 6 ṇhā (to grasp) > gahe (irreg base). gahe + tvā**
+**√gah 6 ṇhā (grasp) > gahe (irreg base). gahe + tvā**
 
-**√khād 1 a (to chew). na + saṃ + √khād + itvā**
+**√khād 1 a (chew). na + saṃ + √khād + itvā**
 
-**√har 1 a (to take, seize). adhi + ava + √har + i**
+**√har 1 a (take, seize). adhi + ava + √har + i**
 
-**√khād 1 a (to chew). √khād + i**
+**√khād 1 a (chew). √khād + i**
 
 **Then, monks, that soft mouse set out for food. A cat grabbed it, and quickly swallowed it without chewing. That soft mouse ate the cat's intestines and its mesentery.**
 
@@ -905,7 +905,7 @@
 
 **ni + √mā + tta**
 
-**√hū 1 a (to be) > huva. a + huva + ttha**
+**√hū 1 a (be) > huva. a + huva + ttha**
 
 **anu + vi + √añj + ana**
 
@@ -913,13 +913,13 @@
 
 **na + saṃ + √var + ta**
 
-**√har 1 a (to live) > hara. vi + hara + nta**
+**√har 1 a (live) > hara. vi + hara + nta**
 
 **abhi + √jhā + ā**
 
 **dur + √man + as + \*ya**
 
-**√su 1 a (to flow) > sava. anu + ā + sava + eyyuṃ**
+**√su 1 a (flow) > sava. anu + ā + sava + eyyuṃ**
 
 **Having seen a form with the eye, do not grasp at [its] signs and features. Since, if you were to leave the eye-faculty unguarded, evil unwholesome states of covetousness and displeasure might invade you.**
 
@@ -981,7 +981,7 @@
 
 **nī + √sar + aṇa**
 
-**√ñā 5 nā (to know). na + abhi + a + √ñā + si**
+**√ñā 5 nā (know). na + abhi + a + √ñā + si**
 
 **na + ud + tara**
 
@@ -989,6 +989,6 @@
 
 **abhi + saṃ + √budh + ta**
 
-**√ñā 5 nā (to know). pati + a + √ñā + si**
+**√ñā 5 nā (know). pati + a + √ñā + si**
 
 **Monks, as long as I did not directly know as it truly is, the satisfaction as satisfaction, the danger as the danger, and the escape as the escape of these five grasping aggregates ... I did not claim to have awakened to the unsurpassed perfect enlightenment.**

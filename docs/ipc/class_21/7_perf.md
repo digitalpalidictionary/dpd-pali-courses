@@ -43,7 +43,7 @@ This is constructed by reduplicating the root, which then undergoes some morphol
 
 Theoretically there is also a **Passive Perfect Past**, but that’s enough non-existent grammatical forms for now.
 
-When the Perfect Past occurs in suttas, it is frequently from the irregular root √ah (to speak), a different form of √brū, which has the following forms:
+When the Perfect Past occurs in suttas, it is frequently from the irregular root √ah (speak), a different form of √brū, which has the following forms:
 
 **āha** – said (he had said)
 

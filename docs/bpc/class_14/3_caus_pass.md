@@ -40,7 +40,7 @@ Please review [How to Form Passive Present Participles (pprp)](../class_13/4_ppr
 
 **passive base + māna \> passive present participle**
 
-**√bhū 1 a (be)**
+**√bhū 1 a (be, become)**
 
 | | | |
 | --- | --- | --- |

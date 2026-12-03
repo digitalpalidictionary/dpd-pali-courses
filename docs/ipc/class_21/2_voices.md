@@ -24,7 +24,7 @@ The way the active voice is constructed is:
 
 **root + conjugational sign \> base**
 
-√dhā (to put) + a \> daha (irreg)
+√dhā (place, support) + a \> daha (irreg)
 
 **prefixes + base + parassapada verbal endings**
 
@@ -52,7 +52,7 @@ The middle voice is constructed using an **active base** with **attanopada verba
 
 **root + conjugational sign \> base**
 
-√labh (to get) + a \> labha
+√labh (get) + a \> labha
 
 **prefixes + base + attanopada verbal ending**
 

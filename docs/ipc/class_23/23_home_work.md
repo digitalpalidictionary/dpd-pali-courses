@@ -5,7 +5,7 @@
 3.  In the exercises, break up every verb, participle other words with prefixes into **prefix + root + root sign + verbal ending / suffix**.
 e.g. paṭiggaṇhāmi: pati + √gah + ṇhā + mi
 or the classic way: 
-√gah 6 (to grasp) + ṇhā \> gaṇhā;
+√gah 6 (grasp) + ṇhā \> gaṇhā;
 pati + gaṇhā + mi
 
 - extra task: identify the *subject*, *object(s)* and *predicate* of the sentences

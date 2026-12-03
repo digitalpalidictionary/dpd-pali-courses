@@ -34,16 +34,16 @@ Sometimes the only way to recognise if a verb is passive is by the passive base.
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| **√badh** | to tie | + ya | **bajjha** | **bajjha**ti | is tied |
-| **√bhid** | to break | + ya | **bhijja** | **bhijja**ti | is broken |
-| **√han** | to kill | + ya | **hañña** | **hañña**ti | is killed |
-| **√ji** | to conquer | + ya | **jīya** | **jīya**ti | is defeated |
-| **√khād** | to chew | + ya | **khajja** | **khajja**ti | is eaten |
-| **√labh** | to get | + ya | **labbha** | **labbha**ti | is obtained |
-| **√ñā** | to know | + ya | **ñāya** | **ñāya**ti | is known |
-| **√muc** | to free | + ya | **mucca** | **mucca**ti | is freed |
-| **√tap** | to burn | + ya | **tappa** | **tappa**ti | is burned |
-| **√vac** | to say | + ya | **vucca** | **vucca**ti | is said |
+| **√badh** | bind, tie | + ya | **bajjha** | **bajjha**ti | is tied |
+| **√bhid** | break, split | + ya | **bhijja** | **bhijja**ti | is broken |
+| **√han** | strike, kill | + ya | **hañña** | **hañña**ti | is killed |
+| **√ji** | conquer | + ya | **jīya** | **jīya**ti | is defeated |
+| **√khād** | chew | + ya | **khajja** | **khajja**ti | is eaten |
+| **√labh** | get | + ya | **labbha** | **labbha**ti | is obtained |
+| **√ñā** | know | + ya | **ñāya** | **ñāya**ti | is known |
+| **√muc** | release, free | + ya | **mucca** | **mucca**ti | is freed |
+| **√tap** | burn, radiate heat | + ya | **tappa** | **tappa**ti | is burned |
+| **√vac** | say, speak | + ya | **vucca** | **vucca**ti | is said |
 
 Please review the [“**assimilation of y**”](../class_4/7_basic_assim.md#some-basic-sandhi-the-assimilation-of-the-letter-y) from Class 4.
 
@@ -51,20 +51,20 @@ Please review the [“**assimilation of y**”](../class_4/7_basic_assim.md#some
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| **√dhā** | to place | + iya | **dhiya** | samā**dhiya**ti | is composed; lit. is placed together here |
-| **√kar** | to do | + iya | **kariya** | **kariya**ti | is done |
-| **√sād** | to taste | + iya | **sādiya** | **sādiya**ti | enjoys; lit. is tasted |
-| **√har** | to carry | + iya | **hariya** | pari**hariya**ti | is carried around |
+| **√dhā** | place, support | + iya | **dhiya** | samā**dhiya**ti | is composed; lit. is placed together here |
+| **√kar** | do, make | + iya | **kariya** | **kariya**ti | is done |
+| **√sād** | taste, relish | + iya | **sādiya** | **sādiya**ti | enjoys; lit. is tasted |
+| **√har** | carry | + iya | **hariya** | pari**hariya**ti | is carried around |
 
 3.  root + **īya** + verbal ending (less common)
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| **√dā** | to give | + īya | **dīya** | **dīya**ti | is given |
-| **√dhā** | to place | + īya | **dhīya** | **dhīya**ti | is placed |
-| **√har** | to carry | + īya | **harīya** | **harīya**ti | is carried |
-| **√kar** | to do | + īya | **karīya** | **karīya**ti | is done |
-| **√pā** | to drink | + īya | **pīya** | **pīya**ti | is drunk |
+| **√dā** | give | + īya | **dīya** | **dīya**ti | is given |
+| **√dhā** | place, support | + īya | **dhīya** | **dhīya**ti | is placed |
+| **√har** | carry | + īya | **harīya** | **harīya**ti | is carried |
+| **√kar** | do, make | + īya | **karīya** | **karīya**ti | is done |
+| **√pā** | drink | + īya | **pīya** | **pīya**ti | is drunk |
 
 4.  Verbs in **group 3** can also be used in the passive voice without adding a passive sign.
 
@@ -74,11 +74,11 @@ root + **ya** + verbal ending
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| **√sam** | to be calm | + ya | **samma** | **samma**ti | is calmed; is cooled |
-| **√mad** | to be intoxicated | + ya | **majja** | **majja**ti | is intoxicated; is stupefied |
-| **√mus** | to lie, forget | + ya | **mussa** | **mussa**ti | is forgotten |
-| **√luj** | to be broken apart | + ya | **lujja** | **lujja**ti | is broken; is erased |
-| **√saj** | to stick | + ya | **sajja** | **sajja**ti | is attached; lit. is stuck |
+| **√sam** | be calm, be tired | + ya | **samma** | **samma**ti | is calmed; is cooled |
+| **√mad** | be mad, be intoxicated | + ya | **majja** | **majja**ti | is intoxicated; is stupefied |
+| **√mus** | lie, forget | + ya | **mussa** | **mussa**ti | is forgotten |
+| **√luj** | be broken apart | + ya | **lujja** | **lujja**ti | is broken; is erased |
+| **√saj** | stick, cling | + ya | **sajja** | **sajja**ti | is attached; lit. is stuck |
 
 5.  In some rare cases, passive verbs from **groups 2 and 3** can be formed on the base + passive sign:
 

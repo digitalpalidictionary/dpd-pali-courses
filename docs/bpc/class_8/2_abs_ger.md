@@ -58,25 +58,25 @@ Absolutives ending in **tvā** are very common and extensively used.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| √gam | to go | √gam + tvā | ga**n**tvā | having gone |
-| √dā | to give | √dā + tvā | d**a**tvā | having given |
-| √hū | to be | √hū + tvā | h**u**tvā | having been |
-| √kar | to do | √kar + tvā | k**a**tvā | having done |
-| √ñā | to know | √ñā + tvā | ñ**a**tvā | having known |
-| √su | to hear | √su + tvā | sutvā | having heard |
-| √vad | to speak | √vad + tvā | v**a**tvā | having spoken |
+| √gam | go | √gam + tvā | ga**n**tvā | having gone |
+| √dā | give | √dā + tvā | d**a**tvā | having given |
+| √hū | be | √hū + tvā | h**u**tvā | having been |
+| √kar | do, make | √kar + tvā | k**a**tvā | having done |
+| √ñā | know | √ñā + tvā | ñ**a**tvā | having known |
+| √su | hear | √su + tvā | sutvā | having heard |
+| √vad | say, speak | √vad + tvā | v**a**tvā | having spoken |
 
 ### 2. itvā added to the root
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| √tar | to cross | √tar + itvā | taritvā | having crossed |
-| √vad | to speak | √vad + itvā | vaditvā | having said |
-| √ruh | to ascend | √ruh + itvā | ruhitvā | having climbed |
-| √bhuj | to bend | ā + √bhuj + itvā | ābhujitvā | having folded |
-| √car | to walk | √car + itvā | caritvā | having walked |
-| √hā | to abandon | √hā + itvā | h**i**tvā | having abandoned |
-| √labh | to get | √labh + itvā | labhitvā | having obtained |
+| √tar | cross | √tar + itvā | taritvā | having crossed |
+| √vad | say, speak | √vad + itvā | vaditvā | having said |
+| √ruh | ascend, grow | √ruh + itvā | ruhitvā | having climbed |
+| √bhuj | bend | ā + √bhuj + itvā | ābhujitvā | having folded |
+| √car | move, walk | √car + itvā | caritvā | having walked |
+| √hā | abandon | √hā + itvā | h**i**tvā | having abandoned |
+| √labh | get | √labh + itvā | labhitvā | having obtained |
 
 ### 3. tvā added to the verbal base
 
@@ -108,14 +108,14 @@ Sandhi very often takes place; please refer to the [“**assimilation of y**”]
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| √gam | to go | ā + √gam + ya | āga**mma** | having come |
-| √vic | to separate | vi + √vic + ya | vivi**cca** | having separated |
-| √ñā | to know | ā + √ñā + ya | aññā**ya** | having understood |
-| √ruh | to ascend | abhi + √ruh + ya | abhiru**yha** | having climbed |
-| √ādā | to take | √ādā + ya | ādā**ya** | having taken |
-| √kam | to go | ati + √kam + ya | atika**mma** | having surpassed |
-| √sad | to sit | ni + √sad + ya | nisa**jja** | having sat down |
-| √hā | to abandon | pa + √hā + ya | pahā**ya** | having abandoned |
+| √gam | go | ā + √gam + ya | āga**mma** | having come |
+| √vic | separate | vi + √vic + ya | vivi**cca** | having separated |
+| √ñā | know | ā + √ñā + ya | aññā**ya** | having understood |
+| √ruh | ascend, grow | abhi + √ruh + ya | abhiru**yha** | having climbed |
+| √ādā | take, seize | √ādā + ya | ādā**ya** | having taken |
+| √kam | go | ati + √kam + ya | atika**mma** | having surpassed |
+| √sad | sink, sit, settle | ni + √sad + ya | nisa**jja** | having sat down |
+| √hā | abandon | pa + √hā + ya | pahā**ya** | having abandoned |
 
 ### 6. tya added to the root
 
@@ -128,7 +128,7 @@ The result from sandhi is the ending **tya \> cca**
 | √i | (come, go) | abhi + saṃ + √i + **ty**a | abhisame**cc**a | having completely understood |
 | √i | (come, go) | paṭi + √i + **ty**a | paṭi**cc**a | depending on; because of / (lit. having gone back to) |
 | √i | (come, go) | saṃ + √i + **ty**a | same**cc**a | having met |
-| √vid | to know | anu + √vid + **ty**a | anuvi**cc**a | having investigated |
+| √vid | know, understand | anu + √vid + **ty**a | anuvi**cc**a | having investigated |
 
 ### 7. tvāna, tūna, (i)yāna
 
