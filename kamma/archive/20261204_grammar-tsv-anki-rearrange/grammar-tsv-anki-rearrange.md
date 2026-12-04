@@ -2,7 +2,7 @@
 
 Three passes are applied in dpd-db, but none is imported into Anki yet. A check on a copy of the collection (modified 2026-12-03 10:18) found none of the new ids, and the parent deck "Grammar Pali Class" empty:
 
-- **BPC:** thread `20261129_grammar_tsv_sync_bpc` (applied 2026-11-30, reviewed PASSED, finalised). Full list: `proposals.md` → Done (in the thread folder or its archived copy under `kamma/archive/`).
+- **BPC:** thread `kamma/archive/20261129_grammar_tsv_sync_bpc` (applied 2026-11-30, reviewed PASSED, finalised). Full list: `proposals.md` → Done (in the thread folder or its archived copy under `kamma/archive/`).
 - **IPC classes 16–22:** thread `kamma/archive/20261202_grammar_tsv_sync_ipc/` (applied 2026-12-03, dpd-db commit `9c3a05666`). Full list: `scratch/changes.md`.
 - **IPC classes 23–28:** thread `kamma/archive/20261203_grammar_tsv_sync_ipc_23_28/` (applied 2026-12-03; commit the 6 TSVs in dpd-db first). Full list: `scratch/changes.md`.
 
@@ -78,3 +78,13 @@ IPC:
 - `irr_base` Causative, Passive and Causative Passive rows (and the new 62901): cards in 22, taught in class 24;
 - `taddhita`: 41 of 66 rows teach class 26 suffixes; all cards are in 25 (there is no subdeck 26);
 - `samasa` 55554–55557 (kitaka, kita, kicca, taddhita): cards in 01 Abbrev, taught in classes 25 and 27.
+
+## Status update (appended 2026-12-04; the text above is kept as written)
+
+All the manual moves above were done by a script instead of by hand, with Anki closed and a backup before each step. Backups are in `~/Library/Application Support/Anki2/decks/local_backup/` (`collection_20261203234956`, `…235532`, `…235738`, `…20261204000035`; `…234938` is from a failed attempt while Anki was open).
+
+- **Sections 1–3 done:** the 76 BPC, 14 IPC and 3 IPC 23–28 new cards are in their subdecks, and `mx_sandhi` 5012–5015 are in 18 (189 cards in total). All 8 expected deletions were confirmed absent; the only TSV ids without a note are the 30 `upasagga` rows with an empty `example`, as intended.
+- **Section 4 done (owner asked for the "proper place" = the class that teaches them):** `abs`, `ger`, `adv_place` 07 → 08; `inf` 08 → 09; `roots` 04 → 03; `v_sandhi` 4635, 4636 17 → 16; `irr_base` Passive, Causative, Causative Passive and Causative Future rows (including 62901 and 6262) 22 → 24; `samasa` 55554–55556 → 27, 55557 → 25 (my split by lesson page). Not moved: `taddhita` class-26 rows (there is no subdeck 26; they stay in 25).
+- **Check after the last move** (on a copy of the live collection): 0 cards in the parent deck; 4,517 of 4,517 grammar cards are in the subdeck the map assigns. Not checked: review history after the moves, card contents, counts in the Anki app, and the edits to existing cards from the three passes (done by the updater).
+- **For next time:** `update_decks.sh` now runs `../dpd-db/scripts/export/sbs_anki_move_grammar.py` after the updater, so new cards need no hand move. It routes by `kamma/edits/grammar-tsv-map.md` (main tables plus the "Row overrides" table at the end); that file is the only place to change routing. Details and open points: `../dpd-db/kamma/archive/20261204_grammar-subdeck-routing/handoff.md`, "Update log".
+- The placements stated in sections 2 and 4 above (for example "`v_sandhi` 4635, 4636: cards in 17", "`samasa` 55554–55557: cards in 01", "cards in 07") describe the state before these moves.
