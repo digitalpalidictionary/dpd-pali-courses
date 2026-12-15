@@ -8,7 +8,7 @@
 
 ## How to Do the Homeless Work
 
-1.  Find the suttas in any online Pāli website, use the translations available there to help you. Also use Buddha’s Words or SuttaCentral.
+1.  Find the suttas in any online/offline Pāli tool, use the translations available there to help you. Also use Buddha’s Words or SuttaCentral.
 
 2.  Do a full grammatical analysis, breaking up all sandhis. Please translate every sentence. For example:
 
