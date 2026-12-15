@@ -77,7 +77,7 @@ khvāssa =
 
 ## Alternative Reference Table
 
-| | **1st letter** | | | | | | | |
+| | | | **1st** | **letter** | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **2nd** | **a** | **ā** | **i** | **ī** | **u** | **ū** | **e** | **o** |
 | **a** | a ā | ā | a i ī ā ya | yā | a u va vā | ū | a ā e ya yā | ā o va vā |
@@ -107,7 +107,7 @@ sakko ujū ca suhujū ca
 
 suvaco c'assa mudu an-atimānī
 
-In most Roman script texts, a **macron** **( ¯ )** is used to denote all long vowels. In older texts, and in the **PTS** dictionary, when two vowels are joined to form a long vowel, they are denoted with **a circumflex ( \^ )** over the long vowel instead of a macron ( ¯ ). The circumflex means the long vowel is a result of sandhi.
+In most Roman script texts, a **macron** **( ¯ )** is used to denote all long vowels. In older texts, and in the **PTS** dictionary, when two vowels are joined to form a long vowel, they are denoted with **a circumflex ( ^ )** over the long vowel instead of a **macron ( ¯ )**. The circumflex means the long vowel is a result of sandhi.
 
 n**a a**haṃ \> n**â**haṃ = n**ā**haṃ
 
