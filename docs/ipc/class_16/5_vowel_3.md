@@ -119,6 +119,6 @@ and the second **a** can be lengthened.
 
 **What is Possibility #3?**[^10]
 
-[^9]: (A vowel becomes) long.
+[^9]: (A following vowel becomes) long. + **Kaccāyana (12, 13)**: **sarā sare lopaṃ.**
 
 [^10]: Possibility #3 (lengthening of a vowel): when the first vowel is elided, the following vowel may be lengthened.

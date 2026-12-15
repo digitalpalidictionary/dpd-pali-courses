@@ -65,7 +65,7 @@ and (17) **yam'edantass'ādeso.**[^17]
 
 [^16]: An i-vowel (becomes) ya, optionally.
 
-[^17]: **ya** (is) the substitute for (a vowel) ending in **e**.
+[^17]: **ya** (is) the substitute for ending in **e**.
 
 [^18]: The double **tt** of *pamutti* becomes a single **t** in the result.
 

@@ -247,6 +247,6 @@ and only the **u** will remain.
 
 [^4]: First number = rule order in Kaccāyana; second number = corresponding rule number in the Padarūpasiddhi.
 
-[^5]: Vowels (are) elided before a vowel.
+[^5]: Lit. from a vowel when a vowel (there is) elision. Fig. elision takes place from the previous vowel when there is another vowel after.
 
 [^6]: Possibility #1 (elision of **a** vowel): **a** vowel before another vowel is sometimes elided.

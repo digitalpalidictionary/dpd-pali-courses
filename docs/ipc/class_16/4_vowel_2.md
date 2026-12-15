@@ -131,6 +131,6 @@ and only the **u** will remain.
 
 **What is Possibility #2?**[^8]
 
-[^7]: Optionally, the following (vowel is elided) when dissimilar.
+[^7]: Optionally, the following dissimilar (vowel is elided).
 
-[^8]: Possibility #2 (elision of the following vowel): when **a** dissimilar vowel follows another vowel, it is sometimes elided.
+[^8]: Possibility #2 (elision of the following vowel): when a dissimilar vowel follows another vowel, it is sometimes elided.

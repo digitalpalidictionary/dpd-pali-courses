@@ -16,7 +16,7 @@ e.g. **jīva**. masc. life
 
 e.g. **yāvajīvaṃ**. ind, adv. as long as life lasts, for the whole of life
 
-**yāvajīvaṃ \< yāva + jīva + aṃ**
+**yāvajīvaṃ < yāva + jīva + aṃ**
 
 ## Some abyayībhāva compounds
 
