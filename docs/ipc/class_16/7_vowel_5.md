@@ -2,7 +2,7 @@
 
 All the previous possibilities involved **elision** of some sort.
 
-All the following examples involve **changes** of the vowels.
+All the following examples involve **changes** of the vowels.[^16]
 
 **a** or **ā** followed by **i** or **ī** can become **e**
 
@@ -79,3 +79,5 @@ together they become **e**
 [^14]: Not a textual example
 
 [^15]: Possibility #5 (vowel changes): **a** or **ā** followed by **i** or **ī** can become **e**; **a** followed by **u** or **ū** can become **o**; **i** followed by **u** can become **o**.
+
+[^16]: This change of vowels is like **guṇa** in the Beginner Pāḷi Course: see [avuddhika / guṇa / vuddhi](../../bpc/class_4/4_vuddhi.md) (class 4).

@@ -1,6 +1,6 @@
 # Possibility #2 — Elision of the Following Vowel
 
-When a dissimilar vowel follows another vowel, it is sometimes elided.
+When a dissimilar vowel[^9] follows another vowel, it is sometimes elided.
 
 cakkh**u![](../../assets/images/pacman-forward.png)i**ndriyaṃ **\>** cakkh**u**ndriyaṃ
 
@@ -134,3 +134,5 @@ and only the **u** will remain.
 [^7]: Optionally, the following dissimilar (vowel is elided).
 
 [^8]: Possibility #2 (elision of the following vowel): when a dissimilar vowel follows another vowel, it is sometimes elided.
+
+[^9]: Similar vowels are the short and long forms of the same vowel (a and ā, i and ī, u and ū). Dissimilar vowels are different vowels, e.g. a and i, or ā and e.
