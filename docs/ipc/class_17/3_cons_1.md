@@ -6,11 +6,11 @@ the following **consonant** is generally **reduplicated**.
 
 There are thousands of such examples.
 
-e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
+e.g. pañc**a**![](../../assets/images/sandhi-double.png)**kh**andha \> pañca**kkh**andha
 
 **Kaccāyana (28, 40)**: **para dvebhāvo ṭhāne**[^31]; (29) **vagge ghosāghosānaṃ tatiyapaṭhamā.**[^32]
 
-**vowel + k**
+**vowel![](../../assets/images/sandhi-double.png)k**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 | up**a** | **k**ilesa | upa**kk**ilesa | masc. impurity |
 | ava \> **o** | **k**anti | o**kk**anti | fem. conception, coming down |
 
-**vowel + kh**
+**vowel![](../../assets/images/sandhi-double.png)kh**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 | n**i** | **kh**itta | ni**kkh**itta | pp. discarded |
 | pur**a** | **kh**ata | pura**kkh**ata | pp. preferred; lit. made in front |
 
-**vowel + g**
+**vowel![](../../assets/images/sandhi-double.png)g**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 | v**i** | **g**aha | vi**gg**aha | masc. quarrel, argument |
 | cat**u** | **g**uṇa | catu**gg**uṇa | adj. folded four times |
 
-**vowel + gh**
+**vowel![](../../assets/images/sandhi-double.png)gh**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 | sakuṇ**a** | **gh**i | sakuṇa**ggh**i | fem. hawk; lit. bird killer |
 | ek**a** | **gh**ana | eka**ggh**ana | adj. dense; lit. one mass |
 
-**vowel + c**
+**vowel![](../../assets/images/sandhi-double.png)c**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -52,35 +52,35 @@ e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 | par**i** | **c**aja | pari**cc**aja | masc. rejection |
 | a + par**i** | **c**atta | apari**cc**atta | pp. not given up |
 
-**vowel + ch**
+**vowel![](../../assets/images/sandhi-double.png)ch**
 
 | | | | |
 | --- | --- | --- | --- |
 | vigat**a** | **ch**anda | vigata**cch**anda | adj. free from desire |
 | set**a** | **ch**atta | seta**cch**atta | nt. white umbrella |
 
-**vowel + j**
+**vowel![](../../assets/images/sandhi-double.png)j**
 
 | | | | |
 | --- | --- | --- | --- |
 | p**a** | **j**alati | pa**jj**alati | pr. burns |
 | puth**u** | **j**ana | puthu**jj**ana | masc. ordinary man |
 
-**vowel + jh**
+**vowel![](../../assets/images/sandhi-double.png)jh**
 
 | | | | |
 | --- | --- | --- | --- |
 | p**a** | **jh**āyati | pa**jjh**āyati | pr. broods; is anxious |
 | abh**i** | **jh**ā | abhi**jjh**ā | fem. covetousness |
 
-**vowel + ñ**
+**vowel![](../../assets/images/sandhi-double.png)ñ**
 
 | | | | |
 | --- | --- | --- | --- |
 | sabb**a** | **ñ**ū | sabba**ññ**ū | adj. all knowing |
 | v**i** | **ñ**āṇa | vi**ññ**āṇa | nt. consciousness |
 
-**vowel + ṭh**
+**vowel![](../../assets/images/sandhi-double.png)ṭh**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -89,7 +89,7 @@ e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 | adh**i** | **ṭh**āna | adhi**ṭṭh**āna | nt. determination |
 | cir**a** | **ṭh**itika | cira**ṭṭh**itika | adj. long standing |
 
-**vowel + ḍ**
+**vowel![](../../assets/images/sandhi-double.png)ḍ**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -97,7 +97,7 @@ e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 
 [^31]: The following (consonant is) doubled in (the suitable) place.
 
-**vowel + t**
+**vowel![](../../assets/images/sandhi-double.png)t**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -105,7 +105,7 @@ e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 | cat**u** | **t**āla | catu**tt**āla | adj. four palm trees in height |
 | par**i** | **t**asati | pari**tt**asati | pr. worries |
 
-**vowel + th**
+**vowel![](../../assets/images/sandhi-double.png)th**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -114,27 +114,27 @@ e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 | an**u** | **th**unāti | anu**tth**unāti | pr. wails, moans |
 | **o** | **th**arati | o**tth**arati | pr. spreads over |
 
-**vowel + d**
+**vowel![](../../assets/images/sandhi-double.png)d**
 
 | | | | |
 | --- | --- | --- | --- |
 | **a** | **d**asā | a**dd**asā | imperf. saw |
 | cat**u** | **d**isā | catu**dd**isā | fem. four directions |
 
-**vowel + dh**
+**vowel![](../../assets/images/sandhi-double.png)dh**
 
 | | | | |
 | --- | --- | --- | --- |
 | an**u** | **dh**aṃseti | anu**ddh**aṃseti | pr. attacks |
 | sovaṇṇ**a** | **dh**aja | sovaṇṇa**ddh**aja | adj. with golden flags |
 
-**vowel + n**
+**vowel![](../../assets/images/sandhi-double.png)n**
 
 | | | | |
 | --- | --- | --- | --- |
 | k**u** | **n**adī | ku**nn**adī | fem. stream |
 
-**vowel + p**
+**vowel![](../../assets/images/sandhi-double.png)p**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -142,7 +142,7 @@ e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 | at**i** | **p**ago | ati**pp**ago | adv. very early |
 | āy**u** | **p**amāṇa | āyu**pp**amāṇa | nt. length of life |
 
-**vowel + ph**
+**vowel![](../../assets/images/sandhi-double.png)ph**
 
 | | | | |
 | --- | --- | --- | --- |
@@ -151,39 +151,39 @@ e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 
 after a vowel, **v** can become **bb**
 
-**vowel + v**
+**vowel![](../../assets/images/sandhi-double.png)v**
 
 | | | | |
 | --- | --- | --- | --- |
 | gir**i** | **v**aja | giri**bb**aja | nt. mountain enclosure |
 | ch**a** | **v**assa | cha**bb**assa | nt. six years |
 
-**vowel + bh**
+**vowel![](../../assets/images/sandhi-double.png)bh**
 
 | | | | |
 | --- | --- | --- | --- |
 | na \> **a** | **bh**aya | a**bbh**aya | adj. without fear |
 | puna \> pon**o** | **bh**avika | pono**bbh**avika | adj. leading to repeated existence |
 
-**vowel + m**
+**vowel![](../../assets/images/sandhi-double.png)m**
 
 | | | | |
 | --- | --- | --- | --- |
 | k**u** | **m**agga | ku**mm**agga | masc. bad road; wrong way |
 
-**vowel + y**
+**vowel![](../../assets/images/sandhi-double.png)y**
 
 | | | | |
 | --- | --- | --- | --- |
 | s**e** | **y**athā'pi | se**yy**athā'pi | ind. just like |
 
-**vowel + l**
+**vowel![](../../assets/images/sandhi-double.png)l**
 
 | | | | |
 | --- | --- | --- | --- |
 | vijj**u** | **l**atā | vijju**ll**atā | fem. forks of lightning |
 
-**vowel + s**
+**vowel![](../../assets/images/sandhi-double.png)s**
 
 | | | | |
 | --- | --- | --- | --- |

@@ -20,29 +20,29 @@ Here is each type in more detail.
 
 -   **Progressive Assimilation**
 
-√da**m + y**a \> da**mm**a (ptp. to be tamed)
+√da**m![](../../assets/images/sandhi-turn.png)y**a \> da**mm**a (ptp. to be tamed)
 
 -   **Regressive Assimilation**
 
-√ta**p + t**a \> ta**tt**a (pp. heated)
+√ta**p![](../../assets/images/sandhi-turn.png)t**a \> ta**tt**a (pp. heated)
 
-ud + √pa**d + n**a \> uppa**nn**a (pp. arisen)
+ud + √pa**d![](../../assets/images/sandhi-turn.png)n**a \> uppa**nn**a (pp. arisen)
 
 -   **Reciprocal Assimilation (mutual)**
 
-√bu**dh + t**a \> bu**dht**a \> bu**ddh**a (pp. woken up)
+√bu**dh![](../../assets/images/sandhi-turn.png)t**a \> bu**dht**a \> bu**ddh**a (pp. woken up)
 
-√la**bh + t**a \> la**bht**a \> la**ddh**a (pp. obtained)
+√la**bh![](../../assets/images/sandhi-turn.png)t**a \> la**bht**a \> la**ddh**a (pp. obtained)
 
-√jī**r + n**a \> ji**ṇṇ**a (pp. old)
+√jī**r![](../../assets/images/sandhi-turn.png)n**a \> ji**ṇṇ**a (pp. old)
 
 (mainly for ease in pronunciation)
 
 2.  **Adaptation** occurs when a consonant changes under the influence of another consonant. We have seen this with nasal consonants.
 
-sa**ṃ + t**iṭṭhati \> sa**nt**iṭṭhati
+sa**ṃ![](../../assets/images/sandhi-turn.png)t**iṭṭhati \> sa**nt**iṭṭhati
 
-sa**ṃ + j**ānāti \> sa**ñj**ānāti
+sa**ṃ![](../../assets/images/sandhi-turn.png)j**ānāti \> sa**ñj**ānāti
 
 3.  **Metathesis** is the interchange of two consonants.
 

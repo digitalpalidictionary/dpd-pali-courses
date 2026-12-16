@@ -6,7 +6,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 
 **neuter nouns** ending in -ta, **feminine nouns** ending in -ti, etc.
 
-**c + t \> tt**
+**c![](../../assets/images/sandhi-turn.png)t \> tt**
 
 | | | |
 | --- | --- | --- |
@@ -15,20 +15,20 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | √ric + ta | ri**tt**a | pp. emptied |
 | vi + √vic + ta | vivi**tt**a | pp. separated |
 
-**c + t \> kk**
+**c![](../../assets/images/sandhi-turn.png)t \> kk**
 
 | | | |
 | --- | --- | --- |
 | √pac + ta | pa**kk**a | pp. cooked |
 | paṭi + √muc + ta | paṭimu**kk**a | pp. clothed in |
 
-**ch + t \> ṭṭh**
+**ch![](../../assets/images/sandhi-turn.png)t \> ṭṭh**
 
 | | | |
 | --- | --- | --- |
 | √pucch + ta | pu**ṭṭh**a | pp. questioned |
 
-**j + t \> tt**
+**j![](../../assets/images/sandhi-turn.png)t \> tt**
 
 | | | |
 | --- | --- | --- |
@@ -36,13 +36,13 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | vi + √bhaj + ta | vibha**tt**a | pp. divided |
 | √raj + ta | ra**tt**a | pp. dyed |
 
-**j + t \> bb**
+**j![](../../assets/images/sandhi-turn.png)t \> bb**
 
 | | | |
 | --- | --- | --- |
 | √tij + ta | ti**bb**a | adj. sharp |
 
-**j / jj + t \> gg**
+**j / jj![](../../assets/images/sandhi-turn.png)t \> gg**
 
 | | | |
 | --- | --- | --- |
@@ -50,7 +50,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | ni + √mujj + ta | nimu**gg**a | pp. immersed |
 | ud + √vij + ta | ubbi**gg**a | pp. startled |
 
-**jj + t \> ṭṭh**
+**jj![](../../assets/images/sandhi-turn.png)t \> ṭṭh**
 
 | | | |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | --- | --- | --- |
 | paṭi + √yat + ta | paṭiya**tt**a | pp. prepared |
 
-**d + t \> tt**
+**d![](../../assets/images/sandhi-turn.png)t \> tt**
 
 | | | |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | √mad + ta | ma**tt**a | pp. intoxicated |
 | √vad + tuṃ | va**tt**uṃ | inf. to speak |
 
-**dh + t \> ddh**
+**dh![](../../assets/images/sandhi-turn.png)t \> ddh**
 
 | | | |
 | --- | --- | --- |
@@ -80,7 +80,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | √gidh + ta | gi**ddh**a | adj. greedy |
 | pari + √sudh + ta | parisu**ddh**a | adj. clean |
 
-**n + t \> t**
+**n![](../../assets/images/pacman-backwards.png)t \> t**
 
 | | | |
 | --- | --- | --- |
@@ -89,7 +89,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | √mun + ta | mu**t**a | pp. sensed |
 | saṃ + √tan + ta | santa**t**a | adj. continuous |
 
-**p + t \> tt**
+**p![](../../assets/images/sandhi-turn.png)t \> tt**
 
 | | | |
 | --- | --- | --- |
@@ -97,13 +97,13 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | saṃ + √tap + ta | santa**tt**a | pp. heated |
 | √sup + ta | su**tt**a | adj. asleep |
 
-**p + t \> pp**
+**p![](../../assets/images/sandhi-turn.png)t \> pp**
 
 | | | |
 | --- | --- | --- |
 | √tij \> tip + ta | ti**pp**a | adj. sharp |
 
-**bh + t \> ddh**
+**bh![](../../assets/images/sandhi-turn.png)t \> ddh**
 
 | | | |
 | --- | --- | --- |
@@ -112,7 +112,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | √lubh + ta | lu**ddh**a | adj. greedy |
 | pa + √sambh + ti | passa**ddh**i | fem. calmness |
 
-**m + t \> nt**
+**m![](../../assets/images/sandhi-turn.png)t \> nt**
 
 | | | |
 | --- | --- | --- |
@@ -121,7 +121,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | √kham + ti | kha**nt**i | fem. patience |
 | √sam + ti | sa**nt**i | fem. peace |
 
-**m + t \> t**
+**m![](../../assets/images/pacman-backwards.png)t \> t**
 
 | | | |
 | --- | --- | --- |
@@ -129,7 +129,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | √ram + ti | ra**t**i | fem. delight |
 | √nam + ti | na**t**i | fem. inclination, bend |
 
-**r + t \> t**
+**r![](../../assets/images/pacman-backwards.png)t \> t**
 
 | | | |
 | --- | --- | --- |
@@ -139,14 +139,14 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | √bhar + ta | bha**t**a | pp. supported |
 | saṃ + √thar + ta | santha**t**a | pp. spread |
 
-**r + t \> tt**
+**r![](../../assets/images/sandhi-turn.png)t \> tt**
 
 | | | |
 | --- | --- | --- |
 | √kar + tabba | ka**tt**abba | ptp. should be done |
 | √kar + tuṃ | ka**tt**uṃ | inf. to do |
 
-**(ṛ) r + t \> ṭ**
+**(ṛ) r![](../../assets/images/pacman-backwards.png)![](../../assets/images/sandhi-turn.png)t \> ṭ**
 
 | | | |
 | --- | --- | --- |
@@ -155,7 +155,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | ā + √har + ta | āha**ṭ**a | pp. taken |
 | vi + √var + ta | viva**ṭ**a | pp. uncovered |
 
-**s + t \> ṭṭh**
+**s![](../../assets/images/sandhi-turn.png)t \> ṭṭh**
 
 | | | |
 | --- | --- | --- |
@@ -165,7 +165,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | √is + ta | i**ṭṭh**a | pp. wished |
 | √mus + ta | mu**ṭṭh**a | pp. forgotten |
 
-**s + t \> tth**
+**s![](../../assets/images/sandhi-turn.png)t \> tth**
 
 | | | |
 | --- | --- | --- |
@@ -174,7 +174,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | √as + ti | a**tth**i | pr. is |
 | √sās + tar | sa**tth**ar | masc. teacher |
 
-**h + t \> ḷh**
+**h![](../../assets/images/sandhi-turn.png)t \> ḷh**
 
 | | | |
 | --- | --- | --- |

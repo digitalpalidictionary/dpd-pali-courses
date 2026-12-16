@@ -6,13 +6,13 @@ the vowel can be **shortened**
 
 and the following **consonant** **reduplicated**.
 
-**ā** + **kh**āta \> **akkh**āta
+**ā**![](../../assets/images/sandhi-snowflake.png)![](../../assets/images/sandhi-double.png)**kh**āta \> **akkh**āta
 
 **Kaccāyana (28, 40)**: **para dvebhāvo ṭhāne**[^34]
 
 and (26) **rassaṃ**.[^35]
 
-**long vowel + consonant**
+**long vowel![](../../assets/images/sandhi-snowflake.png)![](../../assets/images/sandhi-double.png)consonant**
 
 | | | | |
 | --- | --- | --- | --- |

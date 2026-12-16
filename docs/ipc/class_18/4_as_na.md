@@ -2,7 +2,7 @@
 
 This occurs with the **past participle** or **adjectives** ending -na, **neuter nouns** ending in -na, etc.
 
-**d + n \> nn**
+**d![](../../assets/images/sandhi-turn.png)n \> nn**
 
 | | | |
 | --- | --- | --- |
@@ -12,7 +12,7 @@ This occurs with the **past participle** or **adjectives** ending -na, **neuter 
 | ni + √sad \> sīd + na | nisi**nn**a | pp. seated |
 | √bhid + na | bhi**nn**a | pp. broken |
 
-**r + n \> ṇṇ**
+**r![](../../assets/images/sandhi-turn.png)n \> ṇṇ**
 
 | | | |
 | --- | --- | --- |

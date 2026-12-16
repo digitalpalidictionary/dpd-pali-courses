@@ -4,7 +4,7 @@ When **ṃ** is followed by a **consonant**,
 
 the **ṃ** may be **transformed** into the nasal of the vagga to which that consonant belongs.
 
-e.g. kāla**ṃ** + **k**ata \> kāla**ṅ**kata
+e.g. kāla**ṃ**![](../../assets/images/sandhi-turn.png)**k**ata \> kāla**ṅ**kata
 
 **Kaccāyana (31, 49)**: **vagg'antaṃ vā vagge.**[^43]
 
@@ -18,7 +18,7 @@ Please take note of the nasal of each group:
 | **dental** | **t** | **th** | **d** | **dh** | **n** |
 | **labial** | **p** | **ph** | **b** | **bh** | **m** |
 
-**ṃ + guttural (k kh g gh ṅ) \> ṅ**
+**ṃ![](../../assets/images/sandhi-turn.png)guttural (k kh g gh ṅ) \> ṅ**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ Please take note of the nasal of each group:
 | attha**ṃ** | **g**ata | attha**ṅ**gata | pp. set, lit. gone home | |
 | sa**ṃ** | √**gh**aṭ | sa**ṅ**gha | masc. community | |
 
-**ṃ + palatal (c ch j jh ñ) \> ñ**
+**ṃ![](../../assets/images/sandhi-turn.png)palatal (c ch j jh ñ) \> ñ**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ Please take note of the nasal of each group:
 
 [^43]: (The *niggahita* becomes) the last (nasal) of the class, optionally, before (a letter of) the class.
 
-**ṃ + retroflex (ṭ ṭh ḍ ḍh ṇ) \> ṇ**
+**ṃ![](../../assets/images/sandhi-turn.png)retroflex (ṭ ṭh ḍ ḍh ṇ) \> ṇ**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ Please take note of the nasal of each group:
 | sa**ṃ** | **ṭh**ahati | sa**ṇ**ṭhahati | pr. settles in | |
 | sa**ṃ** | √ḍaṃs \> **ḍ**ās + \*a | sa**ṇ**ḍāsa | masc. pincers | |
 
-**ṃ + dental (t th d dh n) \> n**
+**ṃ![](../../assets/images/sandhi-turn.png)dental (t th d dh n) \> n**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ Please take note of the nasal of each group:
 | sa**ṃ** | **dh**āvita | sa**n**dhāvita | pp. transmigrated | |
 | sa**ṃ** | **n**icaya | sa**n**nicaya | masc. accumulation | |
 
-**ṃ + labial (p ph b bh m) \> m**
+**ṃ![](../../assets/images/sandhi-turn.png)labial (p ph b bh m) \> m**
 
 | | | | | |
 | --- | --- | --- | --- | --- |

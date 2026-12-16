@@ -43,27 +43,27 @@ prefixes + √root + **ya** \> gerund
 | ā | √gam | (go) | **+ ya** | āga**mm**a | coming |
 | vi | √sajj | (relinquish, let loose) | **+ ya** | visajja | releasing |
 
-**k + y \> kk**
+**k![](../../assets/images/sandhi-turn.png)y \> kk**
 
 | | | |
 | --- | --- | --- |
 | √sak + ya | sa**kk**a | adj. able; capable |
 
-**c + y \> cc**
+**c![](../../assets/images/sandhi-turn.png)y \> cc**
 
 | | | |
 | --- | --- | --- |
 | vi + √vic + ya | vivi**cc**a | ger. separating |
 | √muc + ya + ti | mu**cc**ati | pr. is freed |
 
-**j + y \> jj**
+**j![](../../assets/images/sandhi-turn.png)y \> jj**
 
 | | | |
 | --- | --- | --- |
 | vi + √bhaj + ya | vibha**jj**a | ger. analysing in detail |
 | √rāj + ya | ra**jj**a | nt. rulership |
 
-**t + y \> cc**
+**t![](../../assets/images/sandhi-turn.png)y \> cc**
 
 | | | |
 | --- | --- | --- |
@@ -72,7 +72,7 @@ prefixes + √root + **ya** \> gerund
 | ni + √pat + ya | nipa**cc**a | ger. falling down |
 | santa \> sat + ya | sa**cc**a | nt. truth |
 
-**th + y \> cch**
+**th![](../../assets/images/sandhi-turn.png)y \> cch**
 
 | | | |
 | --- | --- | --- |
@@ -81,7 +81,7 @@ prefixes + √root + **ya** \> gerund
 | ratha + yā | ra**cch**ā | fem. carriage road |
 | saṃ + √kath + yā | sāka**cch**ā | fem. conversation |
 
-**d + y \> jj**
+**d![](../../assets/images/sandhi-turn.png)y \> jj**
 
 | | | |
 | --- | --- | --- |
@@ -90,7 +90,7 @@ prefixes + √root + **ya** \> gerund
 | √bhid + ya + ti | bhi**jj**ati | pr. is broken |
 | √chid + ya + ti | chi**jj**ati | pr. is cut off |
 
-**dh + y \> jjh**
+**dh![](../../assets/images/sandhi-turn.png)y \> jjh**
 
 | | | |
 | --- | --- | --- |
@@ -98,7 +98,7 @@ prefixes + √root + **ya** \> gerund
 | √budh + ya + ti | bu**jjh**ati | pr. knows |
 | vi + √rudh + ya + ti | viru**jjh**ati | pr. is obstructed |
 
-**n + y \> ññ**
+**n![](../../assets/images/sandhi-turn.png)y \> ññ**
 
 | | | |
 | --- | --- | --- |
@@ -106,7 +106,7 @@ prefixes + √root + **ya** \> gerund
 | √man + ya + ti | ma**ññ**ati | pr. thinks |
 | √han + ya + ti | ha**ññ**ati | pr. is killed |
 
-**p + y \> pp**
+**p![](../../assets/images/sandhi-turn.png)y \> pp**
 
 | | | |
 | --- | --- | --- |
@@ -114,7 +114,7 @@ prefixes + √root + **ya** \> gerund
 | √tap + ya + ti | ta**pp**ati | pr. is burnt |
 | √dīp + ya + ti | di**pp**ati | pr. shines |
 
-**bh + y \> bbh**
+**bh![](../../assets/images/sandhi-turn.png)y \> bbh**
 
 | | | |
 | --- | --- | --- |
@@ -122,7 +122,7 @@ prefixes + √root + **ya** \> gerund
 | √labh + ya + ti | la**bbh**ati | pr. is obtained |
 | √lubh + ya + ti | lu**bbh**ati | pr. is greedy |
 
-**m + y \> mm**
+**m![](../../assets/images/sandhi-turn.png)y \> mm**
 
 | | | |
 | --- | --- | --- |
@@ -130,21 +130,21 @@ prefixes + √root + **ya** \> gerund
 | ā + √gam + ya | āga**mm**a | ger. coming |
 | √sam + ya + ti | sa**mm**ati | pr. is calm |
 
-**l + y \> ll**
+**l![](../../assets/images/sandhi-turn.png)y \> ll**
 
 | | | |
 | --- | --- | --- |
 | √kal + ya | ka**ll**a | adj. proper |
 | √jal + ya | ja**ll**a | nt. mud |
 
-**v + y \> bb**
+**v![](../../assets/images/sandhi-turn.png)y \> bb**
 
 | | | |
 | --- | --- | --- |
 | √div + ya + ti | di**bb**ati | pr. shines |
 | √siv + ya + ti | si**bb**ati | pr. sews |
 
-**s + y \> ss**
+**s![](../../assets/images/sandhi-turn.png)y \> ss**
 
 | | | |
 | --- | --- | --- |
