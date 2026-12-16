@@ -10,9 +10,9 @@ All the following examples involve **changes** of the vowels.[^16]
 
 **i** followed by **u** can become **o**
 
-up**a**![](../../assets/images/arrow.png)**i**kkhati \> up**e**kkhati
+up**a**![](../../assets/images/sandhi-merge.png)**i**kkhati \> up**e**kkhati
 
-**a![](../../assets/images/arrow.png)i \> e**
+**a![](../../assets/images/sandhi-merge.png)i \> e**
 
 This means:
 
@@ -24,7 +24,7 @@ together they become **e**
 
 **Kaccāyana (14, 16)**: **kvac'āsavaṇṇaṃ lutte.**[^13]
 
-**a![](../../assets/images/arrow.png)i \> e**
+**a![](../../assets/images/sandhi-merge.png)i \> e**
 
 | | | |
 | --- | --- | --- |
@@ -33,21 +33,21 @@ together they become **e**
 | aññass**a** | **i**va | aññass**e**va |
 | of another | like | like of another (person) |
 
-**a![](../../assets/images/arrow.png)ī \> e**
+**a![](../../assets/images/sandhi-merge.png)ī \> e**
 
 | | | |
 | --- | --- | --- |
 | s**a** | **√ī**r + ī | s**e**rī |
 | own, self | to move | independent; free |
 
-**ā![](../../assets/images/arrow.png)ī \> e**
+**ā![](../../assets/images/sandhi-merge.png)ī \> e**
 
 | | | |
 | --- | --- | --- |
 | mah**ā** | **ī**sī | mah**e**sī |
 | great | queen | chief queen |
 
-**a![](../../assets/images/arrow.png)u \> o**
+**a![](../../assets/images/sandhi-merge.png)u \> o**
 
 | | | |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ together they become **e**
 | c**a** | **u**ggate | c**o**ggate |
 | and | in risen up | and when risen up |
 
-**a![](../../assets/images/arrow.png)ū \> o**
+**a![](../../assets/images/sandhi-merge.png)ū \> o**
 
 | | | |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ together they become **e**
 
 [^13]: Sometimes, when (a vowel) is elided, (a) dissimilar (vowel results).
 
-**i![](../../assets/images/arrow.png)u \> o**
+**i![](../../assets/images/sandhi-merge.png)u \> o**
 
 | | | |
 | --- | --- | --- |

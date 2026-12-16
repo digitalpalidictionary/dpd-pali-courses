@@ -4,9 +4,9 @@ When a word ends in a **long vowel** and the next word begins with **e**,
 
 **e** may be changed to **ri** and the long vowel **shortened**.
 
-yath**ā**![](../../assets/images/arrow.png)**e**va \> yatha**ri**va
+yath**ā**![](../../assets/images/sandhi-snowflake.png)![](../../assets/images/sandhi-turn.png)**e**va \> yatha**ri**va
 
-**ā![](../../assets/images/arrow.png)e \> ari**
+**ā![](../../assets/images/sandhi-snowflake.png)![](../../assets/images/sandhi-turn.png)e \> ari**
 
 This means:
 

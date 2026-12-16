@@ -2,9 +2,9 @@
 
 **i** or **e** followed by a dissimilar vowel can become its relative semi-vowel **y**. The following vowel may be lengthened.
 
-v**i**![](../../assets/images/arrow.png)**a**nta \> v**ya**nta *(byanta)*
+v**i**![](../../assets/images/sandhi-turn.png)**a**nta \> v**ya**nta *(byanta)*
 
-**i![](../../assets/images/arrow.png)a \> ya**
+**i![](../../assets/images/sandhi-turn.png)a \> ya**
 
 This means:
 
@@ -18,7 +18,7 @@ together they become **ya**
 
 and (17) **yam'edantass'ādeso.**[^17]
 
-**i![](../../assets/images/arrow.png)a \> ya**
+**i![](../../assets/images/sandhi-turn.png)a \> ya**
 
 | | | |
 | --- | --- | --- |
@@ -27,21 +27,21 @@ and (17) **yam'edantass'ādeso.**[^17]
 | sat**i** | **a**ssa | sat**ya**ssa |
 | mindfulness | his | mindfulness (is) his |
 
-**i![](../../assets/images/arrow.png)ā \> yā**
+**i![](../../assets/images/sandhi-turn.png)ā \> yā**
 
 | | | |
 | --- | --- | --- |
 | v**i** | **ā**karaṇa | v**yā**karaṇa |
 | (divide) | making | grammar *(byākaraṇa)* |
 
-**ī![](../../assets/images/arrow.png)a \> yā**
+**ī![](../../assets/images/sandhi-turn.png)![](../../assets/images/sandhi-blast.png)a \> yā**
 
 | | | |
 | --- | --- | --- |
 | dās**ī** | **a**haṃ | dās**yā**haṃ |
 | female servant | I am | I am a female servant |
 
-**e![](../../assets/images/arrow.png)a \> ya**
+**e![](../../assets/images/sandhi-turn.png)a \> ya**
 
 | | | |
 | --- | --- | --- |
@@ -50,7 +50,7 @@ and (17) **yam'edantass'ādeso.**[^17]
 | k**e** | **a**ssa | k**ya**ssa |
 | who | for him | lit. who for him |
 
-**e![](../../assets/images/arrow.png)a \> yā**
+**e![](../../assets/images/sandhi-turn.png)![](../../assets/images/sandhi-blast.png)a \> yā**
 
 | | | |
 | --- | --- | --- |

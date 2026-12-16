@@ -2,7 +2,7 @@
 
 The consonants **y v m d n t r ḷ h** may be inserted between two vowels. The most frequently used are **d r m y v**.
 
-n**a**![](../../assets/images/arrow.png)**i**massa \> na**y**imassa
+n**a**![](../../assets/images/sandhi-insert.png)**i**massa \> na**y**imassa
 
 **+ y**
 

@@ -2,9 +2,9 @@
 
 When the second vowel is elided, the first vowel may be lengthened.
 
-lokass**a![](../../assets/images/arrow.png)![](../../assets/images/pacman-forward.png)i**ti **\>** lokass**ā**ti
+lokass**a![](../../assets/images/sandhi-blast.png)![](../../assets/images/pacman-forward.png)i**ti **\>** lokass**ā**ti
 
-**a![](../../assets/images/arrow.png)![](../../assets/images/pacman-forward.png)i \> ā**
+**a![](../../assets/images/sandhi-blast.png)![](../../assets/images/pacman-forward.png)i \> ā**
 
 This means:
 
@@ -18,7 +18,7 @@ and the second **i** can be elided.
 
 **Kaccāyana (16, 18)**: **pubbo ca.**[^11]
 
-**a![](../../assets/images/arrow.png)![](../../assets/images/pacman-forward.png)i \> ā**
+**a![](../../assets/images/sandhi-blast.png)![](../../assets/images/pacman-forward.png)i \> ā**
 
 | | | |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ and the second **i** can be elided.
 
 This occurs with all words ending in **a + iti**.
 
-**i![](../../assets/images/arrow.png)![](../../assets/images/pacman-forward.png)a \> ī**
+**i![](../../assets/images/sandhi-blast.png)![](../../assets/images/pacman-forward.png)a \> ī**
 
 | | | |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ This occurs with all words ending in **a + iti**.
 | t**i** | **a**ha | t**ī**ha |
 | three | day | three days |
 
-**u![](../../assets/images/arrow.png)![](../../assets/images/pacman-forward.png)i \> ū**
+**u![](../../assets/images/sandhi-blast.png)![](../../assets/images/pacman-forward.png)i \> ū**
 
 | | | |
 | --- | --- | --- |

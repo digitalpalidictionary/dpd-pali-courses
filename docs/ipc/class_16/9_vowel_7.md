@@ -2,9 +2,9 @@
 
 **u** or **o** followed by a dissimilar vowel can become its relative semi-vowel **v**. The following vowel may be lengthened.
 
-s**o**![](../../assets/images/arrow.png)**a**haṃ \> s**vā**haṃ
+s**o**![](../../assets/images/sandhi-turn.png)![](../../assets/images/sandhi-blast.png)**a**haṃ \> s**vā**haṃ
 
-**o![](../../assets/images/arrow.png)a \> vā**
+**o![](../../assets/images/sandhi-turn.png)![](../../assets/images/sandhi-blast.png)a \> vā**
 
 This means:
 
@@ -16,7 +16,7 @@ together they become **vā**
 
 **Kaccāyana (18, 20)**: **vam'od'ud'antānaṃ.**[^20]
 
-**o![](../../assets/images/arrow.png)a \> va**
+**o![](../../assets/images/sandhi-turn.png)a \> va**
 
 | | | |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ together they become **vā**
 | s**o** | **a**haṃ | s**va**haṃ[^21] |
 | that | I | that I |
 
-**o![](../../assets/images/arrow.png)a \> vā**
+**o![](../../assets/images/sandhi-turn.png)![](../../assets/images/sandhi-blast.png)a \> vā**
 
 | | | |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ together they become **vā**
 | y**o** | **a**yaṃ | y**vā**yaṃ |
 | whoever | this | whoever this |
 
-**u![](../../assets/images/arrow.png)a \> va**
+**u![](../../assets/images/sandhi-turn.png)a \> va**
 
 | | | |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ together they become **vā**
 | n**u** | **a**jja | n**va**jja |
 | (?) | today | today? |
 
-**u![](../../assets/images/arrow.png)a \> vā**
+**u![](../../assets/images/sandhi-turn.png)![](../../assets/images/sandhi-blast.png)a \> vā**
 
 | | | |
 | --- | --- | --- |
@@ -56,7 +56,7 @@ together they become **vā**
 | s**u** | **a**kkhāto | s**vā**kkhāto |
 | (well) | explained | well explained |
 
-**u![](../../assets/images/arrow.png)ā \> vā**
+**u![](../../assets/images/sandhi-turn.png)ā \> vā**
 
 | | | |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ together they become **vā**
 | bah**u** | **ā**bādho | bah**vā**bādho |
 | much | sickness | frequently ill |
 
-**u![](../../assets/images/arrow.png)e \> ve**
+**u![](../../assets/images/sandhi-turn.png)e \> ve**
 
 | | | |
 | --- | --- | --- |

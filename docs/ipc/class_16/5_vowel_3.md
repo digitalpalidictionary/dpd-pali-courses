@@ -2,9 +2,9 @@
 
 When the first vowel is elided, the following vowel may be lengthened.
 
-tatr**a![](../../assets/images/pacman-backwards.png)![](../../assets/images/arrow.png)a**yaṃ **\>** tatr**ā**yaṃ
+tatr**a![](../../assets/images/pacman-backwards.png)![](../../assets/images/sandhi-blast.png)a**yaṃ **\>** tatr**ā**yaṃ
 
-**a![](../../assets/images/pacman-backwards.png)![](../../assets/images/arrow.png)a \> ā**
+**a![](../../assets/images/pacman-backwards.png)![](../../assets/images/sandhi-blast.png)a \> ā**
 
 This means:
 
@@ -18,7 +18,7 @@ and the second **a** can be lengthened.
 
 **Kaccāyana (15, 17)**: **dīghaṃ.**[^9]
 
-**a![](../../assets/images/pacman-backwards.png)![](../../assets/images/arrow.png)a \> ā**
+**a![](../../assets/images/pacman-backwards.png)![](../../assets/images/sandhi-blast.png)a \> ā**
 
 | | | |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ and the second **a** can be lengthened.
 | suññ**a** | **a**gāra | suññ**ā**gāra |
 | empty | dwelling | empty dwelling |
 
-**ā![](../../assets/images/pacman-backwards.png)![](../../assets/images/arrow.png)a \> ā**
+**ā![](../../assets/images/pacman-backwards.png)![](../../assets/images/sandhi-blast.png)a \> ā**
 
 | | | |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ and the second **a** can be lengthened.
 | manas**ā** | **a**nupekkhita | manas**ā**nupekkhita |
 | by mind | recollected | mentally recollected |
 
-**i![](../../assets/images/pacman-backwards.png)![](../../assets/images/arrow.png)a \> ā**
+**i![](../../assets/images/pacman-backwards.png)![](../../assets/images/sandhi-blast.png)a \> ā**
 
 | | | |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ and the second **a** can be lengthened.
 | idān**i** | **a**haṃ | idān**ā**haṃ |
 | now | I | now I |
 
-**e![](../../assets/images/pacman-backwards.png)![](../../assets/images/arrow.png)a \> ā**
+**e![](../../assets/images/pacman-backwards.png)![](../../assets/images/sandhi-blast.png)a \> ā**
 
 | | | |
 | --- | --- | --- |
@@ -60,7 +60,7 @@ and the second **a** can be lengthened.
 | v**e** | **a**pi | v**ā**pi |
 | certainly | even | most certainly |
 
-**o![](../../assets/images/pacman-backwards.png)![](../../assets/images/arrow.png)a \> ā**
+**o![](../../assets/images/pacman-backwards.png)![](../../assets/images/sandhi-blast.png)a \> ā**
 
 | | | |
 | --- | --- | --- |
@@ -69,28 +69,28 @@ and the second **a** can be lengthened.
 | appassut**o** | **a**yaṃ | appassut**ā**yaṃ |
 | unlearned | this | this unlearned (person) |
 
-**ā![](../../assets/images/pacman-backwards.png)![](../../assets/images/arrow.png)i \> ī**
+**ā![](../../assets/images/pacman-backwards.png)![](../../assets/images/sandhi-blast.png)i \> ī**
 
 | | | |
 | --- | --- | --- |
 | saddh**ā** | **i**dha | saddh**ī**dha |
 | faith | here | faith here |
 
-**i![](../../assets/images/pacman-backwards.png)![](../../assets/images/arrow.png)i \> ī**
+**i![](../../assets/images/pacman-backwards.png)![](../../assets/images/sandhi-blast.png)i \> ī**
 
 | | | |
 | --- | --- | --- |
 | yān**i** | **i**dha | yān**ī**dha |
 | whatever | here | whatever here |
 
-**ī![](../../assets/images/pacman-backwards.png)![](../../assets/images/arrow.png)i \> ī**
+**ī![](../../assets/images/pacman-backwards.png)![](../../assets/images/sandhi-blast.png)i \> ī**
 
 | | | |
 | --- | --- | --- |
 | kik**ī** | **i**va | kik**ī**va |
 | blue jay | like | like a blue jay |
 
-**a![](../../assets/images/pacman-backwards.png)![](../../assets/images/arrow.png)u \> ū**
+**a![](../../assets/images/pacman-backwards.png)![](../../assets/images/sandhi-blast.png)u \> ū**
 
 | | | |
 | --- | --- | --- |
@@ -103,14 +103,14 @@ and the second **a** can be lengthened.
 | idh**a** | **u**papanno | idh**ū**papanno |
 | here | reborn | reborn here |
 
-**ā![](../../assets/images/pacman-backwards.png)![](../../assets/images/arrow.png)u \> ū**
+**ā![](../../assets/images/pacman-backwards.png)![](../../assets/images/sandhi-blast.png)u \> ū**
 
 | | | |
 | --- | --- | --- |
 | tath**ā** | **u**pama | tath**ū**pama |
 | such | like | similar to that |
 
-**u![](../../assets/images/pacman-backwards.png)![](../../assets/images/arrow.png)u \> ū**
+**u![](../../assets/images/pacman-backwards.png)![](../../assets/images/sandhi-blast.png)u \> ū**
 
 | | | |
 | --- | --- | --- |
