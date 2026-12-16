@@ -588,7 +588,7 @@
 | ce | ind | cond | if | |
 | uttari | ind | adv (+abl) | more [than]; beyond | |
 | sādiyeyya | verb | opt.3rd.sg (+acc) | should accept; agree to | √sād 8 \*e + ya (taste, relish) |
-| nissaggiyaṃ | adj (\<ptp) | nt.nom.sg | involving relinquishment (lit. involving something to be forfeited) | √sajj 1 a (relinquish, let loose) |
+| nissaggiyaṃ | adj (<ptp) | nt.nom.sg | involving relinquishment (lit. involving something to be forfeited) | √sajj 1 a (relinquish, let loose) |
 | pācittiyaṃ | noun | nt.nom.sg | offence requiring confession | |
 
 **That robe cloth [for] an inner [robe] and an upper [robe] at the most could be accepted from him by that monk; if he should accept [robe cloth] more than that, [it is] an offence involving relinquishment and confession.**

@@ -183,9 +183,9 @@ imehi kho, bhikkhave, tīhi dhammehi samannāgato bālo veditabbo.
 | hoti | verb | pr.3rd.sg | it is | √hū 1 a (be) |
 | no | ind | neg | not | |
 | dubbhāsitā | adj | fem.nom.sg | ill-spoken, badly spoken | √bhās 1 a (speak) |
-| anavajjā | adj (\<ptp) | fem.nom.sg | faultless; blameless; irreproachable | √vad 8 \*e (salute, praise) |
+| anavajjā | adj (<ptp) | fem.nom.sg | faultless; blameless; irreproachable | √vad 8 \*e (salute, praise) |
 | ca | ind | conj | and | |
-| ananuvajjā | adj (\<ptp) | fem.nom.sg | not to be blamed, not censurable, not blameworthy | √vad 1 a (say, speak) |
+| ananuvajjā | adj (<ptp) | fem.nom.sg | not to be blamed, not censurable, not blameworthy | √vad 1 a (say, speak) |
 | ca | ind | conj | and | |
 | viññūnaṃ | noun | masc.gen.pl | of wise people | √ñā 5 nā (know) |
 
@@ -244,9 +244,9 @@ imehi kho, bhikkhave, pañcahi aṅgehi samannāgatā vācā subhāsitā hoti, n
 | hoti | verb | pr.3rd.sg | is | √hū 1 a (be) |
 | no | ind | neg | not | |
 | dubbhāsitā | adj | fem.nom.sg | ill-spoken, badly spoken | √bhās 1 a (speak) |
-| anavajjā | adj (\<ptp) | fem.nom.sg | faultless; blameless; irreproachable | √vad 8 \*e (salute, praise) |
+| anavajjā | adj (<ptp) | fem.nom.sg | faultless; blameless; irreproachable | √vad 8 \*e (salute, praise) |
 | ca | ind | conj | and | |
-| ananuvajjā | adj (\<ptp) | fem.nom.sg | not to be blamed, not censurable, not blameworthy | √vad 1 a (say, speak) |
+| ananuvajjā | adj (<ptp) | fem.nom.sg | not to be blamed, not censurable, not blameworthy | √vad 1 a (say, speak) |
 | ca | ind | conj | and | |
 | viññūnan"ti | noun | masc.gen.pl | of wise people | √ñā 5 nā (know) |
 
