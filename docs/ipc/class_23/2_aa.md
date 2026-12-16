@@ -1,6 +1,6 @@
 # ā-
 
-up to, upwards, towards, near to, at, forward, ahead, **backwards**, away, all round, **intensely**, *until*, *as far as*[^93]
+up to, upwards, towards, near to, at, forward, ahead, **backwards**, away, all round, **intensely**, *until*, *as far as*[^94]
 
 | | | | |
 | --- | --- | --- | --- |
@@ -15,4 +15,4 @@ up to, upwards, towards, near to, at, forward, ahead, **backwards**, away, all r
 | √pucch | ask, question | āpucchati | asks permission |
 | √vah | carry, bring | āvahati | brings; transfers |
 
-[^93]: The most common meanings are shown in **bold**, while meanings that have not been seen in the text but are mentioned in some grammar books are shown in *italics*.
+[^94]: The most common meanings are shown in **bold**, while meanings that have not been seen in the text but are mentioned in some grammar books are shown in *italics*.

@@ -1,6 +1,6 @@
 # Optative (sattamī)
 
-**Kaccāyana (416, 454)**: **anumati-parikapp'atthesu sattamī.**[^72]
+**Kaccāyana (416, 454)**: **anumati-parikapp'atthesu sattamī.**[^73]
 
 Please conjugate the word **gacchati** in the optative active voice.
 
@@ -14,11 +14,11 @@ Let’s look at the optative in the **reflexive voice** and **passive voice**.
 | | | |
 | --- | --- | --- |
 | | **sg** | **pl** |
-| 3 paṭhama | dam**etha** | *dameraṃ*[^73] |
+| 3 paṭhama | dam**etha** | *dameraṃ*[^74] |
 | 2 majjhima | dam**etho** | *dameyyāvho* |
 | 1 uttama | dam**eyyaṃ** | *dameyyāmhe* |
 
-[^72]: When the meaning is consent or possibility, optative.
+[^73]: When the meaning is consent or possibility, optative.
 
 **Optative Passive Attanopada “could be led (by oneself)”**
 **(√nī + ya \> nīya)**
@@ -36,4 +36,4 @@ sace labh**etha** nipakaṃ sahāyaṃ ([DHP328](https://s.dhamma.gift/kn/dhp/in
 
 if one **should find** a wise companion …
 
-[^73]: The forms shown in italics here and further in the conjugation tables only exist in grammar books.
+[^74]: The forms shown in italics here and further in the conjugation tables only exist in grammar books.

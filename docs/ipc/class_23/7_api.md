@@ -6,6 +6,6 @@ on, over, above, **onto**, close upon, cover
 | --- | --- | --- | --- |
 | √dhā | place, support | pidahati | puts over; closes; shuts |
 | √dhā | place, support | pidhīyati | is placed over |
-| √nadh | wrap, twist | pilandhati[^94] | adorns; decorates |
+| √nadh | wrap, twist | pilandhati[^95] | adorns; decorates |
 
-[^94]: Not a textual example
+[^95]: Not a textual example

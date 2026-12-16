@@ -1,6 +1,6 @@
 # Imperative (pañcamī)
 
-**Kaccāyana (415, 451)**: **āṇaty'āsiṭṭhe'nuttakāle pañcamī.**[^71]
+**Kaccāyana (415, 451)**: **āṇaty'āsiṭṭhe'nuttakāle pañcamī.**[^72]
 
 Please conjugate the word **gacchati** in the imperative active voice.
 
@@ -28,4 +28,4 @@ Let’s look at the imperative **reflexive** **voice** and **passive voice**.
 | 2 majjhima | bajjh**assu** | bajjh**avho** |
 | 1 uttama | bajjh**e** | bajjh**āmase** |
 
-[^71]: When a command, a wish, an unspecified time, imperative.
+[^72]: When a command, a wish, an unspecified time, imperative.

@@ -2,23 +2,23 @@
 
 **Kaccāyana (423, 426)**:
 
-**Vattamānā**[^78] ti anti, si tha, mi ma, te ante, se vhe, e mhe.
+**Vattamānā**[^79] ti anti, si tha, mi ma, te ante, se vhe, e mhe.
 
-424, 450. **Pañcamī**[^79] tu antu, hi tha, mi ma, taṃ antaṃ, ssu vho, e āmase.
+424, 450. **Pañcamī**[^80] tu antu, hi tha, mi ma, taṃ antaṃ, ssu vho, e āmase.
 
-425, 453. **Sattamī**[^80] eyya eyyuṃ, eyyāsi eyyātha, eyyāmi eyyāma, etha eraṃ, etho eyyāvho, eyyaṃ eyyāmhe.
+425, 453. **Sattamī**[^81] eyya eyyuṃ, eyyāsi eyyātha, eyyāmi eyyāma, etha eraṃ, etho eyyāvho, eyyaṃ eyyāmhe.
 
-426, 459. **Parokkhā**[^81] a u, e ttha, aṃ mha, ttha re, ttho vho, iṃ mhe.
+426, 459. **Parokkhā**[^82] a u, e ttha, aṃ mha, ttha re, ttho vho, iṃ mhe.
 
-427, 455. **Hiyyattanī**[^82] ā ū, o ttha, aṃ mhā, ttha tthuṃ, se vhaṃ, iṃ mhase.
+427, 455. **Hiyyattanī**[^83] ā ū, o ttha, aṃ mhā, ttha tthuṃ, se vhaṃ, iṃ mhase.
 
-428, 468. **Ajjatanī**[^83] ī uṃ, o ttha, iṃ mhā, ā ū, se vhaṃ, aṃ mhe.
+428, 468. **Ajjatanī**[^84] ī uṃ, o ttha, iṃ mhā, ā ū, se vhaṃ, aṃ mhe.
 
-429, 472. **Bhavissantī**[^84] ssati ssanti, ssasi ssatha, ssāmi ssāma, ssate ssante, ssase ssavhe, ssaṃ ssāmhe.
+429, 472. **Bhavissantī**[^85] ssati ssanti, ssasi ssatha, ssāmi ssāma, ssate ssante, ssase ssavhe, ssaṃ ssāmhe.
 
-430, 373. **Kālātipatti**[^85] ssā ssaṃsu, sse ssatha, ssaṃ ssāmhā, ssatha ssisu, ssase ssavhe, ssiṃ ssāmhase.
+430, 373. **Kālātipatti**[^86] ssā ssaṃsu, sse ssatha, ssaṃ ssāmhā, ssatha ssisu, ssase ssavhe, ssiṃ ssāmhase.
 
-Here’s a large table of the full set of parassapada and attanopada verbal endings as given in Kaccāyana.[^86]
+Here’s a large table of the full set of parassapada and attanopada verbal endings as given in Kaccāyana.[^87]
 
 **Parassapada**
 
@@ -50,20 +50,20 @@ Here’s a large table of the full set of parassapada and attanopada verbal endi
 | bhavissantī | ssate | ssante | ssase | ssavhe | ssaṃ | ssāmhe |
 | kālātipatti | ssatha | ssisu | ssase | ssavhe | ssiṃ | ssāmhase |
 
-[^78]: The present tense.
+[^79]: The present tense.
 
-[^79]: The imperative.
+[^80]: The imperative.
 
-[^80]: The optative.
+[^81]: The optative.
 
-[^81]: The perfect.
+[^82]: The perfect.
 
-[^82]: The imperfect.
+[^83]: The imperfect.
 
-[^83]: The aorist.
+[^84]: The aorist.
 
-[^84]: The future.
+[^85]: The future.
 
-[^85]: The conditional.
+[^86]: The conditional.
 
-[^86]: Actual Pāḷi texts show more forms.
+[^87]: Actual Pāḷi texts show more forms.

@@ -2,7 +2,7 @@
 
 “madhouse”
 
-**Kaccāyana (326, 341)**: **ubhe tappurisā.**[^59]; **(327, 351)**: **am'ādayo parapadebhi.**[^60]
+**Kaccāyana (326, 341)**: **ubhe tappurisā.**[^60]; **(327, 351)**: **am'ādayo parapadebhi.**[^61]
 
 In these compounds, the **first member** is in any **case** (except nominative and vocative) qualifying the second member.
 
@@ -150,6 +150,6 @@ man**asi** + kāro \> man**asi**kāro (making **in** mind = attention)
 
 majjh**e** + kalyāṇaṃ \> majjh**e**kalyāṇaṃ (beneficial **in** the middle)
 
-[^59]: Both (*digu* and *kammadhāraya* are) *tappurisa*.
+[^60]: Both (*digu* and *kammadhāraya* are) *tappurisa*.
 
-[^60]: Those beginning with **am** (accusative etc.) (are compounded) with the following words.
+[^61]: Those beginning with **am** (accusative etc.) (are compounded) with the following words.

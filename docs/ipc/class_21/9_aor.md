@@ -1,6 +1,6 @@
 # Aorist (ajjatanī)
 
-**Kaccāyana (419, 469)**: **samīpe'jjatanī.**[^77]
+**Kaccāyana (419, 469)**: **samīpe'jjatanī.**[^78]
 
 Ajja means “today” in Pāḷi. As the name implies, this past tense was originally only used for the recent past, things that happened earlier today.
 
@@ -44,4 +44,4 @@ imam'atthaṃ dhaniyo **abhāsatha** ([SNP2](https://s.dhamma.gift/kn/snp/index.
 
 Dhaniya **said** this
 
-[^77]: When recent, aorist.
+[^78]: When recent, aorist.

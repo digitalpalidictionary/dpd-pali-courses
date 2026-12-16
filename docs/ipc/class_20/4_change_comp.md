@@ -7,7 +7,7 @@
 | aṅguli | finger | aṅgula | caturaṅgula | four fingers |
 | attā | self | atta | pahitatto | resolute; lit. applied self |
 | bhūmi | ground | bhūma | bhūmaṭṭha | standing on the ground |
-| go | cow, cattle | gu | *pañcagu*[^68] | five cows |
+| go | cow, cattle | gu | *pañcagu*[^69] | five cows |
 | go | cow, cattle | gava | jaraggava | old bull |
 | jāyā | wife | jayaṃ | jayampatikā | wife & husband |
 | jāyā | wife | jāni | jānipatayo | wife & husband |
@@ -20,4 +20,4 @@
 | saka | one’s own | sa | samātar | own mother |
 | saka | one’s own | saya | sayasaṃvuta | enclosed in one’s own opinion; lit. wrapped in one’s own |
 
-[^68]: Not a textual example
+[^69]: Not a textual example

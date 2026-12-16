@@ -54,17 +54,19 @@ They can be classified as *dvanda* compounds.
 
 ## sambhāvanā-pubba-pada
 
-(origin before word)
+(supposition before word)
 
 noun + noun
 
-In which the first member indicates the origin of the second term, or the relation in which the second term stands to the first.
+The first member is what the second is thought, called or taken to be: the content of a view, perception or notion (with **iti**, **evaṃ**), or what the thing is reckoned as (with **saṅkhāto**, **hutvā**).
 
 **iti**; **evaṃ**; **saṅkhāto**; **hutvā**
 
-attā (*iti*) diṭṭhi \> attadiṭṭhi (“the self” (is) the view)
+dhammo (*iti*) buddhi \> dhammabuddhi[^57] (the notion “Dhamma”)
 
-hetu (*hutvā*) paccayo \> hetupaccayo (having been a cause there is a condition \> causal relationship)
+attā (*iti*) diṭṭhi \> attadiṭṭhi (the view “self”; the view that there is a self)
+
+hetu (*hutvā*) paccayo \> hetupaccayo (a condition, being a cause \> causal condition)
 
 Some of the above examples can be classified as *tappurisa* compounds.
 
@@ -78,7 +80,7 @@ tathāgato sīho *viya* \> tathāgatasīha (Realised One like a lion \> lion-lik
 
 buddho nāgo *viya* \> buddhanāgo (Buddha Nāga-like)
 
-**ādicca** (sun), **sīha** (lion), **puṅgava** (bull), **usabha** (bull), **nāga** (elephant, dragon) are frequently used (see *APA*[^57] for a lot of examples)
+**ādicca** (sun), **sīha** (lion), **puṅgava** (bull), **usabha** (bull), **nāga** (elephant, dragon) are frequently used (see *APA*[^58] for a lot of examples)
 
 ## avadhāraṇa-pubba-pada
 
@@ -162,4 +164,6 @@ e.g. na + kusala \> akusala (not skilful)
 
 [^56]: In (a compound of) two words with the same reference (same case), (it is called) *kammadhāraya*.
 
-[^57]: **APA** is the *Therāpadāna*, Book 10 of the *Khuddaka Nikāya* (Legends of the Elder Monks).
+[^57]: Example from Payogasiddhi
+
+[^58]: **APA** is the *Therāpadāna*, Book 10 of the *Khuddaka Nikāya* (Legends of the Elder Monks).

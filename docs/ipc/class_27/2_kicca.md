@@ -28,7 +28,7 @@ Please note in many of the examples that follow just the **root** or **base** + 
 | √cud | \*e | c**o**de | + tabba | code**tabba** | to be accused |
 | √dis | \*e | d**e**se | + tabba | dese**tabba** | to be taught |
 | √dhar | \*e | dh**ā**re | + tabba | dhāre**tabba** | to be worn |
-| √gah | ṇhā | gahe[^108] | + tabba | gahe**tabba** | to be held |
+| √gah | ṇhā | gahe[^109] | + tabba | gahe**tabba** | to be held |
 
 What do you notice about all these words?
 
@@ -170,4 +170,4 @@ After roots ending in vowels, \***ya** becomes **eyya**
 | √ghaṭ + \*e | + tāya | ghāte**tāya** | to be caused to be slain |
 | na + √bhuj | + \*aneyya | abhoj**aneyya** | not to be eaten |
 
-[^108]: **gahe** is an irregular base of **√gah**.
+[^109]: **gahe** is an irregular base of **√gah**.
