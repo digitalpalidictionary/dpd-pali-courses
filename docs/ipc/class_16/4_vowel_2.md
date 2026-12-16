@@ -52,6 +52,15 @@ and only the **u** will remain.
 | it**i** | **a**ssa | it**i**ssa |
 | thus | for him | thus for him |
 
+**ī![](../../assets/images/pacman-forward.png)a \> ī**
+
+| | | |
+| --- | --- | --- |
+| itth**ī** | **a**pi | itth**ī**pi |
+| woman | also, even | even a woman |
+| bhikkhun**ī** | **a**pi | bhikkhun**ī**pi |
+| nun | also, even | even a nun |
+
 **u![](../../assets/images/pacman-forward.png)a \> u**
 
 | | | |
