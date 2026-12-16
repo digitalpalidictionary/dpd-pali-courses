@@ -4,7 +4,7 @@
 
 (lit. kamma “object” + dhāraya “bearer”)
 
-**Kaccāyana (324, 339)**: **dvipade tuly'ādhikaraṇe kammadhārayo.**[^54]
+**Kaccāyana (324, 339)**: **dvipade tuly'ādhikaraṇe kammadhārayo.**[^56]
 
 Kammadhāraya compounds normally consist of two members in the **same case** which modify the meaning of each other. The resulting samāsa can be a **noun**, an **adjective** or an **adverb**.
 
@@ -78,7 +78,7 @@ tathāgato sīho *viya* \> tathāgatasīha (Realised One like a lion \> lion-lik
 
 buddho nāgo *viya* \> buddhanāgo (Buddha Nāga-like)
 
-**ādicca** (sun), **sīha** (lion), **puṅgava** (bull), **usabha** (bull), **nāga** (elephant, dragon) are frequently used (see *APA*[^55] for a lot of examples)
+**ādicca** (sun), **sīha** (lion), **puṅgava** (bull), **usabha** (bull), **nāga** (elephant, dragon) are frequently used (see *APA*[^57] for a lot of examples)
 
 ## avadhāraṇa-pubba-pada
 
@@ -160,6 +160,6 @@ e.g. na + ariyo \> anariyo (ignoble)
 
 e.g. na + kusala \> akusala (not skilful)
 
-[^54]: In (a compound of) two words with the same reference (same case), (it is called) *kammadhāraya*.
+[^56]: In (a compound of) two words with the same reference (same case), (it is called) *kammadhāraya*.
 
-[^55]: **APA** is the *Therāpadāna*, Book 10 of the *Khuddaka Nikāya* (Legends of the Elder Monks).
+[^57]: **APA** is the *Therāpadāna*, Book 10 of the *Khuddaka Nikāya* (Legends of the Elder Monks).

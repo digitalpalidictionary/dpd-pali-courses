@@ -6,7 +6,7 @@ the **ṃ** may be **transformed** into the nasal of the vagga to which that con
 
 e.g. kāla**ṃ** + **k**ata \> kāla**ṅ**kata
 
-**Kaccāyana (31, 49)**: **vagg'antaṃ vā vagge.**[^41]
+**Kaccāyana (31, 49)**: **vagg'antaṃ vā vagge.**[^43]
 
 Please take note of the nasal of each group:
 
@@ -35,10 +35,10 @@ Please take note of the nasal of each group:
 | dhamma**ṃ** | **c**a | dhamma**ñ**ca | and dhamma | |
 | sa**ṃ** | **ch**avi | sa**ñ**chavī | adj. covered by skin | |
 | sa**ṃ** | **j**āti | sa**ñ**jāti | fem. birth, arising | |
-| sa**ṃ** | **jh**ā | sa**ñ**jhā[^42] | fem. evening | |
+| sa**ṃ** | **jh**ā | sa**ñ**jhā[^44] | fem. evening | |
 | sa**ṃ** | **ñ**ā | sa**ñ**ñā | fem. perception | |
 
-[^41]: (The *niggahita* becomes) the last (nasal) of the class, optionally, before (a letter of) the class.
+[^43]: (The *niggahita* becomes) the last (nasal) of the class, optionally, before (a letter of) the class.
 
 **ṃ + retroflex (ṭ ṭh ḍ ḍh ṇ) \> ṇ**
 
@@ -74,4 +74,4 @@ ta**ṃ k**ammaṃ \> ta**ṃ** kammaṃ
 
 sa**ṃ k**hitta \> sa**ṃ**khitta
 
-[^42]: Commentary example
+[^44]: Commentary example

@@ -10,7 +10,7 @@ This means:
 
 **y** may be inserted between two vowels
 
-**Kaccāyana (35, 34)**: **ya va ma da na ta ra lā c'āgamā.**[^23]
+**Kaccāyana (35, 34)**: **ya va ma da na ta ra lā c'āgamā.**[^25]
 
 **y (common)**
 
@@ -96,8 +96,8 @@ This means:
 | s**u** | **u**jū | su**h**ujū |
 | (well) | straight | very straight |
 
-**What is Possibility #8?**[^24]
+**What is Possibility #8?**[^26]
 
-[^23]: (The letters) ya, va, ma, da, na, ta, ra and la (are) insertions.
+[^25]: (The letters) ya, va, ma, da, na, ta, ra and la (are) insertions.
 
-[^24]: Possibility #8 (consonant insertion): the consonants **y v m d n t r ḷ h** may be inserted between two vowels; the most frequently used are **d r m y v**.
+[^26]: Possibility #8 (consonant insertion): the consonants **y v m d n t r ḷ h** may be inserted between two vowels; the most frequently used are **d r m y v**.

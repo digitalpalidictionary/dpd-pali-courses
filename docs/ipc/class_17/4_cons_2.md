@@ -8,9 +8,9 @@ and the following **consonant** **reduplicated**.
 
 **ā** + **kh**āta \> **akkh**āta
 
-**Kaccāyana (28, 40)**: **para dvebhāvo ṭhāne**[^32]
+**Kaccāyana (28, 40)**: **para dvebhāvo ṭhāne**[^34]
 
-and (26) **rassaṃ**.[^33]
+and (26) **rassaṃ**.[^35]
 
 **long vowel + consonant**
 
@@ -34,6 +34,6 @@ su + **ā** + **kh**āta \> sv**ākkh**āta
 
 taṇh**ā** + **kh**aya \> taṇh**ākkh**aya
 
-[^32]: The following (consonant is) doubled in (the suitable) place.
+[^34]: The following (consonant is) doubled in (the suitable) place.
 
-[^33]: (A vowel becomes) short.
+[^35]: (A vowel becomes) short.

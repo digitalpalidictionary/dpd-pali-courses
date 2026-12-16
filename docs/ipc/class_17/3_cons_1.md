@@ -8,7 +8,7 @@ There are thousands of such examples.
 
 e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 
-**Kaccāyana (28, 40)**: **para dvebhāvo ṭhāne**[^29]; (29) **vagge ghosāghosānaṃ tatiyapaṭhamā.**[^30]
+**Kaccāyana (28, 40)**: **para dvebhāvo ṭhāne**[^31]; (29) **vagge ghosāghosānaṃ tatiyapaṭhamā.**[^32]
 
 **vowel + k**
 
@@ -93,9 +93,9 @@ e.g. pañc**a** + **kh**andha \> pañca**kkh**andha
 
 | | | | |
 | --- | --- | --- | --- |
-| n**i** | **ḍ**eti | ni**ḍḍ**eti[^31] | pr. weeds out |
+| n**i** | **ḍ**eti | ni**ḍḍ**eti[^33] | pr. weeds out |
 
-[^29]: The following (consonant is) doubled in (the suitable) place.
+[^31]: The following (consonant is) doubled in (the suitable) place.
 
 **vowel + t**
 
@@ -199,6 +199,6 @@ up**a** + **p**ajjati \> upa**p**ajjati
 
 p**a** + **d**āleti \> pa**d**āleti
 
-[^30]: In a class (of consonants), the third and the first (letters) (are doubled) for voiced and unvoiced (consonants) respectively.
+[^32]: In a class (of consonants), the third and the first (letters) (are doubled) for voiced and unvoiced (consonants) respectively.
 
-[^31]: Commentary example
+[^33]: Commentary example

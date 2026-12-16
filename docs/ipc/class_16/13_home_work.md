@@ -17,7 +17,7 @@
     | | | | |
     | --- | --- | --- | --- |
     | nāhaṃ | sandhi | | I not |
-    | **na-** | ind | neg | not[^27] |
+    | **na-** | ind | neg | not[^29] |
     | **-ahaṃ** | pn | 1st.nom.sg | I |
     | bhikkhave | n | masc.voc.pl | monks |
     | aññaṃ | pron | masc.acc.sg | other |
@@ -47,4 +47,4 @@
 | Perniola | Vowel Sandhi (p7–12) |
 | Māgadhabhāsā (pāḷi) | Vowel Sandhi (p31) |
 
-[^27]: This can be none after the sentences, because the exercise document does not include a space after the actual sandhi, but it does have an empty space after each sentence. This is done to prevent giving students hints about where the sandhi occurs.
+[^29]: This can be none after the sentences, because the exercise document does not include a space after the actual sandhi, but it does have an empty space after each sentence. This is done to prevent giving students hints about where the sandhi occurs.

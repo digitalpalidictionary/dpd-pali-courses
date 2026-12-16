@@ -6,7 +6,7 @@ when followed by a consonant
 
 for the sake of meter in verse.
 
-**Kaccāyana (27, 39)**: **lopañ'ca tatr'ākāro.**[^36]
+**Kaccāyana (27, 39)**: **lopañ'ca tatr'ākāro.**[^38]
 
 e.g. atha nibbindati dukkhe, **esa m**aggo visuddhiyā.
 
@@ -56,4 +56,4 @@ sampassataṃ brāhmaṇa **n'esa d**hammo.
 
 All the normal cases when the word remains **so**, **eso**, or **n'eso**
 
-[^36]: And (there is) elision, and there (in that place) the a-vowel.
+[^38]: And (there is) elision, and there (in that place) the a-vowel.

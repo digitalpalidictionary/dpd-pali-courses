@@ -1,6 +1,6 @@
 # Possibility #2 — Elision of the Following Vowel
 
-When a dissimilar vowel[^9] follows another vowel, it is sometimes elided.
+When a dissimilar vowel[^7] follows another vowel, it is sometimes elided.
 
 cakkh**u![](../../assets/images/pacman-forward.png)i**ndriyaṃ **\>** cakkh**u**ndriyaṃ
 
@@ -16,7 +16,7 @@ the **i** can be elided,
 
 and only the **u** will remain.
 
-**Kaccāyana (13, 15)**: **vā paro asarūpo.**[^7]
+**Kaccāyana (13, 15)**: **vā paro asarūpo.**[^8]
 
 **a![](../../assets/images/pacman-forward.png)i \> a**
 
@@ -138,10 +138,10 @@ and only the **u** will remain.
 | pāt**o** | **e**va | pāt**o**va |
 | morning | just | early morning |
 
-**What is Possibility #2?**[^8]
+**What is Possibility #2?**[^9]
 
-[^7]: Optionally, the following dissimilar (vowel is elided).
+[^8]: Optionally, the following dissimilar (vowel is elided).
 
-[^8]: Possibility #2 (elision of the following vowel): when a dissimilar vowel follows another vowel, it is sometimes elided.
+[^9]: Possibility #2 (elision of the following vowel): when a dissimilar vowel follows another vowel, it is sometimes elided.
 
-[^9]: Similar vowels are the short and long forms of the same vowel (a and ā, i and ī, u and ū). Dissimilar vowels are different vowels, e.g. a and i, or ā and e.
+[^7]: Similar vowels are the short and long forms of the same vowel (a and ā, i and ī, u and ū). Dissimilar vowels are different vowels, e.g. a and i, or ā and e.

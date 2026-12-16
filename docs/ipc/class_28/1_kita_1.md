@@ -1,8 +1,8 @@
 # More Primary Derivatives
 
-In DPD there are more than 160 suffixes of primary derivatives that are used to form more than 9000 nouns, adjectives and participles.[^108]
+In DPD there are more than 160 suffixes of primary derivatives that are used to form more than 9000 nouns, adjectives and participles.[^110]
 
-[^108]: All counts on this page are from DPD.
+[^110]: All counts on this page are from DPD.
 
 The **first 18** account for **89%** of the words formed by *kita* suffixes, so these are the most important to know.
 
@@ -187,7 +187,7 @@ Suffix **ita** is most often used to form **past participles**, but is also used
 | | | | | |
 | --- | --- | --- | --- | --- |
 | dur √car | act, behave | **+ ita** | duccar**ita** | bad; immoral |
-| su √bhū | be, become | **+ ita** | subhāv**ita**[^109] | well cultivated |
+| su √bhū | be, become | **+ ita** | subhāv**ita**[^111] | well cultivated |
 
 ## nta
 
@@ -426,7 +426,7 @@ Suffix **aka** is used to form a large group of **masculine agent nouns** and a 
 | √bhikkh | beg | **+ aka** | bhikkh**aka** | beggar |
 | √dā | give | **+ aka** | dā**yaka** | donor |
 | √kass | drag, draw along | **+ aka** | kass**aka** | farmer |
-| √nhā | bathe | **+ aka** | nhāp**aka**[^110] | bath attendant |
+| √nhā | bathe | **+ aka** | nhāp**aka**[^112] | bath attendant |
 | √pāl | protect | **+ aka** | pāl**aka** | guard |
 | √pucch | ask, question | **+ aka** | pucch**aka** | questioner |
 | √raj | colour | **+ aka** | raj**aka** | dyer; painter |
@@ -445,7 +445,7 @@ Suffix **aka** is used to form a large group of **masculine agent nouns** and a 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | vi √sajj | relinquish, let loose | **+ aka** | vissajj**aka** | distributing |
-| vi √dis | see | **+ aka** | vipass**aka**[^111] | insightful |
+| vi √dis | see | **+ aka** | vipass**aka**[^113] | insightful |
 
 ## ī
 
@@ -465,7 +465,7 @@ Suffix **ī** (Sanskrit -in) is used to form **agent adjectives** which are ofte
 | √jhā | think, meditate | **+ ī** | jhā**yī** | meditator |
 | √sukh | please, be comfortable | **+ ī** | sukh**ī** | happy one |
 | √gaves | seek, search | **+ ī** | gaves**ī** | seeker |
-| √dus | be angry, be corrupt | **+ ī** | dūs**ī**[^112] | corrupter |
+| √dus | be angry, be corrupt | **+ ī** | dūs**ī**[^114] | corrupter |
 
 **+ ī feminine nouns**
 
@@ -578,7 +578,7 @@ Suffix **anā** is used to form **abstract feminine nouns**.
 | ā √rādh | succeed, please | **+ anā** | ārādh**anā** | accomplishment |
 | ati √yāc | beg | **+ anā** | atiyāc**anā** | asking too much |
 | pa √atth | wish for | **+ anā** | patth**anā** | aspiration; intention; wish |
-| √ar | move, attain | **+ anā** | app**anā**[^113] | absorption |
+| √ar | move, attain | **+ anā** | app**anā**[^115] | absorption |
 
 ## \*ī
 
@@ -718,23 +718,23 @@ Suffix **i** is used to form a large group of **feminine and masculine nouns** a
 | √ādā | take, seize | **+ tar** | ādā**tar** | taker; who takes |
 | √bhar | carry, support | **+ tar** | bha**ttar** | master; husband |
 | √bhid | break, split | **+ tar** | bhe**ttar** | breaker; divider |
-| √dis | see | **+ tar** | dasse**tar**[^114] | guide |
+| √dis | see | **+ tar** | dasse**tar**[^116] | guide |
 | √gam | go | **+ tar** | gan**tar** | traveller; visitor |
-| √ghaṭ | strike, kill | **+ tar** | ghāte**tar**[^115] | killer |
+| √ghaṭ | strike, kill | **+ tar** | ghāte**tar**[^117] | killer |
 | √han | strike, kill | **+ tar** | han**tar** | striker; killer |
 | ā √khā | tell, announce | **+ tar** | akkhā**tar** | speaker; who tells |
 | √man | think | **+ tar** | man**tar** | thinker |
 
-[^109]: √bhū + \*e > bhāve
+[^111]: √bhū + \*e > bhāve
 
-[^110]: √nhā + \*āpe > nhāpe (caus)
+[^112]: √nhā + \*āpe > nhāpe (caus)
 
-[^111]: √dis + a > passa
+[^113]: √dis + a > passa
 
-[^112]: √dus + \*e > dūse (caus)
+[^114]: √dus + \*e > dūse (caus)
 
-[^113]: √ar + \*āpe > appe (caus)
+[^115]: √ar + \*āpe > appe (caus)
 
-[^114]: √dis + e > dise > dasse (caus, irreg)
+[^116]: √dis + e > dise > dasse (caus, irreg)
 
-[^115]: √ghaṭ + \*e > ghāte
+[^117]: √ghaṭ + \*e > ghāte

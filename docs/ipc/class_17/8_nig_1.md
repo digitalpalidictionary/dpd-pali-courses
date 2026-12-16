@@ -8,7 +8,7 @@ When **ṃ** is followed by a **consonant**, it may remain **unchanged**.
 
 e.g. eva**ṃ v**utte \> eva**ṃ v**utte
 
-**Kaccāyana (30, 58)**: **aṃ byañjane niggahitaṃ.**[^39]
+**Kaccāyana (30, 58)**: **aṃ byañjane niggahitaṃ.**[^41]
 
 **ṃ + consonant**
 
@@ -45,8 +45,8 @@ e.g. eva**ṃ v**utte \> eva**ṃ v**utte
 | sa**ṃ** | | **s**andati | pr. merges together (saṃsandati) |
 | eva**ṃ** | | **d**iṭṭhī | adj. of such a view (evaṃdiṭṭhī) |
 
-Why make a rule if it remains unchanged?[^40]
+Why make a rule if it remains unchanged?[^42]
 
-[^39]: Before a letter, the *niggahita* (stays as) **aṃ**.
+[^41]: Before a letter, the *niggahita* (stays as) **aṃ**.
 
-[^40]: Because **ṃ** changes in the other possibilities, the rule records that staying unchanged is also a normal option.
+[^42]: Because **ṃ** changes in the other possibilities, the rule records that staying unchanged is also a normal option.

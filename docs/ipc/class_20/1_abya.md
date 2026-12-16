@@ -2,7 +2,7 @@
 
 (indeclinable-nature-compounds)
 
-**Kaccāyana (319, 330)**: **upasagga-nipāta-pubbako abyayībhāvo.**[^60]
+**Kaccāyana (319, 330)**: **upasagga-nipāta-pubbako abyayībhāvo.**[^62]
 
 1.  The first member of these compounds is an **adverb** or **preposition** or other **indeclinable particle**.
 
@@ -37,12 +37,12 @@ e.g. **yāvajīvaṃ**. ind, adv. as long as life lasts, for the whole of life
 
 | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- |
-| **purā** | before | **aruṇā** | from dawn | **purāruṇā** | adv[^61] | before dawn |
+| **purā** | before | **aruṇā** | from dawn | **purāruṇā** | adv[^63] | before dawn |
 | **ajja** | today | **aṇho** | day | **ajjaṇho** | adv | this day |
 | **anu** | following | **pubbena** | with previous | **anupubbena** | adv | gradually |
 | **antarā** | between | **magge** | on road | **antarāmagge** | adv | along the road, / on the way |
 
-[^60]: Preposition or indeclinable particle in front (is an) indeclinable-nature (compound).
+[^62]: Preposition or indeclinable particle in front (is an) indeclinable-nature (compound).
 
 ## Some prefixes and indeclinables used in abyayībhāva compounds
 
@@ -78,8 +78,8 @@ e.g. **yāvajīvaṃ**. ind, adv. as long as life lasts, for the whole of life
 | yāva | as long as |
 | yena | where |
 
-What makes a compound an abyayībhāva?[^62]
+What makes a compound an abyayībhāva?[^64]
 
-[^61]: Some grammar books take them just as adjectives used adverbially in context.
+[^63]: Some grammar books take them just as adjectives used adverbially in context.
 
-[^62]: A compound is an *abyayībhāva* when its first member is an indeclinable (a preposition, particle or adverb) and the whole compound works as an indeclinable, usually an adverb.
+[^64]: A compound is an *abyayībhāva* when its first member is an indeclinable (a preposition, particle or adverb) and the whole compound works as an indeclinable, usually an adverb.

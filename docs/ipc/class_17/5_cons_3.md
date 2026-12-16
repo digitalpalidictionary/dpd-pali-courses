@@ -6,7 +6,7 @@ can be **lengthened** or **shortened**
 
 for the sake of meter in verse.
 
-**Kaccāyana (25, 37)**: **dīghaṃ**[^34]; (26, 38) **rassaṃ**[^35]
+**Kaccāyana (25, 37)**: **dīghaṃ**[^36]; (26, 38) **rassaṃ**[^37]
 
 **lengthened**:
 
@@ -52,6 +52,6 @@ papañcasamatikkante, tiṇṇasokapariddave.
 
 All the normal cases where vowels do not get lengthened or shortened.
 
-[^34]: (A vowel becomes) long.
+[^36]: (A vowel becomes) long.
 
-[^35]: (A vowel becomes) short.
+[^37]: (A vowel becomes) short.

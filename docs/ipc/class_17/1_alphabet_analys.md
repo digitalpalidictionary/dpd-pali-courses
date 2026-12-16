@@ -48,14 +48,14 @@ They are also grouped according to whether each letter is
 
 | Unvoiced / (*aghosa*) | | Voiced / (*ghosavant*) | | |
 | --- | --- | --- | --- | --- |
-| Unaspirates / (*sithila*) | Aspirates / (*dhanita*) | Unaspirates / (*sithila*) | Aspirates / (*dhanita*) | Nasals[^28] / (*nāsika*) |
+| Unaspirates / (*sithila*) | Aspirates / (*dhanita*) | Unaspirates / (*sithila*) | Aspirates / (*dhanita*) | Nasals[^30] / (*nāsika*) |
 | **k** | **kh** | **g** | **gh** | **ṅ** |
 | **c** | **ch** | **j** | **jh** | **ñ** |
 | **ṭ** | **ṭh** | **ḍ** | **ḍh** | **ṇ** |
 | **t** | **th** | **d** | **dh** | **n** |
 | **p** | **ph** | **b** | **bh** | **m** |
 
-[^28]: Please note the nasals of each group, you will need this information later on.
+[^30]: Please note the nasals of each group, you will need this information later on.
 
 In the end, we can combine the consonants into a complex table like this, which you should learn and understand.
 

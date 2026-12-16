@@ -16,7 +16,7 @@ the first **a** can be elided,
 
 and the second **a** can be lengthened.
 
-**Kaccāyana (15, 17)**: **dīghaṃ.**[^9]
+**Kaccāyana (15, 17)**: **dīghaṃ.**[^10]
 
 **a![](../../assets/images/pacman-backwards.png)![](../../assets/images/sandhi-blast.png)a \> ā**
 
@@ -117,8 +117,8 @@ and the second **a** can be lengthened.
 | bah**u** | **u**pakāra | bah**ū**pakāra |
 | much | help | very helpful |
 
-**What is Possibility #3?**[^10]
+**What is Possibility #3?**[^11]
 
-[^9]: (A following vowel becomes) long. + **Kaccāyana (12, 13)**: **sarā sare lopaṃ.**
+[^10]: (A following vowel becomes) long. + **Kaccāyana (12, 13)**: **sarā sare lopaṃ.**
 
-[^10]: Possibility #3 (lengthening of a vowel): when the first vowel is elided, the following vowel may be lengthened.
+[^11]: Possibility #3 (lengthening of a vowel): when the first vowel is elided, the following vowel may be lengthened.

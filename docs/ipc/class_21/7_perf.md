@@ -1,6 +1,6 @@
 # Perfect Past Tense (parokkhā)
 
-**Kaccāyana (417, 460)**: **apaccakkhe parokkhā'tīte.**[^72]
+**Kaccāyana (417, 460)**: **apaccakkhe parokkhā'tīte.**[^74]
 
 This tense is very rare in Pāḷi. So much so, that there seems to be some contradiction between traditional grammars and modern grammars about what it actually means!
 
@@ -51,4 +51,4 @@ When the Perfect Past occurs in suttas, it is frequently from the irregular root
 
 **āhu** — they said (they had said)
 
-[^72]: When not present to sight, perfect past.
+[^74]: When not present to sight, perfect past.
