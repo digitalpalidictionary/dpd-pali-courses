@@ -13,6 +13,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 import argparse
+from tools import license_notice
 from tools.clean_markup import stack_table_cells
 from tools.printer import printer as pr
 
@@ -136,7 +137,7 @@ def aggregate_markdown(
     lit_content: str = "",
 ) -> str:
     """Combines multiple Markdown files into one."""
-    aggregated = f"# {title}\n\n"
+    aggregated = f"# {title}\n\n{license_notice.MARKDOWN}\n\n"
     if about_content:
         aggregated += f"{about_content}\n\n"
     if lit_content:
@@ -185,9 +186,37 @@ def generate_docx(aggregated_md: str, output_docx: str, folder: str = "") -> Non
     )
 
 
+def set_license_properties(doc) -> None:
+    """Write the authors and license into the file properties."""
+    doc.core_properties.author = license_notice.AUTHORS
+    doc.core_properties.comments = license_notice.SHORT
+
+
+def add_license_footer(doc) -> None:
+    """Put the authors and license in the footer of every section."""
+    for section in doc.sections:
+        footer = section.footer
+        footer.is_linked_to_previous = False
+        paragraph = (
+            footer.paragraphs[0] if footer.paragraphs else footer.add_paragraph()
+        )
+        paragraph.text = license_notice.SHORT
+        paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
+
+
+def stamp_license(docx_path: str) -> None:
+    """Add the authors and license to a finished Word file."""
+    doc = Document(docx_path)
+    set_license_properties(doc)
+    add_license_footer(doc)
+    doc.save(docx_path)
+
+
 def post_process_docx(docx_path: str, folder: str) -> None:
     """Post-process DOCX: merge exercise table footer rows and force field updates."""
     doc = Document(docx_path)
+    set_license_properties(doc)
+    add_license_footer(doc)
 
     if folder.endswith("_ex"):
         for table in doc.tables:
@@ -305,7 +334,7 @@ def generate_reference_docx(
             Path(docs_dir).joinpath("generated/vocab").glob("class-*.md")
         )
         if vocab_files:
-            combined_md = ""
+            combined_md = f"{license_notice.MARKDOWN}\n\n"
             seen_words: set[str] = set()
             for i, file_path in enumerate(vocab_files):
                 with open(file_path, "r", encoding="utf-8") as f:
@@ -328,6 +357,7 @@ def generate_reference_docx(
                         "--resource-path=docs:docs/assets/images:.",
                     ],
                 )
+                stamp_license(output_file)
                 pr.yes("ok")
             except Exception as e:
                 pr.no(str(e))
@@ -341,7 +371,7 @@ def generate_reference_docx(
         if abbrev_file.exists():
             with open(abbrev_file, "r", encoding="utf-8") as f:
                 content = f.read()
-            c = clean_markdown_content(content)
+            c = f"{license_notice.MARKDOWN}\n\n{clean_markdown_content(content)}"
             output_file = os.path.join(output_dir, "abbreviations.docx")
             try:
                 pypandoc.convert_text(
@@ -354,6 +384,7 @@ def generate_reference_docx(
                         "--resource-path=docs:docs/assets/images:.",
                     ],
                 )
+                stamp_license(output_file)
                 pr.yes("ok")
             except Exception as e:
                 pr.no(str(e))

@@ -2,6 +2,20 @@
 
 This repository contains the source materials for the Digital Pāḷi Dictionary (DPD) Pāḷi courses, transformed from original Google Docs into a modern, searchable [static website](https://digitalpalidictionary.github.io/dpd-pali-courses/).
 
+## Authors and License
+
+**Authors:** Bodhirasa Bhikkhu & Devamitta Bhikkhu.
+
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+All the course materials in this repository (lessons, exercises, answer keys, and the PDF and Word files made from them) are licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). The full text is in [LICENSE](LICENSE).
+
+- **Attribution (BY):** you must credit Bodhirasa Bhikkhu & Devamitta Bhikkhu and link to the license.
+- **NonCommercial (NC):** you may not use the work for commercial purposes.
+- **ShareAlike (SA):** if you copy, translate, adapt or build on the work, you must share your version under the same license, CC BY-NC-SA 4.0.
+
+The notice text for the website, PDF and Word files lives in one file, `tools/license_notice.py`. Change the authors or license there, and in `docs/about.md`, `LICENSE` and this section.
+
 ## Repository Contents
 
 - `docs/`: Markdown source files for all course materials.

@@ -8,6 +8,12 @@ import posixpath
 import re
 import yaml  # pyrefly: ignore [untyped-import]
 
+from tools.license_notice import (
+    AUTHORS,
+    LICENSE_FULL_NAME,
+    LICENSE_NAME,
+    LICENSE_URL,
+)
 from tools.printer import printer as pr
 
 
@@ -161,6 +167,11 @@ def pre_process_content(content):
 # Base config
 config = {
     "site_name": "DPD Pāḷi Courses",
+    "site_author": AUTHORS,
+    "copyright": (
+        f"© {AUTHORS}. Licensed under "
+        f'<a href="{LICENSE_URL}">{LICENSE_FULL_NAME} ({LICENSE_NAME})</a>.'
+    ),
     "docs_dir": "docs",
     "site_dir": "site",
     "theme": {

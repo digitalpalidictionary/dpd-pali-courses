@@ -13,6 +13,7 @@ import subprocess
 import sys
 from pathlib import Path
 from bs4 import BeautifulSoup
+from tools import license_notice
 from tools.clean_markup import mark_attributions, stack_table_cells
 from tools.printer import printer as pr
 
@@ -400,7 +401,9 @@ def build_html_document(
     def conv(t):
         return md.convert(pre_process_content(t))
 
-    title_html = f'<div class="pdf-title-page"><h1>{title}</h1></div>'
+    title_html = (
+        f'<div class="pdf-title-page"><h1>{title}</h1>{license_notice.HTML}</div>'
+    )
     about_html = (
         f'<div class="pdf-about-page">{conv(title_md_content)}</div>'
         if title_md_content
@@ -473,7 +476,7 @@ def build_html_document(
         full_body_html = equalize_table_columns(full_body_html)
 
     body_class = f' class="{folder_type}"' if folder_type else ""
-    return f"<!doctype html><html lang='en'><head><meta charset='utf-8'><title>{title}</title><style>.pdf-title-page, .pdf-about-page, .pdf-literature-page, .pdf-toc-page, .pdf-class-header, .pdf-topic-page {{ page-break-before: always; }} .pdf-title-page {{ page-break-before: avoid; }} .manual-list-start {{ display: none; }} p:not(.standalone-image) img, td img, li img {{ height: 1em; width: auto; vertical-align: middle; }} .standalone-image {{ text-align: center; margin: 1em 0; }} .standalone-image img {{ height: auto !important; width: auto !important; max-width: 90%; display: block; margin: 0 auto; }} sup.manual-fn-ref a {{ text-decoration: none; color: inherit; }} .pdf-footnote-backref {{ font-style: normal; text-decoration: none; color: inherit; margin-left: 0.2em; }}</style></head><body{body_class}>{full_body_html}</body></html>"
+    return f"<!doctype html><html lang='en'><head><meta charset='utf-8'><title>{title}</title><meta name='author' content='{license_notice.AUTHORS}'><meta name='copyright' content='{license_notice.SHORT}'><style>.pdf-title-page, .pdf-about-page, .pdf-literature-page, .pdf-toc-page, .pdf-class-header, .pdf-topic-page {{ page-break-before: always; }} .pdf-title-page {{ page-break-before: avoid; }} .manual-list-start {{ display: none; }} p:not(.standalone-image) img, td img, li img {{ height: 1em; width: auto; vertical-align: middle; }} .standalone-image {{ text-align: center; margin: 1em 0; }} .standalone-image img {{ height: auto !important; width: auto !important; max-width: 90%; display: block; margin: 0 auto; }} sup.manual-fn-ref a {{ text-decoration: none; color: inherit; }} .pdf-footnote-backref {{ font-style: normal; text-decoration: none; color: inherit; margin-left: 0.2em; }}</style></head><body{body_class}>{full_body_html}</body></html>"
 
 
 def get_markdown_files(docs_dir: str):
@@ -615,7 +618,7 @@ def generate_reference_pdfs(
                     f'{page_break}<div class="pdf-topic-page">{html_fragment}</div>'
                 )
 
-            full_html = f"<!doctype html><html lang='en'><head><meta charset='utf-8'><title>Vocabulary</title></head><body>{post_process_html(combined_html)}</body></html>"
+            full_html = f"<!doctype html><html lang='en'><head><meta charset='utf-8'><title>Vocabulary</title><meta name='author' content='{license_notice.AUTHORS}'></head><body>{license_notice.HTML}{post_process_html(combined_html)}</body></html>"
             try:
                 HTML(string=full_html, base_url=os.path.abspath(".")).write_pdf(
                     os.path.join(output_dir, "vocab.pdf"),
@@ -639,7 +642,7 @@ def generate_reference_pdfs(
             c = pre_process_content(c, stack_cells=False)
             md.reset()
             html_fragment = md.convert(c)
-            full_html = f"<!doctype html><html lang='en'><head><meta charset='utf-8'><title>Abbreviations</title></head><body>{post_process_html(html_fragment)}</body></html>"
+            full_html = f"<!doctype html><html lang='en'><head><meta charset='utf-8'><title>Abbreviations</title><meta name='author' content='{license_notice.AUTHORS}'></head><body>{license_notice.HTML}{post_process_html(html_fragment)}</body></html>"
             try:
                 HTML(string=full_html, base_url=os.path.abspath(".")).write_pdf(
                     os.path.join(output_dir, "abbreviations.pdf"),

@@ -265,6 +265,11 @@ img[src*="pacman"], img[src*="arrow"] {
     @page {
         margin-left: 10mm;
         margin-right: 10mm;
+        @bottom-center {
+            content: "© Bodhirasa Bhikkhu & Devamitta Bhikkhu · CC BY-NC-SA 4.0 · Page " counter(page);
+            font-size: 7pt;
+            color: #666;
+        }
         @footnote {
             border-top: 1px solid black;
             padding-top: 0.5em;
@@ -581,10 +586,13 @@ img[src*="pacman"], img[src*="arrow"] {
     background-color: var(--dark-shade);
     color: var(--light);
 }
-.md-footer-meta {    display: none !important;}
-
-.md-footer-meta {
-    display: none !important;
+/* The footer carries the authors and the license (BY licence: names on every page). */
+.md-footer-meta .md-copyright {
+    width: 100%;
+    text-align: center;
+    margin: 0;
+    padding: 0.4rem 0;
+    font-size: 0.7rem;
 }
 
 /* Make search bar background transparent in light mode */
