@@ -2,7 +2,7 @@
 
 | abbrev | meaning | pāli | example | explanation |
 | --- | --- | --- | --- | --- |
-| 3 | declined in all three gender |  |  |  |
+| 3 | declined in all three genders |  |  |  |
 | ･ | root has verbs which are derived from it |  |  |  |
 | () | letters deleted from construction |  | √dhā > <b>(</b>da<b>)</b>h + ita > hita |  |
 | [] | letters added to construction |  | pari + <b>[</b>y<b>]</b> + √i > āy + *a > pariyāya |  |
