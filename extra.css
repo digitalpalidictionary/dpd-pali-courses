@@ -230,8 +230,8 @@
 }
 
 /* Dark mode: soften content images that have no -b/-d pair (those are swapped by
-   theme-images.js). Pacman and arrow symbols stay as they are. */
-[data-md-color-scheme="slate"] .md-typeset img:not([src$="-b.png"]):not([src$="-d.png"]):not([src*="pacman"]):not([src*="arrow"]) {
+   theme-images.js). Pacman and sandhi symbols stay as they are. */
+[data-md-color-scheme="slate"] .md-typeset img:not([src$="-b.png"]):not([src$="-d.png"]):not([src*="pacman"]):not([src*="sandhi-"]) {
     filter: brightness(.85);
 }
 
@@ -251,8 +251,8 @@
     }
 }
 
-/* Inline Symbols: Pacman and Arrows */
-img[src*="pacman"], img[src*="arrow"] {
+/* Inline Symbols: Pacman and sandhi symbols */
+img[src*="pacman"], img[src*="sandhi-"] {
     display: inline-block !important;
     height: 1.5em !important;
     width: auto !important;
