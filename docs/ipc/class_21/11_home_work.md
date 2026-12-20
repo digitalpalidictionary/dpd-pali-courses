@@ -10,5 +10,5 @@
 
 | | |
 | --- | --- |
-| Duroiselle | Verbs (Chapter 10, para 405–438, p93–99) |
+| Duroiselle | Verbs: Present System (para 381–403, p86–93) / Aorist (para 405–426, p93–96) / Perfect (para 427–430, p97) |
 | Perniola | The Verb (Chapter 6, p83–101) |

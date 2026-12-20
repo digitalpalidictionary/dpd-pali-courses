@@ -26,13 +26,13 @@ disvāna taṇhaṃ aratiṃ ragañ'ca,
 | | | | | |
 | --- | --- | --- | --- | --- |
 | disvāna | verb | abs | having seen | √dis + tvāna |
-| taṇhaṃ | noun | fem.acc.sg | craving | |
-| aratiṃ | noun | fem.acc.sg | dissatisfaction; aversion (lit. non-delight) | |
+| taṇhaṃ | noun | fem.acc.sg | lit. thirst | |
+| aratiṃ | noun | fem.acc.sg | lit. non-delight | |
 | ragañ'ca | sandhi | | and Ragā (lust) | |
-| ragaṃ- | noun | fem.acc.sg | lust; passion (m.c. for rāgaṃ) | |
+| ragaṃ- | noun | fem.acc.sg | lit. lust; passion | |
 | -ca | ind | conj | and | |
 
-**Having seen craving, non-delight, and desire (the three daughters of Death)**
+**Having seen craving, non-delight, and desire (the three daughters of Māra)**
 
 n'āhosi chando api methunasmiṃ.
 

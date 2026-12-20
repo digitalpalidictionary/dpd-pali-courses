@@ -30,10 +30,10 @@
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| √chid + ṃa | to cut | īya | chi**n**dīya | chindīyati\* | is cut |
-| √muc + ṃa | to free | īya | mu**ñ**cīya | muñcīyati\* | is freed |
-| √rudh + ṃa | to obstruct | īya | ru**n**dhīya | rundhīyati\* | is obstructed |
-| √yuj + ṃa | to yoke | iya | yu**ñ**jiya | samanuyuñjiyati\* | is cross-questioned |
+| √chid + ṃa | cut, divide | īya | chi**n**dīya | chindīyati\* | is cut |
+| √muc + ṃa | release, free | īya | mu**ñ**cīya | muñcīyati\* | is freed |
+| √rudh + ṃa | obstruct | īya | ru**n**dhīya | rundhīyati\* | is obstructed |
+| √yuj + ṃa | yoke, join | iya | yu**ñ**jiya | samanuyuñjiyati\* | is cross-questioned |
 
 ## Some passive verbs have two forms
 
