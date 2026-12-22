@@ -52,3 +52,4 @@
 - 2026-12-02 [WORKFLOW] the finalize step that records work in `kamma/tech.md` runs before the archive move, so a path written there can be invalidated minutes later; any path-sensitive sentence belongs after the move or points at the archive path from the start
 - 2026-12-02 [WORKFLOW] review finding 3 widened the thread from ipc_key plus one bpc file to 17 bpc files, so the commit file list had to come from `git status` plus review.md, not plan.md's task list, which still named one bpc file
 - 2026-12-02 [POSITIVE] review.md's warning baselines (bpc 464, ipc 52) and footnote counts made the finalize re-check cheap: one verify_key run (exit 0, ipc 47) and the folder-footnote mech check confirmed the archived state
+- 2026-12-22 [WORKFLOW] `tests/` is gitignored, so a `git worktree` baseline has no tests and new tests never show in `git status`; copy the test files (and the ignored `mkdocs.yaml`) into the worktree before running a before/after comparison
