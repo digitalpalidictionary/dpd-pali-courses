@@ -371,13 +371,6 @@ img[src*="pacman"], img[src*="sandhi-"] {
         widows: 2;
     }
 
-    /* Exercise PDFs: left-align all table text (overrides global center alignment) */
-    body.bpc_ex table td, body.bpc_ex table th,
-    body.ipc_ex table td, body.ipc_ex table th {
-        text-align: left !important;
-    }
-
-
     /* ex/key PDFs: allow tables to flow freely — no forced new-page behaviour */
     body.bpc_ex table, body.bpc_key table,
     body.ipc_ex table, body.ipc_key table {
@@ -444,6 +437,13 @@ img[src*="pacman"], img[src*="sandhi-"] {
     text-align: center !important;
     border: none !important;
     border-bottom: 1px solid var(--gray-transparent) !important;
+}
+
+/* Exercise pages (web and PDF): left-align all table text. The body class comes from
+   tools/markup_hook.py on the web and scripts/generate_pdfs.py in the PDFs. */
+body.bpc_ex table td, body.bpc_ex table th,
+body.ipc_ex table td, body.ipc_ex table th {
+    text-align: left !important;
 }
 
 /* Ensure the last row has a stronger bottom border to close the table if needed, 
