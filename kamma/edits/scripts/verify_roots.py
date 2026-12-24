@@ -45,7 +45,9 @@ from tools.printer import printer as pr
 DB = os.environ.get("DPD_DB", "/Users/deva/Documents/dpd-db/dpd.db")
 FOLDERS = ["bpc", "bpc_ex", "bpc_key", "ipc", "ipc_ex", "ipc_key"]
 LESSON_FOLDERS = {"bpc", "ipc"}
-INLINE = re.compile(r"(√[^\s|,;()\[\]]+)(?: (\d))?(?: (\\?\*?[^\s()]+))? ?\(([^()]*)\)")
+INLINE = re.compile(
+    r"(√[^\s|,;()\[\]･]+)(?:[ ･](\d))?(?: (\\?\*?[^\s()]+))? ?\(([^()]*)\)"
+)
 CELL_ROOT = re.compile(r"(?:[^\W\d_]+(?: \+ | ))*(√[^\s|+]+?)(?:\[\^\d+\])?")
 EXCLUDED = re.compile(r"(Sanskrit|e\.g|lit|see|from)")
 HEADER = [

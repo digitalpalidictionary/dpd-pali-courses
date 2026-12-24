@@ -1,5 +1,7 @@
 """MkDocs hook that renders the clean-markup conventions and marks exercise pages on <body>."""
 
+# Same idea as tools/markup_hook.py in study-tools, with a different folder scope: change both.
+
 import re
 
 from tools.clean_markup import mark_attributions, stack_table_cells

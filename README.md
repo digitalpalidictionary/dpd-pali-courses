@@ -113,7 +113,7 @@ All scripts are located in the `scripts/` directory and can be run using `uv run
   - Usage: `uv run python scripts/verify_sources.py`
 
 - **`verify_pdf_content.py`**: Extracts text from generated PDFs and compares with source Markdown to ensure no data loss during PDF generation.
-  - Usage: `uv run python scripts/verify_pdf_content.py`
+  - Usage: `uv run python scripts/verify_pdf_content.py` (all volumes), or `--pdf <file.pdf> --md <file or folder>` for one PDF. Exits 1 if words are missing. This one-PDF mode matches strictly; the all-volumes mode is lenient and can miss real losses.
 
 - **`verify_docx_content.py`**: Verification tool for DOCX content integrity. Compares text extracted from generated Word documents with source Markdown.
   - Usage: `uv run python scripts/verify_docx_content.py`

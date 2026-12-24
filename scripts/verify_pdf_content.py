@@ -44,7 +44,12 @@ def is_ignored(word):
     return word.lower() in ignored or len(word) < 6
 
 
-def verify_content(pdf_path, md_files):
+def verify_content(pdf_path, md_files, fuzzy=True):
+    """Return source words absent from the PDF.
+
+    `fuzzy` also accepts a word whose every 2nd letter occurs in order anywhere in
+    the PDF. That hides real losses, so checking one PDF turns it off.
+    """
     try:
         pdf_raw = extract_text(pdf_path)
         pdf_compact = normalize_pali(pdf_raw)
@@ -56,7 +61,8 @@ def verify_content(pdf_path, md_files):
     for md_file in md_files:
         with open(md_file, "r", encoding="utf-8") as f:
             # Extract all words including Pāḷi diacritics
-            md_words = set(re.findall(r"\b[a-zāīūṃṅñṭḍṇḷļ]{6,}\b", f.read().lower()))
+            text = re.sub(r"\]\([^)]*\)", "]", f.read())
+        md_words = set(re.findall(r"\b[a-zāīūṃṅñṭḍṇḷļ]{6,}\b", text.lower()))
 
         for word in sorted(list(md_words)):
             if is_ignored(word):
@@ -69,10 +75,22 @@ def verify_content(pdf_path, md_files):
                 skeleton = ".*?".join(
                     [c for c in term if c.isalpha()][::2]
                 )  # check every 2nd char
-                if not re.search(skeleton, pdf_compact):
+                if not fuzzy or not re.search(skeleton, pdf_compact):
                     missing_report.append(f"{word} ({os.path.basename(md_file)})")
 
     return missing_report
+
+
+def collect_md(path):
+    """Return the file itself, or every .md file under a folder, sorted."""
+    if not os.path.isdir(path):
+        return [path]
+    return sorted(
+        os.path.join(root, f)
+        for root, _, files in os.walk(path)
+        for f in files
+        if f.endswith(".md")
+    )
 
 
 def main():
@@ -80,20 +98,21 @@ def main():
         description="Reliable integrity verification of PDF content."
     )
     parser.add_argument("--pdf", help="Specific PDF file")
-    parser.add_argument("--md", help="Specific MD file")
+    parser.add_argument("--md", help="Specific MD file or folder")
     parser.add_argument("--pdf_dir", default="pdf_exports")
     parser.add_argument("--docs_dir", default="docs")
     args = parser.parse_args()
 
     if args.pdf and args.md:
         pr.green_tmr(f"Verifying {os.path.basename(args.pdf)}")
-        missing = verify_content(args.pdf, [args.md])
+        missing = verify_content(args.pdf, collect_md(args.md), fuzzy=False)
         if not missing:
             pr.yes("ok")
         else:
             pr.no(f"{len(missing)} missing")
             for m in missing:
                 pr.amber(m)
+            exit(1)
         return
 
     volumes = {
