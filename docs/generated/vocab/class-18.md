@@ -1313,7 +1313,7 @@
 | paṇīta 2 | pp | fine; refined; excellent; superior; sublime | √nī 1 a (lead, carry) | pa + √nī + ta | a pp | 11 |
 | paṭilābhato | ind | as personal acquisition; as gain | √labh 1 a (get) | pati + √labh > lābh + *a + to |  | 11 |
 | paṭisaṃyutta | pp | connected (to); concerned (with); related (to) | √yuj 2 ṃa (yoke, join) | pati + saṃ + √yuj + ta | a pp | 11 |
-| pesala 1 | adj | well-behaved; good; honest |  |  | a adj | 11 |
+| pesala 1 | adj | well-behaved; virtuous; ethical |  |  | a adj | 11 |
 | phuṭṭha 2 | pp | afflicted (with); suffering (from) | √phus 1 a (touch) | √phus + ta | a pp | 11 |
 | phāsu 1 | adj | easy (to); comfortable (for); pleasant (for) | √phus 1 a (touch) | √phus > phās + *u | u adj | 11 |
 | piya 1 | adj | dear (to); beloved (by); loved (by) | √pī 5 nā (love, please) | √pī > piy + a | a adj | 11 |

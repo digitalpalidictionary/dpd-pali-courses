@@ -1689,7 +1689,7 @@
 | paṭikkanta 1 | pp | returned; come back (from) | √kam 1 a (go) | pati + √kam + ta | a pp | 11 |
 | paṭilābhato | ind | as personal acquisition; as gain | √labh 1 a (get) | pati + √labh > lābh + *a + to |  | 11 |
 | paṭisaṃyutta | pp | connected (to); concerned (with); related (to) | √yuj 2 ṃa (yoke, join) | pati + saṃ + √yuj + ta | a pp | 11 |
-| pesala 1 | adj | well-behaved; good; honest |  |  | a adj | 11 |
+| pesala 1 | adj | well-behaved; virtuous; ethical |  |  | a adj | 11 |
 | pharusa 1 | adj | (of speech) harsh; rough; rude; unkind |  |  | a adj | 11 |
 | phuṭṭha 2 | pp | afflicted (with); suffering (from) | √phus 1 a (touch) | √phus + ta | a pp | 11 |
 | phāliphulla | adj | flowering; in full blossom | √phull 1 a (expand, bloom) | pari > phāli + √phull + a | a adj | 11 |
