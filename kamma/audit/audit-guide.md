@@ -7,7 +7,10 @@ This guide and `kamma/audit/scripts/` are shared by several projects. They live 
 ## Scope and ground rules
 
 - The audit is read-only. Never edit the source. The output is a findings list.
-- One output file per source: `kamma/audit/<name>-audit.md`, or `kamma/audit/<name>-audit/<name>-audit.md` where the project keeps one folder per audit.
+- Output, one of two layouts:
+  - **One file per class**, for the courses in `dpd-pali-courses`: `kamma/audit/classes/class_NN.md` holds everything for that class (lesson pages, key, exercise), so the owner can read, approve and apply one class before the next. `kamma/audit/classes/index.md` holds what concerns many classes: how to use the files, decisions for the owner, counts per class, what was not checked.
+  - **One file per source**, for all other sources: `kamma/audit/<name>-audit.md`, or `kamma/audit/<name>-audit/<name>-audit.md` where the project keeps one folder per audit.
+- An audit that is replaced by a new one goes to `kamma/archive/audit/`. Its open rows go into the new files first, with `Suggested` word for word (it may hold the owner's decisions); prove by script that none is lost.
 - No commits, no pushes.
 
 ## Process
@@ -28,6 +31,7 @@ This guide and `kamma/audit/scripts/` are shared by several projects. They live 
 3. **Save after every slice.** Write that slice's findings to its own file in `kamma/audit/scratch/` before reading the next slice.
 4. **Verify the excerpts by script** once all slices are in: `uv run python kamma/audit/scripts/verify_rows.py <source root> kamma/audit/scratch/<slice files>`. Every backtick excerpt in `Current` must be found in the cited file within 2 lines of the cited line. Fix the rows that fail.
 5. **Merge by script** into the final file: `uv run python kamma/audit/scripts/merge_audit.py kamma/audit/scratch/merge.toml`. It groups by category, keeps slice order and computes the summary table. Do not merge by hand. Then run step 4 once more on the final file.
+   - One file per class: `merge_audit.py` does not build this layout. Keep one slice file per class and merge with a small script in `scratch/`. Merge only once: after the owner has applied rows, a new merge would bring them back and change the numbers.
 6. **Delete `scratch/`** only after the final file is generated and checked by you.
 
 ## Limits and safety (learned the hard way)
@@ -45,7 +49,9 @@ Slice files (working format):
 
 `| Cat | Location | Current | Problem | Suggested | Conf. |`
 
-Final file: one table per category, `| Location | Current | Problem | Suggested | Conf. |`.
+Final file, one per source: one table per category, `| Location | Current | Problem | Suggested | Conf. |`.
+
+Class file: `| No. | Location | Current | Problem | Suggested | Conf. |`, where `No.` is class, row number and category (`16-03 F`). Tables in this order: lesson pages; key (and the same sentence in the exercise); exercise only; one change in many lines. Inside a table, rows are sorted by line. Location is relative to `docs/` (`ipc_key/16_class.md:103`). A number never changes: when a row is applied and deleted the others keep theirs, and a new row takes the next free number.
 
 - **Location:** path relative to the source root plus line number(s), e.g. `class_17/5_cons_3.md:15`. For a single data file, the file name plus line (`patimokkha_word_by_word.tsv:5827`). For a second file in the same row, give its line number too, otherwise the excerpt check cannot confirm it.
 - **Current:** verbatim from the source, in backticks, so it can be grep-checked. Never paraphrase inside backticks. Use `…` to skip text. A table pipe is written `¦` in slice files and converted to `\|` by the merge.
@@ -104,8 +110,8 @@ All in `kamma/audit/scripts/`, with no project paths inside. Run them from the r
 - `dpd_lookup.py <lemma> … [--sentence "<pāli>"]` (in `kamma/edits/scripts/`, not here): DPD headword lookup; `--sentence` marks headwords whose DPD example quotes the sentence (see step 2). DB path from `$DPD_DB`.
 - `mech_checks.py <folder> [--links-out <file>] [--folder-footnotes]`: the mechanical checks in step 1, over every `.md` file in the folder.
 - `key_vs_ex.py <key folder> <exercise folder> [--glob "*_class.md"]`: compares the numbered sentences of a key with the same-named exercise files. Only for sources that have a key and an exercise folder.
-- `verify_rows.py <source root> <audit file> …`: step 4. `<source root>` is the folder the Location paths are relative to. Takes slice files (6 columns) or a final file (5 columns). Pulls the backtick excerpts from `Current`, splits them on `…`, normalises spaces around pipes, and searches the cited file near the cited lines. Every number in `Location` that is not part of a file name counts as a cited line. Reports `NOT FOUND` and `WRONG LINE`, and the number of rows whose `Location` names no existing file; exits 1 on any failure.
-- `merge_audit.py <merge.toml>`: step 5. Reads the slice files, groups rows by category, builds the summary table (count per category per slice, and count with confidence ≥ 8), and writes the final file around the hand-written parts. Rows with a wrong column count or an unknown category are listed as skipped. The config sits in `scratch/`; its paths are relative to its own folder:
+- `verify_rows.py <source root> <audit file> …`: step 4. `<source root>` is the folder the Location paths are relative to. Takes slice files and class files (6 columns) or a final file per source (5 columns). Pulls the backtick excerpts from `Current`, splits them on `…`, normalises spaces around pipes, and searches the cited file near the cited lines. Every number in `Location` that is not part of a file name counts as a cited line. Reports `NOT FOUND` and `WRONG LINE`, and the number of rows whose `Location` names no existing file; exits 1 on any failure.
+- `merge_audit.py <merge.toml>`: step 5, only for one file per source. Reads the slice files, groups rows by category, builds the summary table (count per category per slice, and count with confidence ≥ 8), and writes the final file around the hand-written parts. Rows with a wrong column count or an unknown category are listed as skipped. The config sits in `scratch/`; its paths are relative to its own folder:
 
   ```toml
   out = "../ipc-key-audit.md"        # final file

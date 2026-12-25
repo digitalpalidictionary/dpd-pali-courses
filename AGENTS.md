@@ -41,7 +41,7 @@ All files placed in `scripts/cl/` MUST be made executable with `chmod +x` immedi
 - The DPD layer is `kamma/edits/scripts/dpd_check.py`. It and `sbs_sync.py` are shared: edit them here; they are linked into study-tools (`../sasanarakkha/study-tools`).
 
 ## Course Audits (`kamma/audit/`)
-- Read-only audits of course folders (findings lists, never edit `docs/`). Follow `kamma/audit/audit-guide.md` (process, row format, categories, limits). Output: `kamma/audit/<course>-audit.md`; work in progress and handoff state in `kamma/audit/scratch/STATE.md`.
+- Read-only audits of course folders (findings lists, never edit `docs/`). Follow `kamma/audit/audit-guide.md` (process, row format, categories, limits). Output: one file per class, `kamma/audit/classes/class_NN.md` (lesson pages, key and exercise together), and `kamma/audit/classes/index.md` (decisions for the owner, counts). The owner approves class by class, by row number. Old audits are in `kamma/archive/audit/`; work in progress and handoff state in `kamma/audit/scratch/STATE.md`.
 - Check every suspicious Pāli form, grammar tag, root or gloss in DPD with `uv run python kamma/edits/scripts/dpd_lookup.py <lemma> …` before reporting it.
 - SBS sync rules (backup and re-check after a write, "not in SBS" search) live in `kamma/edits/common.md`.
 - Translation brackets: words added for English that are not in the Pāli go in brackets. Exception: the copula in "this is that" sentences (implied `hoti`) takes none.
