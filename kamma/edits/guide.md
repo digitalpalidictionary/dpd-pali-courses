@@ -20,6 +20,7 @@ Check every place for every edit.
 | SBS table in dpd-db | `class_*` fields (sentence, translation, the headword the example sits on), `class_anki` = class number, `class_extra` (Extra flag) |
 | Grammar TSVs in dpd-db (`../dpd-db/shared_data/pali_class/grammar/*.tsv`) | source of the Anki grammar deck for the lesson pages in `docs/bpc/` and `docs/ipc/`: one file per grammar topic (e.g. `a_masc.tsv`, `pr.tsv`, `v_sandhi.tsv`); form, grammar tag, gloss, related forms, sandhi details |
 | `docs/generated/` | never edit by hand: exporter output |
+| `kamma/audit/decisions.md`, `kamma/audit/classes/` | the decision is recorded; open audit rows for the same place are removed or corrected |
 
 ## Rules
 
@@ -46,6 +47,16 @@ Check every place for every edit.
 3. SBS: set `class_extra=extra` on the item's rows when it moves to Extra, `class_extra=` (empty) when it moves to main: `uv run python kamma/edits/scripts/sbs_sync.py set <id> class_extra=extra` (dry run, then `--apply` after approval and a backup). `check` does not compare `class_extra`; confirm with a query on `class_anki` + `class_source`.
 4. Run `uv run python kamma/edits/scripts/verify_key.py`; it must exit 0.
 
+**Record of decisions (owner rule).** `kamma/audit/decisions.md` holds the owner's decisions on course material. Audits and edits read it, so a later run does not ask again or go against it.
+- Sections: `## Many classes`, `## Class 1` … `## Class 29`. Columns: `Date | Place | Decision | Why / source`.
+  - Place: file, item and word. Never a line number.
+  - Decision: starts with `kept`, `changed` or `refused`, then the exact form that stands and the form that was refused. The owner's own words in quotes where they exist.
+  - Why / source: the reason, or `not recorded`; then the audit row, history file or commit.
+  - Example: `2026-11-29 | bpc_key + bpc_ex class 5, Raṭṭhapāla sentence, aññadatthu | changed: aññadatthu; not añña'd'atthu | DPD headword; bpc-key audit`
+- Record a choice that a later audit could question (spelling, tag, gloss, root, compound type, translation, layout), and every refusal. Not typos, links or footnote numbers. A decision that is already a rule in `common.md`, `guide.md` or `AGENTS.md` is not repeated.
+- Only clear decisions go in: it stands in a history file, or the owner reworded the audit row, or the owner removed the row and the text is unchanged. Leave out anything else.
+- Never invent a reason, a date or the owner's words.
+
 ### Rules in AGENTS.md
 
 AGENTS.md is always loaded; these rules apply to every edit. Read them there:
@@ -64,7 +75,8 @@ AGENTS.md is always loaded; these rules apply to every edit. Read them there:
 The steps are in `common.md` → Steps. Course specifics:
 
 - **Step 1, Request.** List each affected sentence as file, class, item, source.
-- **Step 2, Locate.** `uv run python kamma/edits/scripts/sbs_sync.py find "<text>" --class <N>` / `show <id>`; the text sentence is the key sentence. Find the exercise row too (`docs/bpc_ex/` or `docs/ipc_ex/`).
-- **Step 3, Proposal.** Include the exercise row when it is prefilled, and `class_extra` for a main ↔ Extra move.
+- **Step 2, Locate.** `uv run python kamma/edits/scripts/sbs_sync.py find "<text>" --class <N>` / `show <id>`; the text sentence is the key sentence. Find the exercise row too (`docs/bpc_ex/` or `docs/ipc_ex/`). Print the class's decisions: `awk -v n=<N> '/^## /{p=($2=="Many"||$3==n)} p' kamma/audit/decisions.md`. Look for open audit rows on the same words in `kamma/audit/classes/class_NN.md`.
+- **Step 3, Proposal.** Include the exercise row when it is prefilled, and `class_extra` for a main ↔ Extra move. If the request reverses a decision, name it (date, place). The owner's new decision wins and replaces the old row.
 - **Step 5, Verify files.** `uv run python kamma/edits/scripts/verify_key.py` exits 0; `git diff docs/` shows only the approved lines.
 - **Step 6, Apply SBS.** Re-check with `uv run python kamma/edits/scripts/sbs_sync.py find "<old text>" --class <N> --source <source>` (must list nothing) and, for each touched key file, `uv run python kamma/edits/scripts/sbs_sync.py check <key file> --since <pre-apply rev>` (optionally `--class <N>`, `--only TRANS PALI POS ORPHAN NO-SBS`): no issue. `check` does not compare `class_extra`: confirm it with a query.
+- **Step 8, Record.** Write the decision to `kamma/audit/decisions.md` (Rules → Record of decisions), then remove or correct the open audit rows for the same place.

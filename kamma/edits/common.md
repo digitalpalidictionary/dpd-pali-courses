@@ -106,6 +106,7 @@ Each local `guide.md` fills in the commands.
 
 - Each edit writes `kamma/edits/history/YYYYMMDD_NN_slug.md` (NN = running number of the day). Create `history/` if missing. Content: request, proposal, approvals, pre-apply rev, commands run, results.
 - History is a write-only log and gitignored. Do not read it at session start.
+- A local `guide.md` may name a record of decisions. That file is read and updated during an edit; `history/` stays unread.
 - SBS backups: `kamma/edits/backups/sbs_backup_edit_<id>.json` (`<id>` = the history file's `YYYYMMDD_NN`; gitignored). Create `backups/` if missing. Only the touched rows of the `sbs` table, every column, as JSON (a few KB), never the whole database. Kept for a month (see Start of session).
 - Restore from a backup (owner approval first, like any DB write): `uv run python kamma/edits/scripts/sbs_sync.py restore kamma/edits/backups/sbs_backup_edit_<id>.json` lists every field that differs from the backup (dry run); add `--apply` to write. It puts every column of each backed-up row back, and inserts a row the backup holds that is now missing. A row that a `move` created (noted in the history file) is not in the backup: empty it with `sbs_sync.py clear <id> --group <group> --apply` (the group of the move).
 

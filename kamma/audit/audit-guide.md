@@ -36,12 +36,87 @@ This guide and `kamma/audit/scripts/` are shared by several projects. They live 
 
 ## Limits and safety (learned the hard way)
 
-- Do not run many subagents in parallel. Six strong-model readers at once drained the usage limit and five died with their output lost.
+- Keep the subagent limits in Models → Limits. Six strong-model readers at once drained the usage limit and five died with their output lost.
 - The main session can read a whole source itself, slice by slice.
-- If a subagent is used: one at a time, a cheaper model, and it returns findings as text. The main session saves them. Subagents cannot be relied on to write files.
 - **!IMPORTANT!** The session scratchpad and agent transcripts do not survive a limit or a resume. Anything worth keeping goes into `kamma/audit/` immediately!
 - Keep a short state note (done / not done) in `kamma/audit/scratch/STATE.md` and update it after each slice, so a restart knows where to resume.
 - When a limit warning appears: stop, save, update the state note.
+
+## Models
+
+At the start of a run, compare the session's model with the default for the mode (table below). If it differs, say so in one line and ask whether to switch or go on.
+
+| Mode | Model of the session |
+| --- | --- |
+| Apply one unit, Apply bulk | Sonnet. A grammar question it cannot settle from DPD goes to the owner, or to Opus as `kamma/edits/common.md` → Model describes. |
+| Audit one unit | Opus. It reads and judges the unit itself. |
+| Audit all | Opus as the lead, best at max effort, which the owner sets for the session. |
+
+Who does what in an audit:
+
+- **Lead (Opus):** the only one that writes unit files and the index and talks to the owner. In "Audit one unit" it reads every file and judges itself. In "Audit all" it hands out the units and checks the results.
+- **Sonnet subagent (medium effort):** mechanical scripts and sorting their output, DPD lookups for a given list, link checks, finding old quotes again, comparing key and exercise, `verify_rows.py`, checking a written rule over all files.
+- **Opus subagent (medium effort), only in "Audit all":** audits one unit. It gets the unit's files, its decisions, its open rows, the results of the Sonnet jobs and the row format. It judges and writes rows.
+
+Limits:
+
+- **Effort: medium for every subagent, no matter what the session runs on.** Use only the agent types `audit-reader` (Opus) and `audit-checker` (Sonnet), and also pass `effort: medium` in every call. Never use `fork`: it ignores the setting and runs at the session's effort. Never leave the effort out. If medium cannot be set, start no subagent and tell the owner.
+- At one time: at most 2 Opus and 5 Sonnet subagents. Only the lead starts subagents. At a limit warning, start no new one.
+- Every job is complete in itself: files, exact question, form of the answer. No subagent edits the source, the unit file, the decisions or the index. A Sonnet subagent returns text and the lead saves it. An Opus subagent saves after each file it has read to `kamma/audit/scratch/<unit>.md` and returns a short report; the lead checks that the file is there.
+- A subagent's result is a hint. In "Audit one unit" the lead looks at the source before it becomes a row. In "Audit all" the lead checks every A, B and C row and a sample of the others, compares all rows with the decisions, and only then updates the unit file.
+
+## Modes
+
+The local guide says what a unit is, and where its files, unit file, index and decisions file are. The audit modes are read-only (Scope and ground rules). The apply modes change the source only through the local edit guide, after the owner's approval.
+
+A **clear decision** is one that is recorded in the decisions file.
+
+### Audit one unit
+
+1. Read the unit's decisions and its open rows.
+2. Read the git diff of the unit's files since its last audit. The owner's direct edits there count as decisions; ask if one looks like a slip.
+3. Run the scripts and read all files of the unit, as in Process.
+4. Update the unit file: confirm, correct or delete old rows. Numbers never change; new rows continue from `Next free number` (without it, from the highest number in the file).
+5. A clearly refused point returns only with new evidence, and the row names the old decision.
+6. Write the date, model and commit of the audit in the index.
+
+### Audit all
+
+1. Run the mechanical checks once for all folders.
+2. Take the units in order of their last audit, oldest first. For each, have the Sonnet jobs done first, then give the unit to an Opus subagent. While two units are read, the Sonnet jobs for the next ones can run.
+3. Check the rows as in Models, then finish the unit with steps 4 to 6 of "Audit one unit".
+4. After the first unit, stop. Tell the owner how many subagents ran, with model and effort, and ask them to look at their usage. Go on only after a yes.
+5. The index line shows that a unit is done; `STATE.md` in `scratch/` shows which are under way. The next session goes on with the next oldest, and first uses any finished scratch file.
+6. At the end, list in the index the new questions that concern many units.
+
+### Apply one unit
+
+1. Run `verify_rows.py` on the unit file; delete rows that are already fixed.
+2. Compare each row with the clear decisions.
+3. Ask first the index questions that touch this unit.
+4. Show the sure rows as one list for one answer.
+5. Show the rest one by one: current text, new text, reason, DPD, recommendation. Answers: yes, no, other wording, later. The same change in many places is one question.
+6. Write each answer to the decisions file at once, if it is of a kind that is recorded. "Later" leaves the row open.
+7. Apply with Steps 3 to 8 of the edit guide, database and other synced files included. Database commands need approval after their dry run.
+8. Delete applied and refused rows; write the date in the index; draft the commit message.
+
+### Apply bulk
+
+For all units, or those the owner names.
+
+1. Collect the sure rows; leave out units that another open thread is changing.
+2. Compare each with the clear decisions, then check it again in the source and in DPD. A row that fails stays in its unit file with a lower confidence.
+3. Save one list to a file, by unit, with A, B and C rows marked and the database dry runs. In the chat, give the path, the counts and the A, B and C rows.
+4. The owner answers once: "all", or "all except …".
+5. Apply unit by unit, then finish each as in steps 7 and 8 of "Apply one unit".
+
+### Sure row
+
+A row is sure when its confidence is 8, 9 or 10, and still so after the second check; it has one exact new text, with no "or", "verify" or "owner decision"; nothing in it goes against a clear decision; and no content of the source is lost.
+
+## Improvements
+
+`kamma/audit/improvements.md` lists improvements to this skill that are not for now: one line each with date, repo, what, where. Name the open points at the start of a run and add new ones at the end. A point is worked on only when the owner says so, and its line is removed when it is done or dropped. A problem in the edit steps or edit scripts goes to `kamma/edits/improvements.md` instead. A run is never stopped to do an improvement.
 
 ## Row format
 
