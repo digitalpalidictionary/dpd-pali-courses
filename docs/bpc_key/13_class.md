@@ -377,7 +377,7 @@
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | na | ind | neg | not | |
-| munī[^10] | noun | masc.nom.sg | sage; monk | √mun 5 nā (think, know) |
+| munī[^13] | noun | masc.nom.sg | sage; monk | √mun 5 nā (think, know) |
 | gāmaṃ | noun | masc.acc.sg | village | |
 | āgamma | verb | ger (+acc) | coming; arriving | √gam 1 a (go) |
 | kulesu | noun | nt.loc.pl | among households | √kul 1 a (be close) |
@@ -679,6 +679,6 @@
 
 **Therefore, you, Bāhiya, [are] neither here, nor in another world, nor in-between the two; just this is the end of suffering."**
 
-[^10]: The final i is lengthened for the metre.
+[^13]: The final i is lengthened for the metre.
 
 [^9]: Originally chakkhattuparamaṃ.

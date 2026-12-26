@@ -753,7 +753,7 @@
 | anūhate | pp | masc.loc.sg | when not destroyed; not uprooted | √han 1 a (strike, kill) |
 | na- | prefix | neg | not | |
 | -ūhate | pp | masc.loc.sg | removed; taken away | √han 1 a (strike, kill) |
-| nibbattatī[^11] | verb | pr.3rd.sg | re-arises; re-appears; regrows; is reborn | √vatt 1 a (be, proceed) |
+| nibbattatī[^93] | verb | pr.3rd.sg | re-arises; re-appears; regrows; is reborn | √vatt 1 a (be, proceed) |
 | dukkham'idaṃ | sandhi | | this suffering | |
 | dukkhaṃ- | noun | nt.nom.sg | suffering | √dukkh 1 a (be painful) |
 | -idaṃ | pron | nt.nom.sg | this | |
@@ -765,7 +765,7 @@
 
 [^9]: puna + [r] + eva.
 
-[^11]: nibbattatī = nibbattati, i lengthened for the metre.
+[^93]: nibbattatī = nibbattati, i lengthened for the metre.
 
 4. [VIN PAT SA 6](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4)
    saññācikāya pana bhikkhunā kuṭiṃ kārayamānena, assāmikaṃ att'uddesaṃ, pamāṇikā kāretabbā. tatr'idaṃ pamāṇaṃ: dīghaso dvādasa vidatthiyo sugatavidatthiyā, tiriyaṃ satt'antarā.

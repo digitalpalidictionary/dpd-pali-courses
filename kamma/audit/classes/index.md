@@ -21,7 +21,7 @@ Each point concerns many classes and is still open; the numbers do not change. A
 
 | No. | Question | Where | My proposal |
 | --- | --- | --- | --- |
-| 4 | Opening quotation mark before a sentence that ends in `X'ti`: write it or not? | bpc_key 8:373, 9:413, 9:462, 10:311, 14:767, class 15; also some IPC classes | One way in all keys; I would leave the opening mark out, because `'ti` closes the quotation |
+| 4 | Opening quotation mark before a sentence that ends in `X'ti`: write it or not? | bpc_key 8:373, 9:413, 9:462, 10:311, class 15; also some IPC classes | One way in all keys; I would leave the opening mark out, because `'ti` closes the quotation |
 | 5 | `seyyathāpi`: part of speech in the IPC keys (the BPC grammar cell is decided: `-`) | IPC 18 and 19 `ind`; IPC 19 to 26 `sandhi` with parts | `ind` everywhere, unless the parts are wanted |
 | 6 | `n'eva`: `ind`, `ind+neg` | bpc_key 5:493, 5:513, 10:525, 13:671; the IPC keys split it as a sandhi | `neg+emph` in BPC |
 | 7 | `api`: `ind`, `ind` | 19 rows in the BPC keys | One real label, e.g. `emph` or `conj` |
@@ -59,7 +59,7 @@ Open rows per class: `grep -c '^| [0-9][0-9]-' kamma/audit/classes/class_*.md`.
 | [14](class_14.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
 | [15](class_15.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
 | [16](class_16.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [17](class_17.md) | 2026-12-26, Opus 5.6, adf4f81d + uncommitted changes of the bulk round | 2026-12-26 |
+| [17](class_17.md) | 2026-12-26, Opus 5.6, ad468eec | 2026-12-26 |
 | [18](class_18.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
 | [19](class_19.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
 | [20](class_20.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |

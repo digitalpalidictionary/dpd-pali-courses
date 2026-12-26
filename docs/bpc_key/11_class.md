@@ -728,9 +728,9 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | sakko | adj | masc.nom.sg | able; capable | √sak 4 ṇo (be able, be powerful) |
-| ujū | adj | masc.nom.sg[^9] | straight; upright | √uj 1 a (be straight) |
+| ujū | adj | masc.nom.sg[^11] | straight; upright | √uj 1 a (be straight) |
 | ca | ind | conj | and | |
-| suhujū | adj | masc.nom.sg[^9] | very upright | √uj 1 a (be straight) |
+| suhujū | adj | masc.nom.sg[^12] | very upright | √uj 1 a (be straight) |
 | suvaco | adj | masc.nom.sg | meek; obedient | √vac 1 a (say, speak) |
 | cassa | verb | opt.3rd.sg | and he should be | |
 | mudu | adj | masc.nom.sg | soft; mild | √mud 1 a (be soft, be happy) |
@@ -738,6 +738,7 @@
 
 **He should be able, straight, very upright, meek, soft and not arrogant.**
 
-[^9]: The final u is lengthened for the metre.
+[^11]: The final u is lengthened for the metre.
+[^12]: The final u is lengthened for the metre.
 [^7]: Originally lokāmisapaṭisaṃyuttānaṃ.
 [^8]: Originally sammāsaṅkappagocarā.

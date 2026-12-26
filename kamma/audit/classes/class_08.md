@@ -4,7 +4,7 @@ Audit of 2026-12-25. This is a list only: nothing in `docs/` was changed. Paths 
 
 Approve by number, e.g. "apply 08-01 to 08-10, not 08-04". Below confidence 8: check first. A row that is applied leaves the file. Points that concern many classes stand in `kamma/audit/classes/index.md`.
 
-Next free number: 08-45
+Next free number: 08-46
 
 ## Lesson pages
 

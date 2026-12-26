@@ -125,7 +125,7 @@
 | sampajāno | adj | masc.nom.sg | fully comprehending | |
 | satimā | adj | masc.nom.sg | m | |
 | vineyya | verb | ger | removing / having removed | nii |
-| loke | n | masc.loc.sg | worlds / in the world | |
+| loke | noun | masc.loc.sg | in the world | |
 | abhijjhādomanassaṃ | noun | masc.acc.sg | **craving and displeasure** | |
 | |
 

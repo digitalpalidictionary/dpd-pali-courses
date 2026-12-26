@@ -19,7 +19,7 @@ Next free number: 15-22
 
 | No. | Location | Current | Problem | Suggested | Conf. |
 | --- | --- | --- | --- | --- | --- |
-| 15-15 F | bpc_ex/15_class.md:11, 73, 141 | `pañcime, bhikkhave, caṅkame ānisaṃsā.` / `tīhi, bhikkhave, dhammehi samannāgato bālo veditabbo.` / `pañcahi, bhikkhave, aṅgehi samannāgatā vācā` | The key has an opening quotation mark in these sentences, the exercise has none | None in both | 6 |
+| 15-15 F | bpc_ex/15_class.md:73 | `tīhi, bhikkhave, dhammehi samannāgato bālo veditabbo.` | The key has an opening quotation mark in this sentence, the exercise has none | None in both | 6 |
 
 ## One change in many lines
 

@@ -58,9 +58,10 @@ A rule already in `common.md`, `guide.md` or `AGENTS.md` is not repeated here.
 | 2026-12-26 | all keys, `sat-`, `tad-`, `yad-`, `etad-` before a hyphen | kept: `sat-`, the only exception to "no consonant except `ṃ` before the hyphen"; changed: `taṃ-`, `yaṃ-`, `etaṃ-` in a sandhi; not `tad-`, `yad-`, `etad-` (open audit rows until applied). Owner: "limit it to sat- only, and show taṃ-, yaṃ- and etaṃ" | `sat` is a prefix in ipc class 23, `21_nipata.md`; ipc class 17, `13_nig_6.md`, teaches `ṃ` > `d` before a vowel; owner, check of decisions.md |
 | 2026-12-26 | all courses, `vitakka` / `vicāra` and their compounds (`avitakka`, `avicāra`, `savicāra`) | changed: "thinking" / "examining", "free from thinking" / "free from examining"; not "without thought", "discursive thought" (ipc_key class 26) or "investigation" (ipc class 20) (open audit rows until applied). Owner: "use thinking and examining everywhere" | the same pair as in the jhāna formula, ipc_key classes 19–20; owner, check of decisions.md |
 | 2026-12-26 | all keys and exercises, label `interr` on pronouns (`ko`, `kiṃ`, `katama`, `kati`) | kept: optional, a missing label is no error; when it is used, it stands after the case: `masc.nom.sg, interr`; not `(interr)`. Owner: "make interr optional for pronouns" | the gloss shows that it is a question; `kiṃ` "why" stays `ind`, `interr` (Class 13); owner, check of decisions.md |
-| 2026-12-26 | BPC review pages, the word under review | changed: bold where the page reviews one topic, classes 3 to 9 (open audit rows for 4, 8 and 9 until applied); not italics. Classes 10–14 stay without bold. Owner: "bold only in classes 4, 8 and 9" (3, 5, 6 and 7 have it) | the sentences in 10–14 mix several topics; first decided 2026-11-13 ("bold"; bpc-audit, commit 2db4e9c1); owner, check of decisions.md |
+| 2026-12-26 | BPC review pages, the word under review | changed: bold where the page reviews one topic, classes 3 to 9; not italics. Classes 10–14 stay without bold. Owner: "bold only in classes 4, 8 and 9" (3, 5, 6 and 7 have it) | the sentences in 10–14 mix several topics; first decided 2026-11-13 ("bold"; bpc-audit, commit 2db4e9c1); owner, check of decisions.md |
 | 2026-12-26 | all courses and Anki pages, name of the Anki grammar deck | changed: `Grammar Pali Class`; not `Grammar Pāli Class` or `Grammar Pāḷi Class` (open audit rows until applied) | deck name in the dpd-db deck config, as `Vocab Pali Class`; owner, check of decisions.md |
 | 2026-12-26 | all courses, `aññadatthu` | changed: `aññadatthu`, `aññadatthudaso`; not `añña'd'atthu` (bpc class 5, `6_say_no.md`; ipc_key class 28; open audit rows until applied) | DPD headword; decided for bpc_key and bpc_ex class 5 on 2026-11-29; owner, check of decisions.md |
+| 2026-12-27 | Anki grammar deck, `a_masc.tsv` in dpd-db, seven forms of `brāhmaṇa` | changed: "brahmin", Russian `брахман`; not "Brahman", `Брахман` | the lessons and keys of classes 1–22 say "brahmin"; owner, review of thread 20261225_audit-decisions |
 
 ## Class 1
 
@@ -185,6 +186,7 @@ A rule already in `common.md`, `guide.md` or `AGENTS.md` is not repeated here.
 | 2026-11-28 | bpc_key + bpc_ex class 8, `nārisu` | changed: `nārisu`; not `nārīsu` | not recorded; bpc-key-audit, commit 2d96617d |
 | 2026-11-29 | bpc_key class 8, sentence "some matter (dispute) could arise" | changed: "some matter (dispute) could arise"; `dhammo` glossed to match, not "the teaching" | not recorded; bpc-key-audit, commit 112f36e6 |
 | 2026-11-29 | bpc_key class 8, `nikkhipeyya` | changed: "could set it aside"; not "can set aside" | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-12-27 | bpc_ex class 8, `loke` in the `dhammānupassī` sentence | changed: `noun`, `masc.loc.sg`, "in the world"; not `n`, "worlds / in the world" | as in the key; audit row 08-45 |
 
 ## Class 9
 
@@ -320,7 +322,7 @@ A rule already in `common.md`, `guide.md` or `AGENTS.md` is not repeated here.
 | 2026-12-02 | ipc class 16, `10_vowel_8.md`, `ca mavajānāti`, `kālass'eva vuṭṭhahanto` | kept: a space between the two words, inserted consonant on the second; not joined | CST keeps the space in `pare ca mavajānāti` (audit row; text unchanged, not the owner's word); `kālass'eva vuṭṭhahanto` not confirmed in CST; ipc-audit, commit 495ca771 |
 | 2026-12-02 | ipc_key class 16, `vutti + assa` | changed: `vutyassa`; not `vuttassa` | not recorded; ipc-key-audit, commit 5f18c375 |
 | 2026-12-02 | ipc_key class 16, `sambhavesīnaṃ` | kept: `masc.gen.pl`, gloss "of those seeking birth"; not `masc.dat.pl` | not recorded; ipc-key-audit, commit 5f18c375 |
-| 2026-12-26 | ipc class 16, `11_vowel_9.md`, closing line | changed: `sara-sandhi-niṭṭhito`; not `-niṭṭhitaṃ` or `sara-sandhi-vidhānaṃ niṭṭhitaṃ` (open audit row until applied). No recap added. Owner: "sara-sandhi-niṭṭhito better" | word play on the line that ends sections in the Nikāyas; `sandhi` is masculine and `niṭṭhita` agrees with its noun; owner, check of decisions.md |
+| 2026-12-26 | ipc class 16, `11_vowel_9.md`, closing line | changed: `sara-sandhi-niṭṭhito`; not `-niṭṭhitaṃ` or `sara-sandhi-vidhānaṃ niṭṭhitaṃ`. No recap added. Owner: "sara-sandhi-niṭṭhito better" | word play on the line that ends sections in the Nikāyas; `sandhi` is masculine and `niṭṭhita` agrees with its noun; owner, check of decisions.md |
 | 2026-12-26 | ipc class 16, `12_vowel_ref_table.md`, `yena midhekacco` | kept: two words; not `yenamidhekacco`. Owner: "keep 2 words for emphases" | students see it so in the Pāli readers; CST mūla has two words 112 times, joined 2; owner, check of decisions.md |
 
 ## Class 17
@@ -372,7 +374,7 @@ A rule already in `common.md`, `guide.md` or `AGENTS.md` is not repeated here.
 | 2026-12-02 | ipc class 18, `10_irreg_masc.md`, `tejodhātu` | changed: "fire element"; not "fire state" (lesson page) | DPD `tejodhātu` (audit row); ipc-audit, commit 495ca771 |
 | 2026-12-02 | ipc_key class 18, `-cetaso` in `appamāṇacetaso` | kept: `adj` "having an immeasurable mind"; not `noun` "mind" | DPD: `cetasa` is adj in compounds (text unchanged; not the owner's word); ipc-key-audit, commit 5f18c375 |
 | 2026-12-02 | ipc_key class 18, `saṅghādiseso` | changed: "offence requiring communal rehabilitation"; not "offence requiring suspension" | DPD (audit row); ipc-key-audit, commit 5f18c375 |
-| 2026-12-26 | ipc class 18, `10_irreg_masc.md`, `vayoanuppatto` | kept: one word, as the example of a compound in `-o`; a footnote on the missing sandhi is added (open audit row until applied) | "also like this in canon": CST mūla has one word 57 times, never two; owner, check of decisions.md |
+| 2026-12-26 | ipc class 18, `10_irreg_masc.md`, `vayoanuppatto` | kept: one word, as the example of a compound in `-o`; a footnote on the missing sandhi is added | "also like this in canon": CST mūla has one word 57 times, never two; owner, check of decisions.md |
 
 ## Class 19
 
@@ -424,8 +426,8 @@ A rule already in `common.md`, `guide.md` or `AGENTS.md` is not repeated here.
 | 2026-12-02 | ipc_key class 21, item 3 (VIN PAT NP 10), "regain" sentence | changed: "Venerables, regain what is yours; do not let what is yours get lost."; not "Let the venerables regain what is your own …" | not recorded; ipc-key-audit, commit 5f18c375 |
 | 2026-12-02 | ipc_key class 21, `vicāritāni` | changed: "examined", translation to match | not recorded; `kamma/edits/history/20261202_01` (C21, C32) |
 | 2026-12-03 | ipc class 21, `10_sum.md`, heading and index link | changed: "Traditional Parassapada & Attanopada Conjugations"; not "Summary of …" | owner wording; `kamma/edits/history/20261203_01` |
-| 2026-12-26 | ipc_key class 21, `kiñci` in `n'ātimaññetha katthaci naṃ kiñci` | kept: `naṃ kiñci`; not `na kañci` (CST) or `naṃ kañci`; a footnote with the other readings is added (open audit row until applied) | Thai reading, and SBS follows it; owner, check of decisions.md |
-| 2026-12-26 | ipc_key class 21, footnote quoting Cone on `pāva` | kept: the quotation, with its `;?`; changed: Cone's numbers as superscripts, `pa⁵` and `avati²`; not `pa5`, `avati2` (open audit row until applied) | exact quotation of Cone s.v. `pāvā`, checked in the digital edition; owner, check of decisions.md |
+| 2026-12-26 | ipc_key class 21, `kiñci` in `n'ātimaññetha katthaci naṃ kiñci` | kept: `naṃ kiñci`; not `na kañci` (CST) or `naṃ kañci`; a footnote with the other readings is added | Thai reading, and SBS follows it; owner, check of decisions.md |
+| 2026-12-26 | ipc_key class 21, footnote quoting Cone on `pāva` | kept: the quotation, with its `;?`; changed: Cone's numbers as superscripts, `pa⁵` and `avati²`; not `pa5`, `avati2` | exact quotation of Cone s.v. `pāvā`, checked in the digital edition; owner, check of decisions.md |
 
 ## Class 22
 
@@ -459,8 +461,8 @@ A rule already in `common.md`, `guide.md` or `AGENTS.md` is not repeated here.
 | 2026-12-02 | ipc_key class 22, `devo`, translation | changed: singular "the rain cloud"; not "the rain clouds" | not recorded; `kamma/edits/history/20261202_01` (C74) |
 | 2026-12-02 | ipc_key class 22, `evañ'ca` | changed: "and thus"; not "and if" | not recorded; ipc-key-audit, commit 5f18c375 |
 | 2026-12-02 | ipc_key class 22, `saṅkhārā` | changed: "mental processes"; not "mental intentions; thought processes" | not recorded; ipc-key-audit, commit 5f18c375 |
-| 2026-12-26 | ipc class 22, `3_root_groups.md`, `vindati` | changed: "finds; gets"; not "feels, likes" (open audit row until applied) | DPD; owner agreed in the Phase 4b check |
-| 2026-12-26 | ipc_key + ipc_ex class 22, link of `TH206` | changed: `#thag5.1`; not `#thag5.9` (open audit row until applied) | first poem of the nipāta (Many classes, 2026-12-25); owner, check of decisions.md |
+| 2026-12-26 | ipc class 22, `3_root_groups.md`, `vindati` | changed: "finds; gets"; not "feels, likes" | DPD; owner agreed in the Phase 4b check |
+| 2026-12-26 | ipc_key + ipc_ex class 22, link of `TH206` | changed: `#thag5.1`; not `#thag5.9` | first poem of the nipāta (Many classes, 2026-12-25); owner, check of decisions.md |
 
 ## Class 23
 

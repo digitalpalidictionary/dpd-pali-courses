@@ -8,7 +8,7 @@ This guide and `kamma/audit/scripts/` are shared by several projects. They live 
 
 - The audit is read-only. Never edit the source. The output is a findings list.
 - Output, one of two layouts:
-  - **One file per class**, for the courses in `dpd-pali-courses`: `kamma/audit/classes/class_NN.md` holds everything for that class (lesson pages, key, exercise), so the owner can read, approve and apply one class before the next. `kamma/audit/classes/index.md` holds what concerns many classes: how to use the files, decisions for the owner, counts per class, what was not checked.
+  - **One file per class**, for the courses in `dpd-pali-courses`: `kamma/audit/classes/class_NN.md` holds everything for that class (lesson pages, key, exercise), so the owner can read, approve and apply one class before the next. `kamma/audit/classes/index.md` holds what concerns many classes: how to use the files, decisions for the owner, last audit and last applied per class, what was not checked.
   - **One file per source**, for all other sources: `kamma/audit/<name>-audit.md`, or `kamma/audit/<name>-audit/<name>-audit.md` where the project keeps one folder per audit.
 - An audit that is replaced by a new one goes to `kamma/archive/audit/`. Its open rows go into the new files first, with `Suggested` word for word (it may hold the owner's decisions); prove by script that none is lost.
 - No commits, no pushes.
