@@ -32,9 +32,9 @@ A unit is a class.
 
 ## English fixes need no approval (owner rule)
 
-The owner does not review English fixes (category D: punctuation, capitals, British spelling, grammar, syntax), so nobody checks them after the model. Each one is yes or no:
+The owner does not review English fixes (category D: punctuation, capitals, British spelling, grammar, syntax), so nobody checks them after the model. Each one is yes or no. What counts as English, and how the row is written: `kamma/audit/audit-guide.md` → English rows (category D).
 
 - **Audit:** list a fix only if you are sure it is right and an improvement. If you are not sure, or it is only a matter of taste, drop it: no row, no note, no question.
 - **Apply:** look at the source again. Yes: apply it without asking. No: delete the row. Tell the owner only how many were applied. Nothing goes to the decisions file.
 - **Older D rows with a confidence number:** ignore the number and decide yes or no in the same way.
-- **Not an English fix:** anything that would change the meaning of a translation, or touches Pāḷi, a grammar tag, a root or a gloss. It goes under its own category with a confidence, and the owner is asked.
+- **Not an English fix:** anything that would change the meaning of a translation or a gloss, or touches Pāḷi, a grammar tag or a root. It goes under its own category with a confidence, and the owner is asked. English inside a gloss (articles, grammar, punctuation, capitals, spelling) is an English fix.

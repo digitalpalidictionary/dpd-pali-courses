@@ -56,14 +56,14 @@ Who does what in an audit:
 
 - **Lead (Opus):** the only one that writes unit files and the index and talks to the owner. In "Audit one unit" it reads every file and judges itself. In "Audit all" it hands out the units and checks the results.
 - **Sonnet subagent (medium effort):** mechanical scripts and sorting their output, DPD lookups for a given list, link checks, finding old quotes again, comparing key and exercise, `verify_rows.py`, checking a written rule over all files.
-- **Opus subagent (medium effort), only in "Audit all":** audits one unit. It gets the unit's files, its decisions, its open rows, the results of the Sonnet jobs and the row format. It judges and writes rows.
+- **Opus subagent (medium effort), only in "Audit all":** audits one unit. It gets the unit's files, its decisions, its open rows, the results of the Sonnet jobs, the row format and → English rows (category D). It judges and writes rows.
 
 Limits:
 
 - **Effort: medium for every subagent, no matter what the session runs on.** Use only the agent types `audit-reader` (Opus) and `audit-checker` (Sonnet), and also pass `effort: medium` in every call. Never use `fork`: it ignores the setting and runs at the session's effort. Never leave the effort out. If medium cannot be set, start no subagent and tell the owner.
 - At one time: at most 2 Opus and 5 Sonnet subagents. Only the lead starts subagents. At a limit warning, start no new one.
 - Every job is complete in itself: files, exact question, form of the answer. No subagent edits the source, the unit file, the decisions or the index. A Sonnet subagent returns text and the lead saves it. An Opus subagent saves after each file it has read to `kamma/audit/scratch/<unit>.md` and returns a short report; the lead checks that the file is there.
-- A subagent's result is a hint. In "Audit one unit" the lead looks at the source before it becomes a row. In "Audit all" the lead checks every A, B and C row and a sample of the others, compares all rows with the decisions, and only then updates the unit file.
+- A subagent's result is a hint. In "Audit one unit" the lead looks at the source before it becomes a row. In "Audit all" the lead checks every A, B, C and D row (nobody checks D rows after the lead) and a sample of the others, compares all rows with the decisions, and only then updates the unit file.
 
 ## Modes
 
@@ -76,7 +76,7 @@ A **clear decision** is one that is recorded in the decisions file.
 1. Read the unit's decisions and its open rows.
 2. Read the git diff of the unit's files since its last audit. The owner's direct edits there count as decisions; ask if one looks like a slip.
 3. Run the scripts and read all files of the unit, as in Process.
-4. Update the unit file: confirm, correct or delete old rows. Numbers never change; new rows continue from `Next free number` (without it, from the highest number in the file).
+4. Update the unit file: confirm, correct or delete old rows. An older D row with a number is decided again: yes (`—`) or deleted (→ English rows). Numbers never change; new rows continue from `Next free number` (without it, from the highest number in the file).
 5. A clearly refused point returns only with new evidence, and the row names the old decision.
 6. Write the date, model and commit of the audit in the index.
 
@@ -114,7 +114,7 @@ For all units, or those the owner names.
 
 A row is sure when its confidence is 8, 9 or 10, and still so after the second check; it has one exact new text, with no "or", "verify" or "owner decision"; nothing in it goes against a clear decision; and no content of the source is lost.
 
-A D row (English) has no confidence: it is sure, or it is deleted. This also holds for the second check, and for older D rows with a number. Whether the owner is asked about D rows stands in the local guide.
+A D row (English) has no confidence: it is sure, or it is deleted (→ English rows). This also holds for the second check, and for older D rows with a number. Whether the owner is asked about D rows stands in the local guide.
 
 ## Improvements
 
@@ -128,12 +128,12 @@ Slice files (working format):
 
 Final file, one per source: one table per category, `| Location | Current | Problem | Suggested | Conf. |`.
 
-Class file: `| No. | Location | Current | Problem | Suggested | Conf. |`, where `No.` is class, row number and category (`16-03 F`). Tables in this order: lesson pages; key (and the same sentence in the exercise); exercise only; one change in many lines. Inside a table, rows are sorted by line. Location is relative to `docs/` (`ipc_key/16_class.md:103`). A number never changes: when a row is applied and deleted the others keep theirs, and a new row takes the next free number.
+Class file: `| No. | Location | Current | Problem | Suggested | Conf. |`, where `No.` is class, row number and category (`16-03 F`). Tables in this order: lesson pages; key (and the same sentence in the exercise); exercise only; one change in many lines. Inside a table, rows are sorted by line. Location is relative to `docs/` (`ipc_key/16_class.md:103`). A number never changes: when a row is applied and deleted the others keep theirs, and a new row takes the next free number. When the row with the highest number is deleted, write `Next free number: NN-XX` above the first table, so that the number is not used again.
 
 - **Location:** path relative to the source root plus line number(s), e.g. `class_17/5_cons_3.md:15`. For a single data file, the file name plus line (`patimokkha_word_by_word.tsv:5827`). For a second file in the same row, give its line number too, otherwise the excerpt check cannot confirm it.
 - **Current:** verbatim from the source, in backticks, so it can be grep-checked. Never paraphrase inside backticks. Use `…` to skip text. A table pipe is written `¦` in slice files and converted to `\|` by the merge.
 - **Suggested:** the exact replacement text or value, so the owner can accept it without further research. Pointing at a problem is not enough: a finding without a concrete suggestion (`(?)`, "check this", "unclear") cannot be approved or applied. Use `DPD lookup` / `verify` / `owner decision` only when the fix really cannot be known from the sources, and say what must be looked up or decided. If no clear suggestion can be made, put the row under category H, not A–F.
-- **Conf.:** 1–10. Below 8 means "check before changing". Category D rows have no confidence: write `—`. List a D row only if you are sure of the fix; drop a doubtful one without a note.
+- **Conf.:** 1–10. Below 8 means "check before changing". Category D rows have no confidence: write `—` (→ English rows).
 - **Resolved findings are deleted, not marked.** A row that is fixed leaves the file, so the audit lists only what is still open. Keep a resolution note inside the row only while part of the finding is open (`Done <date> …; left: …`), and delete the row once nothing is left.
 
 ## Categories
@@ -143,12 +143,25 @@ Class file: `| No. | Location | Current | Problem | Suggested | Conf. |`, where 
 | A | Pāli and grammar content errors: wrong form, wrong root, wrong rule, misspelt term |
 | B | Tables, paradigms and lists that disagree with each other or with themselves |
 | C | Translation and gloss problems |
-| D | English typos, punctuation, capitals, spelling, grammar and syntax; only sure fixes that leave the meaning as it is (a change of meaning is C) |
+| D | English typos, punctuation, capitals, spelling, grammar and syntax; only sure fixes that leave the meaning as it is (→ English rows) |
 | E | Markdown defects that change rendering: misplaced `*`, split or misplaced bold, header rows, list numbering |
 | F | Convention drift: same thing written two ways |
 | G | Links |
 | H | Data to re-verify: doubtful forms, sutta references, sutta numbers, counts |
 | I | Any further details, particularly concerning material under review. |
+
+## English rows (category D)
+
+Nobody may look at a D row after the audit, so the auditor decides: yes or no, never a number.
+
+1. **Is it English?** It is not, and gets its own category with a confidence, if it
+   - changes the meaning of a translation, or drops one of two versions (`things/qualities`): C
+   - changes the meaning of a gloss, or adds or drops one of its meanings: C
+   - touches Pāḷi, also punctuation in a Pāḷi sentence or in a Pāḷi cell, a grammar tag or a root: A, B, F or H
+
+   Everything else inside an English gloss is English, grammar too: punctuation, capitals, spelling, a missing article (`in deer park` → `in the deer park`), a wrong verb ending (`heap up` → `heaps up`), a wrong preposition (`with produced by solitude` → `produced by solitude`).
+2. **Are you sure?** Yes: the fix is right, it is an improvement, and it does not go against the decisions file. Write the row with `—`. No, or only a matter of taste: no row, no note, no question.
+3. **Is it exact?** `Suggested` holds one exact text for every place in `Location`, in the same order as `Current`: no "or", "verify", "owner decision", and no description such as "Semicolons" or "Full stop at the end of both". If only some places are sure, list only those.
 
 ## What to look for
 

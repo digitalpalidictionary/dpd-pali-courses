@@ -11,7 +11,7 @@ Related to #6 Course enhancement with AI: add a reference to that issue when you
 3. Approve by number, e.g. "apply 16-01 to 16-10, not 16-04". The fixes follow `kamma/edits/guide.md`.
 4. A row that is applied leaves the class file. Numbers of the other rows stay the same.
 
-Row format: `No. + category | Location | Current | Problem | Suggested | Conf.` Categories: A Pāḷi and grammar, B tables, C translation and gloss, D English, E Markdown, F one form in all places, G links, H check again, I other. `Conf.` is 1 to 10; below 8, check first.
+Row format: `No. + category | Location | Current | Problem | Suggested | Conf.` Categories: A Pāḷi and grammar, B tables, C translation and gloss, D English, E Markdown, F one form in all places, G links, H check again, I other. `Conf.` is 1 to 10; below 8, check first. D rows have `—`: they are sure and need no approval (`kamma/audit/guide.md`).
 
 The open rows of the earlier key audit (now in `kamma/archive/audit/ipc-key-audit.md`) are in the class files 23 to 29, marked `(audit of 2026-11-13: …)`, with your decisions in `Suggested`.
 
