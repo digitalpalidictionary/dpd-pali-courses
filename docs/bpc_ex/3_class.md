@@ -24,7 +24,7 @@
 | daṇḍassa | | | |
 | |
 
-**√tas 1 a (tremble, fear) ; tas + a \> tasa ; tasa + nti \> tasanti**
+**√tas 1 a (tremble, fear) ; √tas + a \> tasa ; tasa + nti \> tasanti**
 
 3. [MN27](https://s.dhamma.gift/mn/mn27/index.html)
    tathāgate saddhaṃ **paṭilabhati**
@@ -66,12 +66,12 @@
 **√ji 5 nā (conquer) ; √ji + nā \> jinā ; jinā + ti \> jināti**
 
 6. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
-   so ‘idaṃ dukkhan'ti yathābhūtaṃ **pajānāti**
+   so 'idaṃ dukkhan'ti yathābhūtaṃ **pajānāti**
 
 | | | | |
 | --- | --- | --- | --- |
 | so | pron | | |
-| ‘idaṃ dukkhan'ti | | nt.nom.sg + nt.nom.sg | |
+| 'idaṃ dukkhan'ti | | nt.nom.sg + nt.nom.sg | |
 | yathābhūtaṃ | ind | adv | |
 | pajānāti | | | |
 | |
@@ -105,7 +105,7 @@
 | āmantayati | | | |
 | |
 
-**√mant 8 aya (counsel, invite) ; mant + aya \> mantaya ; ā + mantaya + ti \> āmantayati**
+**√mant 8 aya (counsel, invite) ; √mant + aya \> mantaya ; ā + mantaya + ti \> āmantayati**
 
 9. [MN39](https://s.dhamma.gift/mn/mn39/index.html) (simpl)
    so kāyaṃ vivekajena pītisukhena **paripūreti**
@@ -119,7 +119,7 @@
 | paripūreti | | | |
 | |
 
-**√pūr 8 e,aya (fill, fulfil) ; pūr + e \> pūre ; pari + pūre + ti \> paripūreti**
+**√pūr 8 e,aya (fill, fulfil) ; √pūr + e \> pūre ; pari + pūre + ti \> paripūreti**
 
 10. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
     sukhaṃ ca kāyena **paṭisaṃvedeti**
@@ -249,6 +249,7 @@
 | dhārehi | | | |
 | bhikkhu | | | |
 | uddesaṃ | | | |
+| ca | | | |
 | vibhaṅgaṃ | | | |
 | |
 
@@ -282,7 +283,7 @@
 | sādhukaṃ | ind | adv | |
 | manasi | noun | masc.loc.sg | |
 | karohi | | | |
-| bhāsissāmi | fut | | |
+| bhāsissāmi | verb | fut | |
 | |
 
 25. [MN107](https://s.dhamma.gift/mn/mn107/index.html) (simpl)
@@ -330,7 +331,7 @@
 | |
 
 29. [SN41.3](https://s.dhamma.gift/sn/sn41/index.html#sn41.3)
-    gahapati, pucchasi — “… diṭṭhiyo loke uppajjanti…”
+    gahapati, pucchasi — "… diṭṭhiyo loke uppajjanti…"
 
 | | | | |
 | --- | --- | --- | --- |

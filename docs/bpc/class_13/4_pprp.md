@@ -27,7 +27,7 @@
 | pass pr | mucca**ti** / muñcīya**ti** | is freed; is released |
 | pass prp | mucca**nta** / mucca**māna** | being freed; being released |
 
-*[Additionally]*, in poetry, some passive verbs take different verbal endings, called the **attanopada** lit. “word for oneself”.
+*[Additionally]*, in poetry, some passive verbs take different verbal endings, called the **attanopada** (lit. “word for oneself”).
 
 All verbal endings that you have dealt with thus far have been **parassapada** “word for another”.
 

@@ -49,11 +49,11 @@
 | seyyathāpi | | | | |
 | bhikkhave | | | | |
 | ādittacelo | | | | |
-| āditto- | | | | |
+| āditta- | | | | |
 | -celo | | | | |
 | vā | | | | |
 | ādittasīso | | | | |
-| āditto- | | | | |
+| āditta- | | | | |
 | -sīso | | | | |
 | vā | | | | |
 | |
@@ -69,10 +69,10 @@
 | āraddhaṃ | | | | |
 | hoti | | | | |
 | vīriyaṃ | | | | |
-| asallīnaṃ, | | | | |
+| asallīnaṃ | | | | |
 | upaṭṭhitā | | | | |
 | sati | | | | |
-| asammuṭṭhā, | | | | |
+| asammuṭṭhā | | | | |
 | passaddho | | | | |
 | kāyo | | | | |
 | asāraddho | | | | |
@@ -173,10 +173,10 @@
 | rogato | | | | |
 | dakkhissanti | | | | |
 | bhayato | | | | |
-| dakkhissanti, | | | | |
+| dakkhissanti | | | | |
 | te | | | | |
 | taṇhaṃ | | | | |
-| pajahissanti. | | | | |
+| pajahissanti | | | | |
 | |
 
 12. [MN41](https://s.dhamma.gift/mn/mn41/index.html)

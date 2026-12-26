@@ -6,7 +6,7 @@
 | --- | --- |
 | pañcindriyāni | |
 | sattuttamo | |
-| suriyodayo | |
+| sūriyodaye | |
 | dhammānussati | |
 | tatrāhaṃ | |
 | yānimāni | |

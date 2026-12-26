@@ -12,7 +12,7 @@ This is the easiest type of compound, where two or more nouns, adjectives or adv
 
 **adverb + adverb:** punaṃ **ca** punaṃ **ca \>** punappunaṃ (again and again)
 
-There are two types of copulative compounds
+There are two types of copulative compounds.
 
 ## asamāhāra-dvanda-samāsa
 

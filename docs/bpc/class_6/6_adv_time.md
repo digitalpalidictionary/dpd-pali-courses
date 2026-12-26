@@ -9,7 +9,7 @@ They often come **first** in the sentence.
 | | |
 | --- | --- |
 | pubbe | before, previously |
-| āyatiṃ | in future |
+| āyatiṃ | in the future |
 | dāni | now |
 | idāni | now |
 | yadā | when, whenever |

@@ -5,11 +5,11 @@
 
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
-| jivhāya | n | f.instr.s | by the t | |
-| rasaṃ | n | nt.ac.s | flavour | |
+| jivhāya | noun | fem.instr.sg | by the t | |
+| rasaṃ | noun | masc.acc.sg | flavour | |
 | sāyitvā | verb | abs | having tasted | |
-| uppajjati | v | pr.3.s | arises | pad |
-| manāpaṃ | noun | nt.nom.sg | the agreable | |
+| uppajjati | verb | pr.3rd.sg | arises | √pad 3 ya (go, step) |
+| manāpaṃ | noun | nt.nom.sg | the agreeable | |
 | |
 
 2. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
@@ -18,14 +18,14 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he | |
-| tathāgataṃ | n | m.ac.s | T | |
-| pūjeti | v | pr.3.s | worships | |
-| paramāya | adj | | higest | |
-| pūjāya | n | f.instr.s / f.dat.s | with h / for h | |
+| tathāgataṃ | noun | masc.acc.sg | T | |
+| pūjeti | verb | pr.3rd.sg | worships | |
+| paramāya | adj | | highest | |
+| pūjāya | noun | fem.instr.sg / fem.dat.sg | with h / for h | |
 | |
 
 3. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
-   assosuṃ mallā, bhagavā **kusinārāyaṃ** parinibbuto
+   assosuṃ mallā, bhagavā **kusinārāyaṃ** parinibbuto'ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@
 | mallā | | | | (name) |
 | bhagavā | | | | |
 | kusinārāyaṃ | | | | (name) |
-| parinibbuto | pp | | | |
+| parinibbuto'ti | pp | | | |
 | |
 
 4. [AN8.53](https://s.dhamma.gift/an/an8/index.html#an8.53)
@@ -54,12 +54,12 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| bhikkhu | n | m,n,s | m | |
+| bhikkhu | noun | masc.nom.sg | m | |
 | seyyathāpi | ind | - | **just like; as if; imagine if** | |
-| passeyya | v | opt.3.s | could see | dis |
-| sarīraṃ | n | nt.ac.s | body (corps) | |
-| sivathikāya | n | f.l.s / f.d.s | on the **charnel ground** / to the | |
-| chaḍḍitaṃ | pp | nt.ac.s | thrown away | chadd |
+| passeyya | verb | opt.3rd.sg | could see | √dis 1 a (see) |
+| sarīraṃ | noun | nt.acc.sg | body (corpse) | |
+| sivathikāya | noun | fem.loc.sg / fem.dat.sg | on the **charnel ground** / to the | |
+| chaḍḍitaṃ | pp | nt.acc.sg | thrown away | √chaḍḍ 8 \*e (discard, abandon) |
 | |
 
 6. [MN14](https://s.dhamma.gift/mn/mn14/index.html)
@@ -68,11 +68,11 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | kin'ti | ind | interr | **how then?; what then?; in what way?** | |
-| me | pn | 1.gen.s | mine, my | |
-| bhoge | n | m.ac.pl | **riches** | |
+| me | pron | 1st.gen.sg | mine, my | |
+| bhoge | noun | masc.acc.pl | **riches** | |
 | na | ind | neg | not | |
-| corā | n | m.n,pl | **thieves** | |
-| hareyyuṃ | v | opt.3.pl | they could steal | har 1 a |
+| corā | noun | masc.nom.pl | **thieves** | |
+| hareyyuṃ | verb | opt.3rd.pl | they could steal | √har 1 a (carry) |
 | |
 
 7. [AN7.61](https://s.dhamma.gift/an/an7/index.html#an7.61)
@@ -124,7 +124,9 @@
 | haneyyuṃ | | | | |
 | vā | | | | |
 | bandheyyuṃ | | | | |
+| vā | | | | |
 | pabbājeyyuṃ | | | | |
+| vā | | | | |
 | |
 
 11. [DN10](https://s.dhamma.gift/dn/dn10/index.html)

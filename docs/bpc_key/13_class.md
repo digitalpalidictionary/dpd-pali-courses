@@ -15,9 +15,9 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | samaṃ | ind | adv | evenly | |
-| uddharati | verb | pr.3rd.sg | he lifts, holds up | √dhar 1 a (hold, carry, endure) |
+| uddharati | verb | pr.3rd.sg | he lifts; holds up | √dhar 1 a (hold, carry, endure) |
 
-**He lifts [his foot] up evenly**
+**He lifts [his foot] up evenly.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@
 | sabbāvantehi | adj | nt.instr.pl | with entire | |
 | pādatalehi | noun | nt.instr.pl | with the soles of the feet | |
 | bhūmiṃ | noun | fem.acc.sg | the earth | √bhū 1 a (be, become) |
-| phusati | verb | pr.3rd.sg | he touches, contacts | √phus 1 a (touch) |
+| phusati | verb | pr.3rd.sg | he touches; contacts | √phus 1 a (touch) |
 
 **He touches the earth evenly with the entire soles of [his] feet.**
 
@@ -34,7 +34,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| kiṃ nu kho | idiom | ind+interr+ind | Why on earth? How indeed? | |
+| kiṃ nu kho | idiom | ind+interr+ind | why on earth? how indeed? | |
 | ahaṃ | pron | 1st.nom.sg | I | |
 | sīghaṃ | ind | adv | quickly | |
 | gacchāmi | verb | pr.1st.sg | I go | √gam 1 a (go) |
@@ -68,7 +68,7 @@
 | imāhi | pron | fem.instr.pl | with these | |
 | gāthāhi | noun | fem.instr.pl | with verses, stanzas | √gā 3 ya (sing) |
 | abhiṇhaṃ | ind | adv | frequently | |
-| ovadatī'ti | verb | pr.3rd.sg | advises, admonishes | √vad 1 a (say, speak) |
+| ovadatī'ti | verb | pr.3rd.sg | advises; admonishes | √vad 1 a (say, speak) |
 
 **The Blessed One frequently advises Venerable Rāhula with these verses.**
 
@@ -93,7 +93,7 @@
 | vā | ind | conj | or | |
 | ahesun'ti | verb | aor.3rd.pl | they were, existed | √hū 1 a (be) |
 
-**"May these beings be killed, be tied up, be chopped up, perish, may they cease to exist!"**
+**"May these beings be killed, or tied up, or chopped up, or perish, or may they not exist!"**
 
 5. [SN22.79](https://s.dhamma.gift/sn/sn22/index.html#sn22.79)
    ahaṃ kho eta'r'ahi rūpena khajjāmi. atītam'p'āhaṃ addhānaṃ evam'eva rūpena khajjiṃ
@@ -118,7 +118,7 @@
 | rūpena | noun | nt.instr.sg | by matter | √rūp 8 \*e (form, produce) |
 | khajjiṃ | verb.pass | aor.1st.sg | I was eaten | √khād 1 ya (chew) |
 
-**In the past time, I was also eaten by matter in the same way.**
+**In the past, I was also eaten by matter in the same way.**
 
 6. [AN4.186](https://s.dhamma.gift/an/an4/index.html#an4.186)
    kena nu kho, bhante, loko nīyati, kena loko parikassati
@@ -182,7 +182,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| passaddhakāyassa | adj | masc.dat.sg | for one of a relaxed body | |
+| passaddhakāyassa | adj | masc.dat.sg | for one with a relaxed body | |
 | sukhino | adj | masc.dat.sg | at ease; comfortable | √sukh 1 a (please, be comfortable) |
 | cittaṃ | noun | nt.nom.sg | mind | √cit 8 \*e (think, intend) |
 | samādhiyati | verb.pass | pr.3rd.sg | becomes composed | √dhā 1 ya (place, support) |
@@ -211,10 +211,10 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| ko | pron | masc.nom.sg, interr | who, what | |
+| ko | pron | masc.nom.sg, interr | who; what | |
 | pana | ind | conj | but, moreover | |
 | vādo | noun | masc.nom.sg | saying; mentioning | √vad 1 a (say, speak) |
-| bhiyyo'ti | ind | adv | more" | |
+| bhiyyo'ti | ind | adv | more | |
 
 **What to say of more [times],"**
 
@@ -248,12 +248,12 @@
 | pana | ind | conj | so | |
 | veyyākaraṇasmiṃ | noun | nt.loc.sg (loc abs) | when answer; detailed exposition | |
 | bhaññamāne | prp.pass | nt.loc.sg (loc abs) | when being spoken | √bhaṇ 1 ya (talk, speak) |
-| pañcavaggiyānaṃ | adj | masc.gen.pl | of belonging to a group of five | |
+| pañcavaggiyānaṃ | adj | masc.gen.pl | of those belonging to a group of five | |
 | bhikkhūnaṃ | noun | masc.gen.pl | of monks | √bhikkh 1 a (beg) |
-| anupādāya | verb | abs | not grasping onto; detaching from | √ādā 3 ya (take, seize) |
+| anupādāya | verb | ger | not grasping onto; detaching from | √ādā 3 ya (take, seize) |
 | āsavehi | noun | masc.abl.pl | from effluents | √su 1 a (flow) |
 | cittāni | noun | nt.nom.pl | minds | √cit 8 \*e (think, intend) |
-| vimucciṃsū'ti | verb.pass | aor.3rd.pl | freed" | √muc 2 ya (release, free) |
+| vimucciṃsū'ti | verb.pass | aor.3rd.pl | freed | √muc 2 ya (release, free) |
 
 **"And so, while this detailed exposition was being spoken, the minds of the group of five monks, by not grasping, were freed from effluents."**
 
@@ -315,7 +315,7 @@
 | diṭṭhigataṃ | noun | nt.acc.sg | belief; view, misconception | |
 | thāmasā | ind | adv | obstinately; stubbornly | √ṭhā 1 a (stand) |
 | parāmāsā | ind | adv | clinging (lit. with attachment) | √mas 1 a (touch, rub) |
-| abhinivissa | verb | abs (+acc) | attaching; adhering | √vis 1 a (enter) |
+| abhinivissa | verb | ger (+acc) | attaching; adhering | √vis 1 a (enter) |
 | voharati | verb | pr.3rd.sg | he speaks; gives expression | √har 1 a (carry) |
 
 **Similarly, a monk being cross-questioned, interrogated, admonished by those monks, speaks adhering to that very wrong view, obstinately and with attachment.**
@@ -352,7 +352,7 @@
 | --- | --- | --- | --- | --- |
 | tassa | pron | masc.gen.sg | his (lit. of him) | |
 | kho | ind | emph | indeed (not translated) | |
-| pāpakā | adj | masc.nom.pl | bad, wicked | |
+| pāpakā | adj | masc.nom.pl | bad; wicked | |
 | samācārā | noun | masc.nom.pl | conduct(s); behaviour(s); activities | √car 1 a (act, behave) |
 | dissanti | verb.pass | pr.3rd.pl | are seen | √dis 1 ya (see) |
 | c'eva | ind | ind+emph | as well as | |
@@ -377,9 +377,9 @@
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | na | ind | neg | not | |
-| munī | noun | masc.nom.sg (metrical) | sage, monk | √mun 5 nā (think, know) |
+| munī[^10] | noun | masc.nom.sg | sage; monk | √mun 5 nā (think, know) |
 | gāmaṃ | noun | masc.acc.sg | village | |
-| āgamma | verb | abs (+acc) | coming, arriving | √gam 1 a (go) |
+| āgamma | verb | ger (+acc) | coming; arriving | √gam 1 a (go) |
 | kulesu | noun | nt.loc.pl | among households | √kul 1 a (be close) |
 | sahasā | ind | adv | rashly; in haste | |
 | care | verb | opt.3rd.sg | he should walk | √car 1 a (move, walk) |
@@ -392,7 +392,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | jahanti | verb | pr.3rd.pl | they give up | √hā 1 a (abandon) |
-| purimaṃ | adj | nt.acc.sg | former, previous, old | |
+| purimaṃ | adj | nt.acc.sg | former; previous; old | |
 | nāmaṃ | noun | nt.acc.sg | name | |
 | buddhaputtā'ti | noun | masc.nom.pl | sons of the Buddha | |
 | ñāyanti | verb.pass | pr.3rd.pl | they are known as | √ñā 5 ya (know) |
@@ -410,11 +410,11 @@
 | mettaṃ | noun | fem.acc.sg | goodwill (towards); friendliness (to); benevolence (for) | √mitt 1 a (be friendly) |
 | ca | ind | conj | and | |
 | sabbalokasmiṃ | noun | masc.loc.sg | in the entire world | |
-| mānasaṃ | noun | nt.acc.sg | mind/heart | √man 3 ya (think) |
+| mānasaṃ | noun | nt.acc.sg | mind; heart | √man 3 ya (think) |
 | bhāvaye | verb | opt.3rd.sg | should cultivate | √bhū 1 \*aya (be, become) |
 | aparimāṇaṃ | adj | nt.acc.sg | measureless; boundless | √mā 5 nā (measure) |
 
-**And one should cultivate goodwill for the entire world, a measureless mind.**
+**And one should cultivate goodwill for the entire world, a measureless mind,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -451,13 +451,13 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| bhūtā | pp | masc.nom.pl | have been born, have become | √bhū 1 a (be, become) |
+| bhūtā | pp | masc.nom.pl | have been born; have become | √bhū 1 a (be, become) |
 | vā | ind | conj | or | |
 | sambhavaṃ | noun | masc.acc.sg | birth | √bhū 1 a (be, become) |
 | esī | adj | masc.nom.pl | who are seeking | |
 | vā | ind | conj | or | |
 
-**[Those] [who] have been born or [those] seeking birth.**
+**[Those who] have been born or [those] seeking birth.**
 
 5. [KHP7](https://s.dhamma.gift/kn/kp/index.html#kp7)
    ayaṃ ca kho dakkhiṇā dinnā,
@@ -500,7 +500,7 @@
 | iccetaṃ | ind | ind+pron | that is (lit. thus this) | |
 | kusalaṃ | noun | nt.nom.sg | good | |
 
-**[If after] [a monk] standing silently for the sake of [it] four times, five times, six times at the most, he should get that robe cloth produced, that is good.**
+**[If], standing silently for the sake of [it] four times, five times, six times at the most, [a monk] should get that robe cloth produced, that is good.**
 
 7. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (simpl)
    aññathā lokanāthamhi,
@@ -526,7 +526,7 @@
 | dāni | ind | adv | now | |
 | dissati | verb.pass | pr.3rd.sg | is seen; is observed | √dis 1 ya (see) |
 
-**Conduct of the monks was different; now [it] is seen [to be] otherwise.**
+**The conduct of the monks was different; now [it] is seen [to be] otherwise.**
 
 8. [DHP265](https://s.dhamma.gift/kn/dhp/index.html#dhp256)
    yo ca sameti pāpāni,
@@ -572,7 +572,7 @@
 | sallaviddhānaṃ | adj | masc.dat.pl | for those pierced by an arrow | |
 | ruppataṃ | prp | masc.dat.pl | for those being hurt | √rup 3 ya (be broken apart, hurt) |
 
-**Arouse yourselves, sit up! What benefit [is there] for you by sleeping. What indeed is sleep for the afflicted, for those being hurt, pierced by an arrow.**
+**Arouse yourselves, sit up! What benefit [is there] for you by sleeping? What indeed is sleep for the afflicted, for those being hurt, pierced by an arrow?**
 
 10. [AN9.11](https://s.dhamma.gift/an/an9/index.html#an9.11)
     taggha taṃ, bhikkhu, accayo accagamā yathābālaṃ yathāmūḷhaṃ yathāakusalaṃ, yo tvaṃ sāriputtaṃ asatā tucchā musā abhūtena abbhācikkhi
@@ -583,7 +583,7 @@
 | taṃ | pron | 2nd.acc.sg | you | |
 | bhikkhu | noun | masc.voc.sg | o monk | √bhikkh 1 a (beg) |
 | accayo | noun | masc.nom.sg | fault; offence | √i 1 a (come, go) |
-| accagamā | verb | imperf.3rd.sg | overcame; conquered (idiom: a fault overcame you - i.e. you are at fault) | √gam 1 a (go) |
+| accagamā | verb | imperf.3rd.sg | overcame; conquered (idiom: a fault overcame you, i.e. you are at fault) | √gam 1 a (go) |
 | yathābālaṃ | ind | adv | so foolishly | |
 | yathāmūḷhaṃ | ind | adv | so misguidedly | |
 | yathāakusalaṃ | ind | adv | so unskilfully | |
@@ -626,7 +626,7 @@
 **The one who is at peace sleeps comfortably, having left behind victory and defeat.**
 
 12. [UD10](https://s.dhamma.gift/kn/ud/index.html#ud1.10)
-    tato tvaṃ, bāhiya, na tena; yato tvaṃ, bāhiya, na tena, tato tvaṃ, bāhiya, na tattha; yato tvaṃ, bāhiya, na tattha, tato tvaṃ, bāhiya, n'eva idha na huraṃ na ubhayam'antarena. es'ev'anto dukkhassā"ti.
+    tato tvaṃ, bāhiya, na tena; yato tvaṃ, bāhiya, na tena, tato tvaṃ, bāhiya, na tattha; yato tvaṃ, bāhiya, na tattha, tato tvaṃ, bāhiya, n'eva idha na huraṃ na ubhayam'antarena. es'ev'anto dukkhassā'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -675,8 +675,10 @@
 | na | ind | neg | not; nor | |
 | ubhayam'antarena | ind | adv | in-between the two | |
 | es'ev'anto | sandhi | pron+ind+masc (+gen) | just this is the end | |
-| dukkhassā"ti | noun | nt.gen.sg | of suffering" | √dukkh 1 a (be painful) |
+| dukkhassā'ti | noun | nt.gen.sg | of suffering | √dukkh 1 a (be painful) |
 
 **Therefore, you, Bāhiya, [are] neither here, nor in another world, nor in-between the two; just this is the end of suffering."**
 
-[^9]: Originally chakkhattuparamaṃ
+[^10]: The final i is lengthened for the metre.
+
+[^9]: Originally chakkhattuparamaṃ.

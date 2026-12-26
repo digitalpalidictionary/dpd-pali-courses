@@ -17,15 +17,15 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| vivicca | v | ger | separating / having separated | vic |
-| kāmehi | n | m.abl.pl | from sense desires | |
-| vivicca | v | ger | separating / having separated | vic |
-| akusalehi | adj | m.abl.pl | unwholesome | |
-| dhammehi | n | m.abl.pl | sates | |
+| vivicca | verb | ger | separating / having separated | vic |
+| kāmehi | noun | masc.abl.pl | from sense desires | |
+| vivicca | verb | ger | separating / having separated | vic |
+| akusalehi | adj | masc.abl.pl | unwholesome | |
+| dhammehi | noun | masc.abl.pl | states | |
 | paṭhamaṃ | ordin | nt.acc.sg | first | |
-| jhānaṃ | n | nt.acc.sg | stage of meditation | |
-| upasampajja | v | ger | arriving / having arrived | pad |
-| viharati | v | pr.3.s | he lives | har |
+| jhānaṃ | noun | nt.acc.sg | stage of meditation | |
+| upasampajja | verb | ger | arriving / having arrived | pad |
+| viharati | verb | pr.3rd.sg | he lives | har |
 | |
 
 3. [UD45](https://s.dhamma.gift/kn/ud/index.html#ud5.5)
@@ -107,7 +107,7 @@
 | pattaṃ | | | | |
 | gahetvā | | | | |
 | ākāse | | | | |
-| khipi. | | | | |
+| khipi | | | | |
 | patto | | | | |
 | ākāse | | | | |
 | aṭṭhāsi | | | | |
@@ -118,19 +118,19 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| dhammesu | n | m.loc.pl | in the D | |
-| dhammānupassī | adj | m.n.s | one who sees the D | |
-| viharati | v | pr.3.s | he dwelles | |
-| ātāpī | adj | m.n.s | ardent | |
-| sampajāno | adj | m.n.s | fully comprehading | |
-| satimā | adj | m.n.s | m | |
-| vineyya | v | ger | removing / having removed | nii |
-| loke | n | [m.ac.pl](http://m.ac.pl) / m.l.s | worlds / in the world | |
-| abhijjhādomanassaṃ | n | m.ac.s | **craving and displeasure** | |
+| dhammesu | noun | masc.loc.pl | in the D | |
+| dhammānupassī | adj | masc.nom.sg | one who sees the D | |
+| viharati | verb | pr.3rd.sg | he dwells | |
+| ātāpī | adj | masc.nom.sg | ardent | |
+| sampajāno | adj | masc.nom.sg | fully comprehending | |
+| satimā | adj | masc.nom.sg | m | |
+| vineyya | verb | ger | removing / having removed | nii |
+| loke | n | masc.loc.sg | worlds / in the world | |
+| abhijjhādomanassaṃ | noun | masc.acc.sg | **craving and displeasure** | |
 | |
 
 9. [UD45](https://s.dhamma.gift/kn/ud/index.html#ud5.5)
-   āyasmā ānando **uṭṭhāya** āsanā ekaṃsaṃ uttarāsaṅgaṃ **karitvā** yena bhagavā tenañjaliṃ **paṇāmetvā** bhagavantaṃ etadavoca.
+   āyasmā ānando **uṭṭhāya** āsanā ekaṃsaṃ uttarāsaṅgaṃ **karitvā** yena bhagavā ten'añjaliṃ **paṇāmetvā** bhagavantaṃ etad'avoca.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -196,7 +196,8 @@
 | brāhmaṇo | | | | |
 | yena | | | | |
 | bhagavā | | | | |
-| ten'upasaṅkami | | | | |
+| tena | | | | |
+| upasaṅkami | | | | |
 | upasaṅkamitvā | | | | |
 | bhagavatā | | | | |
 | saddhiṃ | | | | |
@@ -627,7 +628,7 @@
 | paṭibaddhamano | adj | | | |
 | eva | ind | emph | | |
 | tāva | ind | adv | | |
-| so | pton | masc.nom.sg | | |
+| so | pron | masc.nom.sg | | |
 | vaccho | | | | |
 | khīrapako | adj | | | |
 | va | ind | adv | like; like as; as if | |

@@ -22,7 +22,7 @@ core + ti \> coreti (he steals)
 
 coraya + ti \> corayati (he steals)
 
-[^11]: We use symbol **\*** or traditionally **ṇa** (sign for strengthening)
+[^11]: We use the symbol **\*** or, traditionally, **ṇa** (the sign for strengthening).
 
 1.  √mant (counsel, invite) + \*e \> mante
 

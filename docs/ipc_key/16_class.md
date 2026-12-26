@@ -1,6 +1,6 @@
 # Class 16 Key to Exercises
 
-**Dis-join the sandhis**
+**Disjoin the sandhis**
 
 | | |
 | --- | --- |
@@ -71,14 +71,14 @@
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | bhikkhuno | noun | masc.dat.sg | for a monk | √bhikkh 1 a (beg) |
 | mettaṃ | adj | nt.nom.sg | friendly; benevolent; kind | √mitt 1 a (be friendly) |
-| kāyakammaṃ | noun | nt.nom.sg | bodily action; physical action | kammadhāraya |
-| kāya-[^1] | noun | masc | body | √ci 5 nā (gather, accumulate) |
+| kāyakammaṃ | noun | nt.nom.sg | bodily action; physical action | tatiyā tappurisa |
+| kāyena-[^1] | noun | masc.instr.sg | by body | √ci 5 nā (gather, accumulate) |
 | -kammaṃ | noun | nt.nom.sg | action | |
 | paccupaṭṭhitaṃ | pp | nt.nom.sg | established; in place | √ṭhā 1 a (stand) |
 | hoti | verb | pr.3rd.sg | there is | √hū 1 a (be) |
 | sabrahmacārīsu | noun | masc.loc.pl | in regard to fellow monks; in regard to spiritual companions | kammadhāraya |
 | sa- | prefix | | with | |
-| -brahma- | adj | masc | holy | √brah 1 a (increase) |
+| -brahma- | adj | | holy | √brah 1 a (increase) |
 | -cārīsu | adj | masc.loc.pl | in regard to those living | √car 1 a (act, behave) |
 | āvi | ind | adv | openly | |
 | c'eva | sandhi | | and even | |
@@ -100,7 +100,7 @@
 | yassa- | pron | masc.gen.sg | of which | |
 | -atthāya | noun | masc.dat.sg | for the purpose | √ar 1 a (move, attain) |
 | kulaputtā | noun | masc.nom.pl | sons of respectable families | chaṭṭhī tappurisa |
-| kulassa- | noun | masc.gen.sg | of respectable family | √kul 1 a (be close) |
+| kulassa- | noun | nt.gen.sg | of respectable family | √kul 1 a (be close) |
 | -puttā | noun | masc.nom.pl | sons | |
 | samma'd'eva[^2] | sandhi | | thoroughly | |
 | sammā- | ind | adv | rightly; properly | |
@@ -109,11 +109,11 @@
 | anagāriyaṃ | noun | nt.acc.sg | to homelessness | |
 | pabbajanti | verb | pr.3rd.pl | they go forth | √vaj 1 a (go on) |
 | tad'anuttaraṃ | sandhi | | that unsurpassed | |
-| tad- | pron | nt.acc.sg | that | |
+| taṃ- | pron | nt.acc.sg | that | |
 | -anuttaraṃ | adj | nt.acc.sg | unsurpassed | |
 | brahmacariyapariyosānaṃ | noun | nt.acc.sg | perfection of the holy life | chaṭṭhī tappurisa |
 | brahmacariyassa- | noun | nt.gen.sg | of the holy life | kammadhāraya |
-| brahma--[^3] | adj | masc | holy | √brah 1 a (increase) |
+| brahma--[^3] | adj | | holy | √brah 1 a (increase) |
 | --cariyassa | noun | nt.gen.sg | of the way of life | √car 1 a (act, behave) |
 | -pariyosānaṃ | noun | nt.acc.sg | culmination | √sā 1 a (complete, accomplish) |
 | diṭṭh'eva | sandhi | | even in what is seen | |
@@ -174,7 +174,7 @@
 | -daṇḍakena | noun | masc.instr.sg | with handle | |
 | ce'pi | sandhi | | even if | |
 | ce- | ind | cond | if | |
-| -api | ind | ind | just; even | |
+| -api | ind | emph | just; even | |
 | kakacena | noun | masc.instr.sg | with a saw | |
 | corā | noun | masc.nom.pl | thieves | √cur 8 \*e (steal) |
 | ocarakā | adj | masc.nom.pl | mean; rough | √car 1 a (act, behave) |
@@ -184,7 +184,7 @@
 | okanteyyuṃ | verb | opt.3rd.pl | should cut off | √kat 2 ṃa (cut) |
 | tatrā'pi | sandhi | | even in that case; even then | |
 | tatra- | ind | adv | there; in that case | |
-| -api | ind | ind | even | |
+| -api | ind | emph | even | |
 | yo | pron | masc.nom.sg | who | |
 | mano | noun | masc.acc.sg | mind | √man 3 ya (think) |
 | padūseyya | verb | opt.3rd.sg | would corrupt; would cause to [be] corrupt | √dus 3 \*e (be angry, be corrupt) |
@@ -210,7 +210,7 @@
 | dukkhaṃ | adj | nt.nom.sg | uncomfortable; unpleasant; unsatisfactory | √dukkh 1 a (be painful) |
 | vipariṇāmadhammaṃ | adj | nt.nom.sg | of changing nature | kammadhāraya > bahubbīhi |
 | vipariṇāma- | noun | masc | change; alteration | √nam 1 a (bend) |
-| -dhammaṃ | noun | nt.nom.sg | nature | √dhar 1 a (hold, carry, endure) |
+| -dhamma | noun | | nature | √dhar 1 a (hold, carry, endure) |
 | kallaṃ | ind | impers (+inf) | is it suitable | √kal 8 a (accomplish) |
 | nu | ind | interr | ? | |
 | taṃ | pron | nt.acc.sg | that | |
@@ -278,8 +278,8 @@
 | pahīno | pp | masc.nom.sg | abandoned; eliminated; removed | √hā 1 a (abandon) |
 | hoti | verb | pr.3rd.sg | it is | √hū 1 a (be) |
 | ucchinnamūlo | adj | masc.nom.sg | cut off at the root; eradicated at the source | kammadhāraya > bahubbīhi |
-| ucchinna- | pp | masc | has been cut off | √chid 2 ṃa (cut, divide) |
-| -mūlo | noun | masc.nom.sg | the root | √mūl 1 a (support) |
+| ucchinna- | pp | | has been cut off | √chid 2 ṃa (cut, divide) |
+| -mūla | noun | | the root | √mūl 1 a (support) |
 | tāl'āvatthukato | adj | masc.nom.sg | uprooted like a palm tree (lit. made without a base [like] a palm tree) | kammadhāraya > bahubbīhi |
 | tāla- | noun | masc | palm tree | √tal 8 \*e (support, rest on) |
 | -avatthukato | adj | masc.nom.sg | uprooted | kammadhāraya |
@@ -346,9 +346,10 @@
 | n'etaṃ | sandhi | | this is not | |
 | na- | ind | neg | not | |
 | -etaṃ | pron | nt.nom.sg | this | |
-| satthusāsanan'ti | sandhi | | teacher's instruction | alutta chaṭṭhī tappurisa |
-| satthu- | noun | masc.gen.sg | of the teacher | |
-| -sāsanaṃ- | noun | nt.nom.sg | message; instruction | √sās 1 a (order, instruct) |
+| satthusāsanan'ti | sandhi | | teacher's instruction" | |
+| satthusāsanaṃ- | noun | nt.nom.sg | the teacher's instruction | alutta chaṭṭhī tappurisa |
+| satthu-- | noun | masc.gen.sg | of the teacher | |
+| --sāsanaṃ | noun | nt.nom.sg | message; instruction | √sās 1 a (order, instruct) |
 | -iti | ind | quotation mark | "" | |
 
 **This is not the teaching, this is not the discipline, this is not the teacher's instruction.**
@@ -393,7 +394,7 @@
 | dukkhassa | noun | nt.gen.sg | of suffering | √dukkh 1 a (be painful) |
 | antakiriyaṃ | noun | fem.acc.sg | ending; relief | dutiyā tappurisa |
 | antaṃ- | noun | masc.acc.sg | end | |
-| -kiriyā | noun | fem | act; action | √kar 7 o (do, make) |
+| -kiriyaṃ | noun | fem.acc.sg | act; action | √kar 7 o (do, make) |
 | vadāmi | verb | pr.1st.sg | I say | √vad 1 a (say, speak) |
 
 **But I do not say, friend, that there is an ending of suffering without having reached the end of the world.**
@@ -548,12 +549,12 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| ekajaṃ | adj | masc.acc.sg | once born (from mother) | kammadhāraya |
-| eka- | adj | | once | |
+| ekajaṃ | adj | masc.acc.sg | once born (from mother) | digu |
+| eka- | card | | once | |
 | -jaṃ | adj | masc.acc.sg | born | √jan 3 ya (be born, produce) |
 | vā | ind | | or | |
-| dvijaṃ | adj | masc.acc.sg | twice born (from eggs) | kammadhāraya |
-| dvi- | adj | | twice | |
+| dvijaṃ | adj | masc.acc.sg | twice born (from eggs) | digu |
+| dvi- | card | | twice | |
 | -jaṃ | adj | masc.acc.sg | born | √jan 3 ya (be born, produce) |
 | vā'pi | sandhi | | or even | |
 | vā- | ind | | or | |
@@ -596,12 +597,12 @@
 | paṭivinodetvā | verb | abs | having got rid of | √nud 1 \*e (drive out, reject) |
 | evaṃ | ind | adv | thus; like this; in this way | |
 | imaṃ | pron | nt.acc.sg | this | |
-| rattindivaṃ[^7] | noun | nt.acc.sg | night and day | |
+| rattindivaṃ[^7] | noun | nt.acc.sg | night and day | dvanda |
 | vītināmeyyan'ti | sandhi | | I could spend" | |
 | vītināmeyyaṃ- | verb | opt.reflx.1st.sg | I could spend | √nam 1 \*e (bend) |
 | -iti | ind | quotation mark | "" | |
 
-**What if I were to eat this alms-food, get rid of hunger and weakness, and spend this night and day in this way.**
+**What if I were to eat this alms-food, get rid of hunger and weakness, and spend this night and day in this way?**
 
 [^7]: ratti + [n] + diva.
 
@@ -617,7 +618,7 @@
 | ty'āhaṃ | sandhi | | I (to) you | |
 | te- | pron | 2nd.gen.sg | of you; your | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
-| brāhmaṇa | noun | masc.voc.sg | Brahmin | √brah 1 a (increase) |
+| brāhmaṇa | noun | masc.voc.sg | brahmin | √brah 1 a (increase) |
 | anumodāmi | verb | pr.1st.sg | I applaud; I approve (of); am pleased (with) | √mud 1 \*a (be soft, be happy) |
 | na | ind | neg | nor | |
 | paṭikkosāmi | verb | pr.1st.sg | I reject; I disapprove | √kus 1 \*a (call, insult) |
@@ -703,7 +704,7 @@
 | --aṅgehi | noun | nt.instr.pl | with components | √añj 8 \*e (distinguish) |
 | -samannāgataṃ | adj | nt.acc.sg | endowed with; possessing | √gam 1 a (go) |
 | brahmacariyaṃ | noun | nt.acc.sg | the holy life; spiritual path | kammadhāraya |
-| brahma- | adj | masc | the holy | √brah 1 a (increase) |
+| brahma- | adj | | the holy | √brah 1 a (increase) |
 | -cariyaṃ | noun | nt.acc.sg | life | √car 1 a (act, behave) |
 | caritā | agent noun | masc.nom.sg | who performs; practitioner (of) | √car 1 a (act, behave) |
 | tapassī | agent noun | masc.nom.sg | an ascetic | √tap 1 a (burn, radiate heat) |
@@ -712,7 +713,7 @@
 | -idaṃ | pron | nt.nom.sg | this; that | |
 | homi | verb | pr.1st.sg | I am (here: was) | √hū 1 a (be) |
 | paramatapassī | adj | masc.nom.sg | supremely ascetic | kammadhāraya |
-| parama- | adj | masc | ultimate; superior | |
+| parama- | adj | | ultimate; superior | |
 | -tapassī | agent noun | masc.nom.sg | ascetic one | √tap 1 a (burn, radiate heat) |
 
 **And certainly, Sāriputta, I recall [that] I [was] an ascetic, one who practised the spiritual path endowed with four components. Truly, I was that, a supreme ascetic.**
@@ -747,12 +748,12 @@
 | evaṃ- | ind | adv | thus | |
 | -api | ind | | even | |
 | taṇh'ānusaye | noun | masc.loc.sg (loc abs) | when underlying tendency of craving | catutthī tappurisa |
-| taṇhā- | noun | fem | craving | √tas 6 ṇhā (thirst) |
+| taṇhāya- | noun | fem.dat.sg | to craving | √tas 6 ṇhā (thirst) |
 | -anusaye | noun | masc.loc.sg | underlying tendency | √sī 1 a (lie, sleep) |
 | anūhate | pp | masc.loc.sg | when not destroyed; not uprooted | √han 1 a (strike, kill) |
 | na- | prefix | neg | not | |
 | -ūhate | pp | masc.loc.sg | removed; taken away | √han 1 a (strike, kill) |
-| nibbattati | verb | pr.3rd.sg / (i > ī) | re-arises; re-appears; regrows; is reborn | √vatt 1 a (be, proceed) |
+| nibbattatī[^11] | verb | pr.3rd.sg | re-arises; re-appears; regrows; is reborn | √vatt 1 a (be, proceed) |
 | dukkham'idaṃ | sandhi | | this suffering | |
 | dukkhaṃ- | noun | nt.nom.sg | suffering | √dukkh 1 a (be painful) |
 | -idaṃ | pron | nt.nom.sg | this | |
@@ -763,6 +764,8 @@
 **Just as when a root is free from danger and strong, even if the tree is cut down, it grows again; similarly, when the underlying tendency of craving is not uprooted, suffering arises again and again.**
 
 [^9]: puna + [r] + eva.
+
+[^11]: nibbattatī = nibbattati, i lengthened for the metre.
 
 4. [VIN PAT SA 6](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4)
    saññācikāya pana bhikkhunā kuṭiṃ kārayamānena, assāmikaṃ att'uddesaṃ, pamāṇikā kāretabbā. tatr'idaṃ pamāṇaṃ: dīghaso dvādasa vidatthiyo sugatavidatthiyā, tiriyaṃ satt'antarā.
@@ -799,7 +802,7 @@
 | -dasa [ca] | card | x.nom.pl | ten [and] | |
 | vidatthiyo | noun | fem.nom.pl | spans | |
 | sugatavidatthiyā | noun | fem.gen.sg | of the standard span; well-gone span | kammadhāraya |
-| sugata- | adj | masc | standard; commonly accepted; lit. well-gone | √gam 1 a (go) |
+| sugata- | adj | | standard; commonly accepted; lit. well-gone | √gam 1 a (go) |
 | -vidatthiyā | noun | fem.gen.sg | of the span | |
 | tiriyaṃ | ind | adv | across | √tir 1 a (cross) |
 | satt'antarā | sandhi | | seven inside | |
@@ -847,7 +850,7 @@
 | --- | --- | --- | --- | --- |
 | atha | ind | | and so | |
 | kiñ'carahi | sandhi | | what then? how is it? how then? | |
-| kiṃ- | pron | nt.nom.sg (interr) | what? | |
+| kiṃ- | pron | nt.nom.sg, interr | what? | |
 | -carahi | ind | | then | |
 | ty'āyaṃ | sandhi | | this by you | |
 | te- | pron | 2nd.instr.sg | by you | |
@@ -861,7 +864,7 @@
 | eka- | card | masc | one | |
 | -aṃso | noun | masc.nom.sg | part | √aṃs 8 \*e (divide, distribute) |
 | gahito | pp | masc.nom.sg | taken; lit. grasped | √gah 6 ṇhā (grasp) |
-| sīhanādo | noun | masc.nom.sg | a lion's roar | |
+| sīhanādo | noun | masc.nom.sg | a lion's roar | chaṭṭhī tappurisa |
 | sīhassa- | noun | masc.gen.sg | of a lion | |
 | -nādo | noun | masc.nom.sg | a roar | √nad 1 a (roar) |
 | nadito | pp | masc.nom.sg | roared, made a noise | √nad 1 a (roar) |
@@ -878,21 +881,21 @@
 | -eva- | ind | | just | |
 | -anto | noun | masc.nom.sg | the end | |
 | rāgānusayānaṃ | noun | masc.gen.pl | of the underlying tendencies to passion | catutthī tappurisa |
-| rāgassa- | noun | masc.gen.sg | of desire, passion, lust | √raj 3 ya (desire) |
+| rāgassa- | noun | masc.dat.sg | to desire; passion; lust | √raj 3 ya (desire) |
 | -anusayānaṃ | noun | masc.gen.pl | of underlying tendencies | √sī 1 a (lie, sleep) |
 | es'ev'anto | sandhi | | just this is the end | |
 | eso- | pron | masc.nom.sg | this | |
 | -eva- | ind | | just | |
 | -anto | noun | masc.nom.sg | end | |
 | paṭighānusayānaṃ | noun | masc.gen.pl | of the underlying tendencies to aversion | catutthī tappurisa |
-| paṭighassa- | noun | masc.gen.sg | of anger; aversion | √ghaṭ 8 \*e (strike, kill) |
+| paṭighassa- | noun | masc.dat.sg | to anger; aversion | √ghaṭ 8 \*e (strike, kill) |
 | -anusayānaṃ | noun | masc.gen.pl | of underlying tendencies | √sī 1 a (lie, sleep) |
 | es'ev'anto | sandhi | | just this is the end | |
 | eso- | pron | masc.nom.sg | this | |
 | -eva- | ind | | just | |
 | -anto | noun | masc.nom.sg | end | |
 | diṭṭhānusayānaṃ | noun | masc.gen.pl | of the underlying tendencies to view | catutthī tappurisa |
-| diṭṭhiyā- | noun | fem.gen.sg | of view, belief, dogma | √dis 1 a (see) |
+| diṭṭhiyā- | noun | fem.dat.sg | to view; belief; dogma | √dis 1 a (see) |
 | -anusayānaṃ | noun | masc.gen.pl | of underlying tendencies | √sī 1 a (lie, sleep) |
 
 **Just this is the end of the underlying tendencies to passion, just this is the end of the underlying tendencies to aversion, just this is the end of the underlying tendencies to view.**
@@ -905,7 +908,7 @@
 | disvāna | verb | abs | having seen | √dis 1 a (see) |
 | bhagavantaṃ | noun | masc.acc.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | etad'avoca | sandhi | | he said this | |
-| etad- | pron | nt.acc.sg | this | |
+| etaṃ- | pron | nt.acc.sg | this | |
 | -avoca | verb | aor.3rd.sg | he said | √vac 1 a (say, speak) |
 | tatr'eva | sandhi | | just there, right there | |
 | tatra- | ind | adv | there | |

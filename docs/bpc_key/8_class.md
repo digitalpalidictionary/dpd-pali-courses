@@ -5,9 +5,9 @@
 
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
-| nisajja | verb | abs | sitting down; having sat down | √sad 1 a (sink, sit, settle) |
+| nisajja | verb | ger | sitting down; having sat down | √sad 1 a (sink, sit, settle) |
 | kho | ind | emph | indeed | |
-| bhagavā | noun | masc.nom.sg | The Blessed One | √bhaj 1 a (divide, distribute) |
+| bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | bhikkhū | noun | masc.acc.pl | monks | √bhikkh 1 a (beg) |
 | āmantesi | verb | aor.3rd.sg | he addressed | √mant 8 \*e (counsel, invite) |
 
@@ -18,15 +18,15 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| vivicca | verb | abs (+abl) | having separated; separating (from); aloof (from) | √vic 1 a (separate) |
+| vivicca | verb | ger (+abl) | having separated; separating (from); aloof (from) | √vic 1 a (separate) |
 | kāmehi | noun | masc.abl.pl | from sensual pleasures | √kam 8 \*e (desire) |
-| vivicca | verb | abs (+abl) | aloof (from) | √vic 1 a (separate) |
+| vivicca | verb | ger (+abl) | aloof (from) | √vic 1 a (separate) |
 | akusalehi | adj | masc.abl.pl | from unwholesome | |
 | dhammehi | noun | masc.abl.pl | from mental states | √dhar 1 a (hold, carry, endure) |
-| paṭhamaṃ | adj | nt.acc.sg | first | |
+| paṭhamaṃ | ordin | nt.acc.sg | first | |
 | jhānaṃ | noun | nt.acc.sg | stage of meditation | √jhā 3 ya (think, meditate) |
-| upasampajja | verb | abs | having reached; reaching | √pad 3 ya (go, step) |
-| viharati | verb | pr.3rd.sg | he lives, he stays, he remains | √har 1 a (live) |
+| upasampajja | verb | ger | having reached; reaching | √pad 3 ya (go, step) |
+| viharati | verb | pr.3rd.sg | he lives; he stays; he remains | √har 1 a (live) |
 
 **Aloof from sense pleasures, aloof from unwholesome mental states, reaching the first stage of meditation he remains [there].**
 
@@ -51,7 +51,7 @@
 | --- | --- | --- | --- | --- |
 | mahāmoggallāno | noun | masc.nom.sg | Mahāmoggallāna | |
 | taṃ | pron | masc.acc.sg | that | |
-| puggalaṃ | noun | masc.acc.sg | person, man | |
+| puggalaṃ | noun | masc.acc.sg | person; man | |
 | bāhāyaṃ | noun | fem.loc.sg | on the arm | √bah 1 a (increase) |
 | gahetvā | verb | abs | having grabbed | √gah 6 ṇhā (grasp) |
 | nikkhāmetvā | verb | abs | having ejected; having expelled | √kam 1 \*e (go) |
@@ -77,11 +77,11 @@
 | samādapetvā | verb | abs | having instigated | √ādā 3 \*āpe (take, seize) |
 | samuttejetvā | verb | abs | having fired up | √tij 8 \*e (be sharp, be hot) |
 | sampahaṃsetvā | verb | abs | having delighted | √haṃs 1 \*e (rise, elate) |
-| uṭṭhāya | verb | abs (+abl) | having stood up | |
-| āsanā | noun | nt.abl.sg | from seat, chair | √ās 1 a (sit) |
+| uṭṭhāya | verb | ger (+abl) | having stood up | √ṭhā 1 a (stand) |
+| āsanā | noun | nt.abl.sg | from seat; chair | √ās 1 a (sit) |
 | pakkāmi | verb | aor.3rd.sg | he left | √kam 1 a (go) |
 
-**Venerable Ānanda taught, instigated, fired up and delighted those nuns with a righteous talk, stood up from his seat and went.**
+**Venerable Ānanda taught, instigated, fired up and delighted those nuns with a righteous talk, stood up from his seat and left.**
 
 6. [SN12.61](https://s.dhamma.gift/sn/sn12/index.html#sn12.61)
    seyyathāpi makkaṭo araññe sākhaṃ gaṇhati taṃ muñcitvā aññaṃ gaṇhati taṃ muñcitvā aññaṃ gaṇhati
@@ -102,7 +102,7 @@
 | aññaṃ | pron | fem.acc.sg | another | |
 | gaṇhati | verb | pr.3rd.sg | it grabs | √gah 6 ṇhā (grasp) |
 
-**Just like a monkey in the forest [who] grabs hold of a branch, releases it, then grabs hold of another and after releasing it, grabs hold of another.**
+**Just like a monkey in the forest [who] grabs hold of a branch, releases it, then grabs hold of another and, after releasing it, grabs hold of another.**
 
 7. DNa2.3
    therī pattaṃ gahetvā ākāse khipi. patto ākāse aṭṭhāsi
@@ -116,7 +116,7 @@
 | khipi | verb | aor.3rd.sg | threw | √khip 1 a (throw) |
 | patto | noun | masc.nom.sg | the bowl | √pā 1 a (drink) |
 | ākāse | noun | masc.loc.sg | in the sky | |
-| aṭṭhāsi | verb | aor.3rd.sg | it remained, it stayed | √ṭhā 1 a (stand) |
+| aṭṭhāsi | verb | aor.3rd.sg | it remained; it stayed | √ṭhā 1 a (stand) |
 
 **The senior nun grabbed a bowl and threw it into the sky. The bowl remained there.**
 
@@ -127,7 +127,7 @@
 | --- | --- | --- | --- | --- |
 | dhammesu | noun | masc.loc.pl | among phenomena; in phenomena | √dhar 1 a (hold, carry, endure) |
 | dhammānupassī | adj | masc.nom.sg | who observes phenomena | |
-| viharati | verb | pr.3rd.sg | he remains, lives, dwells | √har 1 a (live) |
+| viharati | verb | pr.3rd.sg | he remains; lives; dwells | √har 1 a (live) |
 
 **One who observes phenomena dwells among the phenomena.**
 
@@ -141,23 +141,23 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| vineyya | verb | abs | having removed, removing | √nī 1 a (lead, carry) |
+| vineyya | verb | ger | having removed; removing | √nī 1 a (lead, carry) |
 | loke | noun | masc.loc.sg | in the world | √lok 8 \*e (look) |
 | abhijjhādomanassaṃ | noun | masc.acc.sg | craving and displeasure | |
 
 **Removing craving and displeasure towards the world.**
 
 9. [UD45](https://s.dhamma.gift/kn/ud/index.html#ud5.5)
-   āyasmā ānando uṭṭhāya āsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca.
+   āyasmā ānando uṭṭhāya āsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā yena bhagavā ten'añjaliṃ paṇāmetvā bhagavantaṃ etad'avoca.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | āyasmā | noun | masc.nom.sg | venerable | √i 1 a (come, go) |
 | ānando | noun | masc.nom.sg | Ānanda | √nand 1 a (delight, enjoy) |
-| uṭṭhāya | verb | abs | rising, getting up | |
+| uṭṭhāya | verb | ger | rising; getting up | √ṭhā 1 a (stand) |
 | āsanā | noun | nt.abl.sg | from seat | √ās 1 a (sit) |
 | ekaṃsaṃ | ind | adv | on one shoulder | |
-| uttarāsaṅgaṃ | noun | masc.acc.sg | upper robe, outer robe | |
+| uttarāsaṅgaṃ | noun | masc.acc.sg | upper robe; outer robe | |
 | karitvā | verb | abs | having made | √kar 7 o (do, make) |
 | yena | ind | adv | where | |
 | bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
@@ -197,7 +197,7 @@
 | pana | ind | conj | and | |
 | bhikkhu | noun | masc.nom.sg | monk | √bhikkh 1 a (beg) |
 | sikkhaṃ | noun | fem.acc.sg | training | |
-| apaccakkhāya | verb | abs | not renouncing, not rejecting | √khā 1 a (tell, announce) |
+| apaccakkhāya | verb | ger | not renouncing; not rejecting | √khā 1 a (tell, announce) |
 | dubbalyaṃ | noun | nt.acc.sg | weakness | |
 | anāvikatvā | verb | abs | having not disclosed, declared | |
 | methunaṃ | adj | masc.acc.sg | sexual | √mith 1 a (pair) |
@@ -205,7 +205,7 @@
 | paṭiseveyya | verb | opt.3rd.sg | he would engage in | √sev 1 a (serve, associate) |
 | pārājiko | adj | masc.nom.sg | defeated | √ji 1 a (conquer) |
 | hoti | verb | pr.3rd.sg | he is | √hū 1 a (be) |
-| asaṃvāso | adj | masc.nom.sg | excommunicated, not part of the community (lit. not co-resident) | √vas 1 a (live) |
+| asaṃvāso | adj | masc.nom.sg | excommunicated; not part of the community (lit. not co-resident) | √vas 1 a (live) |
 
 **And whichever monk, not renouncing the training, and not having disclosed his weakness, should engage in sexual activity, [that monk] is defeated and excommunicated.**
 
@@ -238,13 +238,13 @@
 | --- | --- | --- | --- | --- |
 | kaṇhaṃ | adj | masc.acc.sg | dark; evil | |
 | dhammaṃ | noun | masc.acc.sg | thing[s]; states; qualities | √dhar 1 a (hold, carry, endure) |
-| vippahāya | verb | abs | completely abandoning | √hā 1 a (abandon) |
+| vippahāya | verb | ger | completely abandoning | √hā 1 a (abandon) |
 | sukkaṃ | adj | masc.acc.sg | white; pure | √suc 1 a (be pure, be bright) |
-| bhāve | verb | opt.3rd.sg | would develop; cultivate | √bhū 1 a (be, become) |
+| bhāve | verb | opt.3rd.sg | would develop; cultivate | √bhū 1 \*e (be, become) |
 | paṇḍito | noun | masc.nom.sg | a wise one; an intelligent person | |
 | okā | noun | masc.abl.sg | from home | √uc 3 ya (comfort) |
 | anokaṃ | adj (as noun) | nt.acc.sg | homelessness | √uc 3 ya (comfort) |
-| āgamma | verb | abs | coming; approaching | √gam 1 a (go) |
+| āgamma | verb | ger | coming; approaching | √gam 1 a (go) |
 | viveke | noun | masc.loc.sg | seclusion; detachment | √vic 1 a (separate) |
 | yattha | ind | adv | where | |
 | dūramaṃ | adj | nt.nom.sg (+loc) | difficult to find delight (in) | √ram 1 a (delight, please) |
@@ -279,12 +279,12 @@
 | ābhujitvā | verb | abs | having bent; having folded | √bhuj 1 a (bend) |
 | ujuṃ | ind | adv | uprightly; erectly | √uj 1 a (be straight) |
 | kāyaṃ | noun | masc.acc.sg | body | √ci 5 nā (gather, accumulate) |
-| paṇidhāya | verb | abs | directing; guiding | √dhā 1 a (place, support) |
+| paṇidhāya | verb | ger | directing; guiding | √dhā 1 a (place, support) |
 | parimukhaṃ | ind | adv | to the fore; as first priority (lit. around the face) | |
 | satiṃ | noun | fem.acc.sg | mindfulness | √sar 1 a (remember) |
 | upaṭṭhapetvā | verb | abs | having established | √ṭhā 1 \*āpe (stand) |
 
-**Here, a monk, having folded [his legs] in the cross-legged sitting position, directing [his] body [to sit] erectly, having established mindfulness as first priority.**
+**Here, a monk, having folded [his legs] in the cross-legged sitting position, directing [his] body [to sit] erectly, having established mindfulness as first priority…**
 
 16. [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
     ekaṃ samayaṃ bhagavā bārāṇasiyaṃ viharati isipatane migadāye. tatra kho bhagavā pañcavaggiye bhikkhū āmantesi
@@ -346,7 +346,7 @@
 | ca | ind | conj | and | |
 | ruciṃ | noun | fem.acc.sg | approval; liking; preference | √ruc 1 \*a (shine, like) |
 | ca | ind | conj | and | |
-| ādāya | verb | abs | adopting; considering; according to | √ādā 3 ya (take, seize) |
+| ādāya | verb | ger | adopting; considering; according to | √ādā 3 ya (take, seize) |
 | voharati | verb | pr.3rd.sg | speaks; uses language | √har 1 a (carry) |
 
 **This monk speaks according to the Dhamma, this monk speaks according to the Vinaya, and this monk speaks with our consent and approval…**
@@ -389,7 +389,7 @@
 | anaññaṃ | pron | masc.acc.sg | not another; no other | |
 | pācittiyaṃ | noun | nt.nom.sg | an offence requiring confession | |
 
-**"There is ease for me talking or sitting down by myself;" having done this just for that reason, [and] no other, [this is] an offence requiring confession.**
+**"There is ease for me talking or sitting down by myself"; having done this just for that reason, [and] no other, [this is] an offence requiring confession.**
 
 21. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
     rattiyā majjhimaṃ yāmaṃ dakkhiṇena passena sīhaseyyaṃ kappeyyāsi pāde pādaṃ accādhāya sato sampajāno uṭṭhānasaññaṃ manasikaritvā
@@ -405,7 +405,7 @@
 | kappeyyāsi | verb | opt.2nd.sg | you should adopt | √kapp 1 a (be fit, be suitable) |
 | pāde | noun | masc.loc.sg | on a foot | √pad 3 ya (go, step) |
 | pādaṃ | noun | masc.acc.sg | a foot | √pad 3 ya (go, step) |
-| accādhāya | verb | abs | placing | √dhā 1 a (place, support) |
+| accādhāya | verb | ger | placing | √dhā 1 a (place, support) |
 | sato | adj | masc.nom.sg | mindful | √sar 1 a (remember) |
 | sampajāno | adj | masc.nom.sg | fully knowing; completely comprehending | √ñā 5 nā (know) |
 | uṭṭhānasaññaṃ | noun | fem.acc.sg | wake-up time | |
@@ -544,7 +544,7 @@
 | cittaklesehi | noun | masc.abl.pl | from mental defilements | |
 | paṇḍito | noun | masc.nom.sg | an intelligent person; a wise person | |
 
-**A wise person, possession-less, would wish for pleasure in that place, having abandoned sensual pleasures, he would purify himself from mental defilements.**
+**A wise person, possession-less, would wish for pleasure in that place, having abandoned sensual pleasures; he would purify himself from mental defilements.**
 
 2. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
    uppannānaṃ kusalānaṃ dhammānaṃ ṭhitiyā asammosāya bhiyyobhāvāya vepullāya bhāvanāya pāripūriyā chandaṃ janeti vāyamati vīriyaṃ ārabhati cittaṃ paggaṇhāti padahati
@@ -555,12 +555,12 @@
 | kusalānaṃ | adj | masc.gen.pl | of wholesome | |
 | dhammānaṃ | noun | masc.gen.pl | of qualities; of things; of states | √dhar 1 a (hold, carry, endure) |
 | ṭhitiyā | noun | fem.dat.sg | for constancy; for persistence | √ṭhā 1 a (stand) |
-| asammosāya | noun | masc.dat.sg | for non-disappearance/not forgetting | √mus 3 ya (lie, forget) |
+| asammosāya | noun | masc.dat.sg | for non-disappearance; not forgetting | √mus 3 ya (lie, forget) |
 | bhiyyobhāvāya | noun | masc.dat.sg | for growth; for increase | |
 | vepullāya | noun | nt.dat.sg | for maturity; fullness | √pul 8 \*e (increase) |
 | bhāvanāya | noun | fem.dat.sg | for development; for cultivation | √bhū 1 \*e (be, become) |
 | pāripūriyā | noun | fem.dat.sg | for fulfilment; for completion | √pūr 1 a (fill, fulfil) |
-| chandaṃ | noun | masc.acc.sg | interest, wish, desire | √chand 8 \*e (desire, please) |
+| chandaṃ | noun | masc.acc.sg | interest; wish; desire | √chand 8 \*e (desire, please) |
 | janeti | verb | pr.3rd.sg | arouses; generates (lit. causes to be born) | √jan 3 \*e (be born, produce) |
 | vāyamati | verb | pr.3rd.sg | he tries; he makes an effort; he exerts himself | √yam 1 a (control, strive, end) |
 | vīriyaṃ | noun | nt.acc.sg | energy; effort | √vīr 8 \*e (be heroic, be hostile) |
@@ -652,7 +652,7 @@
 | bhikkhusaṅgho | noun | masc.nom.sg | the community of monks | |
 | ca | ind | conj | and | |
 
-**Here, Venerable Sir, some matter (dispute) could arise, the Blessed One might be on one side and the community of monks on one [i.e. the other] side.**
+**Here, Venerable Sir, some matter (dispute) could arise; the Blessed One might be on one side and the community of monks on one [i.e. the other] side.**
 
 7. [DHP284](https://s.dhamma.gift/kn/dhp/index.html#dhp273)
    yāva hi vanatho na chijjati,

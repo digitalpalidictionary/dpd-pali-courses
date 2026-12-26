@@ -1,39 +1,23 @@
-# Handoff (2026-12-25)
+# Handoff (2026-12-26, all tasks done)
 
 ## State
 
-- Phases 1 and 2 done and ticked in `plan.md`. **Next: Phase 3, task 3.1, in a new session on Sonnet** (with the owner).
-- Committed on `main` at the owner's request. Files of this thread: `AGENTS.md`, `README.md`, `kamma/audit/audit-guide.md`, `kamma/audit/decisions.md` (new), `kamma/audit/guide.md` (new), `kamma/audit/improvements.md` (new), `kamma/edits/common.md`, `kamma/edits/guide.md`, this thread folder.
-- Not in git: `.claude/skills/course-audit/`, `.claude/agents/audit-{reader,checker}.md`, `.opencode/` pointers, `kamma/audit/scratch/decisions/`.
-- Dirty before the thread, not ours: `kamma/drafts/npc3-deepseek-vs-sonnet.md`, `kamma/drafts/project-audit-fix-plan.md`, `scripts/npc3_check.py`. Leave them.
-- `audit-guide.md`, `common.md` and `improvements.md` are shared; the first two are already linked into study-tools, so the change is live there.
+- All tasks are done. The owner accepted one gap of 6.1 for now: the Opus reader saved its findings only at the end. The fix stands in `kamma/audit/improvements.md`, and "audit all" starts with a reminder of the open points there.
+- **Next, in a new session, one of two (the owner says which):**
+  - **Edits needed:** the owner found something wrong in the git diff. Use the `edit-all` skill, one request at a time. These changes are the owner's decisions and go to `kamma/audit/decisions.md`. If the place came from the bulk round, its audit row is in `kamma/audit/scratch/bulk/list.md`, and the SBS rows before the round are in `kamma/edits/backups/sbs_backup_edit_20261226_02.json`.
+  - **Review:** the diff is fine. Run `/kamma:3-review` on this thread.
+- Class 17 was audited again: 40 new rows, 17-29 to 17-68, 23 of them sure. They wait for the owner and are not part of this thread. How each row was checked: `kamma/audit/scratch/STATE.md`.
+- Owner rules of 2026-12-26, now in the guides: what counts as a decision (`kamma/edits/guide.md` → Record of decisions), nothing from a bulk list is recorded (`kamma/audit/audit-guide.md` → Apply bulk), sure E, F and G rows are applied without asking (`kamma/audit/guide.md`). 86 bulk rows were taken out of `decisions.md`; copy in `kamma/audit/scratch/bulk/decisions_removed.md`.
+- Staged on 2026-12-26 for the owner's commit: `docs/` (104 files, bulk round of Phase 5), `kamma/audit/`, `kamma/edits/guide.md`, `kamma/edits/improvements.md`, the deleted `kamma/drafts/audit-system.md`, this thread's files. Commit messages carry `(ref #6)` and no AI credit line.
+- Not ours, leave alone: `kamma/drafts/npc3-deepseek-vs-sonnet.md`, `kamma/drafts/project-audit-fix-plan.md`, `scripts/npc3_check.py`, threads `20261207_*`, `20261222_*`.
 
-## Read first
+## Open for the owner, outside this thread
 
-`plan.md` (Rules for the agent, Phase 3), `spec.md`, `kamma/audit/guide.md`, `kamma/audit/audit-guide.md`, `kamma/edits/guide.md`, `kamma/edits/common.md`, `kamma/audit/scratch/decisions/STATE.md`.
+- Index questions 17 to 19 (`kamma/audit/classes/index.md`).
+- Older owner rules (stem tags without a full stop, gender of `pp`/`adj` first parts, deck names, `…`) still apply to many lines with no audit row; a separate pass was suggested, not yet answered.
+- Rows that failed the second check in the bulk round stay open: 08-32, 11-09, 11-38, 11-39, 13-32, 16-32, 21-05.
+- Classes 23–29 sure rows wait for the underline thread to close.
 
-## For 3.1
+## Checks at the end
 
-- Start the `course-audit` skill, mode "apply one unit", class 17.
-- Index questions that touch class 17: 1, 2, 3, 13, 14, 16.
-- All 25 rows of class 17 are still open; none goes against a recorded decision. `verify_rows.py` on `class_17.md`: FAIL 0.
-- Baseline before the thread: `verify_key.py` exit 0; `verify_rows.py` on all class files OK 1581, FAIL 0.
-
-## For 3.4
-
-- `kamma/audit/scratch/STATE.md` (named by the guides for the state of a run) does not exist yet; a run creates it.
-
-## For Phase 4
-
-- Added after Phase 2 (owner): Phase 4b, Opus checks all of `decisions.md` against `docs/` and the sources, before Phase 5.
-
-- `collect.py` and `old-decisions.tsv` are built; run as `uv run python -m kamma.audit.scratch.decisions.collect`. Columns: class (0 = none or several), folder, location, current, first, last, removed, state.
-- Old audit tables are split by blank lines the owner added; the parser handles it.
-- `REWORDED` mostly means the audit's own later wording, and most such rows were removed by apply commits: check today's text before recording.
-- Carried points not yet recorded are listed in `STATE.md` (class 13 footnote question, `mā pamādattha` split refused, class 25/26 forms, `manas` gender, class 22 bolding, single-row rulings in history `20261202_01`).
-- `decisions.md` rows are sorted by date inside each section; a pipe inside a cell is written `\|`.
-
-## Findings
-
-- `e44bf98d` really removed only 1 audit row, not about 35 as the plan said.
-- New agent types load only at session start. Tested in a headless session at effort high: both ran at medium on the right model.
+`verify_key.py` exit 0; `verify_rows.py docs kamma/audit/classes/class_*.md` OK 1021, FAIL 0; `mkdocs build` into a scratch folder exit 0; `sbs_sync.py check` for classes 17, 19 and 21 since adf4f81d: 0 issues; `test_verify_key.py` 75, `test_sbs_sync.py` 40, `test_markup_hook.py` 5 passed. Not run: PDF and DOCX builds, the other test files. No Python or shell script changed in this thread.

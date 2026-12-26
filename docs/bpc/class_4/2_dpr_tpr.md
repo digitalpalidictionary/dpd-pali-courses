@@ -4,7 +4,7 @@ Digital Pāḷi Reader
 
 Here is a link to [some useful videos](https://www.digitalpalireader.online/_dprhtml/help.html). While watching them, try to find answers to these questions:
 
-1.  How do I install offline?
+1.  How do I install it offline?
 
 2.  How do I navigate to a sutta?
 

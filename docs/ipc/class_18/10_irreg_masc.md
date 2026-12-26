@@ -47,7 +47,7 @@ In Sanskrit these nouns all have the **-as** ending e.g. **manas**. In the PTS d
 | Loc | **manasi** | manasoḥ | manaḥsu |
 | Voc | manaḥ | manasī | manāṃsi |
 
-The main feature of this group of nouns is they take an **-o** ending in compounds
+The main feature of this group of nouns is that they take an **-o** ending in compounds:
 
 | | |
 | --- | --- |
@@ -60,7 +60,9 @@ The main feature of this group of nouns is they take an **-o** ending in compoun
 | tam**o**nuda | dispelling darkness |
 | tap**o**kamma | ascetic practice |
 | tej**o**dhātu | fire element |
-| vay**o**anuppatto | reached old age |
+| vay**o**anuppatto[^120] | reached old age |
+
+[^120]: Usually two vowels that meet in a compound are joined by sandhi. Here they are not. There are other such exceptions in the canon, e.g. *tejoanupālitā*, *ubhatoavassute*.
 
 **Declension of go (masc) — cow, cattle**
 

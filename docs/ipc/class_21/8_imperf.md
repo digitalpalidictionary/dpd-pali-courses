@@ -6,7 +6,7 @@ As the name implies, **hiyyo** means “yesterday”, this past tense was used f
 
 Modern grammars translate it as a continuous past tense “was going”, but it’s safe to translate it just as a normal past tense “went”.
 
-This past tense has also almost completely died out in Pāḷi, apart from some common roots like √gam √chid √dis √vac etc, and mostly in poetry. In DPD there are **75**[^77] Tipiṭaka examples so far.
+This past tense has also almost completely died out in Pāḷi, apart from some common roots like √gam, √chid, √dis, √vac, etc., and mostly in poetry. In DPD there are **75**[^77] Tipiṭaka examples so far.
 
 [^76]: Starting from yesterday, when seen, is imperfect past tense.
 

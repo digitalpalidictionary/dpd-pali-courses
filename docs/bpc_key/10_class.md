@@ -21,7 +21,7 @@
 | na | ind | neg | not | |
 | jānāmī'ti | verb | pr.1st.sg | "I know" | √ñā 5 nā (know) |
 
-**Or knowing, he said, "I don't know"**
+**Or, knowing, he said, "I don't know"**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -89,7 +89,7 @@
 | tassa | pron | masc.gen.sg | his | |
 | na | ind | neg | not | |
 | tādiso | adj | masc.nom.sg | such; like that | |
-| chando | noun | masc.nom.sg | interest, desire | √chand 8 \*e (desire, please) |
+| chando | noun | masc.nom.sg | interest; desire | √chand 8 \*e (desire, please) |
 | hoti | verb | pr.3rd.sg | it is | √hū 1 a (be) |
 | seyyathāpi | ind | - | like | |
 | aññesaṃ | pron | masc.gen.pl | of other(s) | |
@@ -109,7 +109,7 @@
 | senti | verb | pr.3rd.pl | they sleep | √sī 1 a (lie, sleep) |
 | ahaṃ | pron | 1st.nom.sg | I | |
 | tesaṃ | pron | masc.gen.pl | of them | |
-| aññataro'ti | pron | masc.nom.sg | certain, one of | |
+| aññataro'ti | pron | masc.nom.sg | certain; one of | |
 
 **Those who sleep comfortably in the world, I am one of them.**
 
@@ -120,7 +120,7 @@
 | --- | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he | |
 | imaṃ | pron | masc.acc.sg | this | |
-| eva | ind | emph | very, only, exact | |
+| eva | ind | emph | very; only; exact | |
 | kāyaṃ | noun | masc.acc.sg | body | √ci 5 nā (gather, accumulate) |
 | vivekajena | adj | nt.instr.sg | with born from seclusion | |
 | pītisukhena | noun | nt.instr.sg | with joy and ease | |
@@ -134,8 +134,8 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | ko | pron | masc.nom.sg | what? | |
-| ca | ind | conj | and, but | |
-| āhāro | noun | masc.nom.sg | food, fuel, nutriment | √har 1 a (take, seize) |
+| ca | ind | conj | and; but | |
+| āhāro | noun | masc.nom.sg | food; fuel; nutriment | √har 1 a (take, seize) |
 | avijjāya | noun | fem.gen.sg | of ignorance | √vid 3 ya (know, understand) |
 
 **And what is the nutriment of ignorance?**
@@ -149,7 +149,7 @@
 | evaṃ | ind | adv | thus; in that way | |
 | asamanupassanto | prp | masc.nom.sg | not seeing; not perceiving | √dis 1 a (see) |
 
-**He's not perceiving in that way**
+**Not perceiving in that way,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -165,13 +165,13 @@
 | --- | --- | --- | --- | --- |
 | anupādiyaṃ | prp | masc.nom.sg | not grasping | √ādā 3 ya (take, seize) |
 | na | ind | neg | not | |
-| paritassati | verb | pr.3rd.sg | he is perturbed; is shaken; is agitated; is anguished | √tas 3 ya (tremble, fear) |
+| paritassati | verb | pr.3rd.sg | he is perturbed; is shaken; is agitated; is anguished | √tas 1 ya (tremble, fear) |
 
 **Not grasping, he is not perturbed**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| aparitassaṃ | prp | masc.nom.sg | not perturbed | √tas 3 ya (tremble, fear) |
+| aparitassaṃ | prp | masc.nom.sg | not perturbed | √tas 1 ya (tremble, fear) |
 | paccattaṃ | ind | adv | personally | |
 | eva | ind | emph | just | |
 | parinibbāyati | verb | pr.3rd.sg | he attains final liberation; he is completely quenched | √vā 1 a (blow, emit odour) |
@@ -257,14 +257,14 @@
 | passasissāmī'ti | verb | fut.1st.sg | I will breathe out | √sas 1 a (breath) |
 | sikkhati | verb | pr.3rd.sg | he trains | √sikkh 1 a (learn, train) |
 
-**He trains [thus]: "I will breathe in gladdening the mind," he trains [thus]: "I will breathe out gladdening the mind."**
+**He trains [thus]: "I will breathe in gladdening the mind"; he trains [thus]: "I will breathe out gladdening the mind."**
 
 14. [MN75](https://s.dhamma.gift/mn/mn75/index.html)
     aññatitthiyā paribbājakā andhā acakkhukā ajānantā ārogyaṃ, apassantā nibbānaṃ, atha ca pana imaṃ gāthaṃ bhāsanti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| aññatitthiyā | adj | masc.nom.pl | who belongs to another sect | |
+| aññatitthiyā | adj | masc.nom.pl | who belong to other sects | |
 | paribbājakā | noun | masc.nom.pl | wandering ascetics | √vaj 1 a (go on) |
 | andhā | adj | masc.nom.pl | blind | |
 | acakkhukā | adj | masc.nom.pl | sightless; visionless (lit. without eyes) | √cakkh 1 a (see) |
@@ -277,7 +277,7 @@
 | gāthaṃ | noun | fem.acc.sg | a verse | √gā 3 ya (sing) |
 | bhāsanti | verb | pr.3rd.pl | they speak; they recite | √bhās 1 a (speak) |
 
-**Wandering ascetics who belong to another sect, blind, visionless, not knowing freedom from disease, not seeing total emancipation, and yet they say this verse.**
+**Wandering ascetics who belong to other sects [are] blind, visionless, not knowing freedom from disease, not seeing total emancipation, and yet they say this verse.**
 
 15. [VIN PAT NP 16](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm6)
     paṭiggahetvā tiyojanaparamaṃ sahatthā haritabbāni asante hārake.
@@ -356,7 +356,7 @@
 | alaṃ | ind | (+dat or inf) | enough; it is enough (for) | |
 | eva | ind | emph | only; just | |
 | appamādena | noun | masc.instr.sg | with heedfulness; vigilance | √mad 3 ya (be mad, be intoxicated) |
-| sampādetuṃ | verb | inf | to press on; to strive | |
+| sampādetuṃ | verb | inf | to press on; to strive | √pad 3 \*e (go, step) |
 
 **Monks, by considering the benefit of others, it is enough just to strive with heedfulness.**
 
@@ -373,7 +373,7 @@
 | kiñci | pron | nt.acc.sg | anything | |
 | yena | ind | adv | because of which; by which | |
 | viññū | adj | masc.nom.pl | wise | √ñā 5 nā (know) |
-| pare | pron | masc.nom.pl / or / masc.acc.pl | other / others | |
+| pare | pron | masc.nom.pl / or / masc.acc.pl | other / or / others | |
 | upavadeyyuṃ | verb | opt.3rd.pl | would reprove | √vad 1 a (say, speak) |
 
 **And he should not conduct himself in any small thing because of which other wise [people] would reprove [him].**
@@ -422,7 +422,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| tassa | pron | masc.gen.sg / or / masc.dat.sg | of him, his / or / for him | |
+| tassa | pron | masc.gen.sg / or / masc.dat.sg | of him; his / or / for him | |
 | evaṃ | ind | adv | thus; in this way | |
 | jānato | prp | masc.gen.sg / or / masc.dat.sg | who knows / or / for one knowing | √ñā 5 nā (know) |
 | evaṃ | ind | adv | thus | |
@@ -475,7 +475,7 @@
 | samaṇo | noun | masc.nom.sg | an ascetic; a monk | √sam 3 ya (exert, strive) |
 | hoti | verb | pr.3rd.sg | is | √hū 1 a (be) |
 | paraṃ | pron | masc.acc.sg | another | |
-| viheṭhayanto. | prp | masc.nom.sg | harming; troubling | √heṭh 8 \*aya (harass, annoy) |
+| viheṭhayanto | prp | masc.nom.sg | harming; troubling | √heṭh 8 \*aya (harass, annoy) |
 
 **One who harms another is not one gone forth; one who troubles another is not an ascetic.**
 
@@ -513,7 +513,7 @@
 | phāsu | ind | adv | easily; comfortably | √phus 1 a (touch) |
 | viharati | verb | pr.3rd.sg | dwells | √har 1 a (live) |
 
-**"Let the venerable one agree with the community of monks, for a unified community, which is on friendly terms, not quarrelling, following one Pātimokkha dwells comfortably."**
+**"Let the venerable one agree with the community of monks, for a unified community, which is on friendly terms, not quarrelling, following one Pātimokkha, dwells comfortably."**
 
 28. [VIN PAT PC 14](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
     taṃ pakkamanto n'eva uddhareyya na uddharāpeyya anāpucchaṃ vā gaccheyya
@@ -565,8 +565,8 @@
 | idaṃ | pron | nt.nom.sg | that (lit. this) | |
 | uppajjati | verb | pr.3rd.sg | arises | √pad 3 ya (go, step) |
 | imasmiṃ | pron | nt.loc.sg (loc abs) | when this | |
-| asati | prp | nt.loc.sg (loc abs) | when not existing, when is not | √as 1 a (be) |
-| idaṃ | pron | nt.nom.sg | this | |
+| asati | prp | nt.loc.sg (loc abs) | when not existing; when is not | √as 1 a (be) |
+| idaṃ | pron | nt.nom.sg | that (lit. this) | |
 | na | ind | neg | not | |
 | hoti | verb | pr.3rd.sg | there is | √hū 1 a (be) |
 | imassa | pron | nt.gen.sg | of this | |
@@ -574,7 +574,7 @@
 | idaṃ | pron | nt.nom.sg | that (lit. this) | |
 | nirujjhati | verb | pr.3rd.sg | ceases | √rudh 2 ya (obstruct) |
 
-**Thus, when this exists, there is that, from the arising of this, that arises, when this does not exist, there is not that, from the cessation of this, that ceases.**
+**Thus, when this exists, there is that; from the arising of this, that arises; when this does not exist, there is not that; from the cessation of this, that ceases.**
 
 31. [MN40](https://s.dhamma.gift/mn/mn40/index.html) (simpl)
     tassa sabbehi imehi pāpakehi akusalehi dhammehi visuddhaṃ attānaṃ samanupassato pāmojjaṃ jāyati.
@@ -639,7 +639,7 @@
 | ahaṃ | pron | 1st.nom.sg | I | |
 | āvuso | ind | voc.sg or voc.pl | friends | |
 | etasmiṃ | pron | nt.loc.sg | in this | |
-| sikkhāpade | noun | nt.loc.sg | in training rule | |
+| sikkhāpade | noun | nt.loc.sg | in the training rule | |
 | sikkhissāmi | verb | fut.1st.sg | I will train; practise | √sikkh 1 a (learn, train) |
 | yāva | ind | adv | as long as; until | |
 | na | ind | neg | not | |
@@ -658,13 +658,13 @@
 | --- | --- | --- | --- | --- |
 | sabbe | pron | masc.nom.pl | all | |
 | ete | pron | masc.nom.pl | these; these people | |
-| pañc'upādānakkhandhe | noun | masc.acc.pl | five aggregates that are clung to | |
+| pañc'upādānakkhandhe | noun | masc.acc.pl | the five aggregates that are clung to | |
 | anussaranti | verb | pr.3rd.pl | remember; recollect | √sar 1 a (remember) |
 | etesaṃ | pron | masc.gen.pl | of them | |
 | vā | ind | conj | or | |
 | aññataraṃ | pron | masc.acc.sg | one (of) | |
 
-**All of them recollect five aggregates that are clung to, or one of them.**
+**All of them recollect the five aggregates that are clung to, or one of them.**
 
 ## Class 10 Extra
 
@@ -708,14 +708,14 @@
 | ca | ind | conj | and | |
 | maṅgalāni | noun | nt.acc.pl | what is auspicious; blessing | |
 | acintayuṃ | verb | aor.3rd.pl | they thought (about); pondered (over) | √cint 8 \*aya (think) |
-| ākaṅkhamānā | prp | masc.nom.pl | wishing, wanting | √kaṅkh 1 a (wish for) |
-| sotthānaṃ, | noun | nt.acc.sg | well being | √as 1 a (be) |
+| ākaṅkhamānā | prp | masc.nom.pl | wishing; wanting | √kaṅkh 1 a (wish for) |
+| sotthānaṃ | noun | nt.acc.sg | well being | √as 1 a (be) |
 | brūhi | verb | imp.2nd.sg | tell about!; say! | √brū 1 a (say) |
-| maṅgalaṃ | noun | nt.acc.sg | blessing, benefit | √maṅg 1 a (be auspicious) |
-| uttamaṃ | adj | nt.acc.sg | highest, foremost | |
+| maṅgalaṃ | noun | nt.acc.sg | blessing; benefit | √maṅg 1 a (be auspicious) |
+| uttamaṃ | adj | nt.acc.sg | highest; foremost | |
 
 **Many devas and humans thought about blessings,**
-**Wishing for well-being, say [what is] the highest blessing!**
+**wishing for well-being. Say [what is] the highest blessing!**
 
 3. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
    tiṭṭhaṃ caraṃ nisinno vā sayāno vā yāvatā'ssa vigatamiddho
@@ -744,11 +744,11 @@
 | ito | ind | adv | (of place) from here | |
 | sutvā | verb | abs | having heard | √su 4 ṇā (hear) |
 | na | ind | neg | not | |
-| amutra | ind | adv | there, in such-and-such place | |
+| amutra | ind | adv | there; in such-and-such place | |
 | akkhātā | noun | masc.nom.sg | speaker; who tells (about) | √khā 1 a (tell, announce) |
-| imesaṃ | pron | masc.gen.pl | of those [people]; of them | |
+| imesaṃ | pron | masc.gen.pl | of these [people] | |
 | bhedāya | noun | masc.dat.sg | for schism; break | √bhid 2 ṃa (break, split) |
-| amutra | ind | adv | there, in such-and-such place | |
+| amutra | ind | adv | there; in such-and-such place | |
 | vā | ind | conj | or | |
 | sutvā | verb | abs | having heard | √su 4 ṇā (hear) |
 | na | ind | neg | not | |
@@ -757,7 +757,7 @@
 | amūsaṃ | pron | masc.gen.pl | of them; of those people | |
 | bhedāya | noun | masc.dat.sg | for a schism; break | √bhid 2 ṃa (break, split) |
 
-**Having heard from here, he does not tell there for a break of them; or having heard in such-and-such a place, he does not tell to these people for a schism of them.**
+**Having heard [something] here, he does not tell it there for a schism of these [people]; or having heard [something] there, he does not tell it to these [people] for a schism of those.**
 
 5. [SN1.6](https://s.dhamma.gift/sn/sn1/index.html#sn1.6)
    kati jāgarataṃ suttā,
@@ -814,8 +814,8 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | anekajāti | adj | masc.nom.sg | with many rebirths; having multiple lives | |
-| saṃsāraṃ | noun | masc.acc.sg | in saṃsāra; in stream of existence; cyclic existence | √sar 1 a (go, flow) |
-| sandhāvissaṃ | verb | aor.1st.sg | I transmigrated, wandered (lit. ran along) | √dhāv 1 a (run, flow) |
+| saṃsāraṃ | noun | masc.acc.sg | in saṃsāra; in the stream of existence; in cyclic existence | √sar 1 a (go, flow) |
+| sandhāvissaṃ | verb | aor.1st.sg | I transmigrated; wandered (lit. ran along) | √dhāv 1 a (run, flow) |
 | anibbisaṃ | prp | masc.nom.sg | not finding | √vis 1 a (enter) |
 | gahakāraṃ | noun | masc.acc.sg | the builder of the house | |
 | gavesanto | prp | masc.nom.sg | searching; seeking | √gaves 1 a (seek, search) |
@@ -825,4 +825,4 @@
 
 **With many births I wandered in cyclic existence, not finding, seeking the house-builder. Birth again and again [is] suffering.**
 
-[^6]: Originally a comp anekajātisaṃsāraṃ - transmigration through many births; cyclical existence having multiple rebirths; lit. many births wandering on
+[^6]: Originally a compound: anekajātisaṃsāraṃ – transmigration through many births; cyclical existence having multiple rebirths (lit. many births wandering on).

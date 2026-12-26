@@ -12,7 +12,7 @@ vatthaṃ (a cloth)
 
 Adjectives are declined just like nouns. They agree with the noun that they qualify in **gender, case & number**.
 
-If you know your noun declensions, you’ll have no problem with adjectives. (The reverse is also true).
+If you know your noun declensions, you’ll have no problem with adjectives. (The reverse is also true.)
 
 
 ## How to form an adjective
@@ -21,7 +21,7 @@ Adjectives are formed by adding various suffixes to the root. You’ll look at t
 
 | Root | Meaning | Form | Adj | Meaning |
 | --- | --- | --- | --- | --- |
-| √mā | measure | sa + √mā + ana | samāna | same ; similar |
+| √mā | measure | sa + √mā + ana | samāna | same; similar |
 | √kam | desire | √kam + \*a + ka | kāmaka | willing |
 | √kudh | be angry | √kudh + \*ana | kodhana | angry |
 | √tap | burn, radiate heat | ā + √tap + \*ī | ātāpī | ardent |
@@ -171,7 +171,7 @@ Nouns and adjectives are interchangeable unless the context proves otherwise.
 
 n'eva tasmiṃ samaye **sukhaṃ** vedanaṃ vedeti, na adukkham'asukhaṃ vedanaṃ vedeti *[MN74](https://s.dhamma.gift/mn/mn74/index.html)*
 
-At that time, he feels neither a **pleasant** sensation, nor neutral.
+At that time, he feels neither a **pleasant** nor a neutral sensation.
 
 sato ca sampajāno, **sukhaṃ** ca kāyena paṭisaṃvedeti *[SN45.8](https://s.dhamma.gift/sn/sn45/index.html#sn45.8)*
 

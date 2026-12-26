@@ -63,7 +63,7 @@
 | atha kho | ind | adv | and then |
 | bhagavā | noun | masc.nom.sg | the Blessed One |
 | bhikkhū | noun | masc.acc.pl | monks |
-| āmantesi | verb | aor.3rd.sg | he spoke to, addressed |
+| āmantesi | verb | aor.3rd.sg | he spoke to; addressed |
 
 **And then the Blessed One addressed the monks.**
 
@@ -89,8 +89,8 @@
 | āyasmā | noun | masc.nom.sg | venerable |
 | rāhulo | noun | masc.nom.sg | Rāhula |
 | bhagavato | noun | masc.gen.sg | of the Blessed One |
-| bhāsitaṃ | noun | nt.acc.sg | words, speech |
-| abhinandi | verb | aor.3rd.sg | delighted in, was happy with |
+| bhāsitaṃ | noun | nt.acc.sg | words; speech |
+| abhinandi | verb | aor.3rd.sg | delighted in; was happy with |
 
 **Venerable Rāhula delighted in the speech of the Blessed One.**
 
@@ -126,7 +126,7 @@
 | --- | --- | --- | --- |
 | samaṇā | noun | masc.nom.pl | ascetics |
 | amhā'ti | verb | pr.1st.pl | we are |
-| paṭijānātha | verb | pr.2nd.pl | you all claim, agree |
+| paṭijānātha | verb | pr.2nd.pl | you all claim; agree |
 
 **You all claim, "We are ascetics."**
 
@@ -159,7 +159,7 @@
 | parakkama | verb | imp.2nd.sg | strive; endeavour |
 | kāme | noun | masc.acc.pl | sensual pleasures |
 | panūda | verb | imp.2nd.sg | dispel |
-| brāhmaṇa | noun | masc.voc.sg | O brahmin, holy man |
+| brāhmaṇa | noun | masc.voc.sg | O brahmin; holy man |
 
 **Cross the stream, strive, dispel sensual pleasures, O holy man!**
 
@@ -235,7 +235,7 @@
 | sati | noun | fem.nom.sg | mindfulness |
 | hoti | verb | pr.3rd.sg | there is |
 
-**There is mindfulness: "there is a body."**
+**There is mindfulness: "There is a body."**
 
 19. [VIN2.5.1.2](https://s.dhamma.gift/vin/tv/pli-tv-bu-vb-pc/index.html#pli-tv-bu-vb-pc2)
     "santi idha ekacce khattiyā ca brāhmaṇā"ti bhaṇati
@@ -260,7 +260,7 @@
 | me | pron | 1st.gen.sg | my |
 | āsi | verb | aor.3rd.sg | was |
 | kāye | noun | masc.loc.sg | in the body |
-| balaṃ | noun | nt.nom.sg | power, strength |
+| balaṃ | noun | nt.nom.sg | power; strength |
 
 **Power was in my body.**
 
@@ -292,15 +292,15 @@
 | | | | |
 | --- | --- | --- | --- |
 | saccaṃ | noun | nt.acc.sg | the truth |
-| bhavantaṃ | noun | masc.acc.sg | master, sir |
+| bhavantaṃ | noun | masc.acc.sg | master; sir |
 | gotamaṃ | noun | masc.acc.sg | Gotama |
 | apucchimha | verb | aor.1st.pl | we asked |
 | saccaṃ | noun | nt.acc.sg | the truth |
-| bhavaṃ | noun | masc.nom.sg | master, sir |
+| bhavaṃ | noun | masc.nom.sg | master; sir |
 | gotamo | noun | masc.nom.sg | Gotama |
 | byākāsi | verb | aor.3rd.sg | explained; answered |
 
-**We asked master Gotama [about] the truth, master Gotama explained the truth.**
+**We asked master Gotama [about] the truth; master Gotama explained the truth.**
 
 24. [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
     bhikkhū bhagavato paccassosuṃ
@@ -318,8 +318,8 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| arogā | adj | masc.nom.pl | free from disease, healthy |
-| sukhitā | pp | masc.nom.pl | happy, at ease |
+| arogā | adj | masc.nom.pl | free from disease; healthy |
+| sukhitā | pp | masc.nom.pl | happy; at ease |
 | hotha | verb | imp.2nd.pl | may you all be |
 
 **May you all be healthy and happy.**
@@ -336,7 +336,7 @@
 | pure | ind | adv | formerly; previously; in the past |
 | āsiṃ | verb | aor.1st.sg | I was |
 | aṅgulimālo | noun | masc.nom.sg | Aṅgulimāla (lit. garland of fingers) |
-| vissuto | pp | masc.nom.sg | famous, renowned |
+| vissuto | pp | masc.nom.sg | famous; renowned |
 | buddhaṃ | noun | masc.acc.sg | the Buddha |
 | saraṇaṃ | noun | nt.acc.sg | refuge |
 | āgamiṃ | verb | aor.1st.sg | I came to |
@@ -349,7 +349,7 @@
 | | | | |
 | --- | --- | --- | --- |
 | ariyassa | adj | masc.gen.sg | of the noble |
-| samādhissa | noun | masc.gen.sg | of stillness, composure |
+| samādhissa | noun | masc.gen.sg | of stillness; composure |
 | bhāvanaṃ | noun | fem.acc.sg | the cultivation; the development |
 | desesiṃ | verb | aor.1st.sg | I taught; preached |
 
@@ -360,7 +360,7 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| upaddutā | pp | masc.nom.pl | afflicted, troubled |
+| upaddutā | pp | masc.nom.pl | afflicted; troubled |
 | homa | verb | pr.1st.pl | we are |
 | idaṃ | pron | nt.nom.sg | this |
 | kappati | verb | pr.3rd.sg | is suitable |
@@ -368,7 +368,7 @@
 | na | ind | neg | not |
 | kappatī"ti | verb | pr.3rd.sg | is suitable |
 
-**We are troubled – "this is suitable, this is not suitable."**
+**We are troubled: "This is suitable, this is not suitable."**
 
 ## Class 4 Extra
 
@@ -414,7 +414,7 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| evaṃ | ind | adv | thus, like this |
+| evaṃ | ind | adv | thus; like this |
 | gāme | noun | masc.loc.sg | in the village |
 | muni | noun | masc.nom.sg | the sage |
 | cari | verb | aor.3rd.sg | walked |
@@ -463,4 +463,4 @@
 
 **It was a thought of the ascetic.**
 
-[^3]: Originally byādhidhammomhi
+[^3]: Originally byādhidhammomhi.

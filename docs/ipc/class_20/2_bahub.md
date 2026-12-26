@@ -170,7 +170,7 @@ anaṅgaṇo — (a man) without stains
 
 avitakkaṃ — (state) free from thinking
 
-avicāraṃ — (state) free from investigation
+avicāraṃ — (state) free from examining
 
 4.  Sometimes the suffixes **-ka**, **-aka** or **-ika** are added to nouns to create adjectives.
 
@@ -218,7 +218,7 @@ ekavihārī — (a monk) who lives alone
 
 kālavādī — (a person) who speaks at the proper time
 
-In bahubbīhi compounds, **feminine nouns** take their **masculine forms** when they become adjectives
+In bahubbīhi compounds, **feminine nouns** take their **masculine forms** when they become adjectives:
 
 mahantī + paññā \> mahāpañño
 

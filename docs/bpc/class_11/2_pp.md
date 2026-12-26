@@ -81,7 +81,7 @@ Again, sandhi rules regarding the assimilation of **na** will be studied in deta
 
 ## Declension of Past Participles
 
-Past participles are declined, just like nouns ending in **-a** in all three genders. In masculine like *nara*, in feminine like *vedanā*, and neuter like *citta*.
+Past participles are declined just like nouns ending in **-a**, in all three genders: masculine like *nara*, feminine like *vedanā*, and neuter like *citta*.
 
 **Masculine ending in -a**
 
@@ -136,7 +136,7 @@ Notice that the **agent** of the sentence “**me**” is in the instrumental ca
 
 Active: **He** saw the tree (agent in nominative).
 
-Passive: The tree was seen **by him**. (agent in instrumental)
+Passive: The tree was seen **by him** (agent in instrumental).
 
 2.  Past participles are very often used as **nouns**
 

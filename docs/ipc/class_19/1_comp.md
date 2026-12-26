@@ -10,7 +10,7 @@ Traditional Pāḷi grammar books have an extremely detailed analysis and unders
 
 ## Seven Types of Compounds
 
-There are seven kinds of compounds, which we will explore in more detail during the next two classes
+There are seven kinds of compounds, which we will explore in more detail during the next two classes.
 
 1.  *kammadhāraya* or **adjectival** (adjective + noun)
 

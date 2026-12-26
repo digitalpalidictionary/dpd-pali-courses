@@ -4,7 +4,7 @@ You’ll be happy to hear that one of the most common verbal forms in Pāḷi ha
 
 *atha kho aññataro brāhmaṇo yena bhagavā tena upasaṅkami. **upasaṅkamitvā** bhagavatā saddhiṃ sammodi* ([AN2.16](https://s.dhamma.gift/an/an2/index.html#an2.16))
 
-Then a certain Brahman approached the Blessed One. **Having approached**, he exchanged polite conversation with the Blessed One.
+Then a certain brahmin approached the Blessed One. **Having approached**, he exchanged polite conversation with the Blessed One.
 
 The gerund denotes a **completed or continuing action** and can be translated according to the context as:
 
@@ -22,7 +22,7 @@ From now on you will be dealing with complex sentences which have a **subordinat
 
 *ahaṃ odanaṃ bhuñjitvā, pattaṃ dhovitvā, dante sodhetvā, sālaṃ āgacchiṃ*
 
-*Lit.:* Having eaten food, having rinsed bowl, having cleaned teeth, I came to the hall.
+*Lit.* Having eaten food, having rinsed bowl, having cleaned teeth, I came to the hall.
 
 *Can be translated as:* I ate food, rinsed my bowl, cleaned my teeth and came to the hall.
 
@@ -32,7 +32,7 @@ What are the **subordinate clauses**?
 
 *ahaṃ odanaṃ bhuñjitvā, pattaṃ dhovitvā, dante sodhetvā, sālaṃ **āgacchissāmi**.*
 
-*Lit.:* Having eaten food, having rinsed bowl, having cleaned teeth, I will come to the hall.
+*Lit.* Having eaten food, having rinsed bowl, having cleaned teeth, I will come to the hall.
 
 *Can be translated as:* I **will eat** food, rinse my bowl, clean my teeth and come to the hall.
 
@@ -119,15 +119,15 @@ Sandhi very often takes place; please refer to the [“**assimilation of y**”]
 
 ### 6. tya added to the root
 
-This is another form of -ya, occurring in only a few words, but which are commonly used.
+This is another form of -ya; it occurs in only a few words, but they are commonly used.
 
-The result from sandhi is the ending **tya \> cca**
+The result of the sandhi is the ending **tya \> cca**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| √i | (come, go) | abhi + saṃ + √i + **ty**a | abhisame**cc**a | having completely understood |
-| √i | (come, go) | paṭi + √i + **ty**a | paṭi**cc**a | depending on; because of / (lit. having gone back to) |
-| √i | (come, go) | saṃ + √i + **ty**a | same**cc**a | having met |
+| √i | come, go | abhi + saṃ + √i + **ty**a | abhisame**cc**a | having completely understood |
+| √i | come, go | paṭi + √i + **ty**a | paṭi**cc**a | depending on; because of / (lit. having gone back to) |
+| √i | come, go | saṃ + √i + **ty**a | same**cc**a | having met |
 | √vid | know, understand | anu + √vid + **ty**a | anuvi**cc**a | having investigated |
 
 ### 7. tvāna, tūna, (i)yāna

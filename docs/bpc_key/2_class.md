@@ -159,7 +159,7 @@
 | devā | noun | masc.abl.sg / masc.nom.pl | from the deity / deities |
 | manussā | noun | masc.abl.sg / masc.nom.pl | from the human / humans |
 
-**Gods and humans.**
+**Gods [and] humans.**
 
 14. cāgo paṭinissaggo anālayo
 
@@ -229,7 +229,7 @@
 | --- | --- | --- | --- |
 | sokehi | noun | masc.instr.pl / masc.abl.pl | with griefs / from griefs |
 | paridevehi | noun | masc.instr.pl / masc.abl.pl | with lamentations / from lamentations |
-| dukkhehi | noun | nt.instr.pl / nt.abl.pl | with sufferings, pains / from sufferings, pains |
+| dukkhehi | noun | nt.instr.pl / nt.abl.pl | with sufferings; pains / from sufferings; pains |
 | domanassehi | noun | nt.instr.pl / nt.abl.pl | with displeasures / from displeasures |
 | upāyāsehi | noun | masc.instr.pl / masc.abl.pl | with afflictions / from afflictions |
 
@@ -344,7 +344,7 @@
 | --- | --- | --- | --- |
 | avijjāya | noun | fem.gen.sg | of ignorance |
 | tv'eva | sandhi (tu + eva) | ind + ind | but thus; however |
-| asesa- | adj | masc | complete |
+| asesa- | adj |  | complete |
 | -virāga- | noun | masc | the fading away |
 | -nirodhā | noun | masc.abl.sg | from cessation |
 | saṅkhāra- | noun | masc | volitional formation |
@@ -374,7 +374,7 @@
 
 | | | | |
 | --- | --- | --- | --- |
-| dhammā | noun | masc.abl.sg / masc.nom.pl | from a quality, thing / qualities, things |
+| dhammā | noun | masc.abl.sg / masc.nom.pl | from a quality; thing / qualities; things |
 | virāgāya | noun | masc.dat.sg | for dispassion |
 
 **[These] things/qualities [lead] to dispassion.**
@@ -387,7 +387,7 @@
 | saṅkhārā | noun | masc.abl.sg / masc.nom.pl | from the volitional formation / volitional formations |
 | ābādhāya | noun | masc.dat.sg | to affliction |
 
-**Volitional formations [are conducive] to suffering.**
+**Volitional formations [are conducive] to affliction.**
 
 4. [AN8.19](https://s.dhamma.gift/an/an8/index.html#an8.19)
    saṅghamhā saṅgho
@@ -399,4 +399,4 @@
 
 **[Far] from the Saṅgha [and] the Saṅgha [is far from]…**
 
-[^2]: Original compounds are uttarimanussadhammo alam'ariyañāṇadassanaviseso
+[^2]: The original compounds are uttarimanussadhammo and alam'ariyañāṇadassanaviseso.

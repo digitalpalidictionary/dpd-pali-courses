@@ -186,9 +186,9 @@ One thing to notice about present participles is the fact that they are verbs. L
 
 **abhippamodayaṃ** **cittaṃ** assasissāmī'ti sikkhati, **abhippamodayaṃ** **cittaṃ** passasissāmī'ti sikkhati.
 
-“I will breathe in **gladdening** the **mind**” he trains,
+“I will breathe in **gladdening** the **mind**,” he trains,
 
-“I will breathe out **gladdening** the **mind**” he trains.
+“I will breathe out **gladdening** the **mind**,” he trains.
 
 *([MN62](https://s.dhamma.gift/mn/mn62/index.html) mahārāhulovādasuttaṃ)*
 

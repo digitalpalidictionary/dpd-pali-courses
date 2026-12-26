@@ -46,7 +46,7 @@ The lion eats **the disciple**.
 
 sīho sāvak**aṃ** khādati.
 
-How would you say the disciple eats the lion in Pāḷi?
+How would you say “the disciple eats the lion” in Pāḷi?
 
 The Accusative Case also expresses **going to** or **going along**.
 
@@ -187,6 +187,6 @@ Please learn this table by heart. Why?
 | neuter nouns total | **10431** |
 | share of **-a** | **98%** |
 
-That’s just dictionary forms … not to mention adjectives and participles with the same declensions.
+Those are just dictionary forms … not to mention adjectives and participles with the same declensions.
 
 [^3]: All the frequency data in this document was collected from DPD. Each unique word is counted once, even when the dictionary lists several meanings under separate entries. All DPD counts and frequency data in this course are relevant for the year 2026.

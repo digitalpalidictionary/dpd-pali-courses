@@ -29,7 +29,7 @@ n'eva = na eva; lit. not even; not only
 
 At that time, he **neither** feels an unpleasant sensation, **nor** does he feel a neither unpleasant nor pleasant sensation.
 
-āyasmā raṭṭhapālo **n'eva** dānaṃ alattha **na** paccakkhānaṃ, añña'd'atthu akkosaṃ eva alattha! ([MN82](https://s.dhamma.gift/mn/mn82/index.html))
+āyasmā raṭṭhapālo **n'eva** dānaṃ alattha **na** paccakkhānaṃ, aññadatthu akkosaṃ eva alattha! ([MN82](https://s.dhamma.gift/mn/mn82/index.html))
 
 Venerable Raṭṭhapāla **neither** received alms food **nor** rejection; on the contrary, he only received verbal abuse!
 

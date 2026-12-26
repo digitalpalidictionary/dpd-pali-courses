@@ -309,9 +309,9 @@
 
 [^2]: Please pay attention to the bolded words, as they are related to the topic studied in the corresponding class. For every class, the first few sentences will contain some bold words.
 [^3]: Here and in other examples, this means that the sutta sentences have been insignificantly simplified to fit the topic covered in the current class.
-[^4]: For simplicity, the comp rukkhamūlesu is broken into two parts.
-[^5]: Original compounds are uttarimanussadhammo alam'ariyañāṇadassanaviseso
-[^6]: Original compound is pānīyathālakaṃ
+[^4]: For simplicity, the compound rukkhamūlesu is broken into two parts.
+[^5]: The original compounds are uttarimanussadhammo and alam'ariyañāṇadassanaviseso.
+[^6]: The original compound is pānīyathālakaṃ.
 [^7]: In some sentences in first class, we provide a few words that may help you understand the context.
 
 ## Class 2 Extra
@@ -325,7 +325,7 @@
 | --- | --- | --- | --- | --- |
 | avijjāya | | | | |
 | tv'eva | tu + eva | ind + ind | but thus; however | |
-| asesa- | adj | masc | complete | |
+| asesa- | adj |  | complete | |
 | -virāga- | | | | |
 | -nirodhā | | | | |
 | saṅkhāra- | | | | |

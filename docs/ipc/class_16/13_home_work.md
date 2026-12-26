@@ -2,13 +2,13 @@
 
 1.  Please re-read this class
 2.  Complete exercises for class 16
-3.  Learn the vocabulary from the exercises using Anki Deck “Vocab Pāli Class”
-4.  Learn the sandhi using Anki Deck “Grammar Pāli Class”
+3.  Learn the vocabulary from the exercises using Anki Deck “Vocab Pali Class”
+4.  Learn the sandhi using Anki Deck “Grammar Pali Class”
 5.  Learn roots and try to understand phonetic changes using any of the available decks.
 
 ## How to Do the Homeless Work
 
-1.  Find the suttas in any online/offline Pāli tool, use the translations available there to help you. Also use Buddha’s Words or SuttaCentral.
+1.  Find the suttas in any online/offline Pāḷi tool, use the translations available there to help you. Also use Buddha’s Words or SuttaCentral.
 
 2.  Do a full grammatical analysis, breaking up all sandhis. Please translate every sentence. For example:
 
@@ -18,20 +18,20 @@
     | --- | --- | --- | --- |
     | nāhaṃ | sandhi | | I not |
     | **na-** | ind | neg | not[^29] |
-    | **-ahaṃ** | pn | 1st.nom.sg | I |
-    | bhikkhave | n | masc.voc.pl | monks |
+    | **-ahaṃ** | pron | 1st.nom.sg | I |
+    | bhikkhave | noun | masc.voc.pl | monks |
     | aññaṃ | pron | masc.acc.sg | other |
     | ekadhammampi | sandhi | | even one single thing |
-    | **ekadhammaṃ-** | n | masc.acc.sg | one single thing |
+    | **ekadhammaṃ-** | noun | masc.acc.sg | one single thing |
     | **-api** | ind | emph | even |
-    | samanupassāmi | v | pr.1st.sg | I see |
+    | samanupassāmi | verb | pr.1st.sg | I see |
     | yaṃ | pron | nt.nom.sg | which |
     | evaṃ | ind | adv | so |
     | lahuparivattaṃ | adj | nt.nom.sg | quickly changing |
     | yathayidaṃ | sandhi | | such as this |
     | **yathā-** | ind | adv | as |
     | **-idaṃ** | pron | nt.nom.sg | this |
-    | cittaṃ | n | nt.nom.sg | mind |
+    | cittaṃ | noun | nt.nom.sg | mind |
 
     **I do not see, monks, even one other thing that changes so quickly as the mind.**
 
@@ -47,4 +47,4 @@
 | Perniola | Vowel Sandhi (p7–12) |
 | Māgadhabhāsā (pāḷi) | Vowel Sandhi (p31) |
 
-[^29]: This can be none after the sentences, because the exercise document does not include a space after the actual sandhi, but it does have an empty space after each sentence. This is done to prevent giving students hints about where the sandhi occurs.
+[^29]: The parts of a sandhi can be written after the sentence, because the exercise document does not include a space after the actual sandhi, but it does have an empty space after each sentence. This is done to prevent giving students hints about where the sandhi occurs.

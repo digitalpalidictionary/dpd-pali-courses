@@ -283,7 +283,7 @@
 | indriyesu | noun | nt.loc.pl | in regard to the sense faculties | |
 | guttadvāro | adj | masc.nom.sg (+loc) | [one] guarding the door(s) [of] | kammadhāraya > bahubbīhi |
 | gutta- | pp | | guarded | √gup 1 a (guard) |
-| -dvāro | noun | masc.nom.sg | the door | √dvar 1 a (obstruct, prohibit) |
+| -dvāra | noun | | the door | √dvar 1 a (obstruct, prohibit) |
 | hohi | verb | imp.2nd.sg | be | √hū 1 a (be) |
 | cakkhunā | noun | nt.instr.sg | with the eye | √cakkh 1 a (see) |
 | rūpaṃ | noun | nt.acc.sg | a form | √rūp 8 \*e (form, produce) |
@@ -537,7 +537,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | evañ'c'etaṃ[^14] | sandhi | | even if this | |
-| evaṃ- | ind | | thus | |
+| evaṃ- | ind | adv | thus | |
 | -ce- | ind | | if | |
 | -etaṃ | pron | nt.nom.sg | this | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
@@ -636,7 +636,7 @@
 | -pamāṇena | adj | masc.instr.sg | with measuring by | √mā 5 nā (measure) |
 | averena | adj | masc.instr.sg | with friendly; free of ill-will | kammadhāraya > bahubbīhi |
 | na- | prefix | neg | not | |
-| -verena | noun | nt.instr.sg | with ill-will; hatred | √vīr 8 \*e (be heroic, be hostile) |
+| -vera | noun | | with ill-will; hatred | √vīr 8 \*e (be heroic, be hostile) |
 | abyāpajjhena | adj | masc.instr.sg | free from ill-will | kammadhāraya |
 | na- | prefix | neg | not | |
 | -byāpajjhena | adj | masc.instr.sg | malicious | √pad 3 ya (go, step) |

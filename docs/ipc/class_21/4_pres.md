@@ -36,4 +36,4 @@ pecca so na labha**te** sukhaṃ ([DHP131](https://s.dhamma.gift/kn/dhp/index.ht
 
 after death, he does not **get** happiness (see the Three Voices page for discussion)
 
-[^71]: Please note that very often reflexive can be translated without this reflexive pronoun
+[^71]: Please note that very often the reflexive can be translated without this reflexive pronoun.

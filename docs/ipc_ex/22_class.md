@@ -29,17 +29,17 @@
 | |
 
 2. [SN35.248](https://s.dhamma.gift/sn/sn35/index.html#sn35.248)
-   asmīti, bhikkhave, maññitametaṁ, ayamahamasmīti maññitametaṁ, **bhavissan**ti maññitametaṁ, na **bhavissan**ti maññitametaṁ
+   asmīti, bhikkhave, maññitametaṃ, ayamahamasmīti maññitametaṃ, **bhavissan**ti maññitametaṃ, na **bhavissan**ti maññitametaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | asmīti | | | | |
 | bhikkhave | | | | |
-| maññitametaṁ | | | | |
+| maññitametaṃ | | | | |
 | ayamahamasmīti | | | | |
-| maññitametaṁ | | | | |
+| maññitametaṃ | | | | |
 | bhavissanti | | | | |
-| maññitametaṁ | | | | |
+| maññitametaṃ | | | | |
 | na | | | | |
 | bhavissanti | | | | |
 | |
@@ -149,7 +149,7 @@
 | manubrūhaye | | | | |
 | |
 
-8. [TH206](https://s.dhamma.gift/kn/thag/index.html#thag5.9)
+8. [TH206](https://s.dhamma.gift/kn/thag/index.html#thag5.1)
    satiyā taṃ **nibandhissaṃ**,
    payutto te **damessāmi**,
    vīriyadhuraniggahito,
@@ -291,7 +291,7 @@
 | |
 
 14. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
-    tassa nevassa puratthimāya disāya udakassa āyamukhaṃ ... devo ca na kālena kālaṃ sammādhāraṃ **anuppaveccheyya**.
+    tassa nevassa puratthimāya disāya udakassa āyamukhaṃ … devo ca na kālena kālaṃ sammādhāraṃ **anuppaveccheyya**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

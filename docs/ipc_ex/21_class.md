@@ -161,7 +161,7 @@
 | saddhammamaññāya | | | | |
 | sattā | | | | |
 | gacchanti | | | | |
-| suggatinti. | | | | |
+| suggatinti | | | | |
 | |
 
 10. [UD50](https://s.dhamma.gift/kn/ud/index.html#ud5.10)
@@ -342,7 +342,8 @@
 | bhikkhū | | | | |
 | sampayojesuṃ | | | | |
 | tatreko | | | | |
-| bhikkhu accasarā | | | | |
+| bhikkhu | | | | |
+| accasarā | | | | |
 | atha | | | | |
 | kho | | | | |
 | so | | | | |

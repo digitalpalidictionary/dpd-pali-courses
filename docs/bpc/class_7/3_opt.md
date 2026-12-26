@@ -1,6 +1,6 @@
 # Optative or Potential Verbs (sattamī)
 
-These verbs express
+These verbs express:
 
 1.  a wish (he **wants to** go)
 
@@ -47,8 +47,8 @@ suṇā + **eyyāma** \> suṇeyyāma (we could hear)
 | | | |
 | --- | --- | --- |
 | 3rd | gacch**eyya** / gacche | gacch**eyyuṃ** |
-| 2nd | gacche**yyāsi** / gacche | gacche**yyātha** |
-| 1st | gacche**yyāmi** / gacche | gacche**yyāma** |
+| 2nd | gacch**eyyāsi** / gacche | gacch**eyyātha** |
+| 1st | gacch**eyyāmi** / gacche | gacch**eyyāma** |
 
 ## Optative of √as
 

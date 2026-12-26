@@ -1,4 +1,4 @@
-# Class 15
+# Class 15 Exercises
 
 **Translation Assignment**
 
@@ -6,7 +6,7 @@
 
 1\. [AN5.29](https://s.dhamma.gift/an/an5/index.html#an5.29) caṅkama-suttaṃ (paragraph 29)
 
-“pañcime (pañca + ime), bhikkhave, caṅkame ānisaṃsā. katame pañca? addhānakkhamo (addhānassa + khamo) hoti, padhānakkhamo (padhānassa + khamo) hoti, appābādho (appo + ābādho) hoti, asitaṃ pītaṃ khāyitaṃ sāyitaṃ sammā pariṇāmaṃ gacchati, caṅkamādhigato (caṅkamena + adhigato) samādhi ciraṭṭhitiko hoti. ime kho, bhikkhave, pañca caṅkame ānisaṃsā”ti.
+pañcime (pañca + ime), bhikkhave, caṅkame ānisaṃsā. katame pañca? addhānakkhamo (addhānassa + khamo) hoti, padhānakkhamo (padhānassa + khamo) hoti, appābādho (appo + ābādho) hoti, asitaṃ pītaṃ khāyitaṃ sāyitaṃ sammā pariṇāmaṃ gacchati, caṅkamādhigato (caṅkamena + adhigato) samādhi ciraṭṭhitiko hoti. ime kho, bhikkhave, pañca caṅkame ānisaṃsā'ti.
 
 pañcime, bhikkhave, caṅkame ānisaṃsā.
 
@@ -54,7 +54,7 @@ addhānakkhamo hoti, padhānakkhamo hoti, appābādho hoti, asitaṃ pītaṃ kh
 | hoti | | | | |
 | |
 
-ime kho, bhikkhave, pañca caṅkame ānisaṃsā”ti.
+ime kho, bhikkhave, pañca caṅkame ānisaṃsā'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ ime kho, bhikkhave, pañca caṅkame ānisaṃsā”ti.
 | bhikkhave | | | | |
 | pañca | | | | |
 | caṅkame | | | | |
-| ānisaṃsā”ti | | | | |
+| ānisaṃsā'ti | | | | |
 | |
 
 2\. [AN3.4](https://s.dhamma.gift/an/an3/index.html#an3.4) accaya-suttaṃ (paragraph 4)
@@ -90,7 +90,7 @@ katamehi tīhi?
 | tīhi | | | | |
 | |
 
-accayaṃ accayato na passati, accayaṃ accayato disvā yathādhammaṃ nappaṭikaroti , parassa kho pana accayaṃ desentassa yathādhammaṃ nappaṭiggaṇhāti.
+accayaṃ accayato na passati, accayaṃ accayato disvā yathādhammaṃ nappaṭikaroti, parassa kho pana accayaṃ desentassa yathādhammaṃ nappaṭiggaṇhāti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -134,7 +134,7 @@ imehi kho, bhikkhave, tīhi dhammehi samannāgato bālo veditabbo.
 
 
 
-“pañcahi, bhikkhave, aṅgehi samannāgatā vācā subhāsitā hoti, no dubbhāsitā, anavajjā ca ananuvajjā ca viññūnaṃ. katamehi pañcahi? kālena ca bhāsitā hoti, saccā ca bhāsitā hoti, saṇhā ca bhāsitā hoti, attha-saṃhitā ca bhāsitā hoti, metta-cittena ca bhāsitā hoti. imehi kho, bhikkhave, pañcahi aṅgehi samannāgatā vācā subhāsitā hoti, no dubbhāsitā, anavajjā ca ananuvajjā ca viññūnan”ti.
+pañcahi, bhikkhave, aṅgehi samannāgatā vācā subhāsitā hoti, no dubbhāsitā, anavajjā ca ananuvajjā ca viññūnaṃ. katamehi pañcahi? kālena ca bhāsitā hoti, saccā ca bhāsitā hoti, saṇhā ca bhāsitā hoti, attha-saṃhitā ca bhāsitā hoti, metta-cittena ca bhāsitā hoti. imehi kho, bhikkhave, pañcahi aṅgehi samannāgatā vācā subhāsitā hoti, no dubbhāsitā, anavajjā ca ananuvajjā ca viññūnan'ti.
 
 
 
@@ -194,7 +194,7 @@ kālena ca bhāsitā hoti, saccā ca bhāsitā hoti, saṇhā ca bhāsitā hoti,
 | hoti | | | | |
 | |
 
-imehi kho, bhikkhave, pañcahi aṅgehi samannāgatā vācā subhāsitā hoti, no dubbhāsitā, anavajjā ca ananuvajjā ca viññūnan”ti.
+imehi kho, bhikkhave, pañcahi aṅgehi samannāgatā vācā subhāsitā hoti, no dubbhāsitā, anavajjā ca ananuvajjā ca viññūnan'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -213,14 +213,14 @@ imehi kho, bhikkhave, pañcahi aṅgehi samannāgatā vācā subhāsitā hoti, n
 | ca | | | | |
 | ananuvajjā | | | | |
 | ca | | | | |
-| viññūnan”ti | | | | |
+| viññūnan'ti | | | | |
 | |
 
 4\. [SN12.15](https://s.dhamma.gift/sn/sn12/index.html#sn12.15) kaccānagotta-suttaṃ (paragraph 15)
 
 
 
-“‘sammādiṭṭhi sammādiṭṭhī'ti, bhante, vuccati. kittāvatā nu kho, bhante, sammādiṭṭhi hotī”ti?
+‘sammādiṭṭhi sammādiṭṭhī'ti, bhante, vuccati. kittāvatā nu kho, bhante, sammādiṭṭhi hotī'ti?
 
 
 
@@ -232,7 +232,7 @@ imehi kho, bhikkhave, pañcahi aṅgehi samannāgatā vācā subhāsitā hoti, n
 
 
 
-“‘sammādiṭṭhi sammādiṭṭhī'ti, bhante, vuccati. kittāvatā nu kho, bhante, sammādiṭṭhi hotī”ti?
+‘sammādiṭṭhi sammādiṭṭhī'ti, bhante, vuccati. kittāvatā nu kho, bhante, sammādiṭṭhi hotī'ti?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -245,7 +245,7 @@ imehi kho, bhikkhave, pañcahi aṅgehi samannāgatā vācā subhāsitā hoti, n
 | kho | | | | |
 | bhante | | | | |
 | sammādiṭṭhi | | | | |
-| hoti”ti | | | | |
+| hotī'ti | | | | |
 | |
 
 dvayanissito kho ayaṃ, kaccāna, loko yebhuyyena — atthitaṃ ca eva n'atthitaṃ ca.

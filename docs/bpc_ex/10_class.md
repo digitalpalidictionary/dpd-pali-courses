@@ -183,7 +183,7 @@ yena bhagavā tena-upasaṅkami
 | bhikkhave | | | | |
 | makkaṭo | | | | |
 | araññe | | | | |
-| pavanne | | | | |
+| pavane | | | | |
 | caramāno | | | | |
 | |
 
@@ -414,7 +414,7 @@ yena bhagavā tena-upasaṅkami
 | samaṇo | | | | |
 | hoti | | | | |
 | paraṃ | | | | |
-| viheṭhayanto. | | | | |
+| viheṭhayanto | | | | |
 | |
 
 26.  [VIN PAT PA 2](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm3)
@@ -604,7 +604,7 @@ yena bhagavā tena-upasaṅkami
 | vā | | | | |
 | ajjhattaṃ | | | | |
 | kāmacchandaṃ | | | | |
-| “atthi | | | | |
+| atthi | | | | |
 | me | | | | |
 | ajjhattaṃ | | | | |
 | kāmacchando'ti | | | | |
@@ -626,7 +626,7 @@ yena bhagavā tena-upasaṅkami
 | maṅgalāni | | | | |
 | acintayuṃ | | | | |
 | ākaṅkhamānā | | | | |
-| sotthānaṃ, | | | | |
+| sotthānaṃ | | | | |
 | brūhi | | | | |
 | maṅgalaṃ | | | | |
 | uttamaṃ | | | | |

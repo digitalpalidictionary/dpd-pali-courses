@@ -31,8 +31,7 @@
 | gacchāmi | | | | |
 | yaṃnūnāhaṃ | | | | |
 | saṇikaṃ | | | | |
-| gaccheyyāmi | | | | |
-| iti | | | | |
+| gaccheyyāmī'ti | | | | |
 | so | | | | |
 | saṇikaṃ | | | | |
 | gaccheyya | | | | |
@@ -49,8 +48,7 @@
 | imāhi | | | | |
 | gāthāhi | | | | |
 | abhiṇhaṃ | | | | |
-| ovadati | | | | |
-| iti | | | | |
+| ovadatī'ti | | | | |
 | |
 
 **passive verbs:**
@@ -72,8 +70,7 @@
 | vā | | | | |
 | mā | | | | |
 | vā | | | | |
-| ahesuṃ | | | | |
-| iti | | | | |
+| ahesun'ti | | | | |
 | |
 
 5.  [SN22.79](https://s.dhamma.gift/sn/sn22/index.html#sn22.79)
@@ -122,8 +119,7 @@
 | jātiyā | | | | |
 | na | | | | |
 | parimuccati | | | | |
-| dukkhasmā | | | | |
-| iti | | | | |
+| dukkhasmā'ti | | | | |
 | vadāmi | | | | |
 | |
 
@@ -208,8 +204,7 @@
 | anupādāya | | | | |
 | āsavehi | | | | |
 | cittāni | | | | |
-| vimucciṃsu | | | | |
-| iti | | | | |
+| vimucciṃsū'ti | | | | |
 | |
 
 13.  [MN75](https://s.dhamma.gift/mn/mn75/index.html)
@@ -338,8 +333,7 @@
 | jahanti | | | | |
 | purimaṃ | | | | |
 | nāmaṃ | | | | |
-| buddhaputtā | | | | |
-| iti | | | | |
+| buddhaputtā'ti | | | | |
 | ñāyanti | | | | |
 | |
 
@@ -541,7 +535,7 @@
 | |
 
 12. [UD10](https://s.dhamma.gift/kn/ud/index.html#ud1.10)
-    tato tvaṃ, bāhiya, na tena; yato tvaṃ, bāhiya, na tena, tato tvaṃ, bāhiya, na tattha; yato tvaṃ, bāhiya, na tattha, tato tvaṃ, bāhiya, n'eva idha na huraṃ na ubhayam'antarena. es'ev'anto dukkhassā”ti.
+    tato tvaṃ, bāhiya, na tena; yato tvaṃ, bāhiya, na tena, tato tvaṃ, bāhiya, na tattha; yato tvaṃ, bāhiya, na tattha, tato tvaṃ, bāhiya, n'eva idha na huraṃ na ubhayam'antarena. es'ev'anto dukkhassā'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -575,6 +569,6 @@
 | na | | | | |
 | ubhayam'antarena | | | | |
 | es'ev'anto | | | | |
-| dukkhassā”ti | | | | |
+| dukkhassā'ti | | | | |
 | |
 [^16]: Originally chakkhattuparamaṃ

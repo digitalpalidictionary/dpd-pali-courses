@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | yaṃ | pron | masc.acc.sg | which | |
 | buddhaseṭṭho | noun | masc.nom.sg | supreme Buddha; foremost Buddha | kammadhāraya |
-| buddha- | noun | masc. | awakened one | √budh 3 ya (know, wake up) |
+| buddha- | noun | masc | awakened one | √budh 3 ya (know, wake up) |
 | -seṭṭho | adj | masc.nom.sg | foremost; best | |
 | parivaṇṇayī | verb | aor.3rd.sg (+acc) | recommended; extolled (lit. praised all around) | √vaṇṇ 8 \*aya (praise) |
 | suciṃ | adj | masc.acc.sg | clean; pure | √suc 1 a (be pure, be bright) |
@@ -33,10 +33,10 @@
 | amataṃ | noun | nt.acc.sg | deathless state | √mar 1 a (die) |
 | paṇītaṃ | adj (as noun) | nt.acc.sg | sublime; superior | √nī 1 a (lead, carry) |
 | yad'ajjhagā | sandhi | | which…obtained; attained | |
-| yad- | pron | nt.acc.sg | which | |
+| yaṃ- | pron | nt.acc.sg | which | |
 | -ajjhagā | verb | imperf.3rd.sg | obtained; attained | √gam 1 a (go) |
 | sakyamunī | noun | masc.nom.sg (i > ī) | the Sakyan sage | kammadhāraya |
-| sakya- | adj | masc | of the Sakyan family | |
+| sakya- | adj | | of the Sakyan family | |
 | -munī | noun | masc.nom.sg (i > ī) | the sage | √mun 5 nā (think, know) |
 | samāhito | pp | masc.nom.sg | composed; settled; concentrated | √dhā 1 a (place, support) |
 
@@ -110,7 +110,7 @@
 | paresa(ṃ) | pron | masc.dat.pl (irreg form) | to others | |
 | pāva | verb | perf.3rd.sg | spoke (about); boasted (about) | √vad 1 a (say, speak)[^43] |
 | anariyadhammaṃ | noun | masc.acc.sg | ignoble nature | kammadhāraya |
-| anariyaṃ- | adj | masc.acc.sg | ignoble | |
+| anariya- | adj | | ignoble | |
 | -dhammaṃ | noun | masc.acc.sg | nature | √dhar 1 a (hold, carry, endure) |
 | kusalā | noun | masc.nom.pl | the skilful ones, masters; experts; the good ones | |
 | tam'āhu | sandhi | | they call | |
@@ -123,7 +123,7 @@
 | -eva | ind | emph | just | |
 | pāva | verb | perf.3rd.sg | spoke; boasted about | √vad 1 a (say, speak) |
 
-**A person who, unasked, boasts to others about his virtues and practices, the masters call him [one of] ignoble nature, who boasts about himself just on his own accord.**
+**A person who, unasked, boasts to others about his virtues and practices, the masters call him [one of] ignoble nature, who boasts about himself just of his own accord.**
 
 6. [MN79](https://s.dhamma.gift/mn/mn79/index.html)
    app'evanām'imassa kevalassa dukkhakkhandhassa antakiriyā paññāyethā'ti
@@ -143,14 +143,14 @@
 | antakiriyā | noun | fem.nom.sg | the making an end of[^44]; ending | dutiyā tappurisa |
 | antaṃ- | noun | masc.acc.sg | an end | |
 | -kiriyā | noun | fem.nom.sg | making | √kar 7 o (do, make) |
-| paññāyethā'ti | sandhi | | "...it itself would be evident" | |
+| paññāyethā'ti | sandhi | | "…it itself would be evident" | |
 | paññāyetha- | verb | opt.pass.reflx.3rd.sg | it could be discerned, would be apparent, lit. make itself known | √ñā 5 ya (know) |
 | -iti | ind | quotation mark | "" | |
 
 **"If only the ending of this whole mass of suffering would be apparent (lit. make itself known)."**
 
 7. [AN10.44](https://s.dhamma.gift/an/an10/index.html#an10.44)
-   "iṅgha tāva āyasmā kāyikaṃ sikkhassū"ti, iti'ssa bhavanti vattāro.
+   "iṅgha tāva āyasmā kāyikaṃ sikkhassū'ti, iti'ssa bhavanti vattāro.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -158,7 +158,7 @@
 | tāva | ind | adv | that much; to that extent; first | |
 | āyasmā | noun | masc.voc.sg | venerable | √i 1 a (come, go) |
 | kāyikaṃ | adj (as adv) | nt.acc.sg | bodily; physical; related to the body | √ci 5 nā (gather, accumulate) |
-| sikkhassū"ti | sandhi | | "...you must train yourself" | |
+| sikkhassū'ti | sandhi | | "…you must train yourself" | |
 | sikkhassu- | verb | imp.reflx.2nd.sg | you must train yourself | √sikkh 1 a (learn, train) |
 | -iti | ind | quotation mark | "" | |
 | iti'ssa | sandhi | | thus to him | |
@@ -179,7 +179,7 @@
 | --- | --- | --- | --- | --- |
 | evaṃ | ind | adv | thus; such | |
 | abhikkantadassāviṃ | adj | masc.acc.sg | of excellent vision | kammadhāraya |
-| abhikkanta- | adj | masc. | excellent | √kam 1 a (go) |
+| abhikkanta- | adj | | excellent | √kam 1 a (go) |
 | -dassāviṃ | adj | masc.acc.sg | seeing; knowing; aware of | √dis 1 a (see) |
 | atthi | noun | masc.nom.sg | a seeker | |
 | pañhena | noun | masc.instr.sg | with a question | √pañh 1 a (ask, question) |
@@ -196,7 +196,7 @@
 **I myself, a seeker, have come to [the one] of such excellent vision, with a question. How is one viewing the world[^46] [so that] the king of death does not see [him]?**
 
 [^42]: Cone s.v. āha, āhu gives āhu as a singular form: "perf. 3. sg. (perf expressing present, past and indefinite time) says, speaks; tells; said, spoke; speaks about; calls, regards as)". Instead CPD and Oberlies 2019 II s.v. list āhu as 3.pl.
-[^43]: A different derivation is suggested by Cone s.v.: "imperf. of pa5 + √vac;? or aor. of pa5 + avati2;?", but seems to be uncertain.
+[^43]: A different derivation is suggested by Cone s.v.: "imperf. of pa⁵ + √vac;? or aor. of pa⁵ + avati²;?", but seems to be uncertain.
 [^44]: Slightly different is Cone: "putting an end to; destruction".
 [^45]: Alternatively, this could be interpreted as a periphrastic future inherited from Sanskrit: "They will say to him."
 [^46]: Lokaṃ avekkhantaṃ is object in the acc. for passati, which seems almost untranslatable in English.
@@ -278,7 +278,7 @@
 
 11. [KHP9](https://s.dhamma.gift/kn/kp/index.html#kp9)
     na paro paraṃ **nikubbetha**,
-    **n'ātimaññetha** katthaci naṃ kiñci,
+    **n'ātimaññetha** katthaci naṃ kiñci[^92],
     byārosanā paṭighasaññā,
     n'āññamaññassa **dukkham'iccheyya**.
 
@@ -343,7 +343,7 @@
 | bhāvetha- | verb | imp.2nd.pl | you all must cultivate; develop | √bhū 1 \*e (be, become) |
 | -iti | ind | quotation mark | "" | |
 
-**You all must develop skilful qualities (lit. the good), monks. It is possible to develop skilful qualities. If it would not be possible to develop skilful qualities, I myself would not say this, "Monks, develop skilful qualities."**
+**You all must develop skilful qualities (lit. the good), monks. It is possible to develop skilful qualities. If it were not possible to develop skilful qualities, I myself would not say this, "Monks, develop skilful qualities."**
 
 13. [AN3.39](https://s.dhamma.gift/an/an3/index.html#an3.39)
     ahañ'c'eva kho pana jarādhammo samāno jaraṃ anatīto paraṃ jiṇṇaṃ disvā **aṭṭīyeyyaṃ** **harāyeyyaṃ** **jiguccheyyaṃ** na m'etaṃ assa patirūpan'ti.
@@ -357,7 +357,7 @@
 | kho | ind | | truly | |
 | pana | ind | | moreover | |
 | jarādhammo | adj | masc.nom.sg | liable to grow old | kammadhāraya > bahubbīhi |
-| jarā- | noun | fem. | old age | √jar 1 a (age) |
+| jarā- | noun | fem | old age | √jar 1 a (age) |
 | -dhammo | noun | masc.nom.sg | quality; characteristic | √dhar 1 a (hold, carry, endure) |
 | samāno | prp | masc.nom.sg | being | √as 1 a (be) |
 | jaraṃ | noun | fem.acc.sg | old age | √jar 1 a (age) |
@@ -391,7 +391,7 @@
 | bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | āyasmantaṃ | noun | masc.acc.sg | venerable | |
 | cūḷapanthakaṃ | noun | masc.acc.sg | Smaller Traveller | |
-| cūḷa- | adj | masc. | small; lesser | |
+| cūḷa- | adj | | small; lesser | |
 | -panthakaṃ | noun | masc.acc.sg | traveller | √panth 1 a (go, move) |
 | avidūre | ind | adv | not far away, nearby | |
 | nisinnaṃ | pp | masc.acc.sg | seated | √sad 1 a (sink, sit, settle) |
@@ -443,7 +443,7 @@
 | idh'eva | sandhi | | right here | |
 | idha- | ind | adv | here | |
 | -eva | ind | emph | just; only | |
-| so | pron | masc.nom.sg | that | |
+| so | pron | masc.nom.sg | he | |
 | santipadaṃ | noun | nt.acc.sg | peaceful state, path of peace | |
 | samajjhagā'ti | sandhi | | he has obtained | |
 | samajjhagā- | verb | imperf.3rd.sg | he has obtained | √gam 1 a (go) |
@@ -454,7 +454,7 @@
 **One stills thoughts and [what is] examined,**
 **Like the rain [stills] raised dust.**
 **With a mind with thought calmed,**
-**Right here one has obtained that state of peace.**
+**Right here one has obtained the state of peace.**
 
 16. [SN11.24](https://s.dhamma.gift/sn/sn11/index.html#sn11.24)
     tena kho pana samayena dve bhikkhū sampayojesuṃ, tatr'eko bhikkhu **accasarā**, atha kho so bhikkhu tassa bhikkhuno santike accayaṃ accayato deseti, so bhikkhu nappaṭiggaṇhāti.
@@ -515,7 +515,7 @@
 | hi | ind | emph | indeed; (or) because | |
 | paribbājo | agent noun | masc.nom.sg | wandering monk; one who has gone forth | √vaj 1 a (go on) |
 | bhiyyo | ind | adv | more | |
-| ākirate | verb | pr.reflx.3rd.sg | stirs up for himself; heap up | √kir 1 a (scatter, sprinkle) |
+| ākirate | verb | pr.reflx.3rd.sg | stirs up for himself; heaps up | √kir 1 a (scatter, sprinkle) |
 | rajaṃ | noun | masc.acc.sg | defilement, impurity | √raj 1 a (colour) |
 
 **A wandering monk [who is] lax would certainly stir up for himself more defilement.**
@@ -542,7 +542,7 @@
 | -api | ind | | even | |
 | vittena | noun | nt.instr.sg | by means of property; possessions | √vid 2 ṃa (get, find) |
 | jaraṃ | noun | fem.acc.sg | old age | √jar 1 a (age) |
-| vihanti | verb | pr.3rd.sg | ward off; banish | √han 1 a (strike, kill) |
+| vihanti | verb | pr.3rd.sg | wards off; banishes | √han 1 a (strike, kill) |
 
 **Not by means of wealth does one get oneself a long life and not even by means of possessions does one banish old age.**
 
@@ -558,8 +558,8 @@
 | dhīrā | noun | masc.nom.pl | the sages; the wise men | √dhā 1 a (place, support) |
 | asassataṃ | adj | nt.acc.sg | not eternal | |
 | vippariṇāmadhammaṃ | adj | nt.acc.sg | subject to change; changeable in nature | kammadhāraya > bahubbīhi |
-| vippariṇāma- | adj | masc. | of changing | √nam 1 a (bend) |
-| -dhammaṃ | noun | masc.acc.sg | the nature | √dhar 1 a (hold, carry, endure) |
+| vippariṇāma- | noun | masc | change; alteration | √nam 1 a (bend) |
+| -dhamma | noun | | the nature | √dhar 1 a (hold, carry, endure) |
 
 **The sages say this life is indeed short, not eternal, and having the nature of changing (i.e. is changeable in nature).**
 
@@ -570,12 +570,12 @@
 | --- | --- | --- | --- | --- |
 | yuñjant'āyasmanto | sandhi | | let the venerables regain | |
 | yuñjantu- | verb | imp.3rd.pl | let get back; may regain | √yuj 2 ṃa (yoke, join) |
-| -āyasmanto | noun | masc.voc.pl | the venerables | |
+| -āyasmanto | noun | masc.nom.pl | the venerables | |
 | sakaṃ | noun | nt.acc.sg | what is one's own | |
 | mā | ind | neg (+aor) | do not, don't let | |
 | vo | pron | 2nd.gen.pl | of you; yours | |
 | sakaṃ | noun | nt.nom.sg | what is one's own | |
-| vinassā'ti | sandhi | | "...get lost; perish" | |
+| vinassā'ti | sandhi | | "…get lost; perish" | |
 | vinassa- | verb | aor.3rd.sg (with mā) | may [it] not perish | √nas 3 ya (be lost, disappear) |
 | -iti | ind | quotation mark | "" | |
 
@@ -590,7 +590,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | visenikatvā | verb | abs | having disarmed; not opposing; at peace | |
-| viseni- | noun | fem. | disarming; not opposing | |
+| viseni- | noun | fem | disarming; not opposing | |
 | -katvā | verb | abs | having made | √kar 7 o (do, make) |
 | pana | ind | | but | |
 | ye | pron | masc.nom.pl | those who | |
@@ -616,4 +616,5 @@
 **But those who wander around at peace, not opposing a view with views, from them what could you get yourself, Pasūra, in whom here there is nothing grasped as the highest?**
 
 [^47]: sabbhi + [r] + eva.
+[^92]: This is the Thai reading. CST reads *na kañci*; the Sinhalese edition reads *naṃ kañci*.
 [^48]: Here yes'īdha is analysed as yesu + idha. Norman and most editors read yesaṃ + idha ("for whom here"), which would also match natthi + genitive.

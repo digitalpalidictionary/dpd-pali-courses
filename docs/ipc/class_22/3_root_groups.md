@@ -89,7 +89,7 @@ These roots undergo reduplication to form the base.
 | √nadh | ṃa | nandha | nandhati | twists, wraps |
 | √sic | ṃa | siñca | siñcati | pours, sprinkles |
 | √ric | ṃa | riñca | riñcati | empties, abandons |
-| √vid | ṃa | vinda | vindati | feels, likes |
+| √vid | ṃa | vinda | vindati | finds; gets |
 
 ## 3. divādigaṇa (-ya-)
 

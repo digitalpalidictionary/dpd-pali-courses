@@ -42,10 +42,10 @@
 | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he |
 | tattha | ind | adv | there |
-| ṭhito | pp | masc.nom.sg | stood, standing, remaining |
+| ṭhito | pp | masc.nom.sg | stood; standing; remaining |
 | āsavānaṃ | noun | masc.gen.pl | of the effluents |
 | khayaṃ | noun | masc.acc.sg | destruction |
-| pāpuṇāti | verb | pr.3rd.sg | he reaches, he attains |
+| pāpuṇāti | verb | pr.3rd.sg | he reaches; he attains |
 
 **Remaining there, he reaches the destruction of the effluents.**
 
@@ -139,7 +139,7 @@
 | | | | |
 | --- | --- | --- | --- |
 | paṭipadā | noun | fem.nom.sg | path of practice; way |
-| upasamāya | noun | masc.dat.sg | for calmness/tranquillity |
+| upasamāya | noun | masc.dat.sg | for calmness; tranquillity |
 | sambodhāya | noun | masc.dat.sg | for full awakening |
 | nibbānāya | noun | nt.dat.sg | for total emancipation |
 | saṃvattati | verb | pr.3rd.sg | is conducive |
@@ -152,7 +152,7 @@
 | | | | |
 | --- | --- | --- | --- |
 | dhammaṃ | noun | masc.acc.sg | the Dhamma |
-| suṇāti | verb | pr.3rd.sg | listens to/hears |
+| suṇāti | verb | pr.3rd.sg | listens to; hears |
 | putto | noun | masc.nom.sg | the son |
 
 **The son listens to the Dhamma.**
@@ -164,7 +164,7 @@
 | --- | --- | --- | --- |
 | sāvako | noun | masc.nom.sg | the disciple |
 | dhammaṃ | noun | masc.acc.sg | the Dhamma |
-| anussarati | verb | pr.3rd.sg | remembers/recollects |
+| anussarati | verb | pr.3rd.sg | remembers; recollects |
 
 **The disciple recollects the Dhamma.**
 
@@ -219,7 +219,7 @@
 | | | | |
 | --- | --- | --- | --- |
 | passatha | verb | pr.2nd.pl | you (all) see |
-| ānanda | noun | masc.voc.sg | o Ānanda |
+| ānanda | noun | masc.voc.sg | O Ānanda |
 | vacanassa | noun | nt.gen.sg | of speech |
 | pathaṃ | noun | masc.acc.sg | a course |
 
@@ -233,7 +233,7 @@
 | suṇāma | verb | pr.1st.pl | we hear |
 | kosalehi | noun | masc.abl.pl | from the Kosalans |
 | mallesu | noun | masc.loc.pl | to/among the Mallas |
-| pakkamati | verb | pr.3rd.sg | he goes away/sets out |
+| pakkamati | verb | pr.3rd.sg | he goes away; sets out |
 
 **We hear: [the Blessed One] sets out from the Kosalans to the Mallas [on tour].**
 
@@ -243,7 +243,7 @@
 | | | | |
 | --- | --- | --- | --- |
 | dhārehi | verb | imp.2nd.sg | you must remember |
-| bhikkhu | noun | masc.voc.sg | monk/bhikkhu |
+| bhikkhu | noun | masc.voc.sg | monk; bhikkhu |
 | uddesaṃ | noun | masc.acc.sg | the summary |
 | ca | ind | conj | and |
 | vibhaṅgaṃ | noun | masc.acc.sg | the analysis |
@@ -355,7 +355,7 @@
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
 | brāhmaṇa | noun | masc.voc.sg | O brahmin |
-| puggalaṃ | noun | masc.acc.sg | a person/individual |
+| puggalaṃ | noun | masc.acc.sg | a person; individual |
 | vadāmi | verb | pr.1st.sg | I speak |
 
 **O brahmin, I speak [about] a person.**
@@ -368,10 +368,10 @@
 | sādhu | ind | ind | it would be good (if) |
 | āyasmantaṃ | noun | masc.acc.sg | venerable (object) |
 | sāriputtaṃ | noun | masc.acc.sg | Sāriputta |
-| paṭibhātu | verb | imp.3rd.sg | may occur (to), become evident (to) (lit. may shine back) |
+| paṭibhātu | verb | imp.3rd.sg | may occur (to); become evident (to) (lit. may shine back) |
 | etassa | pron | nt.gen.sg | of this |
 | bhāsitassa | noun | nt.gen.sg | of the statement |
 | attho | noun | masc.nom.sg | the meaning |
 
-**It would be good if the meaning of this statement may become evident to Venerable Sāriputta. (so that he could explain it to us)**
+**It would be good if the meaning of this statement became evident to Venerable Sāriputta (so that he could explain it to us).**
 **fig: It would be good if Venerable Sāriputta would explain the meaning of this statement.**

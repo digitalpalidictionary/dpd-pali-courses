@@ -2,7 +2,7 @@
 
 GitHub issue: #6 (Course enhancement with AI).
 
-Source: `kamma/drafts/audit-system.md`; where they differ, this spec wins. Approved by the owner on 2026-12-25. "You" and "your" in this file mean the owner.
+Source: `kamma/drafts/audit-system.md` (deleted on 2026-12-26 with your yes; last version in commit 7ab03b9a); where they differ, this spec wins. Approved by the owner on 2026-12-25. "You" and "your" in this file mean the owner.
 
 ## Overview
 
@@ -47,6 +47,10 @@ Audits will be repeated, and fixes applied over the year, mostly one class at a 
    - pointers only, no rules inside: `.claude/skills/course-audit/SKILL.md`, `.opencode/skills/course-audit` (link to the Claude skill folder) and `.opencode/commands/course-audit.md`
    - two agent files that fix model and effort: `.claude/agents/audit-reader.md` (`model: opus`, `effort: medium`) and `.claude/agents/audit-checker.md` (`model: sonnet`, `effort: medium`). Neither may start subagents.
 
+9. **Bulk approvals are not decisions** (added 2026-12-26). You: "when you ask me that as a bulk, none of that should go to the decisions because I didn't read them, I just trust you - And I'm okay with some danger, with some false positive, which I will spot when I see the git commit". So nothing from a list with one answer is recorded, unless you name the row.
+   - You, the same day: "if we discuss something one by one, it goes to decisions. If I do some edits using the edit skill, it goes to decisions. But everything was decided by bulk cannot go to decision unless we discuss a general principle." A principle is one point, even if it holds for many places.
+10. **Sure E, F and G rows are applied without asking** (added 2026-12-26, after the same message), and listed for you before the commit. Sure A, B, C and H rows: one list, one answer.
+
 ## Assumptions and uncertainty
 
 - Old refusals mostly have no written reason. Unclear ones are left out, so a new audit may raise such a point again, with its evidence.
@@ -68,6 +72,8 @@ Audits will be repeated, and fixes applied over the year, mostly one class at a 
 - `decisions.md` covers all 29 classes, and no open row goes against it.
 - Opus has checked every row of `decisions.md` against today's `docs/` and against the source it cites, and the owner has settled the mismatches.
 - Class 17 is applied, one bulk round is done, and class 17 is audited again without raising a point that was applied or clearly refused.
+  - Gap: the Opus reader saved its findings only at the end, not during the reading.
+    Answer (user, 2026-12-26): "we need to have a remider whenever i start audit all if we have somethjing in improvments it need to tell". Accepted for now; the reminder is in `kamma/audit/audit-guide.md` → Audit all.
 
 ## Not included
 

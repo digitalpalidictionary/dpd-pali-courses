@@ -54,7 +54,7 @@ Please review [How to Form Passive Present Participles (pprp)](../class_13/4_ppr
 | caus pass pr | bhāviya**ti** | it is caused to be; it is developed |
 | caus pprp | bhāviya**māna** | being caused to be; being developed |
 
-### How to Form Causative Passive Present Participle
+### How to Form Causative Passive Present Participles
 
 **root + \*e / \*aya / \*āpe / \*āpaya \> causative base**
 

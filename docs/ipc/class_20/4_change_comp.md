@@ -20,4 +20,4 @@
 | saka | one’s own | sa | samātar | own mother |
 | saka | one’s own | saya | sayasaṃvuta | enclosed in one’s own opinion; lit. wrapped in one’s own |
 
-[^69]: Not a textual example
+[^69]: Not a textual example.

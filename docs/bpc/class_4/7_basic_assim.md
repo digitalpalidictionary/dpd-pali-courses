@@ -4,7 +4,7 @@ In order to understand how verbs from group 3 get formed, you need to understand
 
 **c + y \> cc**
 
-√mu**c** 3 ya (release, free) + **y**a \> mu**cc**a
+√mu**c** (release, free) + **y**a \> mu**cc**a
 
 mucca + ti \> mu**cc**ati (he is free) (sk mu**cy**ate)
 

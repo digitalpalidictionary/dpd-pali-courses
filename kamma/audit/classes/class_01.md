@@ -4,10 +4,4 @@ Audit of 2026-12-25. This is a list only: nothing in `docs/` was changed. Paths 
 
 Approve by number, e.g. "apply 01-01 to 01-10, not 01-04". Below confidence 8: check first. A row that is applied leaves the file. Points that concern many classes stand in `kamma/audit/classes/index.md`.
 
-Next free number: 01-03
-
-## Lesson pages
-
-| No. | Location | Current | Problem | Suggested | Conf. |
-| --- | --- | --- | --- | --- | --- |
-| 01-01 D | bpc/class_1/index.md:13 | `Class meeting once per two weeks (2h / class)` | English | `Class meeting once every two weeks (2h / class)` | — |
+Next free number: 01-08

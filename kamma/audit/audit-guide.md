@@ -82,6 +82,8 @@ A **clear decision** is one that is recorded in the decisions file.
 
 ### Audit all
 
+**Reminder first (owner rule).** Before step 1, read `kamma/audit/improvements.md`. If it has open points, tell the owner each of them in one line, say which ones should be done before this run, and ask: do one first, or go on? Start no script and no subagent before the answer.
+
 1. Run the mechanical checks once for all folders.
 2. Take the units in order of their last audit, oldest first. For each, have the Sonnet jobs done first, then give the unit to an Opus subagent. While two units are read, the Sonnet jobs for the next ones can run.
 3. Check the rows as in Models, then finish the unit with steps 4 to 6 of "Audit one unit".
@@ -96,7 +98,7 @@ A **clear decision** is one that is recorded in the decisions file.
 3. Ask first the index questions that touch this unit. Each answer that changes this unit joins the sure rows, so it is applied in the same run.
 4. Show the sure rows as one list for one answer.
 5. Show the rest one by one: current text, new text, reason, DPD, recommendation. Answers: yes, no, other wording, later. The same change in many places is one question.
-6. Write each answer to the decisions file at once, if it is of a kind that is recorded. "Later" leaves the row open.
+6. Write each answer to the decisions file at once, if it is of a kind that is recorded. "Later" leaves the row open. The one answer to the list of step 4 is not recorded (→ Apply bulk, step 6).
 7. Apply with Steps 3 to 8 of the edit guide, database and other synced files included. The owner's approval of a change covers the database write of the same text (edit guide → Owner gate): do not ask again; back up first and show what was written.
 8. Delete applied and refused rows; write the date in the index; draft the commit message.
 
@@ -109,12 +111,13 @@ For all units, or those the owner names.
 3. Save one list to a file, by unit, with A, B and C rows marked and the database dry runs. In the chat, give the path, the counts and the A, B and C rows.
 4. The owner answers once: "all", or "all except …".
 5. Apply unit by unit, then finish each as in steps 7 and 8 of "Apply one unit".
+6. **Nothing from the list goes to the decisions file (owner rule).** One answer for a whole list is trust, not a decision: the owner has not read the rows one by one, and looks for mistakes in the git diff. So a later audit may question any of these places again. Recorded are only a row that the owner names in the answer (refused, or with other wording) and a general principle discussed with the owner, which is one point even if it changes many places.
 
 ### Sure row
 
 A row is sure when its confidence is 8, 9 or 10, and still so after the second check; it has one exact new text, with no "or", "verify" or "owner decision"; nothing in it goes against a clear decision; and no content of the source is lost.
 
-A D row (English) has no confidence: it is sure, or it is deleted (→ English rows). This also holds for the second check, and for older D rows with a number. Whether the owner is asked about D rows stands in the local guide.
+A D row (English) has no confidence: it is sure, or it is deleted (→ English rows). This also holds for the second check, and for older D rows with a number. Whether the owner is asked about D rows, or about sure rows of other categories, stands in the local guide.
 
 ## Improvements
 

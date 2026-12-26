@@ -13,8 +13,8 @@
 
 1.  Exercises for class 2
 2.  Make 5 sentences (English – Pāḷi) using [vocabulary](../../generated/vocab/class-02.md) from class 2.
-3.  Learn the vocabulary from class 2 using Anki Deck “Vocab Pāḷi Class”
-4.  Learn declension of masculine nouns in -a from class 2 using Anki Deck “Grammar Pāḷi Class”
+3.  Learn the vocabulary from class 2 using Anki Deck “Vocab Pali Class”
+4.  Learn declension of masculine nouns in -a from class 2 using Anki Deck “Grammar Pali Class”
 5.  Have a student meeting sometime before the class to discuss exercises. Go over each sentence.
 
 ## Extra Reading

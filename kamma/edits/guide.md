@@ -55,6 +55,9 @@ Check every place for every edit.
   - Example: `2026-11-29 | bpc_key + bpc_ex class 5, Raṭṭhapāla sentence, aññadatthu | changed: aññadatthu; not añña'd'atthu | DPD headword; bpc-key audit`
 - Record a choice that a later audit could question (spelling, tag, gloss, root, compound type, translation, layout), and every refusal. Not typos, links or footnote numbers. A decision that is already a rule in `common.md`, `guide.md` or `AGENTS.md` is not repeated.
 - Only clear decisions go in: it stands in a history file, or the owner reworded the audit row, or the owner removed the row and the text is unchanged. Leave out anything else.
+- **What counts as a decision (owner rule):**
+  - Recorded: a point discussed with the owner one by one; a change the owner asked for with the edit skill; a general principle discussed with the owner (e.g. how to mark `ger` and `abs`). A principle is one point, even if it changes many places: it goes to `## Many classes`.
+  - Not recorded: a row approved in bulk (one answer for a whole list) or applied without asking, because the owner has not read it. Only a row that the owner names in the answer (refused, or with other wording) is. Owner: "none of that should go to the decisions because I didn't read them, I just trust you".
 - Never invent a reason, a date or the owner's words.
 
 ### Rules in AGENTS.md

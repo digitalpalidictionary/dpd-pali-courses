@@ -109,7 +109,7 @@ They can be used as nt. nouns.
 | 5.abl | pac**itabbā** / pac**itabbamhā** / pac**itabbasmā** / pac**itabbato** | pac**itabbehi** | pac**itabbāya** | pac**itabbāhi** | pac**itabbā** / pac**itabbamhā** / pac**itabbasmā** / pac**itabbato** | pac**itabbehi** |
 | 6.gen | pac**itabbassa** | pac**itabbānaṃ** | pac**itabbāya** | pac**itabbānaṃ** | pac**itabbassa** | pac**itabbānaṃ** |
 | 7.loc | pac**itabbe** / pac**itabbamhi** / pac**itabbasmiṃ** | pac**itabbesu** | pac**itabbāyaṃ** / pac**itabbāya** | pac**itabbāsu** | pac**itabbe** / pac**itabbamhi** / pac**itabbasmiṃ** | pac**itabbesu** |
-| 8.voc | pac**itabba** / pac**itabbā** | pac**itabbā** / | pac**itabbe** | pac**itabbā** / pac**itabbāyo** | pac**itabba** / pac**itabbā** | pac**itabbāni** / |
+| 8.voc | pac**itabba** / pac**itabbā** | pac**itabbā** | pac**itabbe** | pac**itabbā** / pac**itabbāyo** | pac**itabba** / pac**itabbā** | pac**itabbāni** |
 
 What do you notice?
 

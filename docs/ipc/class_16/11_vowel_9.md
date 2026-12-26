@@ -22,7 +22,7 @@ and **e** becomes **ri**
 
 **What is Possibility #9?**[^28]
 
-*sara-sandhi-niṭṭhitaṃ*
+*sara-sandhi-niṭṭhito*
 
 [^27]: Of (a word) beginning with **e**, (there is) **ri**, and the preceding (vowel becomes) short.
 

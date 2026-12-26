@@ -1,8 +1,8 @@
 # Homeless work
 
 1.  Exercises for class 8
-2.  Learn the vocabulary from class 8 using Anki Deck “Vocab Pāḷi Class”
-3.  Learn conjugations and declensions from class 8 using Anki Deck “Grammar Pāḷi Class”
+2.  Learn the vocabulary from class 8 using Anki Deck “Vocab Pali Class”
+3.  Learn conjugations and declensions from class 8 using Anki Deck “Grammar Pali Class”
 4.  Learn roots from Anki Deck “Common Roots Pāḷi Class”
 
 **Extra:**

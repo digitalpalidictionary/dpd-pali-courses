@@ -136,7 +136,7 @@
 | cetaso | | | | |
 | ajjhāruho | | | | |
 | paññāya | | | | |
-| dubbalīkaraṇo. | | | | |
+| dubbalīkaraṇo | | | | |
 | |
 
 6. [SNP54](https://s.dhamma.gift/kn/snp/index.html#snp4.16)
@@ -151,13 +151,14 @@
 | na | | | | |
 | kāre | | | | |
 | na | | | | |
-| musā / bhaṇeyya | | | | |
+| musā | | | | |
+| bhaṇeyya | | | | |
 | mettāya | | | | |
 | phasse | | | | |
 | tasathāvarāni | | | | |
 | yadāvilattaṃ | | | | |
 | manaso | | | | |
-| vijaññā, | | | | |
+| vijaññā | | | | |
 | kaṇhassa | | | | |
 | pakkhoti | | | | |
 | vinodayeyya | | | | |
@@ -215,7 +216,7 @@
 | attā | | | | |
 | hi | | | | |
 | attano | | | | |
-| nātho, | | | | |
+| nātho | | | | |
 | ko | | | | |
 | hi | | | | |
 | nātho | | | | |
@@ -275,7 +276,7 @@
 | samaye | | | | |
 | dubbalā | | | | |
 | honti | | | | |
-| tasmiṃ, | | | | |
+| tasmiṃ | | | | |
 | bhikkhave | | | | |
 | samaye | | | | |
 | rañño | | | | |
@@ -320,7 +321,7 @@
 13.  [AN4.49](https://s.dhamma.gift/an/an4/index.html#an4.49)
     anattani, bhikkhave, attāti saññāvipallāso cittavipallāso diṭṭhivipallāso.
 
-**(please deconstruct the word “vipallāso into prefixes + root + verbal ending)**
+**(please deconstruct the word “vipallāsa” into prefixes + root + suffix)**
 
 | | | | | |
 | --- | --- | --- | --- | --- |

@@ -42,8 +42,8 @@
 | --- | --- | --- | --- | --- |
 | atha kho | ind | adv | | |
 | āyasmato | | | | |
-| ānandassa | (name) | | | (name) |
-| etadahosi | | | | |
+| ānandassa | | | | (name) |
+| etad'ahosi | | | | |
 | |
 
 [^11]: This is a common Pāḷi idiom.
@@ -185,7 +185,7 @@ seyyathāpi balavā puriso samiñjitaṃ vā bāhaṃ pasāreyya
 
 14. [AN2.40](https://s.dhamma.gift/an/an2/index.html#an2.40)
 
-yasmiṃ, bhikkhave, samaye corā balavanto honti..
+yasmiṃ, bhikkhave, samaye corā balavanto honti…
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -235,7 +235,7 @@ taṃ kiṃ maññasi, rāhula, cakkhu niccaṃ vā aniccaṃ vā'ti
 | | | | | |
 | --- | --- | --- | --- | --- |
 | taṃ kiṃ maññasi | | | | |
-| rāhula | (name) | | | (name) |
+| rāhula | | | | (name) |
 | cakkhu | | | | |
 | niccaṃ | | | | |
 | vā | | | | |
@@ -372,7 +372,9 @@ bhikkhū hirimanto bhavissanti, ottappino bhavissanti, satimanto bhavissanti, pa
 | ottappino | | | | |
 | bhavissanti | | | | |
 | satimanto | | | | |
+| bhavissanti | | | | |
 | paññavanto | | | | |
+| bhavissanti | | | | |
 | |
 
 26. **[SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)**
@@ -494,7 +496,7 @@ taṃ naraṃ ekavihārī iti ahaṃ brūmi
 | eva | ind | emph | only; just | |
 | ātappaṃ | noun | nt. | | |
 | karohi | | | | |
-| ko | pron | masc nom sg, interr | who?; what?; which? | |
+| ko | pron | masc.nom.sg, interr | who?; what?; which? | |
 | jānāti | | | | |
 | maraṇaṃ | noun | nt. | | |
 | suve | | | | |
@@ -596,15 +598,6 @@ taṃ naraṃ ekavihārī iti ahaṃ brūmi
 8. [MN131](https://s.dhamma.gift/mn/mn131/index.html) (simpl)
    tena mahāsenena maccunā saṅgaraṃ na hoti
 
-| | | | | |
-| --- | --- | --- | --- | --- |
-| tena | pron | | | |
-| mahāsenena | adj | | | |
-| maccunā | | | | |
-| saṅgaraṃ | noun | nt.nom.sg | | |
-| na | | | | |
-| hoti | | | | |
-| |
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -615,4 +608,4 @@ taṃ naraṃ ekavihārī iti ahaṃ brūmi
 | na | | | | |
 | hoti | | | | |
 | |
-[^12]: Originally puttadārassa saṅgaho
+[^12]: Originally puttadārassa saṅgaho.

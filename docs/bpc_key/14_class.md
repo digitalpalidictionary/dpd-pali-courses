@@ -7,13 +7,13 @@
 | --- | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he | |
 | imaṃ | pron | masc.acc.sg | this | |
-| eva | ind | emph | just, exact | |
+| eva | ind | emph | just; exact | |
 | kāyaṃ | noun | masc.acc.sg | body | √ci 5 nā (gather, accumulate) |
-| vivekajena | adj | nt.instr.sg | with produced by solitude | |
+| vivekajena | adj | nt.instr.sg | produced by solitude | |
 | pītisukhena | noun | nt.instr.sg | with joy and ease | |
-| abhisandeti | verb.caus | pr.3rd.sg | he makes flow to top; he causes to overflow | √sand 1 \*e (flow) |
+| abhisandeti | verb.caus | pr.3rd.sg | he makes [it] flow to the top; he causes [it] to overflow | √sand 1 \*e (flow) |
 | parisandeti | verb.caus | pr.3rd.sg | he soaks; he makes flow around | √sand 1 \*e (flow) |
-| paripūreti | verb.caus | pr.3rd.sg | he makes fill up all around | √pūr 1 \*e (fill, fulfil) |
+| paripūreti | verb.caus | pr.3rd.sg | he fills up all around | √pūr 1 \*e (fill, fulfil) |
 | parippharati | verb | pr.3rd.sg | he suffuses | √phar 1 a (suffuse, pervade) |
 
 **He drenches, steeps, fills and suffuses this very body with the joy and ease born of solitude.**
@@ -25,10 +25,10 @@
 | --- | --- | --- | --- | --- |
 | atha kho | ind | adv | and then | |
 | pāyāsi | noun | masc.nom.sg | Pāyāsi | |
-| rājañño | noun | masc.nom.sg | courtier, young nobleman | √rāj 1 a (rule, shine) |
+| rājañño | noun | masc.nom.sg | courtier; young nobleman | √rāj 1 a (rule, shine) |
 | uttaraṃ | noun | masc.acc.sg | Uttara (lit. higher) | |
 | māṇavaṃ | noun | masc.acc.sg | young brahmin | |
-| āmantāpetvā | verb.caus | abs | having caused to call | |
+| āmantāpetvā | verb.caus | abs | having caused to call | √mant 8 \*āpe (counsel, invite) |
 | etad'avoca | verb | aor.3rd.sg | he said this | |
 
 **And then Pāyāsi the young nobleman, having had the young brahmin Uttara summoned, said this.**
@@ -38,7 +38,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| kusalaṃ | noun | nt.acc.sg | goodness, wholesome | |
+| kusalaṃ | noun | nt.acc.sg | goodness; wholesome | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | bhāvetha | verb.caus | imp.2nd.pl | you all should develop | √bhū 1 \*e (be, become) |
 
@@ -48,7 +48,7 @@
 | --- | --- | --- | --- | --- |
 | sakkā | ind | | it is possible | √sak 4 ṇo (be able, be powerful) |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
-| kusalaṃ | noun | nt.acc.sg | goodness, wholesome | |
+| kusalaṃ | noun | nt.acc.sg | goodness; wholesome | |
 | bhāvetuṃ | verb.caus | inf | to develop | √bhū 1 \*e (be, become) |
 
 **It is possible, monks, to develop wholesome qualities.**
@@ -62,7 +62,7 @@
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | bandhumā rājā | noun | masc.nom.sg | King Bandhumā | |
 | vipassissa | noun | masc.dat.sg | for Vipassī | √dis 1 a (see) |
-| kumārassa | noun | masc.dat.sg | for prince | |
+| kumārassa | noun | masc.dat.sg | for the prince | |
 | tayo | card | masc.acc.pl | three | |
 | pāsāde | noun | masc.acc.pl | palaces | √sad 1 a (sink, sit, settle) |
 | kārāpesi | verb.caus | aor.3rd.sg | he caused to build; had built | √kar 7 \*āpe (do, make) |
@@ -74,10 +74,10 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| divasaṃ | ind | adv | by day, during the day | √div 3 ya (shine) |
-| santatte | pp | masc.loc.sg | in heated | √tap 1 a (burn, radiate heat) |
+| divasaṃ | ind | adv | by day; during the day | √div 3 ya (shine) |
+| santatte | pp | masc.loc.sg | in a heated | √tap 1 a (burn, radiate heat) |
 | ayo- | noun | masc | iron | |
-| -kaṭāhe | noun | masc.loc.sg | in pot | |
+| -kaṭāhe | noun | masc.loc.sg | in a pot | |
 | dve | card | x.acc.pl | two | |
 | vā | ind | conj | or | |
 | tīṇi | card | nt.acc.pl | three | |
@@ -93,7 +93,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he | |
-| paṭisaṃharati | verb | pr.3rd.sg | he withdraws, pulls out | √har 1 a (carry) |
+| paṭisaṃharati | verb | pr.3rd.sg | he withdraws; pulls out | √har 1 a (carry) |
 | c'eva | ind | ind+emph | both | |
 | na | ind | neg | not | |
 | ca | ind | conj | and | |
@@ -113,16 +113,16 @@
 | sukaraṃ | adj | nt.nom.sg | easy to do | √kar 7 o (do, make) |
 | uñchena | noun | masc.instr.sg | by means of gleaning | √uñch 1 a (glean) |
 | paggahena | noun | masc.instr.sg | by handouts | √gah 6 ṇhā (grasp) |
-| yāpetuṃ | verb.caus | inf | to cause to go on, to sustain oneself, survive | √yā 1 \*āpe (go) |
+| yāpetuṃ | verb.caus | inf | to cause to go on; to sustain oneself; survive | √yā 1 \*āpe (go) |
 
 **It is not easy to sustain oneself by means of gleaning and by handouts.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | ayaṃ | pron | masc.nom.sg | this | |
-| tatiyo | adj | masc.nom.sg | third | |
+| tatiyo | ordin | masc.nom.sg | third | |
 | asamayo | noun | masc.nom.sg | bad time; wrong time | √i 1 a (come, go) |
-| padhānāya | noun | nt.dat.sg | for effort, making effort | √dhā 1 a (place, support) |
+| padhānāya | noun | nt.dat.sg | for effort; making effort | √dhā 1 a (place, support) |
 
 **This is the third unsuitable time for making effort.**
 
@@ -153,13 +153,13 @@
 | abhivaditabbaṃ | ptp | nt.nom.sg | should be welcomed | √vad 1 a (say, speak) |
 | ajjhositabbaṃ | ptp | nt.nom.sg | should be clung to | √sā 1 a (complete, accomplish) |
 
-**If here, there is not [something which] should be delighted in, welcomed, clung to**
+**If here, there is not [something which] should be delighted in, welcomed, clung to,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| eso + eva + anto | idiom | | just this is the end | |
-| paṭigha- | noun | masc | conflict, anger, repulsion | √ghaṭ 8 \*e (strike, kill) |
-| -anusayānaṃ | noun | masc.gen.pl | of the underlying tendencies, latent tendencies | √sī 1 a (lie, sleep) |
+| es'ev'anto | sandhi | pron+ind+masc (+gen) | just this is the end | |
+| paṭigha- | noun | masc | conflict; anger; repulsion | √ghaṭ 8 \*e (strike, kill) |
+| -anusayānaṃ | noun | masc.gen.pl | of the underlying tendencies; latent tendencies | √sī 1 a (lie, sleep) |
 
 **Just this is the end of the underlying tendencies to aversion.**
 
@@ -186,7 +186,7 @@
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | kabaḷīkāro | adj | masc.nom.sg | edible | |
 | āhāro | noun | masc.nom.sg | food | √har 1 a (take, seize) |
-| daṭṭhabbo | ptp | masc.nom.sg | should be seen, understood | √dis 1 a (see) |
+| daṭṭhabbo | ptp | masc.nom.sg | should be seen; understood | √dis 1 a (see) |
 
 **And how, monks, should edible food be seen?**
 
@@ -195,27 +195,27 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| atthi | verb | pr.3rd.sg | it is, there is | √as 1 a (be) |
+| atthi | verb | pr.3rd.sg | it is; there is | √as 1 a (be) |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | pañho | noun | masc.nom.sg | question | √pañh 1 a (ask, question) |
-| ekaṃsa- | adj | masc | direct, straight | |
+| ekaṃsa- | adj | | direct; straight | |
 | -byākaraṇīyo | ptp | masc.nom.sg | should be answered | √kar 7 o (do, make) |
 
-**There is, monks, a question which should be answered directly**
+**There is, monks, a question which should be answered directly.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| atthi | verb | pr.3rd.sg | it is, there is | √as 1 a (be) |
+| atthi | verb | pr.3rd.sg | it is; there is | √as 1 a (be) |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | pañho | noun | masc.nom.sg | question | √pañh 1 a (ask, question) |
-| vibhajja- | verb | abs | explaining in detail; analysing in detail | √bhaj 1 a (divide, distribute) |
+| vibhajja- | verb | ger | explaining in detail; analysing in detail | √bhaj 1 a (divide, distribute) |
 | -byākaraṇīyo | ptp | masc.nom.sg | should be answered | √kar 7 o (do, make) |
 
 **There is, monks, a question which should be answered by analysing in detail.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| atthi | verb | pr.3rd.sg | it is, there is | √as 1 a (be) |
+| atthi | verb | pr.3rd.sg | it is; there is | √as 1 a (be) |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | pañho | noun | masc.nom.sg | question | √pañh 1 a (ask, question) |
 | ṭhapanīyo | ptp | masc.nom.sg | should be set aside | √ṭhā 1 \*āpe (stand) |
@@ -227,8 +227,8 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| adhicittaṃ- | noun | nt | meditation, higher mind | |
-| -anuyuttena | pp | masc.instr.sg | by devoted to | √yuj 2 ṃa (yoke, join) |
+| adhicittaṃ- | noun | nt | meditation; higher mind | |
+| -anuyuttena | pp | masc.instr.sg | by [one] devoted to | √yuj 2 ṃa (yoke, join) |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | bhikkhunā | noun | masc.instr.sg | by a monk | √bhikkh 1 a (beg) |
 | pañca | card | x.nom.pl | five | |
@@ -249,18 +249,18 @@
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | dhammā | noun | masc.nom.pl | matters | √dhar 1 a (hold, carry, endure) |
 | pabbajitena | noun | masc.instr.sg | by a monk; one who has gone forth | √vaj 1 a (go on) |
-| abhiṇhaṃ | ind | adv | frequently, often | |
+| abhiṇhaṃ | ind | adv | frequently; often | |
 | paccavekkhitabbā | ptp | masc.nom.pl | should be reflected on | √ikkh 1 a (see, mark) |
 
-**These ten matters should be regularly reflected on by one who has gone forth.**
+**Monks, these ten matters should be regularly reflected on by one who has gone forth.**
 
 15. [DN11](https://s.dhamma.gift/dn/dn11/index.html)
     evañ'ca kho eso, bhikkhu, pañho pucchitabbo
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| evaṃ | ind | adv | thus, like this | |
-| ca | ind | conj | and, but | |
+| evaṃ | ind | adv | thus; like this | |
+| ca | ind | conj | and; but | |
 | kho | ind | emph | indeed | |
 | eso | pron | masc.nom.sg | this | |
 | bhikkhu | noun | masc.voc.sg | monk | √bhikkh 1 a (beg) |
@@ -280,14 +280,14 @@
 | kālā | noun | masc.nom.pl | times | √kal 8 \*e (spend time) |
 | sammā | ind | adv | correctly | |
 | bhāviyamānā | prp.caus.pass | masc.nom.pl | being developed | √bhū 1 \*e + ya (be, become) |
-| sammā | ind | adv | correctly, rightly | |
+| sammā | ind | adv | correctly; rightly | |
 | anuparivattiyamānā | prp.pass | masc.nom.pl | being rotated | √vatt 1 ya (be, proceed) |
 
 **These four times, monks, being correctly developed and done routinely**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| anupubbena | ind | adv | gradually, step-by-step | |
+| anupubbena | ind | adv | gradually; step-by-step | |
 | āsavānaṃ | noun | masc.gen.pl | of effluents | √su 1 a (flow) |
 | khayaṃ | noun | masc.acc.sg | the wearing away | √khī 1 a (exhaust, destroy) |
 | pāpenti | verb.caus | pr.3rd.pl | they lead to | √ap 4 \*e (reach, attain) |
@@ -315,7 +315,7 @@
 | vā | ind | conj | or | |
 | pācittiyaṃ | noun | nt.nom.sg | a case requiring confession | |
 
-**If any monk should pour out, or should cause to pour out, water on grass or clay, knowing that [it] [is] containing living beings, it is a case requiring confession.**
+**If any monk should pour out, or should cause to pour out, water on grass or clay, knowing that [it is] containing living beings, it is a case requiring confession.**
 
 18. [VIN PAT NID](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm1)
     yo pana bhikkhu yāvatatiyaṃ anusāviyamāne saramāno santiṃ āpattiṃ n'āvikareyya, sampajānamusāvādassa (sampajānamusāvādo + assa) hoti.
@@ -328,7 +328,7 @@
 | yāvatatiyaṃ | ind | adv | as many as three times; up to three times | |
 | anusāviyamāne | prp.caus.pass | masc.loc.sg (loc abs) | being announced; being declared (lit. being caused to be heard along) | |
 | saramāno | prp | masc.nom.sg | remembering | √sar 1 a (remember) |
-| santiṃ | prp | fem.acc.sg | existing, being present | √as 1 a (be) |
+| santiṃ | prp | fem.acc.sg | existing; being present | √as 1 a (be) |
 | āpattiṃ | noun | fem.acc.sg | offence | √pad 3 ya (go, step) |
 | n'āvikareyya | verb | opt.3rd.sg | should not disclose | |
 | sampajānamusāvādo | noun | masc.nom.sg | deliberate false speech (lit. false speech fully knowing) | |
@@ -436,7 +436,7 @@
 | te | pron | masc.nom.pl | these | |
 | mayā | pron | 1st.instr.sg | by me | |
 | dhammā | noun | masc.nom.pl | things | √dhar 1 a (hold, carry, endure) |
-| abhiññā | verb | abs | directly knowing; having directly known | √ñā 5 nā (know) |
+| abhiññā | verb | ger | directly knowing; having directly known | √ñā 5 nā (know) |
 | desitā | pp | masc.nom.pl | have been taught; explained | √dis 1 \*e (point out, explain) |
 | te | pron | masc.nom.pl | they | |
 | vo | pron | 2nd.instr.pl | by you | |
@@ -470,7 +470,7 @@
 | yathā- | ind | adv | as; how | |
 | -paññattesu | pp | nt.loc.pl | in formulated; prescribed; declared | √ñā 5 \*āpe (know) |
 | sikkhāpadesu | noun | nt.loc.pl | in training rules | |
-| samādāya | verb | abs | undertaking; accepting | √ādā 3 ya (take, seize) |
+| samādāya | verb | ger | undertaking; accepting | √ādā 3 ya (take, seize) |
 | vattissanti | verb | fut.3rd.pl | they will practise (lit. proceed) | √vatt 1 a (be, proceed) |
 
 **[And] will proceed, having undertaken the training rules as they have been laid down.**
@@ -489,7 +489,7 @@
 | bahulaṃ | ind | adv | often; frequently | √bah 1 a (increase) |
 | viharato | prp | masc.dat.sg | for remaining in; continuing in | √har 1 a (live) |
 
-**For a monk frequently remaining with the mind fortified by the perception of the repulsiveness of food**
+**For a monk frequently remaining with the mind fortified by the perception of the repulsiveness of food,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -557,11 +557,11 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| tādisikāya | adj | fem.instr.sg | with of that kind | |
-| āpattiyā | noun | fem.instr.sg | with offence | √pad 3 ya (go, step) |
+| tādisikāya | adj | fem.instr.sg | with that kind of | |
+| āpattiyā | noun | fem.instr.sg | with an offence | √pad 3 ya (go, step) |
 | ekaccaṃ | pron | masc.acc.sg | a certain one | |
 | pabbājenti | verb.caus | pr.3rd.pl | they banish (lit. cause to leave) | √vaj 1 \*e (go on) |
-| ekaccaṃ | pron | masc.acc.sg | another one, a certain one | |
+| ekaccaṃ | pron | masc.acc.sg | another one; a certain one | |
 | na | ind | neg | not | |
 | pabbājentī'ti | verb.caus | pr.3rd.pl | they banish | √vaj 1 \*e (go on) |
 | so | pron | masc.nom.sg | that | |
@@ -593,7 +593,7 @@
 
 **That robe cloth [for] an inner [robe] and an upper [robe] at the most could be accepted from him by that monk; if he should accept [robe cloth] more than that, [it is] an offence involving relinquishment and confession.**
 **(or)**
-**With an inner and upper robe at most, therefrom the robe-cloth can be accepted by that monk; if he should accept [robe cloth] more than that, [it is] an offence involving relinquishment and confession.**
+**With an inner and upper robe at most, therefrom the robe cloth can be accepted by that monk; if he should accept [robe cloth] more than that, [it is] an offence involving relinquishment and confession.**
 
 30. [MN46](https://s.dhamma.gift/mn/mn46/index.html)
     sevitabbe dhamme na jānāti asevitabbe dhamme na jānāti, bhajitabbe dhamme na jānāti abhajitabbe dhamme na jānāti.
@@ -667,7 +667,7 @@
 | agāraṃ | noun | nt.acc.sg | household life | |
 | pabbajitā | pp | masc.nom.pl | [who] have gone forth | √vaj 1 a (go on) |
 | hitvā | verb | abs | having left; abandoned | √hā 1 a (abandon) |
-| puttaṃ | noun | masc.acc.sg | son, child | |
+| puttaṃ | noun | masc.acc.sg | son; child | |
 | pasuṃ | noun | masc.acc.sg | livestock | |
 | piyaṃ | adj | masc.acc.sg | dear | √pī 5 nā (love, please) |
 | hitvā | verb | abs | having left behind | √hā 1 a (abandon) |
@@ -677,7 +677,7 @@
 | ca | ind | conj | and | |
 | avijjaṃ | noun | fem.acc.sg | ignorance | √vid 3 ya (know, understand) |
 | ca | ind | conj | and | |
-| virājiya | verb | abs | removing; cleansing | √raj 1 \*e (colour) |
+| virājiya | verb | ger | removing; cleansing | √raj 1 \*e (colour) |
 | khīṇ'āsavā | adj | masc.nom.pl | who have destroyed the effluents | |
 | arahanto | noun | masc.nom.pl | enlightened beings (lit. worthy ones) | √arah 1 a (deserve, be worthy) |
 | te | pron | masc.nom.pl | they | |
@@ -742,7 +742,7 @@
 | ek'āsanabhojanaṃ | noun | nt.acc.sg | a meal in one sitting; eating one meal a day | |
 | bhuñjāmi | verb | pr.1st.sg | I eat | √bhuj 2 ṃa (use, eat, enjoy) |
 
-**Here (i.e. on that occasion) I addressed the monks [thus]: 'Indeed, monks, I eat a meal in one sitting'."**
+**Here (i.e. on that occasion) I addressed the monks [thus]: 'Indeed, monks, I eat a meal in one sitting.'"**
 
 ## Class 14 Extra
 
@@ -755,7 +755,7 @@
 | pana | ind | conj | but again (not translated) | |
 | bhikkhunā | noun | masc.instr.sg | by a monk | √bhikkh 1 a (beg) |
 | kuṭiṃ | noun | fem.acc.sg | a hut | √kuṭ 1 a (be crooked, be bent) |
-| kārayamānena | prp.caus | masc.instr.sg | by having built (lit. causing to build) | √kar 7 \*aya (do, make) |
+| kārayamānena | prp.caus | masc.instr.sg | by [one] having [it] built (lit. causing to build) | √kar 7 \*aya (do, make) |
 | assāmikaṃ | adj | fem.acc.sg | with no patron or owner | |
 | att'uddesaṃ | adj | fem.acc.sg | intended for himself | |
 | pamāṇikā | adj | fem.nom.sg | according to the correct measurement | √mā 5 nā (measure) |
@@ -764,7 +764,7 @@
 **Through one's own begging, by a monk who is having a hut built, without an owner, designated for himself, [it] is to be built according to the measurement.**
 
 2. [VIN PAT NP 22](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm6)
-   tena bhikkhunā so patto bhikkhuparisāya nissajjitabbo, yo ca tassā bhikkhuparisāya pattapariyanto, so tassa bhikkhuno padātabbo, 'ayaṃ te bhikkhu patto yāva bhedanāya dhāretabbo'ti, ayaṃ tattha sāmīci.
+   tena bhikkhunā so patto bhikkhuparisāya nissajjitabbo, yo ca tassā bhikkhuparisāya pattapariyanto, so tassa bhikkhuno padātabbo, ayaṃ te bhikkhu patto yāva bhedanāya dhāretabbo'ti, ayaṃ tattha sāmīci.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -785,7 +785,7 @@
 | bhikkhuparisāya | noun | fem.gen.sg | of the assembly of monks | |
 | pattapariyanto | noun | masc.nom.sg | the last bowl; the worst bowl | |
 
-**And that which is the worst bowl of that assembly of monks**
+**And that which is the worst bowl of that assembly of monks,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -839,7 +839,7 @@
 | sammā | ind | adv | completely; thoroughly | |
 | mān'ābhisamayā | noun | masc.abl.sg | through the full penetration of conceit | |
 | antam'akāsi | verb | aor.3rd.sg | made an end of | |
-| dukkhassā'ti | noun | nt.gen.sg | of suffering" | √dukkh 1 a (be painful) |
+| dukkhassā'ti | noun | nt.gen.sg | of suffering | √dukkh 1 a (be painful) |
 
 **[Who] completely cut out craving, untied the fetter[s], [and] through the full penetration of conceit (thoroughly comprehending conceit), made an end of suffering."**
 
@@ -872,4 +872,4 @@
 
 **"Look here, man! Did you not see a woman or man among human beings ill, afflicted, extremely ill, lying down immersed in his own urine and excrement, being lifted up by others, being laid down by others?"**
 
-[^10]: Originally āhāre paṭikūlasaññāparicitena
+[^10]: Originally āhāre paṭikūlasaññāparicitena.

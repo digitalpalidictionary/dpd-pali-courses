@@ -552,14 +552,14 @@
 | |
 
 3. [MN19](https://s.dhamma.gift/mn/mn19/index.html) (simpl)
-   jhāyatha, bhikkhave, mā pamādaṃ attha, mā pacchā vippaṭisārino ahuvattha. ayaṃ vo amhākaṃ anusāsanī
+   jhāyatha, bhikkhave, mā pamādā attha, mā pacchā vippaṭisārino ahuvattha. ayaṃ vo amhākaṃ anusāsanī
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | jhāyatha | | | | |
 | bhikkhave | | | | |
 | mā | | | | |
-| pamādaṃ | | | | |
+| pamādā | | | | |
 | attha | | | | |
 | mā | | | | |
 | pacchā | | | | |

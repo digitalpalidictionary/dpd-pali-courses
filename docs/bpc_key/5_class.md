@@ -5,13 +5,13 @@
 
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
-| viññāṇaṃ | noun | nt.nom.sg | consciousness, awareness | √ñā 5 nā (know) |
+| viññāṇaṃ | noun | nt.nom.sg | consciousness; awareness | √ñā 5 nā (know) |
 | na | ind | neg | not | |
-| tumhākaṃ | pron | 2nd.gen.pl | of you all, yours | |
-| taṃ | pron | nt.acc.sg | that, it | |
+| tumhākaṃ | pron | 2nd.gen.pl | of you all; yours | |
+| taṃ | pron | nt.acc.sg | that; it | |
 | pajahatha | verb | imp.2nd.pl | you all must abandon | √hā 1 a (abandon) |
 
-**Consciousness is not yours, you must abandon it!**
+**Consciousness is not yours; you must abandon it!**
 
 2. [SN22.33](https://s.dhamma.gift/sn/sn22/index.html#sn22.33)
    taṃ vo pahīnaṃ hitāya sukhāya bhavissati
@@ -20,10 +20,10 @@
 | --- | --- | --- | --- | --- |
 | taṃ | pron | nt.nom.sg | that | |
 | vo | pron | 2nd.instr.pl | by you | |
-| pahīnaṃ | pp | nt.nom.sg | given up, abandoned | √hā 1 a (abandon) |
+| pahīnaṃ | pp | nt.nom.sg | given up; abandoned | √hā 1 a (abandon) |
 | hitāya | noun | nt.dat.sg | for benefit | √dhā 1 a (place, support) |
 | sukhāya | noun | nt.dat.sg | for happiness | √sukh 1 a (please, be comfortable) |
-| bhavissati | verb | fut.3rd.sg | it will be, it shall be | √bhū 1 a (be, become) |
+| bhavissati | verb | fut.3rd.sg | it will be; it shall be | √bhū 1 a (be, become) |
 
 **[When] that is given up by you, it will be beneficial and comfortable [for you].**
 
@@ -32,10 +32,10 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| parisuddho | pp | masc.nom.sg | cleaned, purified | √sudh 3 ya (be pure) |
+| parisuddho | pp | masc.nom.sg | cleaned; purified | √sudh 3 ya (be pure) |
 | no | pron | 1st.gen.pl | our | |
-| ājīvo | noun | masc.nom.sg | livelihood, lifestyle | √jīv 1 a (live) |
-| bhavissati | verb | fut.3rd.sg | it will be, it should be | √bhū 1 a (be, become) |
+| ājīvo | noun | masc.nom.sg | livelihood; lifestyle | √jīv 1 a (live) |
+| bhavissati | verb | fut.3rd.sg | it will be; it should be | √bhū 1 a (be, become) |
 
 **Our lifestyle should be purified.**
 
@@ -57,27 +57,27 @@
 | --- | --- | --- | --- | --- |
 | ahaṃ | pron | 1st.nom.sg | I | |
 | te | pron | 2nd.dat.sg | to you | |
-| aparimitaṃ | adj | nt.acc.sg | limitless, measureless | √mā 5 nā (measure) |
+| aparimitaṃ | adj | nt.acc.sg | limitless; measureless | √mā 5 nā (measure) |
 | dhanaṃ | noun | nt.acc.sg | wealth | √dhan 1 a (be rich) |
 | dassāmi | verb | fut.1st.sg | I will give | √dā 1 a (give) |
 
 **I will give unlimited wealth to you.**
 
 6. [MN2](https://s.dhamma.gift/mn/mn2/index.html)
-   neva davāya, na madāya, na maṇḍanāya, na vibhūsanāya
+   n'eva davāya, na madāya, na maṇḍanāya, na vibhūsanāya
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| neva | ind | ind+neg | neither, not | |
-| davāya | noun | masc.dat.sg | for fun, for play | √dū 1 a (go, run) |
+| n'eva | ind | ind+neg | neither; not | |
+| davāya | noun | masc.dat.sg | for fun; for play | √dū 1 a (go, run) |
 | na | ind | neg | nor | |
 | madāya | noun | masc.dat.sg | for intoxication | √mad 3 ya (be mad, be intoxicated) |
 | na | ind | neg | nor | |
-| maṇḍanāya | noun | nt.dat.sg | for adornment, for beauty | √maṇḍ 1 a (adorn) |
+| maṇḍanāya | noun | nt.dat.sg | for adornment; for beauty | √maṇḍ 1 a (adorn) |
 | na | ind | neg | nor | |
 | vibhūsanāya | noun | nt.dat.sg | for decoration; for embellishment | √bhūs 1 a (adorn, decorate) |
 
-**Neither for fun, nor for intoxication, nor for adornment, nor for physical appearance.**
+**Neither for fun, nor for intoxication, nor for adornment, nor for embellishment.**
 
 7. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
    alaṃ ānanda mā soci mā paridevi
@@ -251,7 +251,7 @@
 | saddhiṃ | ind | prep | together with | |
 | bhikkhusahassena | noun | nt.instr.sg | with one thousand monks | |
 
-**On one occasion the Blessed One was dwelling in Gayā at Gayā's Head together with a thousand monks. *(historical past)***
+**On one occasion the Blessed One was dwelling in Gayā at Gayā's Head together with a thousand monks. *(historical present)***
 
 19. [SN56.35](https://s.dhamma.gift/sn/sn56/index.html#sn56.35) (simpl)
     ahaṃ saha eva sukhena, saha eva somanassena catunnaṃ ariyasaccānaṃ abhisamayaṃ vadāmi.
@@ -287,7 +287,7 @@
 | taṃ | pron | masc.acc.sg | that | |
 | sabbaṃ | pron | masc.acc.sg | all | |
 | bhagavato | noun | masc.dat.sg | to the Blessed One | √bhaj 1 a (divide, distribute) |
-| ārocesi | verb | aor.3rd.sg | he told to; he explained to | √ruc 1 \*e (shine, like) |
+| ārocesi | verb | aor.3rd.sg | he told; he explained (to) | √ruc 1 \*e (shine, like) |
 
 **Whatever conversation there had been with the wandering ascetics, the householder Anāthapiṇḍika told all of that to the Blessed One.**
 
@@ -310,7 +310,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | alaṃ | ind | excl | that's enough! | |
-| gāmaṇi | noun | masc.voc.sg | o chief; leader | |
+| gāmaṇi | noun | masc.voc.sg | O chief; leader | |
 | mā | ind | neg | not; don't; don't let | |
 | maṃ | pron | 1st.acc.sg | me | |
 | etaṃ | pron | nt.acc.sg | this | |
@@ -417,8 +417,8 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
-| migadāye | noun | masc.loc.sg | in deer park | |
-| pāturahosi | verb | aor.3rd.sg | appeared; manifested | |
+| migadāye | noun | masc.loc.sg | in the deer park | |
+| pāturahosi | verb | aor.3rd.sg | appeared; manifested | √hū 1 a (be) |
 
 **The Blessed One appeared in the deer park.**
 
@@ -442,7 +442,7 @@
 | sakuṇo | noun | masc.nom.sg | a bird | |
 | ḍeti | verb | pr.3rd.sg | flies | √ḍi 1 a (fly) |
 
-**The bird, [one] with wings, flies...**
+**The bird, [one] with wings, flies.**
 
 33. [VIN1.2.6](https://s.dhamma.gift/vin/tv/pli-tv-bu-vb-ss/index.html#pli-tv-bu-vb-ss6)
     bhikkhu saṅghaṃ kuṭivatthussa olokanaṃ yācati
@@ -569,14 +569,14 @@
 
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
-| jina | verb | imp.2nd.sg | you must win, conquer, defeat | √ji 5 nā (conquer) |
+| jina | verb | imp.2nd.sg | you must win; conquer; defeat | √ji 5 nā (conquer) |
 | kadariyaṃ | noun | nt.acc.sg | stinginess | |
 | dānena | noun | nt.instr.sg | by generosity | √dā 1 a (give) |
-| jina | verb | imp.2nd.sg | you must win, conquer, defeat | √ji 5 nā (conquer) |
+| jina | verb | imp.2nd.sg | you must win; conquer; defeat | √ji 5 nā (conquer) |
 | saccena | noun | nt.instr.sg | by truth | √as 1 a (be) |
 | alikavādinaṃ | noun | masc.acc.sg | liar; who lies | |
 
-**Conquer stinginess by giving; conquer liar by truth.**
+**Conquer stinginess by giving; conquer the liar by truth.**
 
 2. [TH251](https://s.dhamma.gift/kn/thag/index.html#thag16.1) (simpl)
    alaṃ bālassa mohāya,
@@ -586,7 +586,7 @@
 | --- | --- | --- | --- | --- |
 | alaṃ | ind | ind (+dat) | it is enough | |
 | bālassa | noun | masc.dat.sg | for a fool | |
-| mohāya | noun | masc.dat.sg | for delusion/for deluding | √muh 3 ya (be deluded, be confused) |
+| mohāya | noun | masc.dat.sg | for delusion; for deluding | √muh 3 ya (be deluded, be confused) |
 | no | ind | neg | not | |
 | pāraṃ | noun | nt.acc.sg | the far shore; Nibbāna | |
 | gavesino | noun | masc.dat.sg | for one seeking; searching for | √gaves 1 a (seek, search) |
@@ -594,14 +594,14 @@
 **It is enough to delude a fool, but not one seeking the far shore.**
 
 3. [MN19](https://s.dhamma.gift/mn/mn19/index.html) (simpl)
-   jhāyatha, bhikkhave, mā pamādaṃ attha, mā pacchā vippaṭisārino ahuvattha. ayaṃ vo amhākaṃ anusāsanī
+   jhāyatha, bhikkhave, mā pamādā attha, mā pacchā vippaṭisārino ahuvattha. ayaṃ vo amhākaṃ anusāsanī
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | jhāyatha | verb | imp.2nd.pl | meditate | √jhā 3 ya (think, meditate) |
-| bhikkhave | noun | masc.voc.pl | o monks! | √bhikkh 1 a (beg) |
+| bhikkhave | noun | masc.voc.pl | O monks! | √bhikkh 1 a (beg) |
 | mā | ind | neg | do not; don't | |
-| pamādaṃ | noun | masc.acc.sg | negligence, carelessness | √mad 3 ya (be mad, be intoxicated) |
+| pamādā | noun | masc.nom.pl | negligent; careless | √mad 3 ya (be mad, be intoxicated) |
 | attha | verb | imp.2nd.pl | you all must be | |
 | mā | ind | neg | not; don't; don't let | |
 | pacchā | ind | adv | afterwards | |

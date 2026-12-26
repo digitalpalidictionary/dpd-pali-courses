@@ -30,5 +30,5 @@ e.g. sakuṇā ākāse uḍḍayanti.
 | --- | --- | --- | --- |
 | sakuṇā | noun | masc.nom.**pl** | birds |
 | ākāse | noun | masc.loc.sg | in the sky |
-| uḍḍayanti | verb | pr.3.**pl** | (they) fly |
+| uḍḍayanti | verb | pr.3rd.**pl** | (they) fly |
 | Birds fly in the sky. | | | |

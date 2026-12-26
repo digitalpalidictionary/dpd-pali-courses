@@ -8,36 +8,37 @@ A rule already in `common.md`, `guide.md` or `AGENTS.md` is not repeated here.
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-12 | class 6 + class 11, `vidu` declension (`viduno, vidussa`) | refused: adding `vidussa` to the dative; kept: dat `viduno`, gen `viduno, vidussa` | not recorded; bpc-audit, removed in commit e1429fbc |
+| 2026-11-12 | bpc classes 8, 10, 14, root `√ādā` | refused: `ā + √dā`; kept: `√ādā` | `√ādā` is a DPD root (ipc-audit 30e67cbe); bpc-audit, removed in commit e1429fbc |
 | 2026-11-13 | all courses, running text, Pāli / Pāḷi | changed: Pāḷi; not Pāli. Owner: "Pāḷi everywhere" | not recorded; bpc-audit, commit 2db4e9c1; applied by history 20261203_02 |
-| 2026-11-13 | review pages, the word under review | changed: bold; not italics or nothing. Owner: "bold" | not recorded; bpc-audit, commit 2db4e9c1 |
-| 2026-11-13 | class 6 + class 11, `vidu` declension (`viduno, vidussa`) | refused: adding `vidussa` to the dative; kept: dat `viduno`, gen `viduno, vidussa` | not recorded; bpc-audit, removed in commit e1429fbc |
-| 2026-11-13 | classes 1, 8, 10, root `√ādā` | refused: `ā + √dā`; kept: `√ādā` | `√ādā` is a DPD root (ipc-audit 30e67cbe); bpc-audit, removed in commit e1429fbc |
 | 2026-11-29 | ipc lesson pages, H1 with a Pāḷi term | changed: plain; not italic | not recorded; ipc-audit, commit f0ff412a |
 | 2026-11-29 | bpc_key + bpc_ex, grammar cell of `seyyathāpi` (classes 10, 11, 12) | changed: `-`; not another tag | not recorded; `kamma/edits/history/20261129_01` (F 10:224, F 11:52) |
 | 2026-11-29 | bpc_key + bpc_ex, class 11, rows `seyyathā'pi` and `vigat'ūpakkilese` | changed: the row follows the sentence's spelling | not recorded; `kamma/edits/history/20261129_01` (F 11:237) |
 | 2026-11-29 | bpc_key + bpc_ex, `vā` | changed: `vā` tagged conj | not recorded; `kamma/edits/history/20261129_01` |
 | 2026-11-29 | bpc_key + bpc_ex, passive sign after the root group | changed: `ya`; not `iya` / `īya` | not recorded; `kamma/edits/history/20261129_01` (notation sweep); bpc-key-audit, commit 222f751a |
-| 2026-11-29 | bpc_key + bpc_ex, `*a` in a root cell | kept: DPD's own mark for a strengthened root vowel | DPD notation; bpc-key-audit, commit 222f751a |
+| 2026-11-29 | bpc_key + bpc_ex, `*a` in a root cell | kept: DPD's own mark for a strengthened root vowel | DPD notation, an auditor's note, not the owner's word; bpc-key-audit, commit 222f751a |
 | 2026-11-29 | bpc_key + bpc_ex, POS and grammar notation | changed: `pron, interr`; governed case `(+x)`; `(loc abs)` / `(gen abs)`; end-quote notes dropped; never `in comp` | owner's decisions for the bpc key audit; `kamma/edits/history/20261129_01` |
 | 2026-11-29 | all courses, root cells | changed: `√x 1`; no `･` / `×` root marks | not recorded; `kamma/edits/history/20261129_01`, history 20261129_02 (IPC), commit 0bbdb704 |
-| 2026-11-29 | all courses, particles | changed: one tag per particle, except where DPD has several meanings and context separates them | owner's words in `kamma/edits/history/20261129_01` |
-| 2026-11-29 | all courses, sutta reference labels | changed: DN / MN labels without sub-numbers (`DN22`, not `DN22.5`); DHP unpadded | not recorded; `kamma/edits/history/20261129_01`, history 20261129_02 |
+| 2026-11-29 | bpc_key + bpc_ex, particles (IPC still open: `index.md` question 8) | changed: one tag per particle, except where DPD has several meanings and context separates them | owner's words in `kamma/edits/history/20261129_01` |
+| 2026-11-29 | bpc, bpc_key + bpc_ex, sutta reference labels | changed: DN / MN labels without sub-numbers (`DN22`, not `DN22.5`); DHP unpadded | not recorded; `kamma/edits/history/20261129_01`, history 20261129_02 |
+| 2026-11-29 | all BPC keys, recurring terms | changed: `dhammavinaya` "teaching and discipline"; `samaṇa` "ascetic"; `mettā` "goodwill"; "Venerable Sir"; diacritics in names | not recorded; bpc-key-audit, commit 112f36e6 |
 | 2026-12-02 | ipc_key, `natthi` | changed: `n'atthi` as sandhi with rows `#na` and `#atthi` | not recorded; `kamma/edits/history/20261202_01` (N2) |
 | 2026-12-02 | ipc_key, empty table cells | changed: left blank; not `-` | not recorded; `kamma/edits/history/20261202_01` (N3) |
 | 2026-12-02 | ipc_key, grammar cell of a `sandhi` row | changed: blank; the sub-rows carry the tags | not recorded; `kamma/edits/history/20261202_01` (N4) |
-| 2026-12-02 | ipc_key, grammar of `iti` | changed: `quotation mark` | not recorded; `kamma/edits/history/20261202_01` (N5) |
+| 2026-12-02 | ipc_key, grammar of closing `iti` / `'ti` (`iti` "thus" is `ind \| adv`) | changed: `quotation mark` | not recorded; `kamma/edits/history/20261202_01` (N5) |
 | 2026-12-02 | ipc_key, `na` | changed: alone `ind \| neg`; as negative prefix in a compound `prefix \| neg` | not recorded; `kamma/edits/history/20261202_01` (N6) |
 | 2026-12-02 | ipc_key, dvanda members | changed: `[ca]` with `[and]` in the gloss; not `(ca)` or `(+ca)` | not recorded; `kamma/edits/history/20261202_01` (N7) |
 | 2026-12-02 | ipc_key, verb tags | changed: tense before voice (`pr.pass`, `aor.pass`, `opt.pass.reflx.3rd.sg`); `-eyyaṃ` optative `opt.reflx.1st.sg` | DPD for `-eyyaṃ`, otherwise not recorded; `kamma/edits/history/20261202_01` (N8, N9) |
 | 2026-12-02 | ipc_key, POS notation | changed: `prp pass`; `adj (as noun)`, `pp (as noun)`, `noun (as adj)`, `agent noun`; `noun or adj` takes DPD's reading | not recorded; `kamma/edits/history/20261202_01` (N10, N11) |
 | 2026-12-02 | ipc_key, root cells | changed: bare root, no prefix (`√har 1`, not `vi√har 1`) | not recorded; `kamma/edits/history/20261202_01` (N12) |
 | 2026-12-02 | ipc_key + ipc_ex, `<` and `>` | changed: plain, not escaped | not recorded; `kamma/edits/history/20261202_01` (N13), commit 46222f08 |
-| 2026-12-02 | all keys, second published translation | changed: `**(Name): …**` | not recorded; `kamma/edits/history/20261202_01` (N16) |
-| 2026-12-02 | all courses, translations, verse lines and footnotes | changed: start with a capital; full stop inside the quotation mark for a whole quoted sentence; footnotes are full sentences; a gāthā has one pāda per line | not recorded; `kamma/edits/history/20261202_01` (N17, G1) |
-| 2026-12-02 | all courses, footnotes | changed: no first person (`An alternative reading is …`) | not recorded; `kamma/edits/history/20261202_01` (N20) |
+| 2026-12-02 | ipc_key, second published translation | changed: `**(Name): …**` | not recorded; `kamma/edits/history/20261202_01` (N16) |
+| 2026-12-02 | ipc_key + ipc_ex, translations, verse lines and footnotes (one pāda per line: also bpc_key + bpc_ex) | changed: start with a capital; full stop inside the quotation mark for a whole quoted sentence; footnotes are full sentences; a gāthā has one pāda per line | not recorded; `kamma/edits/history/20261202_01` (N17, G1) |
+| 2026-12-02 | ipc_key, footnotes | changed: no first person (`An alternative reading is …`) | not recorded; `kamma/edits/history/20261202_01` (N20) |
 | 2026-12-02 | ipc_key, inserted consonants (`[m]`, `[d]`, `[r]` …) | changed: a footnote gives the split (`sabbattha + [m] + aparājita`) | not recorded; `kamma/edits/history/20261202_01` (N21) |
 | 2026-12-02 | all courses, SNP, UD, TH, THI, DHP, ITI labels | changed: running number (`UD45`), not `UD5.10`; link targets unchanged | not recorded; `kamma/edits/history/20261202_01` (N22) |
 | 2026-12-02 | all courses, SBS example text | kept: the key sentence, with its apostrophes | not recorded; `kamma/edits/history/20261202_01` (G2) |
+| 2026-12-02 | ipc home-work pages (all classes), title | kept: "Homeless work", a pun on "homework"; not "Homework" | treated as intended; ipc-audit, commit 495ca771 |
 | 2026-12-03 | all courses, Kaccāyana citations | changed: `**Kaccāyana (n, n)**: **rule.**[^n]` | owner chose this style; history 20261203_02 |
 | 2026-12-03 | all courses, renderings of `āsava`, `hirottappa`, `domanassa` | changed: effluent; conscience and concern; displeasure; not taint or the other forms | owner's choice; history 20261203_02 |
 | 2026-12-16 | ipc lesson pages classes 16–18, sandhi symbols | changed: one image per process; blast lengthening, snowflake shortening, merge, turn (also ā + e > ari), insert, ×2 doubling | owner chose; history 20261216_03, _04, _05 |
@@ -53,86 +54,274 @@ A rule already in `common.md`, `guide.md` or `AGENTS.md` is not repeated here.
 | 2026-12-26 | all keys, last part of a compound whose gender differs from the whole word (`pahitattā`: `-atta`) | changed: dictionary form, grammar cell empty; not a declined form or tag. Owner: "we just keep the dictionary form and no grammar" | to avoid confusion; audit row 17-15 |
 | 2026-12-26 | all keys and exercises, gender of the first part of a compound | changed: gender only for a noun or pronoun; none for a `pp`, `adj` or other participle (`pahita-`: empty). Owner: "gender for the first part of comp need to be only for nouns/pronouns" | not recorded; audit row 17-15 |
 | 2026-12-26 | all ipc keys, words in `-maya` (`manomayā` class 17, `tammayo` class 29) | changed: compound type empty, part rows kept; not `kammadhāraya`, not `alutta dutiyā tappurisa` | `maya` is a taddhita suffix (lesson class 25); class 25 key `sovaṇṇamayaṃ` etc. have no type; DPD `manomaya 1`, `tammaya` have none; audit row 17-17 |
+| 2026-12-26 | all keys, indeclinable used as an adverb (`avecca`; a noun in the accusative) | kept: POS `ind`, grammar cell names the grammatical origin (`ger`, `acc`), though the use in context is adverbial. Owner: "we write where they came from" | owner, in the Phase 4 run |
+| 2026-12-26 | all keys, `sat-`, `tad-`, `yad-`, `etad-` before a hyphen | kept: `sat-`, the only exception to "no consonant except `ṃ` before the hyphen"; changed: `taṃ-`, `yaṃ-`, `etaṃ-` in a sandhi; not `tad-`, `yad-`, `etad-` (open audit rows until applied). Owner: "limit it to sat- only, and show taṃ-, yaṃ- and etaṃ" | `sat` is a prefix in ipc class 23, `21_nipata.md`; ipc class 17, `13_nig_6.md`, teaches `ṃ` > `d` before a vowel; owner, check of decisions.md |
+| 2026-12-26 | all courses, `vitakka` / `vicāra` and their compounds (`avitakka`, `avicāra`, `savicāra`) | changed: "thinking" / "examining", "free from thinking" / "free from examining"; not "without thought", "discursive thought" (ipc_key class 26) or "investigation" (ipc class 20) (open audit rows until applied). Owner: "use thinking and examining everywhere" | the same pair as in the jhāna formula, ipc_key classes 19–20; owner, check of decisions.md |
+| 2026-12-26 | all keys and exercises, label `interr` on pronouns (`ko`, `kiṃ`, `katama`, `kati`) | kept: optional, a missing label is no error; when it is used, it stands after the case: `masc.nom.sg, interr`; not `(interr)`. Owner: "make interr optional for pronouns" | the gloss shows that it is a question; `kiṃ` "why" stays `ind`, `interr` (Class 13); owner, check of decisions.md |
+| 2026-12-26 | BPC review pages, the word under review | changed: bold where the page reviews one topic, classes 3 to 9 (open audit rows for 4, 8 and 9 until applied); not italics. Classes 10–14 stay without bold. Owner: "bold only in classes 4, 8 and 9" (3, 5, 6 and 7 have it) | the sentences in 10–14 mix several topics; first decided 2026-11-13 ("bold"; bpc-audit, commit 2db4e9c1); owner, check of decisions.md |
+| 2026-12-26 | all courses and Anki pages, name of the Anki grammar deck | changed: `Grammar Pali Class`; not `Grammar Pāli Class` or `Grammar Pāḷi Class` (open audit rows until applied) | deck name in the dpd-db deck config, as `Vocab Pali Class`; owner, check of decisions.md |
+| 2026-12-26 | all courses, `aññadatthu` | changed: `aññadatthu`, `aññadatthudaso`; not `añña'd'atthu` (bpc class 5, `6_say_no.md`; ipc_key class 28; open audit rows until applied) | DPD headword; decided for bpc_key and bpc_ex class 5 on 2026-11-29; owner, check of decisions.md |
 
 ## Class 1
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-13 | bpc class 1, `index.md`, course structure | changed: "Class meeting once per two weeks". Owner: "once per two week" | not recorded; bpc-audit, commit 4c19c276 |
 
 ## Class 2
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-13 | bpc class 2, `3_decl_nouns.md`, definition of the dative | changed: "Refers to the person or thing to which something is given or directed."; not "to an object …" | not recorded; bpc-audit, commit 2db4e9c1 |
+| 2026-11-13 | bpc class 2, `3_decl_nouns.md`, frequency table | changed: the rows name the stem ending (`-a`), not `-aṃ`; heading "Number of nouns in DPD", not "Frequency of appearance in Tipiṭaka" | not recorded; bpc-audit, commit 2db4e9c1 |
+| 2026-11-13 | bpc class 2, `2_alphabet.md`, `ñāṇa` | changed: "understanding"; not "wisdom", not "knowledge" | DPD `ñāṇa`: "knowing; understanding; insight"; bpc-audit, commit 2db4e9c1 |
+| 2026-11-13 | bpc class 2, `2_alphabet.md`, `diṣṭa` | kept: `diṣṭa` with its real meaning | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 2, `3_decl_nouns.md`, "The lay devotee …" | changed: "goes"; not "walks" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc, `ottappa` | changed: "shame in wrongdoing", everywhere; not "remorse" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-15 | bpc class 2, `2_alphabet.md`, `avadhyai` | changed: glossed as a root, "(to disregard)"; not "(disregards)", not `avadhyāyati` | not recorded; bpc-audit, commit f15ba363 |
+| 2026-11-15 | bpc class 2, `2_alphabet.md`, captions such as `**8 Vowels (sara) …**` | kept: bold paragraphs as captions; H2 headings refused | not recorded; bpc-audit, removed in commit f15ba363 |
+| 2026-11-29 | bpc_key class 2, `kira` | changed: "it is said; reportedly"; not "indeed, truly" | DPD `kira` 2; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 2, `jarā`, `domanassa`, `upāyāsā` | changed: "old age", "displeasure", "afflictions"; one rendering per word within an item | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key + bpc_ex class 2, `iti'pi` | changed: one spelling `iti'pi`; not `itipi` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key + bpc_ex class 2, sentence `aparena samayena …` | changed: `aparena samayena ābādhā` (`ābādhā` 2 in DPD); not `… buddho` | not recorded; bpc-key-audit, commit 112f36e6 |
 
 ## Class 3
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-13 | bpc class 3, `8_root_5.md` | kept: no `√kī + nā > kiṇā` example added | not recorded; bpc-audit, removed in commit 2db4e9c1 |
+| 2026-11-13 | bpc class 3, `10_root_8.md`, `√cit (think, intend)` | kept: `√cit`; `√cint` refused | not recorded; bpc-audit, removed in commit 2db4e9c1 |
+| 2026-11-13 | bpc class 3, `10_root_8.md`, `√mant` | kept: "(counsel, invite)"; "counsel, advise" refused | not recorded; bpc-audit, removed in commit 2db4e9c1 |
+| 2026-11-13 | bpc class 3, `5_roots.md`, `√car` | kept: two entries, `√car (move, walk)` and `√car (act, behave)`; one merged entry refused | not recorded; bpc-audit, removed in commit 2db4e9c1 |
+| 2026-11-13 | bpc class 3, `5_roots.md`, strengthening of the root vowel | changed: one notation with `*` (`e \> c**o**re` with `*`) in all places | not recorded; bpc-audit, commit 2db4e9c1 |
+| 2026-11-13 | bpc class 3, `7_root_4.md`, `√sak` | changed: root and example removed from this group; not to be restored | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 3, `8_root_5.md` | changed: `√kī`, the usual citation form; not `√ki` | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 3, `13_tricky_base.md`, `nisīdati` | changed: `ni + √sad + a`; not without `ni` | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 3, `13_tricky_base.md`, `sayati` | changed: "(strengthening)"; not "(vuddhi)" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 3, `12_help_with_ex.md`, genitive before its noun | changed: "usually"; not "always" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-15 | bpc class 3, `2_conjug.md`, conjugation overview table | changed: split into two tables, existing numbering kept | not recorded; bpc-audit, commit f15ba363 |
+| 2026-11-15 | bpc class 3, `10_root_8.md`, heading of the conjugation table | changed: `-ayati pr`, pronouns in both tables; not `-ati pr` | not recorded; bpc-audit, commit f15ba363 |
+| 2026-11-15 | bpc class 3, `3_preset.md`, table header | changed: `\| \| Singular \| \| Plural \| \|`; one layout | not recorded; bpc-audit, commit f15ba363 |
+| 2026-11-29 | bpc_key + bpc_ex class 3, "You see that offence." and the example `passasi taṃ āpattiṃ` | changed: both removed; not to be restored | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key + bpc_ex class 3, `parikkhāraṃ paṭisevati` | changed: 3rd person; not `paṭisevāmi` | not recorded; bpc-key-audit, commit 112f36e6 |
 
 ## Class 4
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-13 | bpc class 4, `4_vuddhi.md`, example of guṇa + `a` | changed: `√nī 1 a (lead) > naya > nayati`; not `√bhī … bhayati` | DPD has no `bhayati`; bpc-audit, commit 2db4e9c1 |
+| 2026-11-13 | bpc class 4, `4_vuddhi.md`, names of the three grades | changed: `*weak* \| *strong* \| *long*` in the tables | not recorded; bpc-audit, commit 2db4e9c1 |
+| 2026-11-13 | bpc class 4, `11_root_as.md`, note `Root: √as (be)` … `Construction: a + √as + i > āsi` | kept: the construction note stays on the √as page only | not recorded; bpc-audit, removed in commit 2db4e9c1 |
+| 2026-11-13 | bpc class 4, `5_root_2.md`, `bhuñjati` | changed: `bhuñja + ti`; not `bhunja` | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 4, `10_aor.md`, 1st plural aorist | changed: `-imha` and `-imhā` both given everywhere | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-15 | bpc class 4, `9_masc_i.md` and the other declension tables | changed: a `Singular` / `Plural` header row is added everywhere | not recorded; bpc-audit, commit f15ba363 |
+| 2026-11-25 | bpc_key class 4, `tilā` | changed: `nt.nom.pl`; not `masc.nom.pl` | DPD `tila` nt.; bpc-key-audit, commit d35b4299 |
+| 2026-11-26 | bpc_key class 4, `chinda` | kept: "cross (lit. cut)"; "cut" refused | not recorded; owner-approved verdict, archive thread 20261126_dpd_example_match; bpc-key-audit, commit ffa1b5a0 |
+| 2026-11-29 | bpc_key + bpc_ex class 4, sentence `saccaṃ bhavantaṃ gotamaṃ apucchimha` | changed: no `mayaṃ` in the key | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key + bpc_ex class 4, `ime taṇḍulā` | changed: `taṇḍulā (honti)` in sentence and table of both files | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 4, `vāṇijo` and `pessako` | changed: `vāṇijo` "merchant"; `pessako` stays "messenger", not "servant" | not recorded; bpc-key-audit, commit 112f36e6 |
 
 ## Class 5
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-12 | bpc class 5, `5_trans.md`, `√pis (send)` | kept: `√pis (send)` | not recorded; bpc-audit, removed in commit e1429fbc |
+| 2026-11-12 | bpc class 5, `6_say_no.md`, `mā pamādā attha` as an example of mā + imperative | kept: the example and its split; replacing it refused (also old bpc key row 5.1) | not recorded; bpc-audit, removed in commit e1429fbc |
+| 2026-11-13 | bpc class 5, `2_pers_pron.md`, bold `me`, `no`, `te`, `vo` | kept: no line added that explains the bold | not recorded; bpc-audit, removed in commit 2db4e9c1 |
+| 2026-11-13 | bpc class 5, `2_pers_pron.md`, `me` / `te` in the accusative singular | kept: `me` and `te` are valid accusative forms; shown consistently | not recorded; bpc-audit, commit 2db4e9c1 |
+| 2026-11-13 | bpc class 5, `2_pers_pron.md`, two declension tables | changed: same layout in both, bold, no `8. Vocative` | not recorded; bpc-audit, commit 2db4e9c1 |
+| 2026-11-13 | bpc class 5, `6_say_no.md`, `so naro …` | changed: `so naro hoti` / `so naro na hoti`, footnote removed; not `so naro atthi` | not recorded; bpc-audit, commit 2db4e9c1 |
+| 2026-11-13 | bpc class 5, `4_masc_ii.md`, agent nouns in `-ī` | changed: "possessive nouns" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc classes 5 and 8, vocative singular (`pakkhī`, `kumārī`) | kept: short and long forms everywhere | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-15 | bpc class 5, `5_trans.md`, `bhikkhu paṭhaviṃ na khaṇati` | changed: `paṭhaviṃ`; no capital at the start of the Pāḷi sentence | not recorded; bpc-audit, commit f15ba363 |
+| 2026-11-29 | bpc_key + bpc_ex class 5, Raṭṭhapāla sentence, `aññadatthu` | changed: `aññadatthu`; not `añña'd'atthu` | DPD headword; `kamma/edits/history/20261129_01`, commit 112f36e6 |
+| 2026-11-29 | bpc_key + bpc_ex class 5, `viññāṇaṃ na tumhākaṃ, taṃ pajahatha.` | changed: this wording in all places | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-12-26 | bpc_key class 5, `dhammo ca vinayo ca` (DN16) | kept: "the Doctrine and Discipline"; not "teaching and discipline" | two separate words, glossed "the Doctrine" and "the Discipline" in their rows; owner, check of decisions.md |
 
 ## Class 6
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-12 | bpc class 6, `2_masc_u.md`, `√dhar + tar > dhātar` | kept: `√dhar`; replacing the row refused | not recorded; bpc-audit, removed in commit e1429fbc |
+| 2026-11-13 | bpc class 6, `2_masc_u.md`, `satthar` | changed: `√sās + tar > satthar`; not `√sās > sass + tar` | DPD; bpc-audit, commit 2db4e9c1 |
+| 2026-11-13 | bpc class 6, `2_masc_u.md`, names of the two classes | changed: `-u / -ar (1)` and `-u / -ar (2)`; not `tu1` / `tu2` | not recorded; bpc-audit, commit 2db4e9c1 |
+| 2026-11-13 | bpc class 6, `4_subst.md`, title | changed: "Possessives (atthyattha)"; not "Substantives (guṇanāma)". Asked for a better name, since they can be nouns and adjectives, depending on the context | see the footnote on the page; bpc-audit, commit 2db4e9c1 |
+| 2026-11-13 | bpc class 6, `2_masc_u.md`, comparison table of `bhātar` | changed: the values of the standalone table | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 6, `5_and_or.md`, `ajā eḷakā` | changed: "goats and sheep" (`ajā` goats, `eḷakā` sheep); not the reverse | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 6, `4_subst.md`, `cakkhumanto rūpāni dakkhanti` | changed: "will see" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-25 | bpc_key class 6, `mānaṃ` | changed: `masc.acc.sg` "pride; conceit"; not `nt.acc.sg` | DPD `māna` 1.1; bpc-key-audit, commit d35b4299 |
+| 2026-11-26 | bpc_key class 6, `paricara` | kept: "you must minister; enjoy"; "attend on; serve" refused | not recorded; owner-approved verdict, archive thread 20261126_dpd_example_match; bpc-key-audit, commit ffa1b5a0 |
+| 2026-11-29 | bpc_key class 6, `sukhit'attā` | changed: one form `sukhit'attā` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 6, footnote on `mātāpitu upaṭṭhānaṃ, puttassa ca dārassa saṅgaho` | changed: `(simpl)` with the footnote "Originally puttadārassa saṅgaho"; the compound is not restored in the sentence | not recorded; bpc-key-audit, commit 112f36e6 |
 
 ## Class 7
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-12 | bpc class 7, `3_opt.md`, wish: "he wants to go" | kept: "he **wants to** go"; "may he go" refused | not recorded; bpc-audit, removed in commit e1429fbc |
+| 2026-11-13 | bpc class 7, `3_opt.md`, `āhareyyāmi` | changed: "I could bring" (`āharati` "bring"); not "I could eat" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-26 | bpc_key class 7, `rājāno` | kept: "king's men"; "kings [i.e. the king's men]" refused | not recorded; owner-approved verdict, archive thread 20261126_dpd_example_match; bpc-key-audit, commit ffa1b5a0 |
+| 2026-11-26 | bpc_key class 7, `haneyyuṃ` | kept: "they could punish"; "they could execute" refused | not recorded; owner-approved verdict, archive thread 20261126_dpd_example_match; bpc-key-audit, commit ffa1b5a0 |
+| 2026-11-26 | bpc_key class 7, `avaṅkatā` | kept: `adj` "not dishonest"; `noun` "straightness; honesty" refused | not recorded; owner-approved verdict, archive thread 20261126_dpd_example_match; bpc-key-audit, commit ffa1b5a0 |
+| 2026-11-29 | bpc_key + bpc_ex class 7, `anāgatam'addhānaṃ` | changed: one spelling `anāgatam'addhānaṃ`; not `anāgatamaddhānaṃ` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 7, `yāvadeva` | changed: `yāvadeva`; not `yāva'd'eva` | DPD headword; bpc-key-audit, commit 112f36e6 |
 
 ## Class 8
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-12 | bpc class 8, `2_abs_ger.md`, title and "completed or continuing action" | kept: absolutive and gerund named together before the distinction section | not recorded; bpc-audit, removed in commit e1429fbc |
+| 2026-11-12 | bpc class 8, `2_abs_ger.md`, `√vad + tvā > vatvā` | kept: `√vad` | not recorded; bpc-audit, removed in commit e1429fbc |
+| 2026-11-13 | bpc class 8, `3_fem.md`, `mātar` plural `mātūhi / mātarehi` | kept: both sets of forms | not recorded; bpc-audit, removed in commit 2db4e9c1 |
+| 2026-11-13 | bpc class 8, `3_fem.md`, vocative `māta / mātā`, `mātā / mātaro` | kept: `mātā` in the vocative plural | not recorded; bpc-audit, removed in commit 2db4e9c1 |
+| 2026-11-13 | bpc class 8, `2_abs_ger.md`, first sentence | changed: "verbal forms"; not "verbal adjectives" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 8, `2_abs_ger.md`, `chinditvā` | changed: `chinda + itvā` | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 8, `2_abs_ger.md`, `-tya` examples | changed: `saṃ` in both; `anu + √vid` | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 8, `3_fem.md`, row `sappī / sappinī` | changed: row removed; not to be restored | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 8, `4_adv_place.md` | changed: "that is a delightful place" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-25 | bpc_key class 8, `hotī'ti` | changed: `hotī'ti`, quotation opened in the sentence; not `hotī"ti`. Class 15 left: there `"` closes a real quotation | not recorded; bpc-key-audit, commit d35b4299 |
+| 2026-11-26 | bpc_key class 8, `uṭṭhānasaññaṃ` | kept: "wake-up time"; "the thought of getting up" refused | not recorded; owner-approved verdict, archive thread 20261126_dpd_example_match; bpc-key-audit, commit ffa1b5a0 |
+| 2026-11-28 | bpc_key class 8, footnote 1 (alternative analysis `masc.instr.sg`) | changed: footnote removed; not to be restored | not recorded; bpc-key-audit, commit 2d96617d |
+| 2026-11-28 | bpc_key + bpc_ex class 8, `nārisu` | changed: `nārisu`; not `nārīsu` | not recorded; bpc-key-audit, commit 2d96617d |
+| 2026-11-29 | bpc_key class 8, sentence "some matter (dispute) could arise" | changed: "some matter (dispute) could arise"; `dhammo` glossed to match, not "the teaching" | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 8, `nikkhipeyya` | changed: "could set it aside"; not "can set aside" | not recorded; bpc-key-audit, commit 112f36e6 |
 
 ## Class 9
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-13 | bpc class 9, `2_nt.md`, `ādi` in the neuter word list | kept: "beginning, and so on, etc"; dropping "beginning" refused | not recorded; bpc-audit, removed in commit 2db4e9c1 |
+| 2026-11-13 | bpc class 9, `3_inf.md`, table of `-ituṃ` infinitives, `√bhind` | changed: the row `bhindituṃ` removed; not to be restored | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 9, `3_inf.md`, how the infinitive is formed | changed: no "Very rarely" before the sentence | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 9, `3_inf.md`, `jegucchī` | changed: "who detests"; not "who disgusted (to)" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 9, `4_dat_purpose.md`, the DN5 example | changed: the bold is on `dassanāya`, the dative of purpose; not on `upasaṅkamituṃ` | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 9, `3_inf.md`, two headings on verbs and words with an infinitive | changed: "often take" in both headings | not recorded; bpc-audit, commit 4c19c276 |
+| 2026-11-25 | bpc_key class 9, `dassanāya` | changed: `nt.dat.sg`; not `masc.dat.sg` | DPD: the noun `dassana` is nt; bpc-key-audit, commit d35b4299 |
+| 2026-11-25 | bpc_key class 9, `ajjhāvasatā` | changed: `prp`, `masc.instr.sg (+acc)`, "by one living in (a house)"; not a noun, `masc.nom.sg` | not recorded; bpc-key-audit, commit d35b4299 |
+| 2026-11-25 | bpc_key + bpc_ex class 9, `brāhmaṇa` in the translation | changed: "brahmin"; not "Brahman" | not recorded; bpc-key-audit, commit d35b4299 |
+| 2026-11-25 | bpc_key + bpc_ex class 9, `atha kho` | changed: one row `atha kho`, "and then"; `atha` alone is not tagged "after" | not recorded; bpc-key-audit, commit d35b4299 |
+| 2026-11-29 | bpc_key class 9, `kiṃ` | changed: `pron`, `nt.nom.sg` / `nt.acc.sg` by the sentence; not `ind`, `interr` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key + bpc_ex class 9, `n'ālaṃ` | changed: one spelling `n'ālaṃ`; not `nālaṃ` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key + bpc_ex class 9, simplified sentences (TH251, VIN PAT SA 6) | kept: the simplified text, marked `(simpl)` | not recorded; bpc-key-audit, commit 112f36e6 |
 
 ## Class 10
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-13 | bpc class 10, `2_prp.md`, declension of `-anta` participles | changed: masculine "almost like bhagavant"; feminine "like kumārī", not "like nadī"; neuter vocative plural `gacchantāni` | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 10, `3_pron.md`, comparison table | changed: no `sa` and no `anena`; `yad` and `yāya` added | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 10, `3_pron.md`, `aññatara`, `kataro`, `katamo` | changed: `aññataro` "a certain, a"; `kataro` "which (of two)?"; `katamo` "which (of the many)?" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 10, `5_emph.md`, `dissanti ca eva suyyanti ca` | changed: plural, "are seen as well as heard" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 10, `2_prp.md`, the monkey simile | changed: "wandering in a forest, in wilderness" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-15 | bpc class 10, `2_prp.md`, `iriyāna` | kept: the example `iriyāna` under `√īr` | not recorded; bpc-audit, removed in commit f15ba363 |
+| 2026-11-15 | bpc class 10, `3_pron.md`, dative `tassā` | kept: `tassā` | not recorded; bpc-audit, removed in commit f15ba363 |
+| 2026-11-25 | bpc_key class 10, `evaṃ` | changed: `adv`; not `emph` | not recorded; bpc-key-audit, commit d35b4299 |
+| 2026-11-26 | bpc_key class 10, `haritabbāni` | kept: "it can be carried"; "are to be carried" refused | not recorded; owner-approved verdict, archive thread 20261126_dpd_example_match; bpc-key-audit, commit ffa1b5a0 |
+| 2026-11-29 | bpc_key class 10, `sahatthā` | changed: `ind`, `adv`; not `ind` with a case | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 10, `purato` | changed: `adv`; not `prep` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 10, `anekajāti` | kept: `anekajāti saṃsāraṃ` in the sentence; a footnote gives the original compound `anekajātisaṃsāraṃ` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key + bpc_ex class 10, `passeyyāmi` | changed: `passeyyāmi` "I could see", marked `(simpl)`; not `passeyyaṃ` | owner's wording in the audit row; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 10, `āpajjato` | changed: "for engaging in / or / when exhibiting"; not "for arousing" | not recorded; bpc-key-audit, commit 112f36e6 |
 
 ## Class 11
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-13 | bpc class 11, `2_pp.md`, voice of the past participle | changed: "usually passive" in meaning; active for intransitive verbs | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 11, `2_pp.md`, table of past participles, `ṭhahati`, `parisedati`, `muyhati` | changed: the three rows removed; not to be restored | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 11, `2_pp.md`, `jīrati`, `khīṇa` | changed: `jīrati`, `khīṇa`; not `jirati`, `khīna` | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 11, `2_pp.md`, `bhūta` | changed: participle "become, been" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 11, `3_adj.md`, declension tables of `uttari`, `ātāpī`, `bahu` | changed: the forms follow the noun declension tables (`-iyaṃ`, `ātāpīni`, `vidūni`); short and long vocatives kept | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-15 | bpc class 11, `2_pp.md`, `vindati` | changed: `vindati` `√vid` `vidita`, "found"; not "to know", "known" | not recorded; bpc-audit, commit f15ba363 |
+| 2026-11-15 | bpc class 11, `2_pp.md`, DN14 cloth example | kept: the shortened sentence, marked `(simpl)`; lit. "purified" cloth; not "cleaned" or "clean" | not recorded; bpc-audit, commit f15ba363 |
+| 2026-11-15 | bpc class 11, `3_adj.md`, `√bal` example | changed: the row removed; not to be restored | not recorded; bpc-audit, commit f15ba363 |
+| 2026-11-15 | bpc class 11, `4_abl_sep.md`, title | changed: "Ablative of View-Point" with a footnote on §133; not "Ablative of Separation" | not recorded; bpc-audit, commit f15ba363 |
+| 2026-11-25 | bpc_key class 11, `Bhikkhus you should dwell …` | changed: "Monks, you should dwell …" | not recorded; bpc-key-audit, commit d35b4299 |
+| 2026-11-26 | bpc_key class 11, `sallato` | kept: "as an arrow; a dagger"; "as a dart" refused | not recorded; owner-approved verdict, archive thread 20261126_dpd_example_match; bpc-key-audit, commit ffa1b5a0 |
+| 2026-11-29 | bpc_key class 11, `evaṃ` | changed: `adv`; not `emph` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 11, `ādittacelo` | changed: `adj`; not a noun | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 11, `ca` | changed: `conj`; not `adv` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key + bpc_ex class 11, `sammāsaṅkappagocar…` | kept: the exercise's spelling in the key; a footnote gives the original `sammāsaṅkappagocarā` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key + bpc_ex class 11, `lok'āmisena paṭisaṃyuttānaṃ` | kept: the simplified wording, marked `(simpl)`, with a footnote giving `lokāmisapaṭisaṃyuttānaṃ` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 11, `‘so loko so attā` | changed: "that [which is] the world, that [is] the self"; not "(world = self)" | not recorded; bpc-key-audit, commit 112f36e6 |
 
 ## Class 12
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-13 | bpc class 12, `3_card.md`, `pañca kāmaguṇā`, `aṭṭhārasa` | changed: `pañca kāmaguṇā` (not `pañca-kāma-guṇāni`); `aṭṭhārasa` in the heading (not `aṭṭharasa`) | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-15 | bpc class 12, `3_card.md`, `ababa` | kept: `ababa`, 10^76 | not recorded; bpc-audit, removed in commit f15ba363 |
+| 2026-11-15 | bpc class 12, `3_card.md`, sentence on the numbers DPD covers | kept: "…that have been *actually* covered by DPD so far" | not recorded; bpc-audit, removed in commit f15ba363 |
+| 2026-11-26 | bpc_key class 12, `sarena` | kept: `ind \| adv`; `noun \| masc.instr.sg` refused | not recorded; owner-approved verdict, archive thread 20261126_dpd_example_match; bpc-key-audit, commit ffa1b5a0 |
+| 2026-11-29 | bpc_key class 12, numerals `chattiṃsa`, `caturāsītiyā` | changed: feminine singular (`fem.nom.sg`, `fem.dat.sg`); not plural | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 12, `satehi` | changed: `card`, `nt.instr.pl`; not `adj`, `masc` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 12, `vīsatiṃ` | changed: `vīsatiṃ` `fem.acc.sg`; not `vīsati` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 12, `parābhavato` | changed: `prp`, `masc.gen.sg`, "of one who is declining"; not a noun, `masc.abl.sg` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key + bpc_ex class 12, `yathayidaṃ` sentence | changed: the missing words restored; not left out and marked `(simpl)` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 12, `samantapāsādiko` | changed: `samantapāsādiko`; not `samanta'pāsādiko` | not recorded; bpc-key-audit, commit 112f36e6 |
 
 ## Class 13
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-12 | bpc class 13, `3_pass_verb.md`, root of `bajjhati` | kept: `√badh`; `√bandh` refused | not recorded; bpc-audit, removed in commit e1429fbc |
+| 2026-11-13 | bpc class 13, `3_pass_verb.md`, `uddisati` | changed: "he points out"; not "points up" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 13, `3_pass_verb.md`, `dhīyati` | changed: "is placed" | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 13, `3_pass_verb.md`, 1st plural aorist of `dīyati` | changed: `dīyimha` and `dīyimhā` both given | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 13, `2_adv.md`, `ajjatana`, `ka` | changed: `ajjatana` "of today", not "modern"; `ka` is `pron`, not `adj` | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-15 | bpc class 13, `3_pass_verb.md`, `dīyati`, 2nd singular and 3rd plural aorist | changed: `dīyi` (2nd sg) and `dīyiṃsu` (3rd pl) added | not recorded; bpc-audit, commit f15ba363 |
+| 2026-11-25 | bpc_key class 13, `dissanti` | changed: `verb.pass`, `pr.3rd.pl`; not `pr.pass.3rd.pl` | not recorded; bpc-key-audit, commit d35b4299 |
+| 2026-11-26 | bpc_key class 13, `tasmiṃ` (loc abs) with `vante` | kept: `masc.loc.sg`, "when that"; `nt.loc.sg` refused | not recorded; owner-approved verdict, archive thread 20261126_dpd_example_match; bpc-key-audit, commit ffa1b5a0 |
+| 2026-11-26 | bpc_key class 13, `kulāni` | kept: "householders; supporters"; "families" refused | not recorded; owner-approved verdict, archive thread 20261126_dpd_example_match; bpc-key-audit, commit ffa1b5a0 |
+| 2026-11-26 | bpc_key class 13, `jayaṃ` | kept: `noun \| nt.nom.sg` "victory"; `prp \| masc.nom.sg` "the victor" refused | not recorded; owner-approved verdict, archive thread 20261126_dpd_example_match; bpc-key-audit, commit ffa1b5a0 |
+| 2026-11-29 | bpc_key class 13, `kiṃ` "why" | changed: `ind`, `interr`; not `pron` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 13, `uddhaṃ` | changed: `adv`; not `prep` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 13, `sallaviddhānaṃ` | changed: `dat.pl`, no `(gen abs)`; not `gen.pl (gen abs)` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 13, `supatiṭṭhitā` | changed: `adj`; not `adj.` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key + bpc_ex class 13, `taṃ ce bhikkhuṃ …` | changed: `taṃ ce bhikkhuṃ` with a `taṃ` row | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 13, reference of the `piyarūpaṃ sātarūpaṃ` passage | changed: DN22; not MN10 | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key + bpc_ex class 13, `chakkhattuṃ paramaṃ` | kept: the simplified wording; a footnote gives the original `chakkhattuparamaṃ` | not recorded; bpc-key-audit, commit 112f36e6 |
 
 ## Class 14
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-13 | bpc class 14, `2_caus_verb.md`, example of the causative with `*e` | changed: `√dis` … `deseti`; not `√sam` … `sāmeti` | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-13 | bpc class 14, `3_caus_pass.md`, causative passive of `√bhū` | changed: one form, `bhāviyati`; not `bhāvīyati` | owner decision recorded in the audit row; bpc-audit, commit 4c19c276 |
+| 2026-11-15 | bpc class 14, `4_ptp.md`, `vyākaraṇīya` | kept: `vyākaraṇīya`, "answered" | not recorded; bpc-audit, removed in commit f15ba363 |
+| 2026-11-15 | bpc class 14, `4_ptp.md`, note on the number of ptp | changed: owner's wording "…DPD has around 800 unique entries", the list in the footnote; not the count of 1000 examples | owner's words in the audit row; bpc-audit, commit f15ba363 |
+| 2026-11-25 | bpc_key class 14, `abhiññā` | changed: `verb`, `abs`; not `adj` | not recorded; bpc-key-audit, commit d35b4299 |
+| 2026-11-25 | bpc_key class 14, `tayo` | changed: `card`; not `adj` | not recorded; bpc-key-audit, commit d35b4299 |
+| 2026-11-29 | bpc_key + bpc_ex class 14, `divasaṃ santatte` | changed: the key follows the exercise, `divasaṃ santatte`; not one compound | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key + bpc_ex class 14, `paṭikūlasaññāya paricitena` | kept: the simplified wording; a footnote gives the original `paṭikūlasaññāparicitena` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 14, `dukkhasamudayaṃ` | changed: `adj`, `nt.nom.sg`, no "(noun acting as an adjective)"; not `noun` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 14, `āvuso` to several monks | changed: `voc.pl`, "friends"; not `voc.sg`, "friend" | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key + bpc_ex class 14, `es'ev'anto paṭigh'ānusayānaṃ` passage | changed: `…` marks the left-out text | not recorded; bpc-key-audit, commit 112f36e6 |
 
 ## Class 15
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-25 | bpc_key class 15, `yathābhūtaṃ` | changed: `ind`, `adv`; not `adj` | not recorded; bpc-key-audit, commit d35b4299 |
+| 2026-11-29 | bpc_key class 15, `yathādhammaṃ` | changed: `ind`, `adv`, one row; the compound is not split | owner's words in the audit row; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 15, `ubho` | changed: `masc.acc.dual`; not `masc.acc.pl` | not recorded; bpc-key-audit, commit 112f36e6 |
+| 2026-11-29 | bpc_key class 15, "Everything does not exist" | changed: "'Nothing exists': this is the second extreme." | not recorded; bpc-key-audit, commit 112f36e6 |
 
 ## Class 16
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-25 | ipc_key class 16, rows `-anusaya` (`taṇh'ānusaye`, `rāgānusayānaṃ`, `paṭighānusayānaṃ`, `diṭṭhānusayānaṃ`) | changed: `catutthī tappurisa` for every `X-anusaya` row; not mixed types | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 16, `brahmacariyaṃ`, `brahmacariyassa-` | changed: type `kammadhāraya`; not empty | DPD `brahma + cariya`; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 16, `āvuso` in `na c'āhaṃ, āvuso` | changed: `ind \| voc.sg` "friend"; not `noun \| masc.voc.pl` "friends" | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 16, `cattāro` | changed: POS `card`; not `adj` | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-12-02 | ipc class 16, `4_vowel_2.md`, Kaccāyana (13, 15) | kept: `vā paro asarūpo`; not `asarūpā` | CST Kaccāyana has both readings (audit row; text unchanged, not the owner's word); ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc class 16, `7_vowel_5.md`, `ā + ī > e` table, `mahesī` | changed: glosses added; `mahā` + `īsī` > `mahesī` "chief queen"; not `mahā` + `isi` (sage) | DPD `mahesī` 1.1; ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc class 16, `10_vowel_8.md`, `ca mavajānāti`, `kālass'eva vuṭṭhahanto` | kept: a space between the two words, inserted consonant on the second; not joined | CST keeps the space in `pare ca mavajānāti` (audit row; text unchanged, not the owner's word); `kālass'eva vuṭṭhahanto` not confirmed in CST; ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc_key class 16, `vutti + assa` | changed: `vutyassa`; not `vuttassa` | not recorded; ipc-key-audit, commit 5f18c375 |
+| 2026-12-02 | ipc_key class 16, `sambhavesīnaṃ` | kept: `masc.gen.pl`, gloss "of those seeking birth"; not `masc.dat.pl` | not recorded; ipc-key-audit, commit 5f18c375 |
+| 2026-12-26 | ipc class 16, `11_vowel_9.md`, closing line | changed: `sara-sandhi-niṭṭhito`; not `-niṭṭhitaṃ` or `sara-sandhi-vidhānaṃ niṭṭhitaṃ` (open audit row until applied). No recap added. Owner: "sara-sandhi-niṭṭhito better" | word play on the line that ends sections in the Nikāyas; `sandhi` is masculine and `niṭṭhita` agrees with its noun; owner, check of decisions.md |
+| 2026-12-26 | ipc class 16, `12_vowel_ref_table.md`, `yena midhekacco` | kept: two words; not `yenamidhekacco`. Owner: "keep 2 words for emphases" | students see it so in the Pāli readers; CST mūla has two words 112 times, joined 2; owner, check of decisions.md |
 
 ## Class 17
 
@@ -145,8 +334,7 @@ A rule already in `common.md`, `guide.md` or `AGENTS.md` is not repeated here.
 | 2026-11-25 | ipc class 17, `9_nig_2.md`, `saṇṭhāna` | changed: "nt. shape; form"; not "standing still" | DPD; ipc-audit, commit a70fb0af |
 | 2026-11-25 | ipc class 17, `13_nig_6.md`, `yadidaṃ` | changed: "namely; that is"; not "whichever this" | DPD; ipc-audit, commit a70fb0af |
 | 2026-11-25 | ipc class 17, `12_nig_5.md` + `4_cons_2.md`, counter-example labels | changed: `**Counter-examples:**` in bold | not recorded; ipc-audit, commit a70fb0af |
-| 2026-11-25 | ipc class 17, `2_cons.md` + page titles, the term for doubling | changed: Reduplication; not Re-duplication / Consonant Reduplication | not recorded; ipc-audit, commit a70fb0af |
-| 2026-11-25 | ipc class 17, `1_alphabet_analys.md`, 8 letters after the vaggas | changed: "Ungrouped (avagga)"; not "Semi-Vowels (antaṭṭha)" | `antaṭṭha` is not a DPD headword; ipc-audit, commit 495ca771 |
+| 2026-11-25 | ipc class 17, `2_cons.md` + page titles, the term for doubling | changed: Reduplication; not "Re-duplication" | not recorded; ipc-audit, commit a70fb0af |
 | 2026-11-25 | ipc_key class 17, `yāva-` in `yāvañ'c'idaṃ` | changed: `ind \| adv` "as far as"; not adj "as many as" | DPD; ipc-key-audit, commit b4df24ea |
 | 2026-11-25 | ipc_key class 17, `paccayā` construction | changed: `paccaya`; not `paccayā` | not recorded; ipc-key-audit, commit b4df24ea |
 | 2026-11-25 | ipc_key class 17, `mahabbhayaṃ` | changed: `mahā + bhayaṃ`; not `mahanta + bhayaṃ` | DPD; ipc-key-audit, commit b4df24ea |
@@ -158,11 +346,12 @@ A rule already in `common.md`, `guide.md` or `AGENTS.md` is not repeated here.
 | 2026-11-25 | ipc_key class 17, item with `maṅgalam'uttaman'ti`, translation | changed: "this is the highest blessing for them." | not recorded; ipc-key-audit, commit b4df24ea |
 | 2026-11-25 | ipc_key class 17, `sāla` | changed: "sāl tree"; not "sal tree" | not recorded; ipc-key-audit, commit b4df24ea |
 | 2026-11-26 | ipc_key class 17, `abyāpajjhena` | changed: adj "free from ill-will"; not noun "good heartedness; benevolence" | DPD `abyāpajjha` 2.2; ipc-key-audit, commit ffa1b5a0 |
+| 2026-12-02 | ipc class 17, `1_alphabet_analys.md`, 8 letters after the vaggas | changed: "Ungrouped (avagga)"; not "Semi-Vowels (antaṭṭha)" | `antaṭṭha` is not a DPD headword; ipc-audit, commit 495ca771 |
 | 2026-12-02 | ipc class 17, `3_cons_1.md`, `paṭippharati` | kept: `pati` in the first column; not `paṭi` | DPD: pati + phara + ti; ipc-audit, commit 495ca771 |
 | 2026-12-02 | ipc_key class 17, `tathā tathā` | changed: one `idiom` row "in that manner; just like that" | as `tato tato`; history 20261202_01 (B17) |
 | 2026-12-02 | ipc_key class 17, member `rūpa` in `tathārūpaṃ`, `evarūpaṃ` | changed: `noun \| nt.acc.sg` "kind; type" in both | DPD; ipc-key-audit, commit 5f18c375 |
 | 2026-12-02 | ipc_key class 17, `m'ānubyañjanaggāhī` | changed: `sandhi` row with compound rows below | not recorded; ipc-key-audit, commit 5f18c375 |
-| 2026-12-02 | ipc_key class 17, translation "fathom-long body" (`byāmamatte`) | changed: "in this very fathom-long body, with its perception and mind, I declare the world, …" | not recorded; ipc-key-audit, commit 5f18c375 |
+| 2026-12-02 | ipc_key class 17, translation "fathom-long body" (`byāmamatte`) | changed: "I also declare, friend, the world, the source of the world, the end of the world, and the path of practice leading to the end of the world, in this very fathom-long body with its perception and mind." | not recorded; ipc-key-audit, commit 5f18c375 |
 | 2026-12-02 | ipc_key class 17, `idappaccayā` | kept: `ind` (a compound); not a `sandhi` row | compound, not sandhi (note in the audit row); ipc-key-audit, commit 5f18c375 |
 | 2026-12-25 | ipc_key class 17, `ev'āhaṃ` | changed: `evaṃ- \| ind \| adv` "so; thus", sandhi gloss "so I; thus I"; not `eva- \| emph` | DPD `evāhaṃ` = evaṃ + ahaṃ; audit row 17-09 |
 | 2026-12-25 | ipc_key class 17, `-byāpajjhena` in `abyāpajjhena` | changed: `adj \| masc.instr.sg` "malicious", `√pad 3 ya`; split kept; not noun "with malevolence", `√bādh`. Owner: "use the recommended row" | DPD `abyāpajjha 2.2` = na + byāpajjha; audit row 17-21 |
@@ -178,59 +367,186 @@ A rule already in `common.md`, `guide.md` or `AGENTS.md` is not repeated here.
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-25 | ipc_key class 18, first heading | changed: "Disjoin the following words"; not "Dis-join the sandhis" | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-12-02 | ipc class 18, `2_as_ya.md` + `6_as_sum.md`, `sākacchā` | kept: `saṃ + √kath + yā` under `th + y` | DPD `saṃ > sā + √kath + yā` (audit row); ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc class 18, `10_irreg_masc.md`, `tejodhātu` | changed: "fire element"; not "fire state" (lesson page) | DPD `tejodhātu` (audit row); ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc_key class 18, `-cetaso` in `appamāṇacetaso` | kept: `adj` "having an immeasurable mind"; not `noun` "mind" | DPD: `cetasa` is adj in compounds (text unchanged; not the owner's word); ipc-key-audit, commit 5f18c375 |
+| 2026-12-02 | ipc_key class 18, `saṅghādiseso` | changed: "offence requiring communal rehabilitation"; not "offence requiring suspension" | DPD (audit row); ipc-key-audit, commit 5f18c375 |
+| 2026-12-26 | ipc class 18, `10_irreg_masc.md`, `vayoanuppatto` | kept: one word, as the example of a compound in `-o`; a footnote on the missing sandhi is added (open audit row until applied) | "also like this in canon": CST mūla has one word 57 times, never two; owner, check of decisions.md |
 
 ## Class 19
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-25 | ipc class 19, `4_tap.md`, `cāvetukāma` | changed: "wanting **to** make fall"; not "wanting to distract" | DPD; ipc-audit, commit a70fb0af |
+| 2026-11-25 | ipc class 19, `4_tap.md`, `bhūmaṭṭha` | changed: `bhūmasmiṃ + ṭha`; not `bhūmiyaṃ + ṭha` | DPD `bhūma + ṭha`; ipc-audit, commit a70fb0af |
+| 2026-12-02 | ipc class 19, `2_kamm.md`, `pa-ādi-pubba-pada` example | changed: `pa + vacana > pāvacana`; not `pa + vagga > pavagga` | `pavagga` is the letter group; ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc class 19, `4_tap.md`, `hetusamuppanna` under the ablative | kept: `hetunā + samuppanna`; not `hetuto` / `hetusmā`, not moved to tatiyā | DPD: pañcamī tappurisa `hetunā + samuppanna` (text unchanged; not the owner's word); ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc class 19, `6_comp_rules.md`, `dīgharattaṃ` | kept: `dīgha + ratta + aṃ`; not `dīgha + ratti` | DPD (text unchanged; not the owner's word); ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc class 19, `1_comp.md`, `pātimokkhasaṃvarasaṃvuta` | changed: both readings, "controlled by restraint of the Pātimokkha; or restrained and controlled by the Pātimokkha precepts"; not only "restrained and controlled by the precepts" | DPD; ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc class 19, lesson pages, the term for the uninflected form | changed: "stem form (dictionary form)"; not "vocative / dictionary / stem form / lemma" | not recorded; ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc_key class 19, `kīva dūr'ev'ime`, `dūre-` | changed: `ind \| adv`; not adj `dūrā` | not recorded; ipc-key-audit, commit 5f18c375 |
+| 2026-12-02 | ipc_key class 19, analysis line of `atthaveda` (and `dhammaveda`) | changed: ablative written `atthasmā`, `dhammasmā`; not `atthā`, `dhammā` | not recorded; ipc-key-audit, commit 5f18c375 |
+| 2026-12-02 | ipc_key class 19, `sīlakathāya kacchamānāya` | changed: `fem.loc.sg (loc abs)`; not `fem.gen.sg (gen abs)` | not recorded; ipc-key-audit, commit 5f18c375 |
+| 2026-12-16 | ipc class 19, `2_kamm.md`, `sambhāvanā-pubba-pada` | changed: "(supposition before word)"; not "(origin before word)" | not recorded; `kamma/edits/history/20261216_02`, commit 9d386e45 |
 | 2026-12-26 | ipc class 19, `6_comp_rules.md`, rule 5 (`go-`) | changed: example `go + maya > gomaya` removed; `gopāla`, `gavassa` stay. Owner: "we have already 2 other examples" | `-maya` words are not treated as compounds; `gomaya` stays in the class 25 suffix table; found with audit row 17-17 |
+| 2026-12-26 | ipc_key class 19, `dhammavinaya` | kept: "doctrine and discipline"; the term "teaching and discipline" is only for the BPC keys | owner, check of decisions.md |
 
 ## Class 20
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-25 | ipc_key class 20, `udakorohakā` | kept: `noun`, with plural glosses ("bathers") | DPD (masc, agent); ipc-key-audit, commit b4df24ea |
+| 2026-12-02 | ipc class 20, `2_bahub.md`, `sapattabhāro` | changed: example removed from the `sa-` list; not moved to `saka > sa` | not recorded; ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc class 20, `1_abya.md`, list of prefixes and indeclinables, `paccūsa` | changed: removed from the list; not kept with a noun mark | DPD: `paccūsa` is a masc. noun; ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc_key classes 19–20, jhāna formula, `vitakka` / `vicāra` | changed: "thinking" / "examining"; not "thoughts" / "discursive thought" | not recorded; ipc-key-audit, commit 5f18c375 |
+| 2026-12-02 | ipc_key classes 19–20, `jhānaṃ` | changed: "stage of meditation"; not "state of deep meditative calm" | not recorded; ipc-key-audit, commit 5f18c375 |
+| 2026-12-02 | ipc_key class 20, `vivekaja` | changed: "born from separation"; not "born from solitude" | not recorded; ipc-key-audit, commit 5f18c375 |
+| 2026-12-02 | ipc_key class 20, `uttarimanussadhammā` (MN12 sentence) | changed: `masc.abl.sg`; not `nom.pl` or an empty case | DPD reads the sentence with `uttarimanussadhamma`; ipc-key-audit, commit 5f18c375 |
+| 2026-12-02 | ipc_key class 20, type column `abyayībhāva` | changed: no explanation in brackets (`(adverbial compound)`) | not recorded; ipc-key-audit, commit 5f18c375 |
+| 2026-12-26 | ipc class 20, `3_mis.md`, `kāyagatāsati < kāyagata + sati` | kept: `kāyagata + sati` | DPD: kammadhāraya kāyagata + sati; owner, check of decisions.md |
 
 ## Class 21
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-25 | ipc class 21, `3_pass_refl.md`, Sanskrit example | changed: `ucyate`; not `vācyate` | not recorded; ipc-audit, commit a70fb0af |
+| 2026-11-25 | ipc class 21, `3_pass_refl.md`, Sanskrit endings | changed: passive verbs must take attanopada endings; not "passive and intransitive verbs" | not recorded; ipc-audit, commit a70fb0af |
+| 2026-11-25 | ipc_key class 21, `khandha`, root cell | changed: `√khandh`; not `√khand` | DPD root; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 21, `paraṃ` (another) | changed: `pron`; not `adj` | DPD `para` 1; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 21, `tayo` | changed: `card`; not `adj` | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 21, `vippariṇāmadhammaṃ` | changed: `kammadhāraya > bahubbīhi`, member `dhamma` as `noun`; not `kammadhāraya` alone | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 21, `paramuggahītaṃ` | changed: `adj`, `pañcamī tappurisa`; not an untagged row | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 21, `n'ātimaññetha`, part `-atimaññetha` | changed: "he should despise" (the `na-` row carries the negation); not "he should not despise" | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-12-02 | ipc class 21, `7_perf.md`, opposite of `parokkhā` | changed: `paccakkha` ("before the eyes"); not `sammukhā` | not recorded; ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc class 21, `6_opt.md` and `10_sum.md`, optative reflexive 1st pl | changed: `dameyyāmhe`, `nīyeyyāmhe`; not `damemase`, `nīyemase` | not recorded; ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc class 21, `9_aor.md`, aorist reflexive sutta example | changed: `dhaniyo abhāsatha` (SNP2); not `bhagavantaṃ gāthāya ajjhabhāsatha` | CST has no `ajjhabhāsatha` in SN; ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc_key class 21, item 3 (VIN PAT NP 10), "regain" sentence | changed: "Venerables, regain what is yours; do not let what is yours get lost."; not "Let the venerables regain what is your own …" | not recorded; ipc-key-audit, commit 5f18c375 |
+| 2026-12-02 | ipc_key class 21, `vicāritāni` | changed: "examined", translation to match | not recorded; `kamma/edits/history/20261202_01` (C21, C32) |
+| 2026-12-03 | ipc class 21, `10_sum.md`, heading and index link | changed: "Traditional Parassapada & Attanopada Conjugations"; not "Summary of …" | owner wording; `kamma/edits/history/20261203_01` |
+| 2026-12-26 | ipc_key class 21, `kiñci` in `n'ātimaññetha katthaci naṃ kiñci` | kept: `naṃ kiñci`; not `na kañci` (CST) or `naṃ kañci`; a footnote with the other readings is added (open audit row until applied) | Thai reading, and SBS follows it; owner, check of decisions.md |
+| 2026-12-26 | ipc_key class 21, footnote quoting Cone on `pāva` | kept: the quotation, with its `;?`; changed: Cone's numbers as superscripts, `pa⁵` and `avati²`; not `pa5`, `avati2` (open audit row until applied) | exact quotation of Cone s.v. `pāvā`, checked in the digital edition; owner, check of decisions.md |
 
 ## Class 22
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-25 | ipc class 22, `3_root_groups.md`, group 1 name | changed: `bhūvādigaṇa`; not `bhuvādigaṇa` | the DPD headword; ipc-audit, commit a70fb0af |
+| 2026-11-25 | ipc class 22, `3_root_groups.md`, `√ṭhā` row | changed: `tiṭṭha`, `tiṭṭhati`; not `tiṭṭhā`, `tiṭṭhāti` | `tiṭṭhāti` is not in DPD; ipc-audit, commit a70fb0af |
+| 2026-11-25 | ipc class 22, `3_root_groups.md`, `ay` and `av` | changed: `guṇa`; not `vuddhi` | not recorded; ipc-audit, commit a70fb0af |
+| 2026-11-25 | ipc class 22, `4_irreg_base.md`, `palehiti` | changed: root `√palā`; not `√pal` | DPD: fut of `paleti`; ipc-audit, commit a70fb0af |
+| 2026-11-25 | ipc_key class 22, `settha` (`dukkhaṃ vata settha`) | changed: `aor.reflx.1st.sg`, "I slept"; not `aor.2nd.pl`, "you slept" | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 22, `-cārī` in `aniketacārī` | changed: `√car 1` (move, walk); not (act, behave) | DPD `cārī` 2.1; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 22, `asaṃhiraṃ`, `asaṅkuppaṃ` | changed: `asaṅkuppaṃ` is `ptp` with `√kup`, like `asaṃhiraṃ`; not `adj` | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 22, `piṇḍapātamattaṃ` | changed: `kammadhāraya`, "mere alms food"; not `chaṭṭhī tappurisa`, "morsel of alms food" | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 22, `pārimaṃ` | changed: "furthest"; not "far shore" | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 22, `dve` | changed: `card`; not `adj` | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-26 | ipc_key class 22, `maññitaṃ`, second and third row | changed: `noun`; not `pp (as noun)` | owner-approved verdict; commit ffa1b5a0 |
+| 2026-11-26 | ipc_key class 22, `dārā` (wives) | kept: `fem.nom.pl`; not `masc.nom.pl` | owner-approved verdict; commit ffa1b5a0 |
+| 2026-11-26 | ipc_key class 22, `ajeḷakā` | kept: `masc.nom.pl`; not `nt.nom.pl` | owner-approved verdict; commit ffa1b5a0 |
+| 2026-12-02 | ipc class 22, `2_cond.md`, reflexive 3rd pl | changed: `abhavissisu`; not `abhavissiṃsu` | matches the class 21 summary; ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc class 22, `√pā` > `piva` | changed: listed in `4_irreg_base.md`; not among the group 1 roots in `3_root_groups.md` | not recorded; ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc class 22, `4_irreg_base.md`, `paṭihaṅkhati` | changed: "will destroy; will put an end to"; not "will kill" | DPD: fut of `paṭihanati`; ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc class 22, `4_irreg_base.md`, `kurute` | changed: "does (for oneself)"; not "he himself does" | not recorded; ipc-audit, commit 495ca771 |
+| 2026-12-02 | ipc_key class 22, `evaṃ-` in `ev'āhaṃ` | kept: `evaṃ` with a footnote on `eva + ahaṃ`; not `eva` | owner's words override the suggestion; `kamma/edits/history/20261202_01` (A11) |
+| 2026-12-02 | ipc_key class 22, `sakhā` (`ñātimittā sakhā ca me`) | changed: `masc.nom.sg`, "companion"; not `masc.nom.pl` | DPD `sakha`; ipc-key-audit, commit 5f18c375 |
+| 2026-12-02 | ipc_key class 22, `sabbaṃ` | kept: `pron`, "all", with a footnote for the indeclinable reading; not `pron or ind` in the cell | not recorded; `kamma/edits/history/20261202_01` (B78) |
+| 2026-12-02 | ipc_key class 22, `mā ahesun'ti` | changed: `sandhi` with sub-rows, `mā ahesuṃ` as `idiom`; not one `verb` row | not recorded; `kamma/edits/history/20261202_01` (B86) |
+| 2026-12-02 | ipc_key class 22, `kiñcimattaṃ`, both places | changed: `nt.acc.sg`; `kiñci` as `pron nt.acc.sg`, `mattaṃ` as `noun nt.acc.sg` | not recorded; `kamma/edits/history/20261202_01` (B87) |
+| 2026-12-02 | ipc_key class 22, and exercise, target verb in every item | changed: bold in all items and extras; not only in some | not recorded; `kamma/edits/history/20261202_01` (F71) |
+| 2026-12-02 | ipc_key class 22, "I am as on fire" verse, last line | changed: "When will I, yoked to serenity, see this with wisdom as ablaze?"; not "I am as on fire, [although] engaged in serenity …" | not recorded; ipc-key-audit, commit 5f18c375 |
+| 2026-12-02 | ipc_key class 22, `asaṅkhataṃ` | changed: "unconditioned" in table and translation; not "unfabricated", "uncreated" | not recorded; ipc-key-audit, commit 5f18c375 |
+| 2026-12-02 | ipc_key class 22, `devo`, translation | changed: singular "the rain cloud"; not "the rain clouds" | not recorded; `kamma/edits/history/20261202_01` (C74) |
+| 2026-12-02 | ipc_key class 22, `evañ'ca` | changed: "and thus"; not "and if" | not recorded; ipc-key-audit, commit 5f18c375 |
+| 2026-12-02 | ipc_key class 22, `saṅkhārā` | changed: "mental processes"; not "mental intentions; thought processes" | not recorded; ipc-key-audit, commit 5f18c375 |
+| 2026-12-26 | ipc class 22, `3_root_groups.md`, `vindati` | changed: "finds; gets"; not "feels, likes" (open audit row until applied) | DPD; owner agreed in the Phase 4b check |
+| 2026-12-26 | ipc_key + ipc_ex class 22, link of `TH206` | changed: `#thag5.1`; not `#thag5.9` (open audit row until applied) | first poem of the nipāta (Many classes, 2026-12-25); owner, check of decisions.md |
 
 ## Class 23
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-25 | ipc_key class 23, `aṭṭhaṅgikaṃ`, compound type | changed: `digu`; not `kammadhāraya > bahubbīhi` | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 23, `tapparāyaṇā` | changed: `kammadhāraya > bahubbīhi`, first member `tad`; not `dutiyā tappurisa` with `taṃ` | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 23, `iddhividhaṃ` | changed: `chaṭṭhī tappurisa`, `-vidhaṃ` noun; not `kammadhāraya` with an adj | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 23, `āvibhāvaṃ`, compound type | changed: `kammadhāraya`; not `abyayībhāva` | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 23, `kāyakammaṃ`, compound type | changed: `tatiyā tappurisa`; not `kammadhāraya` | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 23, `analaṅ'katā`, compound type | changed: `kammadhāraya`; not `kammadhāraya > bahubbīhi` | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 23, `upādānakkhandhānaṃ` | changed: `chaṭṭhī tappurisa`, "of the grasping aggregates"; not `kammadhāraya`, "of these grasping aggregates" | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 23, wealthy persons passage, translation | changed: "The greedy make a stockpile of wealth"; not "[And] because of greed, they make a stockpile [of] wealth" | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-12-02 | ipc_key class 23, `asaṅkhāditvā` (mouse and cat passage) | kept: `asaṅkhāditvā` in key and exercise | owner answered "asaṅkhāditvā" to "verify the reading"; ipc-key-audit, `kamma/edits/history/20261202_01`; owner's word in commit 7ab03b9a |
+| 2026-12-03 | ipc class 23, `22_dur_su_nir.md`, `nibbana` under `√van` | changed: marked `nibbana (adj)` "without craving", with a footnote, so that it is not read as `nibbāna` | DPD `nibbana` adj; ipc-audit, commit fd66a023 |
+| 2026-12-03 | ipc class 23, `21_nipata.md`, `sat-` | changed: stays on the page under the subheading "Participle Used as a Prefix"; not moved to class 19 or 20 | not recorded; ipc-audit, commit fd66a023 |
+| 2026-12-03 | ipc class 23, `4_adhi.md` `ajjhattaṃ` and `15_pati.md` `patirūpaka` | refused: moving them below the tables as extra examples; kept: in the tables | not recorded; ipc-audit, commit 40f75299 |
 
 ## Class 24
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-25 | ipc_key class 24, `aññindriyaṃ` and `aññātāvindriyaṃ`, compound type | changed: `chaṭṭhī tappurisa`; not `kammadhāraya` | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 24, `appaṭivāniṃ` | changed: `masc.acc.sg`; not `fem.acc.sg` | DPD `appaṭivānī` masc; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 24, `brahmacariyānuggahāya`, compound type | changed: `catutthī tappurisa`; not `chaṭṭhī tappurisa` | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 24, `adiṭṭhapubbo`, governed case | changed: `(+gen)`; not `(+dat)` | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 24, `me pariciṇṇo`, translation | changed: "the teacher will have been served by me"; not "my teacher will (have) be(en) served" | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-12-03 | ipc class 24, `dhāriyati` and `√dis` `dassiya` (`sandassiyamāna`) | changed: in `5_caus_pass.md`; not in the passive pages | not recorded; ipc-audit, commit fd66a023 |
+| 2026-12-03 | ipc class 24, `6_app.md`, declension of app. | changed: one sentence and a link to the `-ī` adjective table in `bpc/class_11/3_adj.md`; no own table | not recorded; ipc-audit, commit fd66a023 |
 
 ## Class 25
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-25 | ipc_key class 25, `kusalānaṃ` | changed: `adj`; not `noun` | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 25, four gates of Kusāvatī, translation | changed: "there were gates of four colours"; not "four gates of four colours" | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 25, `mahākassapo`, translation | changed: "the venerable Mahākassapa"; not "the great venerable Kassapa" | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 25, `tassa` in `tassa me kāḷī nāma bhaginī` (Dūsī Māra passage) | changed: "of that [me]"; not "to him; to that one" | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-12-03 | ipc class 25, `2_nouns.md`, agent-noun table | changed: the row `māra` "death" removed; do not add it back as an agent noun | "let's find some other example which is better fit agent-noun"; ipc-audit, commit fd66a023 |
+| 2026-12-26 | ipc class 25, `5_taddh_2.md`, `*ika` table | kept: the row `vinaya + *ika > venayika` "vinaya student" stays removed (fd66a023). Owner: "is just not fit there anymore" | owner, in the Phase 4 run |
 
 ## Class 26
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-25 | ipc class 26, `4_ind.md`, heading of the "times" suffix | changed: `kkhattuṃ`; not `khattuṃ` | one form, matching the table; ipc-audit, commit a70fb0af |
+| 2026-11-25 | ipc_key class 26, `sukham'asmī'ti` sentence, part `sukhaṃ-` | changed: `ind` `adv`, "comfortably"; not `adj` `nt.nom.sg`, "comfortable" | DPD `sukhaṃ` ind, adv; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 26, `diṭṭhapadassa` | changed: `adj`, `dutiyā tappurisa > bahubbīhi`; not `noun`, plain `dutiyā tappurisa` | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-12-03 | ipc_key class 26, `sat--` in `sappurisa` compounds | kept: `ind`; not `adj` | DPD: `sat` is ind (in comps, abbrev of `santa`); row removed, text unchanged; ipc-key-audit, commit fd66a023 |
+| 2026-12-03 | ipc class 26, `1_having.md`, `ila` table, `kumbhīla` | kept: `kumbhīla` as the example, with a footnote on the long `ī`; not replaced by `sakhila` or a separate suffix | not recorded; `kamma/edits/history/20261203_04` (B9); ipc-audit, commit fd66a023 |
+| 2026-12-03 | ipc class 26, `3_state.md`, `brahmañña` | changed: "brahmin state, holy life"; not "brahman state, celibacy" | DPD; ipc-audit, commit fd66a023 |
+| 2026-12-03 | ipc class 26, `3_state.md`, `*a (state of)` table | changed: `tāpasa` (austere state, ascetic) and `sorata` (mild state, politeness) removed; `āneñja` stands as an example | ipc-audit, commit fd66a023 |
+| 2026-12-25 | ipc_key class 26, MN39 sentence, `nacchādesi` | kept: one `verb` row; not `sandhi` with sub-rows | DPD lists it as one word; ipc-key-audit, note "left", commit 7ab03b9a |
 
 ## Class 27
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-25 | ipc class 27, `2_kicca.md`, `gantabba` | changed: "to be gone"; not "to be followed" | not recorded; ipc-audit, commit a70fb0af |
+| 2026-11-25 | ipc class 27, `2_kicca.md`, `pāṭidesanīya` | changed: "to be acknowledged"; not "to cause to be pointed out" | DPD; ipc-audit, commit a70fb0af |
+| 2026-11-25 | ipc class 27, `2_kicca.md`, `mohanīya` | changed: "able to cause delusion"; not "to be deluded" | DPD; ipc-audit, commit a70fb0af |
+| 2026-11-25 | ipc_key class 27, `vo` in `yathāpaṭipannānaṃ vo` | changed: `pron` `2nd.gen.pl`, "of you; your"; not `ind` `emph`, "indeed; surely" | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 27, `vīsatigaṇo` | changed: `adj`, "with a quorum of twenty", `digu > bahubbīhi`; not `noun`, "group of twenty" | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 27, `pānīyaṃ` and `paribhojanīyaṃ` | changed: both `noun (ptp)`; not `adj (ptp)` for the second | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 27, `vodāniyā` | changed: "purifying mental states" in the translation, to match the gloss "purifying; cleansing (lit. to be purified)"; not "mental states to be purified" | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-12-03 | ipc_key class 27, `sat-` in the `sappurisa` sentence | kept: `ind`; not `adj` | DPD: `sat` is ind (in comps, abbrev of `santa`); row removed, text unchanged; ipc-key-audit, commit fd66a023 |
+| 2026-12-03 | ipc class 27, `2_kicca.md`, `gahetabba` | changed: `gahe` has a footnote as an irregular base of `√gah`; not left unmarked | ipc-audit, commit fd66a023 |
+| 2026-12-03 | ipc class 27, `3_kita.md`, `dadamāna` and `jānamāna` | changed: bases `dada`, `jāna` with a footnote on the irregular base; not `dadā`, `jānā` with a bolded vowel | ipc-audit, commit fd66a023 |
 
 ## Class 28
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-25 | ipc_key class 28, `bhante` | changed: `bhava + nta + e`; not `√bhad + anta + e` | DPD (voc of `bhavant`); ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 28, `aṭṭhapadakatā` | changed: `adj`, `masc.nom.pl`, `kammadhāraya`; not `sandhi`, `dutiyā tappurisa` | DPD `aṭṭhapada + kata`; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 28, `ce` | changed: `cond`; not `conj` | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 28, part `yena-` | changed: "where; wherever"; not "because of" | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 28, `pāragavesino` | changed: `masc.dat.sg`; not `masc.nom.pl` | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-12-02 | ipc class 28, `1_kita_1.md`, causative examples (`dassetar`, `ghātetar`, `nhāpaka`, `dūsī`) | changed: the causative base added in a footnote; the root stays in column 1; not the base in column 1 (`dasse \| + tar`) | not recorded; ipc-audit, commit 495ca771 |
+| 2026-12-03 | ipc class 28, `2_kita_less.md`, suffix `as` | changed: "masculine & neuter nouns of the mano group"; not "masculine nouns" only | owner's decision on a review point; `kamma/edits/history/20261203_04` |
 
 ## Class 29
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-11-25 | ipc_key class 29, `muttakarīsapuṇṇaṃ` | changed: `adj`, `nt.nom.sg`, `chaṭṭhī tappurisa`; not `sandhi`, `kammadhāraya` | DPD `muttakarīsassa + puṇṇa`; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 29, `niccheyya` | changed: `nī + √ci + *ya`; not `nis + √ci` | DPD; ipc-key-audit, commit b4df24ea |
+| 2026-11-25 | ipc_key class 29, `maññatī` | changed: the verse form `maññatī` in the row, marked m.c. for `maññati`; not `maññati` | not recorded; ipc-key-audit, commit b4df24ea |
+| 2026-12-25 | ipc_key class 29, `vedaṃ` | kept: `nt.acc.sg`; not `masc.acc.sg` | DPD `veda 3` is nt, "knowledge; understanding"; row removed, text unchanged; ipc-key-audit, commit 7ab03b9a |

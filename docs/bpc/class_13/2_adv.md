@@ -14,7 +14,7 @@ Adverbs are formed in various ways using **suffixes** and different **cases** of
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| satta | card | seven | satta**dhā** | adv | in 7 pieces |
+| satta | card | seven | satta**dhā** | adv | in seven pieces |
 | pañca | card | five | pañca**so** | adv | five by five |
 | bahu | adj | many | bahu**kkhattuṃ** | adv | many times |
 | ka | pron | what | ka**thaṃ** | adv | in what way? |
@@ -51,7 +51,7 @@ Quick review: where do you find the -**aṃ** ending in Pāḷi grammar?[^25]
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
 | abhūta | adj | untrue | abhūt**ena** | adv | untruthfully |
-| antara | adj | space between | antar**ena** | adv | in-between |
+| antara | noun | space between | antar**ena** | adv | in-between |
 | anupubba | adj | gradual | anupubb**ena** | adv | gradually |
 | cira | adj | long (time) | cir**ena** | adv | after a long time |
 | dhamma | noun | law | dhamm**ena** | adv | lawfully |

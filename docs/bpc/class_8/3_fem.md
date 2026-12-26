@@ -19,7 +19,7 @@ This is a common way of forming feminine versions of masculine nouns.
 
 | | | | |
 | --- | --- | --- | --- |
-| brāhmaṇa | Brahman | brāhmaṇ**ī** | Brahman woman |
+| brāhmaṇa | brahmin | brāhmaṇ**ī** | brahmin woman |
 | sakha | friend | sakh**ī** | female friend |
 | dāsa | servant | dās**ī** | female servant |
 | sakuṇa | bird | sakuṇ**ī** | female bird |
@@ -57,7 +57,7 @@ This group also includes common feminine nouns like:
 | 7.loc | yāg**uyā** / yāg**uyaṃ** | yāg**usu** / yāg**ūsu** |
 | 8.voc | yāg**u** | yāg**ū** / yāg**uyo** |
 
-The most common feminine noun in this group – **dhātu**.
+The most common feminine noun in this group is **dhātu**.
 
 ## Feminine Nouns mātu (mātar) and dhītu (dhītar)
 
@@ -76,7 +76,7 @@ These are irregular in form.
 
 ## Feminine Nouns Ending in -ikā
 
-A common way to create masculine nouns is with **-aka** suffix. The feminine version of this is **-ikā**. These nouns are declined like **vedanā**.
+A common way to create masculine nouns is with the suffix **-aka**. The feminine version of this is **-ikā**. These nouns are declined like **vedanā**.
 
 | | | | |
 | --- | --- | --- | --- |

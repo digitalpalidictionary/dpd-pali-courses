@@ -7,7 +7,7 @@ If you don't wish to study them, you can suspend them in Anki to focus only on t
 ## How to Suspend Extra Cards
 
 1. Open the **Browse** tab in Anki.
-2. Select your "Vocab Pāli Class" deck.
+2. Select your "Vocab Pali Class" deck.
 3. Add the following to the search field:
 
 `"deck:Vocab Pali Class" extra:_*`

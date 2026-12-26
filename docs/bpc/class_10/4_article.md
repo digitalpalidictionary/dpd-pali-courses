@@ -2,7 +2,7 @@
 
 *A man* – here “a” is called the **indefinite article**; it refers to some unspecified man, not to a specific man.
 
-There is no indefinite article in Pāḷi. If you want to translate from English to Pāḷi: “He drank some milk.” Just use the word milk, it already has the sense of “some milk”.
+There is no indefinite article in Pāḷi. If you want to translate “He drank some milk” from English to Pāḷi, just use the word “milk”: it already has the sense of “some milk”.
 
 *The man* – “the” is called the **definite article**; it refers to some specific man. Pāḷi has no definite article either; the demonstratives **so / eso / taṃ** often carry the meaning of “the”.
 

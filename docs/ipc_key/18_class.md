@@ -15,9 +15,9 @@
 | abhiranta | abhi + √ram + ta |
 | bāḷhaṃ | √bah + ta + aṃ |
 | aṇṇava | √ar + na + vant + a |
-| vicikicchā | vi + √cit + cha + ā |
+| vicikicchā | vi + √cit + sa + ā |
 | parivīmaṃsā | pari + √man + sa + ā |
-| ajigucchanīya | na + √gup + cha + anīya |
+| ajigucchanīya | na + √gup + sa + anīya |
 | yujjhati | √yudh + ya + ti |
 | gantar | √gam + tar |
 | pariyeṭṭhi | pari + √es + ti |
@@ -109,14 +109,14 @@
 | rūpaṃ | noun | nt.acc.sg | a form | √rūp 8 \*e (form, produce) |
 | disvā | verb | abs | having seen | √dis 1 a (see) |
 | piyarūpe | adj | nt.loc.sg | in agreeable; enticing | kammadhāraya |
-| piya- | adj | nt | pleasing | √pī 5 nā (love, please) |
+| piya- | adj | | pleasing | √pī 5 nā (love, please) |
 | -rūpe | noun | nt.loc.sg | in form | √rūp 8 \*e (form, produce) |
 | rūpe | noun | nt.loc.sg | in form | √rūp 8 \*e (form, produce) |
 | n'ādhimuccati | sandhi | | is not intent (on); is not drawn (to) | |
 | na- | ind | neg | not | |
 | -adhimuccati | verb | pr.3rd.sg (+loc) | is intent (on); is drawn (to) | √muc 2 ya (release, free) |
 | appiyarūpe | adj | nt.loc.sg | unpleasant; disagreeable | kammadhāraya |
-| appiya- | adj | nt | unloved; disliked | kammadhāraya |
+| appiya- | adj | | unloved; disliked | kammadhāraya |
 | na-- | prefix | neg | not | |
 | --piya | adj | nt | loved; liked; dear | √pī 5 nā (love, please) |
 | -rūpe | noun | nt.loc.sg | form [object of the eye] | √rūp 8 \*e (form, produce) |
@@ -124,14 +124,14 @@
 | na | ind | neg | not | |
 | byāpajjati | verb | pr.3rd.sg (+loc) | dislikes; hates; is repelled (by) | √pad 3 ya (go, step) |
 | upaṭṭhitakāyassati | adj | masc.nom.sg | with body awareness present | kammadhāraya |
-| upaṭṭhitā- | pp | fem.nom.sg | present | √ṭhā 1 a (stand) |
+| upaṭṭhita- | pp | | present | √ṭhā 1 a (stand) |
 | -kāyassati | noun | fem.nom.sg | mindfulness of the body | chaṭṭhī tappurisa |
 | kāya-- | noun | masc | the body | √ci 5 nā (gather, accumulate) |
 | --sati | noun | fem.nom.sg | mindfulness | √sar 1 a (remember) |
 | ca | ind | conj | and | |
 | viharati | verb | pr.3rd.sg | he dwells | √har 1 a (live) |
 | appamāṇacetaso | adj | masc.nom.sg | with an immeasurable mind; with an unrestricted mind | kammadhāraya |
-| appamāṇa- | adj | masc | immeasurable | kammadhāraya |
+| appamāṇa- | adj | | immeasurable | kammadhāraya |
 | na-- | prefix | neg | not | |
 | --pamāṇa | adj | masc | measuring | √mā 5 nā (measure) |
 | -cetaso | adj | masc.nom.sg | having an immeasurable mind | √cit 8 \*e (think, intend) |
@@ -187,7 +187,7 @@
 | --- | --- | --- | --- | --- |
 | theyyaṃ | noun | nt.acc.sg | theft | √then 8 \*e (steal) |
 | na | ind | neg | not | |
-| kāre | verb | opt.3rd.sg | he should perform, practice | √kar 7 o (do, make) |
+| kāre | verb | opt.3rd.sg | he should perform, practise | √kar 7 o (do, make) |
 | na | ind | neg | not | |
 | musā | ind | adv | falsely, lie | √mus 3 ya (lie, forget) |
 | bhaṇeyya | verb | opt.3rd.sg | he should speak | √bhaṇ 1 a (talk, speak) |
@@ -224,7 +224,7 @@
 | -assa | pron | masc.dat.sg | for him; by him | |
 | dhammā | noun | masc.nom.pl | teachings | √dhar 1 a (hold, carry, endure) |
 | bahussutā | adj | masc.nom.pl | well learned | kammadhāraya |
-| bahu- | adj | masc | much; great | |
+| bahu- | adj | | much; great | |
 | -sutā[^16] | pp | masc.nom.pl | learned | √su 4 ṇā (hear) |
 | honti | verb | pr.3rd.pl | they are | √hū 1 a (be) |
 | dhātā | pp | masc.nom.pl | remembered, retained | √dhar 8 \*e (wear, hold, carry) |
@@ -452,14 +452,14 @@
 | gimhānaṃ- | noun | masc.gen.pl | of the hot [months] | |
 | -iti | ind | quotation mark[^19] | this is; and so; thus | |
 | vassānassa | noun | masc.gen.sg | of the rainy season | √vass 1 a (rain) |
-| paṭhamo | ordin | masc.nom.sg | first | √ṭhā 1 a (stand) |
+| paṭhamo | ordin | masc.nom.sg | first | |
 | māso | noun | masc.nom.sg | month | √mā 5 nā (measure) |
 | icc'ete | sandhi | | thus these | |
 | iti- | ind | adv | thus | |
 | -ete | pron | masc.nom.pl | these | |
 | aḍḍhateyyamāsā | noun | masc.nom.pl | two-and-a-half months | digu |
-| aḍḍhateyya- | adj | masc | two-and-a-half (lit. three half) | |
-| aḍḍha-- | adj | masc | half | |
+| aḍḍhateyya- | adj | | two-and-a-half (lit. three half) | |
+| aḍḍha-- | adj | | half | |
 | --ti + \*ya | card | masc | three | |
 | -māsā | noun | masc.nom.pl | months | √mā 5 nā (measure) |
 
@@ -486,8 +486,9 @@
 | yaṃ- | pron | nt.acc.sg | whichever | |
 | -enaṃ | pron | masc.acc.sg | him | |
 | hatthidammasārathi | noun | masc.nom.sg | elephant tamer | chaṭṭhī tappurisa |
-| hatthī- | noun | masc | elephant | |
-| -damma- | adj | masc | able to be tamed; fit to be trained | √dam 3 ya (be tame) |
+| hatthidammānaṃ- | noun | masc.gen.pl | of elephants to be tamed | kammadhāraya |
+| hatthi-- | noun | masc | elephant | |
+| --dammānaṃ | adj | masc.gen.pl | able to be tamed; fit to be trained | √dam 3 ya (be tame) |
 | -sārathi | noun | masc.nom.sg | a trainer; a driver | |
 | kāraṇaṃ | noun | nt.acc.sg | a task | √kar 7 \*e (do, make) |
 | kāreti | verb | pr.caus.3rd.sg | makes one do; causes to make | √kar 7 \*e (do, make) |
@@ -498,11 +499,11 @@
 | --- | --- | --- | --- | --- |
 | yadi vā | idiom | ind | whether or | |
 | katapubbaṃ | adj | nt.acc.sg | previously performed | kammadhāraya |
-| kata- | pp | nt | done; performed | √kar 7 o (do, make) |
+| kata- | pp | | done; performed | √kar 7 o (do, make) |
 | -pubbaṃ | adj | nt.acc.sg | previous; earlier | |
 | yadi vā | idiom | ind | whether or | |
 | akatapubbaṃ | adj | nt.acc.sg | not previously done; not previously performed | kammadhāraya |
-| akata- | pp | nt | not done; not performed | √kar 7 o (do, make) |
+| akata- | pp | | not done; not performed | √kar 7 o (do, make) |
 | -pubbaṃ | adj | nt.acc.sg | previous; earlier | |
 
 **Whether [it] has been previously done or not previously done,**
@@ -519,7 +520,7 @@
 | cetasā | noun | masc.instr.sg | with a mind; with thought; with intention | √cit 8 \*e (think, intend) |
 | samannāharitvā | verb | abs | having focused | √har 1 a (carry) |
 | ohitasoto | adj | masc.nom.sg | listening attentively; lit. with applied ear | dutiyā tappurisa |
-| ohita- | pp | masc | applied; paid (of attention) | √dhā 1 a (place, support) |
+| ohita- | pp | | applied; paid (of attention) | √dhā 1 a (place, support) |
 | -soto | adj | masc.nom.sg | having ear; with ear | √su 4 ṇā (hear) |
 | suṇāti | verb | pr.3rd.sg | he listens | √su 4 ṇā (hear) |
 
@@ -572,7 +573,7 @@
 | dhūmo | noun | masc.nom.sg | smoke | |
 | bhasmani | noun | masc.loc.sg | in ashes | |
 | mosavajjaṃ | noun | nt.nom.sg | untruth; false speech | kammadhāraya |
-| mosa- | adj | nt | untrue | √mus 1 a (steal) |
+| mosa- | adj | | untrue | √mus 3 ya (lie, forget) |
 | -vajjaṃ | adj (as noun) | nt.nom.sg | speaking; saying | √vad 1 a (say, speak) |
 
 **Conceit, O brahmin, is indeed the burden carried across your shoulders; anger the smoke, false speech [is] in the ashes.**
@@ -585,7 +586,7 @@
 | idha | ind | adv | here | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | mahācoro | noun | masc.nom.sg | master thief | kammadhāraya |
-| mahā- | adj | masc | great | |
+| mahā- | adj | | great | |
 | -coro | noun | masc.nom.sg | thief | √cur 8 \*e (steal) |
 | rājānaṃ | noun | masc.acc.sg | the king | √rāj 1 a (rule, shine) |
 | vā | ind | conj | or | |

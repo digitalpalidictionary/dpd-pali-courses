@@ -38,3 +38,9 @@ The owner does not review English fixes (category D: punctuation, capitals, Brit
 - **Apply:** look at the source again. Yes: apply it without asking. No: delete the row. Tell the owner only how many were applied. Nothing goes to the decisions file.
 - **Older D rows with a confidence number:** ignore the number and decide yes or no in the same way.
 - **Not an English fix:** anything that would change the meaning of a translation or a gloss, or touches Pāḷi, a grammar tag or a root. It goes under its own category with a confidence, and the owner is asked. English inside a gloss (articles, grammar, punctuation, capitals, spelling) is an English fix.
+
+## Sure E, F and G rows need no approval (owner rule)
+
+Markdown (E), one form in all places (F) and links (G): a sure row (`kamma/audit/audit-guide.md` → Sure row) that passes the second check is applied without asking, with its SBS and grammar TSV rows (back up first). Before the commit, list these rows for the owner in a file and give its path. The owner accepts that a few may be wrong and looks for them in the git diff.
+
+- Sure rows of A, B, C and H: one list, one answer, as in `audit-guide.md` → Apply bulk.

@@ -154,7 +154,7 @@ e.g. puma + liṅga \> pulliṅga (masculine gender)
 
 4.  when two members are **feminine**, the first can become **masculine**
 
-e.g. brāhmaṇī + dārikā \> brāhmaṇadārikā (Brahman girl)
+e.g. brāhmaṇī + dārikā \> brāhmaṇadārikā (brahmin girl)
 
 5.  **na-** often becomes **an-** before a vowel and **a-** before a consonant
 

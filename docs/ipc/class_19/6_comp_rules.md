@@ -56,9 +56,9 @@ dvi + ti \> **dva**tti (two or three)
 
 dvi + tisso \> **dve**tisso (two or three)
 
-dvi + ja \> **di**ja (twice born = bird or Brahman)
+dvi + ja \> **di**ja (twice born = bird or brahmin)
 
-dvi + vidha \> **du**vidha (two-fold; of two kinds)
+dvi + vidha \> **du**vidha (twofold; of two kinds)
 
 10. The numeral **4** often occurs in unusual forms in compounds. **catu- cātu- catur-**
 
@@ -66,11 +66,11 @@ catu + vidha \> **catu**bbidha (four kinds; fourfold)
 
 catu + aṅgula \> **catur**aṅgula (four fingers)
 
-catu + mahanta + patha \> **cātu**mahāpatha (4 great roads = crossroads)
+catu + mahanta + patha \> **cātu**mahāpatha (four great roads = crossroads)
 
 11. The numeral **6** often occurs in unusual forms in compounds. **cha- chaḷ- saḷ-**
 
-cha + tiṃsā \> **cha**ttiṃsā (thirty six)
+cha + tiṃsā \> **cha**ttiṃsā (thirty-six)
 
 cha + abhiñña \> **chaḷ**abhiñña (six higher knowledges)
 

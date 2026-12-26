@@ -1,7 +1,7 @@
 # Class 11 Key to Exercises
 
 1. [SN22.43](https://s.dhamma.gift/sn/sn22/index.html#sn22.43)
-   **attadīpā**, bhikkhave, viharatha **attasaraṇā** **anaññasaraṇā**, **dhammadīpā** **dhammasaraṇā** **anaññasaraṇā**.
+   attadīpā, bhikkhave, viharatha attasaraṇā anaññasaraṇā, dhammadīpā dhammasaraṇā anaññasaraṇā.
 
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
@@ -13,7 +13,7 @@
 | dhammasaraṇā | adj | masc.nom.pl | taking refuge in the Dhamma | |
 | anaññasaraṇā | adj | masc.nom.pl | with no other refuge; independent of others | |
 
-**Monks, you should dwell with yourselves as an island, with yourselves as a refuge, with no other refuge, with the Dhamma as an island, with the Dhamma as a refuge with no other refuge**
+**Monks, you should dwell with yourselves as an island, with yourselves as a refuge, with no other refuge, with the Dhamma as an island, with the Dhamma as a refuge with no other refuge.**
 
 2. [VIN1.0](https://s.dhamma.gift/vin/tv/pli-tv-bu-vb-pj/index.html#pli-tv-bu-vb-pj1)
    taṃ bhavantaṃ gotamaṃ evaṃ kalyāṇo kittisaddo abbhuggato
@@ -23,7 +23,7 @@
 | taṃ | pron | masc.acc.sg | that | |
 | bhavantaṃ | noun | masc.acc.sg | venerable | √bhū 1 a (be, become) |
 | gotamaṃ | noun | masc.acc.sg | Gotama | |
-| evaṃ | ind | adv | like this, thus, so | |
+| evaṃ | ind | adv | like this; thus; so | |
 | kalyāṇo | adj | masc.nom.sg | good | |
 | kittisaddo | noun | masc.nom.sg | reputation | |
 | abbhuggato | pp | masc.nom.sg | spread | √gam 1 a (go) |
@@ -49,15 +49,15 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| seyyathāpi | ind | - | just like, as | |
+| seyyathāpi | ind | - | just like; as | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | ādittacelo | adj | masc.nom.sg | whose clothes are on fire; with blazing garments | |
-| āditta- | pp | masc | blazing, on fire | √dīp 3 ya (shine, explain) |
-| -celo | adj | masc | with clothes | √cil 1 a (clothe) |
+| āditta- | pp | | blazing; on fire | √dīp 3 ya (shine, explain) |
+| -celo | adj | masc.nom.sg | with clothes | √cil 1 a (clothe) |
 | vā | ind | conj | or | |
 | ādittasīso | adj | masc.nom.sg | whose head is on fire | |
-| āditta- | pp | masc | blazing, on fire | √dīp 3 ya (shine, explain) |
-| -sīso | adj | masc | with head | |
+| āditta- | pp | | blazing; on fire | √dīp 3 ya (shine, explain) |
+| -sīso | adj | masc.nom.sg | with head | |
 | vā | ind | conj | or | |
 
 **Monks, just as [a man whose] clothes were on fire or [whose] head was burning…**
@@ -70,24 +70,24 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| āraddhaṃ | pp | nt.nom.sg | aroused, activated | √rabh 1 a (begin) |
+| āraddhaṃ | pp | nt.nom.sg | aroused; activated | √rabh 1 a (begin) |
 | hoti | verb | pr.3rd.sg | there is | √hū 1 a (be) |
-| vīriyaṃ | noun | nt.nom.sg | effort, energy | √vīr 8 \*e (be heroic, be hostile) |
-| asallīnaṃ, | pp | nt.nom.sg | active, not sluggish | √lī 3 ya (stick, hide) |
+| vīriyaṃ | noun | nt.nom.sg | effort; energy | √vīr 8 \*e (be heroic, be hostile) |
+| asallīnaṃ | pp | nt.nom.sg | active; not sluggish | √lī 3 ya (stick, hide) |
 
 **Energy is aroused and active.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| upaṭṭhitā | pp | fem.nom.sg | present, established | √ṭhā 1 a (stand) |
+| upaṭṭhitā | pp | fem.nom.sg | present; established | √ṭhā 1 a (stand) |
 | sati | noun | fem.nom.sg | mindfulness | √sar 1 a (remember) |
-| asammuṭṭhā, | pp | fem.nom.sg | unconfused; not forgotten | √mus 3 ya (lie, forget) |
+| asammuṭṭhā | pp | fem.nom.sg | unconfused; not forgotten | √mus 3 ya (lie, forget) |
 
-**Mindfulness is present and not forgotten**
+**Mindfulness is present and not forgotten.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| passaddho | pp | masc.nom.sg | calmed, tranquil | √sambh 1 a (be calm, be confident) |
+| passaddho | pp | masc.nom.sg | calmed; tranquil | √sambh 1 a (be calm, be confident) |
 | kāyo | noun | masc.nom.sg | body | √ci 5 nā (gather, accumulate) |
 | asāraddho | pp | masc.nom.sg | not excited; unagitated | √rabh 1 a (be aroused, be violent) |
 
@@ -95,7 +95,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| samāhitaṃ | pp | nt.nom.sg | composed, settled | √dhā 1 a (place, support) |
+| samāhitaṃ | pp | nt.nom.sg | composed; settled | √dhā 1 a (place, support) |
 | cittaṃ | noun | nt.nom.sg | the mind | √cit 8 \*e (think, intend) |
 | ekaggaṃ | adj | nt.nom.sg | unified | |
 
@@ -112,7 +112,7 @@
 | sāyite | noun | nt.loc.sg | in tasting (lit. tasted) | √sāy 1 a (taste) |
 | sampajānakārī | adj | masc.nom.sg | making clear knowing; cultivating attention | |
 
-**Lit. [He is] making clear knowing in [what is] eaten, in [what is] drunk, in [what is] chewed, in [what is] tasted**
+**Lit. [He is] making clear knowing in [what is] eaten, in [what is] drunk, in [what is] chewed, in [what is] tasted.**
 **Fig: [He is] cultivating attention in eating, drinking, chewing and tasting.**
 **(or)**
 **Fig: [He is] cultivating attention while eating, drinking, chewing and tasting.**
@@ -124,12 +124,12 @@
 | --- | --- | --- | --- | --- |
 | seyyathā'pi | ind | - | just like; as if; imagine if | |
 | puriso | noun | masc.nom.sg | person | |
-| ābādhiko | adj | masc.nom.sg | sick, ill | √bādh 1 a (press, oppress) |
+| ābādhiko | adj | masc.nom.sg | sick; ill | √bādh 1 a (press, oppress) |
 | assa | verb | opt.3rd.sg | he could be | √as 1 a (be) |
 | dukkhito | adj | masc.nom.sg | miserable | √dukkh 1 a (be painful) |
 | bāḷhagilāno | adj | masc.nom.sg | very ill | |
 
-**Imagine if a person would be ill, miserable, very sick.**
+**Imagine if a person were ill, miserable, very sick.**
 
 8. [AN2.135](https://s.dhamma.gift/an/an2/index.html#an2.135)
    bālo abyatto asappuriso khataṃ upahataṃ attānaṃ pariharati
@@ -139,9 +139,9 @@
 | bālo | adj | masc.nom.sg | foolish | |
 | abyatto | adj | masc.nom.sg | untrained | √añj 8 \*aya (distinguish) |
 | asappuriso | noun | masc.nom.sg | wicked man; not a good man | |
-| khataṃ | pp | masc.acc.sg | injured, uprooted | √khan 1 a (hurt, break) |
+| khataṃ | pp | masc.acc.sg | injured; uprooted | √khan 1 a (hurt, break) |
 | upahataṃ | pp | masc.acc.sg | damaged | √han 1 a (strike, kill) |
-| attānaṃ | noun | masc.acc.sg | oneself, himself | |
+| attānaṃ | noun | masc.acc.sg | oneself; himself | |
 | pariharati | verb | pr.3rd.sg | he maintains; he carries around | √har 1 a (carry) |
 
 **The foolish, untrained, wicked man maintains himself injured and damaged.**
@@ -152,27 +152,27 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | ye | pron | masc.nom.pl | those who | |
-| te | pron | masc.nom.pl | they, those | |
+| te | pron | masc.nom.pl | they; those | |
 | ānanda | noun | masc.voc.sg | Ānanda | √nand 1 a (delight, enjoy) |
 | bhikkhū | noun | masc.nom.pl | monks | √bhikkh 1 a (beg) |
-| navā | adj | masc.nom.pl | fresh, newcomers | |
-| acira- | adj | masc | recent; not long | |
+| navā | adj | masc.nom.pl | fresh; newcomers | |
+| acira- | adj | | recent; not long | |
 | -pabbajitā | pp | masc.nom.pl | ordained | √vaj 1 a (go on) |
-| adhunā- | ind | adv | recently, just now | |
-| -āgatā | pp | masc.nom.pl | come, arrived | √gam 1 a (go) |
+| adhunā- | ind | adv | recently; just now | |
+| -āgatā | pp | masc.nom.pl | come; arrived | √gam 1 a (go) |
 | imaṃ | pron | masc.acc.sg | this | |
-| dhammavinayaṃ | noun | masc.acc.sg | Doctrine and Discipline | |
+| dhammavinayaṃ | noun | masc.acc.sg | teaching and discipline | |
 
-**Ānanda, those monks who [are] recently ordained, [who have] recently come to this teaching and discipline.**
+**Ānanda, those monks who [are] new, recently ordained, [who have] recently come to this teaching and discipline.**
 
 10. [MN152](https://s.dhamma.gift/mn/mn152/index.html)
     upekkhako tattha viharati sato sampajāno
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| upekkhako | adj | masc.nom.sg | looking on, equanimous | √ikkh 1 a (see, mark) |
+| upekkhako | adj | masc.nom.sg | looking on; equanimous | √ikkh 1 a (see, mark) |
 | tattha | ind | adv | there | |
-| viharati | verb | pr.3rd.sg | he lives, stays | √har 1 a (live) |
+| viharati | verb | pr.3rd.sg | he lives; stays | √har 1 a (live) |
 | sato | adj | masc.nom.sg | mindful | √sar 1 a (remember) |
 | sampajāno | adj | masc.nom.sg | clearly aware; fully knowing; completely comprehending | √ñā 5 nā (know) |
 
@@ -185,7 +185,7 @@
 | --- | --- | --- | --- | --- |
 | samaṇā | noun | masc.nom.pl | ascetics | √sam 3 ya (exert, strive) |
 | vā | ind | conj | or | |
-| brāhmaṇā | noun | masc.nom.pl | Brahmans, priests | √brah 1 a (increase) |
+| brāhmaṇā | noun | masc.nom.pl | brahmins; priests | √brah 1 a (increase) |
 | vā | ind | conj | or | |
 
 **Ascetics or priests**
@@ -194,8 +194,8 @@
 | --- | --- | --- | --- | --- |
 | yaṃ | pron | nt.nom.sg | whatever | |
 | loke | noun | masc.loc.sg | in the world | √lok 8 \*e (look) |
-| piyarūpaṃ | adj | nt.nom.sg | agreeable, enticing | |
-| sātarūpaṃ | adj | nt.nom.sg | pleasant, beautiful | |
+| piyarūpaṃ | adj | nt.nom.sg | agreeable; enticing | |
+| sātarūpaṃ | adj | nt.nom.sg | pleasant; beautiful | |
 
 **Whatever in the world is agreeable and pleasant**
 
@@ -211,15 +211,15 @@
 | rogato | ind | adv | as a disease | √ruj 1 a (hurt, be painful) |
 | dakkhissanti | verb | fut.3rd.pl | they will see | √dis 1 a (see) |
 | bhayato | ind | adv | as fearful | √bhī 1 a (fear) |
-| dakkhissanti, | verb | fut.3rd.pl | they will see | √dis 1 a (see) |
+| dakkhissanti | verb | fut.3rd.pl | they will see | √dis 1 a (see) |
 
 **They will see that as impermanent, as painful, as not-self, as a disease, as fearful**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | te | pron | masc.nom.pl | they | |
-| taṇhaṃ | noun | fem.acc.sg | craving, thirst | √tas 6 ṇhā (thirst) |
-| pajahissanti. | verb | fut.3rd.pl | they will abandon | √hā 1 a (abandon) |
+| taṇhaṃ | noun | fem.acc.sg | craving; thirst | √tas 6 ṇhā (thirst) |
+| pajahissanti | verb | fut.3rd.pl | they will abandon | √hā 1 a (abandon) |
 
 **They will abandon craving.**
 
@@ -235,7 +235,7 @@
 | atthi | verb | pr.3rd.sg | there is | √as 1 a (be) |
 | hutaṃ | pp | nt.nom.sg | offered (lit. burnt in fire as an offering) | √hu 1 a (pour, offer as oblation) |
 
-**There is what is given, there is what is sacrificed, there is what is offered**
+**There is what is given, there is what is sacrificed, there is what is offered.**
 
 13. [DN14](https://s.dhamma.gift/dn/dn14/index.html)
     seyyathā'pi suddhaṃ vatthaṃ apagataṃ kāḷakā …
@@ -346,7 +346,7 @@
 | sabbaṃ | pron | nt.nom.sg | all | |
 | rūpaṃ | noun | nt.nom.sg | materiality | √rūp 8 \*e (form, produce) |
 
-**Materiality in the past, future and present, internally or externally, coarse or fine, low or superior, [that] which [is] far or near – all materiality ...**
+**Materiality in the past, future and present, internally or externally, coarse or fine, low or superior, [that] which [is] far or near – all materiality…**
 
 18. [MN64](https://s.dhamma.gift/mn/mn64/index.html)
     yad eva tattha hoti rūpagataṃ vedanāgataṃ saññāgataṃ saṅkhāragataṃ viññāṇagataṃ, te dhamme aniccato dukkhato rogato gaṇḍato sallato aghato ābādhato parato palokato suññato anattato samanupassati.
@@ -464,12 +464,12 @@
 | hoti | verb | pr.3rd.sg | is | √hū 1 a (be) |
 | kāyaṃ | noun | masc.acc.sg | the body | √ci 5 nā (gather, accumulate) |
 | parihārikena | adj | nt.instr.sg | taking care of (lit. carrying around) | √har 1 a (carry) |
-| cīvarena | noun | nt.instr.sg | with robe | √ci 5 nā (gather, accumulate) |
+| cīvarena | noun | nt.instr.sg | with a robe | √ci 5 nā (gather, accumulate) |
 | kucchiṃ | noun | masc.acc.sg | stomach | √kus 1 \*a (fill, enfold) |
 | parihārikena | adj | masc.instr.sg | taking care of (lit. carrying around) | √har 1 a (carry) |
 | piṇḍapātena | noun | masc.instr.sg | with alms food | |
 
-**In the same way, a monk is content with robe taking care of the body, [and] with alms food taking care of the stomach.**
+**In the same way, a monk is content with a robe taking care of the body, [and] with alms food taking care of the stomach.**
 
 23. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
     evaṃ samāhite citte parisuddhe pariyodāte anaṅgaṇe vigat'ūpakkilese mudubhūte kammaniye ṭhite āneñjappatte pubbenivās'ānussatiñāṇāya cittaṃ abhininnāmeti.
@@ -516,7 +516,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| khīṇā | pp | fem.nom.sg | finished; exhausted; destroyed | |
+| khīṇā | pp | fem.nom.sg | finished; exhausted; destroyed | √khī 1 a (exhaust, destroy) |
 | jāti | noun | fem.nom.sg | birth | √jan 3 ya (be born, produce) |
 | vusitaṃ | pp | nt.nom.sg | completed; finished (lit. lived) | √vas 1 a (live) |
 | brahmacariyaṃ | noun | nt.nom.sg | spiritual path; holy life | |
@@ -612,7 +612,7 @@
 | thetato | ind | adv | as reliable; stable | √ṭhā 1 a (stand) |
 | anupalabbhamāne | prp | masc.loc.sg (loc abs) | since not being found; being nonexistent (lit. not being got) | √labh 1 ya (get) |
 
-**"Monks, since oneself and what belongs to oneself is not being found as true and reliable,**
+**"Monks, since oneself and what belongs to oneself are not found as true and reliable,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -727,16 +727,17 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| sakko | adj | masc.nom.sg | able, capable | √sak 4 ṇo (be able, be powerful) |
-| ujū | adj | masc.nom.sg (u \> ū) | straight, upright | √uj 1 a (be straight) |
+| sakko | adj | masc.nom.sg | able; capable | √sak 4 ṇo (be able, be powerful) |
+| ujū | adj | masc.nom.sg[^9] | straight; upright | √uj 1 a (be straight) |
 | ca | ind | conj | and | |
-| suhujū | adj | masc.nom.sg (u \> ū) | very upright | √uj 1 a (be straight) |
-| suvaco | adj | masc.nom.sg | meek, obedient | √vac 1 a (say, speak) |
+| suhujū | adj | masc.nom.sg[^9] | very upright | √uj 1 a (be straight) |
+| suvaco | adj | masc.nom.sg | meek; obedient | √vac 1 a (say, speak) |
 | cassa | verb | opt.3rd.sg | and he should be | |
 | mudu | adj | masc.nom.sg | soft; mild | √mud 1 a (be soft, be happy) |
 | anatimānī | adj | masc.nom.sg | not arrogant | |
 
-**He should be able, straight, upright, meek, soft and not arrogant.**
+**He should be able, straight, very upright, meek, soft and not arrogant.**
 
-[^7]: Originally lokāmisapaṭisaṃyuttānaṃ
-[^8]: Originally sammāsaṅkappagocarā
+[^9]: The final u is lengthened for the metre.
+[^7]: Originally lokāmisapaṭisaṃyuttānaṃ.
+[^8]: Originally sammāsaṅkappagocarā.

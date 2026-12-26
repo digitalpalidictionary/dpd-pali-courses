@@ -69,7 +69,7 @@
 | |
 
 6. [SN21.9](https://s.dhamma.gift/sn/sn21/index.html#sn21.9) (simpl)
-   atha kho āyasmā tisso **upasaṅkami**, ekam'antaṃ **nisīdi**.
+   atha kho āyasmā tisso **upasaṅkami**, ekamantaṃ **nisīdi**.
 
 | | | | |
 | --- | --- | --- | --- |
@@ -77,7 +77,7 @@
 | āyasmā | | | |
 | tisso | | | |
 | upasaṅkami | | | |
-| ekam'antaṃ | ind | adv | |
+| ekamantaṃ | ind | adv | |
 | nisīdi | | | |
 | |
 
@@ -353,7 +353,7 @@
 | |
 
 [^8]: Originally byādhidhammo'mhi
-[^9]: Originally amhā'ti
+[^9]: Originally amhā'ti.
 
 ## Class 4 Extra
 

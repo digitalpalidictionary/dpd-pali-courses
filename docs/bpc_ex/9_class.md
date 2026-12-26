@@ -5,7 +5,7 @@
 
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
-| āraddhaṃ | adj | | | |
+| āraddhaṃ | pp | | | |
 | kho pana | idiom | | | |
 | me | | | | |
 | brāhmaṇa | | | | |
@@ -23,7 +23,7 @@
 | āgaccheyyāma | | | | |
 | āyasmato | | | | |
 | sāriputtassa | | | | (name) |
-| santike | ind | adv | | |
+| santike | ind | prep (+gen) | | |
 | etassa | pron | | | |
 | bhāsitassa | | | | |
 | atthaṃ | | | | |
@@ -60,7 +60,7 @@
 | |
 
 5. [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
-   **yaṃ** aniccaṃ dukkhaṃ vipariṇāmadhammaṃ, **kallaṃ** nu **taṃ** **samanupassituṃ**, etaṃ mama, esohamasmi, eso me attā'ti?
+   **yaṃ** aniccaṃ dukkhaṃ vipariṇāmadhammaṃ, **kallaṃ** nu **taṃ** **samanupassituṃ**, etaṃ mama, eso'ham'asmi, eso me attā'ti?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@
 | nu | | | | |
 | taṃ | pron | | | |
 | samanupassituṃ | | | | |
-| etaṃ mama, esohamasmi, eso me attā'ti? | | | | |
+| etaṃ mama, eso'ham'asmi, eso me attā'ti? | | | | |
 | |
 
 6. [AN4.42](https://s.dhamma.gift/an/an4/index.html#an4.42)
@@ -96,7 +96,7 @@
 | --- | --- | --- | --- | --- |
 | alaṃ | | | | |
 | hi | | | | |
-| vo | ind | | | |
+| vo | pron | | | |
 | kālāmā | | | | (name) |
 | kaṅkhituṃ | | | | |
 | alaṃ | | | | |
@@ -104,7 +104,7 @@
 | |
 
 8. [MN13](https://s.dhamma.gift/mn/mn13/index.html)
-   atha kho tesaṃ bhikkhūnaṃ etadahosi, atippago sāvatthiyaṃ **piṇḍāya** **carituṃ**, yaṃnūna mayaṃ yena paribbājakānaṃ ārāmo tena upasaṅkameyyāmā'ti
+   atha kho tesaṃ bhikkhūnaṃ etad'ahosi, atippago sāvatthiyaṃ **piṇḍāya** **carituṃ**, yaṃnūna mayaṃ yena paribbājakānaṃ ārāmo tena upasaṅkameyyāmā'ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -123,8 +123,7 @@
 | paribbājakānaṃ | | | | |
 | ārāmo | | | | |
 | tena | | | | |
-| upasaṅkameyyāma | | | | |
-| iti | | | | |
+| upasaṅkameyyāmā'ti | | | | |
 | |
 
 9. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
@@ -152,7 +151,7 @@
 | gotamo | | | | |
 | arahati | | | | |
 | bhavantaṃ | | | | |
-| kūṭadantaṃ | | | (name) | (name) |
+| kūṭadantaṃ | | | | (name) |
 | dassanāya | | | | |
 | upasaṅkamituṃ | | | | |
 | |
@@ -396,21 +395,21 @@
 | |
 
 23. [SN12.63](https://s.dhamma.gift/sn/sn12/index.html#sn12.63)
-    atha puriso āgaccheyya jīvitu'kāmo amaritu'kāmo sukhakāmo dukkhappaṭikūlo
+    atha puriso āgaccheyya jīvitukāmo amaritukāmo sukhakāmo dukkhappaṭikūlo
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | atha | | | | |
 | puriso | | | | |
 | āgaccheyya | | | | |
-| jīvitu'kāmo | | | | |
-| amaritu'kāmo | | | | |
+| jīvitukāmo | | | | |
+| amaritukāmo | | | | |
 | sukhakāmo | | | | |
 | dukkhappaṭikūlo | adj | | | |
 | |
 
 24. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
-    taṃ kiṃ maññasi, brāhmaṇa, idha puriso āgaccheyya rājagahaṃ gantu'kāmo. so taṃ upasaṅkamitvā evaṃ vadeyya, "icchāmi ahaṃ, bhante, rājagahaṃ gantuṃ, tassa me rājagahassa maggaṃ upadisā'ti.
+    taṃ kiṃ maññasi, brāhmaṇa, idha puriso āgaccheyya rājagahaṃ gantukāmo. so taṃ upasaṅkamitvā evaṃ vadeyya, "icchāmi ahaṃ, bhante, rājagahaṃ gantuṃ, tassa me rājagahassa maggaṃ upadisā'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -422,7 +421,7 @@
 | puriso | | | | |
 | āgaccheyya | | | | |
 | rājagahaṃ | | | | (name) |
-| gantu'kāmo | | | | |
+| gantukāmo | | | | |
 | so | pron | masc.nom.sg | | |
 | taṃ | | | | |
 | upasaṅkamitvā | | | | |
@@ -474,19 +473,6 @@
 | gahaṇ'atthāya | | | | |
 | |
 
-| | | | | |
-| --- | --- | --- | --- | --- |
-| evam'eva | idiom | | | |
-| kho | | | | |
-| bhikkhave | | | | |
-| kull'ūpamo | adj | | | |
-| mayā | | | | |
-| dhammo | | | | |
-| desito | pp | | | |
-| nittharaṇ'atthāya | | | | |
-| no | | | | |
-| gahaṇ'atthāya | | | | |
-| |
 
 ## Class 9 Extra
 

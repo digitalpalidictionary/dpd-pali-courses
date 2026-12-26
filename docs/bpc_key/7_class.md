@@ -6,7 +6,7 @@
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | jivhāya | noun | fem.instr.sg | by, with the tongue | |
-| rasaṃ | noun | masc.acc.sg | flavour, taste | |
+| rasaṃ | noun | masc.acc.sg | flavour; taste | |
 | sāyitvā | verb | abs | having tasted | √sāy 1 a (taste) |
 | uppajjati | verb | pr.3rd.sg | it arises | √pad 3 ya (go, step) |
 | manāpaṃ | noun | nt.nom.sg | pleasant experience; what is pleasant | |
@@ -32,8 +32,8 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | assosuṃ | verb | aor.3rd.pl | they heard | √su 4 ṇā (hear) |
-| mallā | noun | masc.nom.pl | Mallans, wrestlers | |
-| bhagavā | noun | masc.nom.sg | The Blessed One | √bhaj 1 a (divide, distribute) |
+| mallā | noun | masc.nom.pl | Mallans; wrestlers | |
+| bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | kusinārāyaṃ | noun | fem.loc.sg | in Kusinārā | |
 | parinibbuto'ti | pp | masc.nom.sg | was extinguished | √vā 1 a (blow, emit odour) |
 
@@ -60,11 +60,11 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | bhikkhu | noun | masc.nom.sg | monk | √bhikkh 1 a (beg) |
-| seyyathāpi | ind | - | just like this, as if, imagine if | |
+| seyyathāpi | ind | - | just like this; as if; imagine if | |
 | passeyya | verb | opt.3rd.sg | he could see; were to see | √dis 1 a (see) |
 | sarīraṃ | noun | nt.acc.sg | body; corpse | |
 | sivathikāya | noun | fem.loc.sg | in the charnel ground | |
-| chaḍḍitaṃ | pp | nt.acc.sg | discarded, thrown away | √chaḍḍ 8 \*e (discard, abandon) |
+| chaḍḍitaṃ | pp | nt.acc.sg | discarded; thrown away | √chaḍḍ 8 \*e (discard, abandon) |
 
 **Imagine if a monk could see a dead body discarded in a charnel ground.**
 
@@ -75,7 +75,7 @@
 | --- | --- | --- | --- | --- |
 | kin'ti | ind | interr | how can [I make sure]; how then | |
 | me | pron | 1st.gen.sg | my | |
-| bhoge | noun | masc.acc.pl | wealth, possessions, valuables | √bhuj 2 ṃa (use, eat, enjoy) |
+| bhoge | noun | masc.acc.pl | wealth; possessions; valuables | √bhuj 2 ṃa (use, eat, enjoy) |
 | na | ind | neg | not | |
 | corā | noun | masc.nom.pl | thieves | √cur 8 \*e (steal) |
 | hareyyuṃ | verb | opt.3rd.pl | they could steal | √har 1 a (carry) |
@@ -91,7 +91,7 @@
 | moggallāna | noun | masc.voc.sg | Moggallāna | |
 | disā | noun | fem.acc.pl | directions | √dis 1 a (point out, explain) |
 | anuvilokeyyāsi | verb | opt.2nd.sg | you should look around (at) | √lok 8 \*e (look) |
-| nakkhattāni | noun | nt.acc.pl | constellations, stars | √nakkh 1 a (attain, arrive) |
+| nakkhattāni | noun | nt.acc.pl | constellations; stars | √nakkh 1 a (attain, arrive) |
 | ullokeyyāsi | verb | opt.2nd.sg | you should look up | √lok 8 \*e (look) |
 
 **Moggallāna, you should look all around in all directions, and look up at the constellations.**
@@ -102,7 +102,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he | |
-| aparena / samayena | pron+noun [idiom] | masc.instr.sg | at another time; after some time | |
+| aparena samayena | idiom | masc.instr.sg (pron+noun) | at another time; after some time | |
 | tamhā | pron | masc.abl.sg | from that | |
 | ābādhā | noun | masc.abl.sg | from sickness | √bādh 1 a (press, oppress) |
 | mucceyya | verb | opt.3rd.sg | he could be freed | √muc 2 ya (release, free) |
@@ -130,7 +130,7 @@
 | --- | --- | --- | --- | --- |
 | rājāno | noun | masc.nom.pl | king's men | √rāj 1 a (rule, shine) |
 | coraṃ | noun | masc.acc.sg | thief | √cur 8 \*e (steal) |
-| gahetvā | verb | abs | having captured, seized | √gah 6 ṇhā (grasp) |
+| gahetvā | verb | abs | having captured; seized | √gah 6 ṇhā (grasp) |
 | haneyyuṃ | verb | opt.3rd.pl | they could punish | √han 1 a (strike, kill) |
 | vā | ind | conj | or | |
 | bandheyyuṃ | verb | opt.3rd.pl | they could imprison | √bandh 1 a (bind, tie) |
@@ -182,7 +182,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yaṃnūn'āhaṃ | sandhi | pron+ind+pron.1st.nom.sg | what if I; maybe I should; let me | |
-| bhagavantaṃ | noun | masc.acc.sg | The Blessed One | √bhaj 1 a (divide, distribute) |
+| bhagavantaṃ | noun | masc.acc.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | sammukhā | ind | adv | face-to-face; in front of | |
 | sāruppāya | adj | fem.instr.sg | with an appropriate; suitable | √rūp 8 \*e (form, produce) |
 | gāthāya | noun | fem.instr.sg | with a verse | √gā 3 ya (sing) |
@@ -196,7 +196,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | evaṃ | ind | adv | thus; in this way | |
-| no | ind | emph | then, now, indeed | |
+| no | ind | emph | then; now; indeed | |
 | ayaṃ | pron | fem.nom.sg | this | |
 | amhākaṃ | pron | 1st.gen.pl | our | |
 | pabbajjā | noun | fem.nom.sg | ordination; renunciation | √vaj 1 a (go on) |
@@ -308,7 +308,7 @@
 | vajjavā | adj | masc.nom.sg | with faults | |
 | assaṃ | verb | opt.1st.sg | I might be; I would be | √as 1 a (be) |
 
-**There is not anything in the world which, grasping it, I would not be blameworthy.**
+**There is not anything in the world which I could grasp without being blameworthy.**
 
 23. [DN1](https://s.dhamma.gift/dn/dn1/index.html)
     ce tumhe assatha kupitā vā anattamanā vā, tumhaṃ tena antarāyo.
@@ -345,7 +345,7 @@
 | siyaṃ | verb | opt.1st.sg | may I be | √as 1 a (be) |
 | anāgatam'addhānaṃ | ind | adv | in the future | |
 
-**In this regard, householder, it occurs to someone (lit. for a certain one there is thus): "may I be of such form in the future, may I be having such feeling in the future."**
+**In this regard, householder, it occurs to someone (lit. for a certain one there is thus): "May I be of such form in the future, may I have such feeling in the future."**
 
 25. [MN25](https://s.dhamma.gift/mn/mn25/index.html) (simpl)
     mayaṃ migajātānaṃ āsayaṃ passeyyāma, yattha te gāhaṃ gaccheyyun'ti.
@@ -393,7 +393,7 @@
 | upāsakā | noun | masc.nom.pl | male lay disciples | √ās 1 a (sit) |
 | upāsikāyo | noun | fem.nom.pl | female lay disciples | √ās 1 a (sit) |
 
-**In this regard, for a monk dwelling secluded, there would be visitors - monks, male lay disciples, [and] female lay disciples.**
+**In this regard, for a monk dwelling secluded, there would be visitors – monks, male lay disciples, [and] female lay disciples.**
 
 28. [MN2](https://s.dhamma.gift/mn/mn2/index.html)
     yāvadeva uppannānaṃ veyyābādhikānaṃ vedanānaṃ paṭighātāya abyāpajjhaparamatāya
@@ -421,8 +421,8 @@
 | tumhe | pron | 2nd.nom.pl | you | |
 | cha | card | x.acc.pl | six | |
 | sāraṇīye | adj | masc.acc.pl | cordial | √raj 3 ya (desire) |
-| dhamme | noun | masc.acc.pl | things, principles | √dhar 1 a (hold, carry, endure) |
-| samādāya | verb | abs | undertaking; taking up; accepting | √ādā 3 ya (take, seize) |
+| dhamme | noun | masc.acc.pl | things; principles | √dhar 1 a (hold, carry, endure) |
+| samādāya | verb | ger | undertaking; taking up; accepting | √ādā 3 ya (take, seize) |
 | vatteyyātha | verb | opt.2nd.pl | would practise; would continue | √vatt 1 a (be, proceed) |
 | passatha | verb | pr.2nd.pl | you see | √dis 1 a (see) |
 | no | ind | interr | surely?; didn't?; isn't it? | |
@@ -435,7 +435,7 @@
 | vā | ind | conj | or | |
 | yaṃ | pron | masc.acc.sg | that which | |
 | tumhe | pron | 2nd.nom.pl | you | |
-| n'ādhivāseyyātha | verb | opt.2nd.pl | should not endure; would not tolerate | |
+| n'ādhivāseyyātha | verb | opt.2nd.pl | should not endure; would not tolerate | √vas 1 \*e (live) |
 
 **If you could practise undertaking these six cordial things, do you see any way of saying things (i.e. mode of expression), gross or subtle, which you could not tolerate?**
 

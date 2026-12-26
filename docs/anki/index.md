@@ -6,8 +6,8 @@ Anki is a powerful tool for memorising vocabulary and grammar. We provide severa
 
 Download the latest versions of the decks below:
 
-- [Vocab Pāli Class](https://github.com/sasanarakkha/study-tools/releases/latest/download/vocab-pali-class.apkg)
-- [Grammar Pāli Class](https://github.com/sasanarakkha/study-tools/releases/latest/download/grammar-pali-class.apkg)
+- [Vocab Pali Class](https://github.com/sasanarakkha/study-tools/releases/latest/download/vocab-pali-class.apkg)
+- [Grammar Pali Class](https://github.com/sasanarakkha/study-tools/releases/latest/download/grammar-pali-class.apkg)
 - [Common Roots](https://github.com/sasanarakkha/study-tools/releases/latest/download/common-roots.apkg)
 - [Phonetic Changes](https://github.com/sasanarakkha/study-tools/releases/latest/download/phonetic-pali-class.apkg)
 - [Roots](https://github.com/sasanarakkha/study-tools/releases/latest/download/roots-pali-class.apkg)

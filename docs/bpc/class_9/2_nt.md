@@ -55,7 +55,7 @@ These are very rare; there are only a few of them in the Tipiṭaka.
 | akkhi | eye |
 | aṭṭhi | bone |
 | dadhi | curd |
-| sappi | ghee, clarified butter |
+| sappi | ghee; clarified butter |
 | vāri | water |
 | byanti | end |
 
@@ -91,9 +91,9 @@ These are less common, about 200 in the current DPD database.
 
 | | |
 | --- | --- |
-| vatthu | ground, land, case |
+| vatthu | ground; land; case |
 | cakkhu | eye |
-| āyu | long life, age |
+| āyu | long life; age |
 | massu | beard |
 | pheggu | fibre; sapwood |
 | madhu | honey |

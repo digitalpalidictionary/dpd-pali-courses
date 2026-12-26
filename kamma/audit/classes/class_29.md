@@ -6,6 +6,8 @@ Approve by number, e.g. "apply 29-01 to 29-10, not 29-04". Below confidence 8: c
 
 Rows that end with `(audit of 2026-11-13: …)` come from the earlier key audit. `Suggested` is unchanged, with your decisions in it; line numbers inside `Problem` are those of that day.
 
+Next free number: 29-46
+
 ## Key (and the same sentence in the exercise)
 
 | No. | Location | Current | Problem | Suggested | Conf. |
@@ -21,7 +23,7 @@ Rows that end with `(audit of 2026-11-13: …)` come from the earlier key audit.
 | 29-09 A | ipc_key/29_class.md:134,136 | `\| bhavūpapattiṃ- \| noun \| fem.acc.sg \| rebirth (or re-arising) into existence \| dvanda \|` | DPD: `dvanda bhava ca upapatti ca`, "state of being and rebirth" (old A120) (audit of 2026-11-13: A8) | `dvanda`, "state of being and rebirth" (DPD: `bhava ca upapatti ca`). Done 2026-11-25 in docs/ipc_key/29_class.md (type dvanda); left: gloss and translation (131, 141) would replace existing text | 7 |
 | 29-10 H | ipc_key/29_class.md:145 | `so it seems this is a ghost word in DPD.` | A statement about DPD in a footnote; DPD does list `ādisa` (adj, in comps, from `ādisati`) but derives `etādisa` from `etaṃ + disa` (old H19) (audit of 2026-11-13: H8) | owner decision: keep, reword or remove | 7 |
 | 29-11 F | ipc_key/29_class.md:165, 788, 850 | `\| hoti \| verb \| pr.3rd.sg \| there is \| \|` / `\| -eti \| verb \| pr.3rd.sg \| goes to \| \|` / `\| santi \| verb \| pr.3rd.pl \| there are \| \|` | No construction, though the exercise asks for it; rows 558 and 837 of the same page have it | `√hū + a + ti`; `√i + a + ti`; `√as + a + nti` | 7 |
-| 29-12 F | ipc_key/29_class.md:178 | `niccheyya \| verb \| ger \| evaluating; discriminating` | `ger` throughout this class (177, 190, 235, 338, 339, 348, 460, 632, 666, 698); `abs` for `disvāna` at 28 (old F117) (audit of 2026-11-13: F28) | owner decision (ger / abs) | 9 |
+| 29-12 F | ipc_key/29_class.md:178 | `niccheyya \| verb \| ger \| evaluating; discriminating` | `ger` throughout this class (177, 190, 235, 338, 339, 348, 460, 632, 666, 698); `abs` for `disvāna` at 28 (old F117). Decided 2026-12-25 (Many classes): `-tvā` = `abs`, `-ya` = `ger`; the tags named here follow that rule. (audit of 2026-11-13: F28) | owner decision (ger / abs) | 9 |
 | 29-13 D | ipc_key/29_class.md:205 | `**Discerning, I saw inner peace.**` | The speech opened at 171 is never closed | `**Discerning, I saw inner peace."**` | — |
 | 29-14 D | ipc_key/29_class.md:238, 254 | `**Indeed, Sage, you speak of not grasping them,**` / `**"Inner peace", whatever this means**` | The speech of Māgaṇḍiya (closed at 224, ended at 266) is not opened again; the quotation inside it needs single marks | `**"Indeed, Sage, you speak of not grasping them,**`; `**'Inner peace', whatever this means**` | — |
 | 29-15 D | ipc_key/29_class.md:292, 467 | `**"Not by view, nor by learning, nor by knowledge, (Māgaṇḍiya," [said] the Blessed One),**` / `**"Asking [questions] depending on view, (Māgaṇḍiya," [said] the Blessed One),**` | The bracket opens inside the quotation and closes outside it | `**"Not by view, nor by learning, nor by knowledge, Māgaṇḍiya," ([said] the Blessed One),**`; `**"Asking [questions] depending on view, Māgaṇḍiya," ([said] the Blessed One),**` | — |
@@ -44,7 +46,7 @@ Rows that end with `(audit of 2026-11-13: …)` come from the earlier key audit.
 | 29-32 B | ipc_key/29_class.md:714, 716 | `\| -ambuja \| noun \| nt. \| aquatic (lit. born from water) \| pañcamī tappurisa \|` / `\| --ja \| adj \| nt. (+abl) \| born \| \|` | Last parts not declined; a noun with the gloss of an adjective | `\| -ambujaṃ \| noun \| nt.nom.sg \| lotus (lit. born from water) \| pañcamī tappurisa \|`; `\| --jaṃ \| adj \| nt.nom.sg (+abl) \| born \| \|` | 9 |
 | 29-33 B | ipc_key/29_class.md:718 | `\| vārijaṃ \| noun \| nt.nom.sg \| lotus (lit. born from water) \| \|` | A compound without type and parts, though the exercise asks for every compound | `pañcamī tappurisa`, with the rows `\| vārinā- \| noun \| nt.abl.sg \| from water \| \|` and `\| -jaṃ \| adj \| nt.nom.sg (+abl) \| born \| \|` | 8 |
 | 29-34 C | ipc_key/29_class.md:733 | `**And unsullied by water and mud,**` | `ca` joins `jalena` and `paṅkena` ("by water and mud"); the first "and" is extra (old C88) (audit of 2026-11-13: C17) | "unsullied by water and mud"; verify | 6 |
-| 29-35 B | ipc_key/29_class.md:742, 743 | `\| santi- \| noun \| fem. \| (of) peace \| \|` / `\| -vādo \| adj \| masc.nom.sg \| having a doctrine \| \|` | Last part of a bahubbīhi is the noun itself (class 28 `-bhāro` noun "the load") | `\| santi- \| noun \| fem. \| peace \| \|`; `\| -vādo \| noun \| masc.nom.sg \| doctrine \| \|` | 8 |
+| 29-35 B | ipc_key/29_class.md:742, 743 | `\| santi- \| noun \| fem. \| (of) peace \| \|` / `\| -vādo \| adj \| masc.nom.sg \| having a doctrine \| \|` | Last part of a bahubbīhi is the noun itself (class 28 `-bhāro` noun "the load") | `\| santi- \| noun \| fem \| peace \| \|`; `\| -vādo \| noun \| masc.nom.sg \| doctrine \| \|` | 8 |
 | 29-36 C | ipc_key/29_class.md:779,796 | `**He who has perfect knowledge [does] not by view, nor by thought**` / `**Go to conceit, he is not made-of-that` | Sentence split so that neither half reads; line translations start with a capital at 544, 607, 690, 717, 775, 849 and in lower case elsewhere (old D116) (audit of 2026-11-13: D12) | Reword; one convention; verify | 7 |
 | 29-37 C | ipc_key/29_class.md:816 | `\| anūpanīto \| pp \| masc.nom.sg (+loc) \| he is not led (into) \|` | "he is" is not in the word | `not led (into)` | 7 |
 | 29-38 C | ipc_key/29_class.md:860,868 | `saññaṃ- \| noun \| fem.acc.sg \| label; concept; idea; notion` | "and perception" in the sandhi row (855), "notion(s)" in the translation (864), "perception" for the same word at 829 (old C89) (audit of 2026-11-13: C18) | One rendering; verify | 7 |
@@ -57,3 +59,11 @@ Rows that end with `(audit of 2026-11-13: …)` come from the earlier key audit.
 | --- | --- | --- | --- | --- | --- |
 | 29-41 I | ipc_ex/29_class.md:301 | `iti māgaṇḍiyo` | Stands between two tables as text; the key has two rows for it | `\| iti \| \| \| \| \|` and `\| māgaṇḍiyo \| \| \| \| \|` in one table with the rest | 8 |
 | 29-42 I | ipc_ex/29_class.md:428 | `maññatī (maññate?)` | An editor's query stands as an exercise prompt, outside the table | `\| maññatī \| \| \| \| \|` in the table; put `maññate?` in the footnote of the key row 531 | 8 |
+
+## One change in many lines
+
+| No. | Location | Current | Problem | Suggested | Conf. |
+| --- | --- | --- | --- | --- | --- |
+| 29-43 F | ipc_key/29_class.md:200, 246, 638 | `\| ajjhatta- \| adj \| fem. \|` / `\| ajjhatta-- \| adj \| fem. \|` / `\| aniketa- \| adj \| masc. \|` | A first part that is not a noun or pronoun has a gender (Many classes 2026-12-26) | Empty grammar cell in every row listed; the other cells stay | 9 |
+| 29-44 F | ipc_key/29_class.md:60, 61, 92, 122, 135, 140, 713, 714, 742 | `\| fem. \|` / `\| masc. \|` / `\| nt. \|` | A gender tag with a full stop (Many classes 2026-12-25: "no fullstop"). Other rows also cite 714, 742: apply together | `\| fem \|` / `\| masc \|` / `\| nt \|` | 9 |
+| 29-45 F | ipc_key/29_class.md:160, 287, 462, 553, 573, 587, 877 | `...` | Three dots (Many classes 2026-12-25: `…`) | `…` | 9 |

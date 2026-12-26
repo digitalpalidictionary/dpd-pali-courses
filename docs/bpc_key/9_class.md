@@ -5,12 +5,12 @@
 
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
-| āraddhaṃ | pp | nt.nom.sg | aroused, begun | √rabh 1 a (begin) |
-| kho | ind | emph | indeed, truly | |
+| āraddhaṃ | pp | nt.nom.sg | aroused; begun | √rabh 1 a (begin) |
+| kho | ind | emph | indeed; truly | |
 | pana | ind | conj | and | |
 | me | pron | 1st.instr.sg | by me | |
 | brāhmaṇa | noun | masc.voc.sg | brahmin | √brah 1 a (increase) |
-| vīriyaṃ | noun | nt.nom.sg | energy, effort | √vīr 8 \*e (be heroic, be hostile) |
+| vīriyaṃ | noun | nt.nom.sg | energy; effort | √vīr 8 \*e (be heroic, be hostile) |
 | ahosi | verb | aor.3rd.sg | it was | √hū 1 a (be) |
 
 **Effort was truly aroused by me, brahmin.**
@@ -30,16 +30,16 @@
 | --- | --- | --- | --- | --- |
 | āyasmato | noun | masc.gen.sg | of venerable | √i 1 a (come, go) |
 | sāriputtassa | noun | masc.gen.sg | of Sāriputta | |
-| santike | ind | prep (+gen) | near to, in the presence | |
+| santike | ind | prep (+gen) | near to; in the presence | |
 
 **In the presence of Venerable Sāriputta**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | etassa | pron | nt.gen.sg | of this | |
-| bhāsitassa | noun | nt.gen.sg | of speech, saying | √bhās 1 a (speak) |
+| bhāsitassa | noun | nt.gen.sg | of speech; saying | √bhās 1 a (speak) |
 | atthaṃ | noun | masc.acc.sg | meaning | √ar 1 a (move, attain) |
-| aññātuṃ | verb | inf | to know, learn | √ñā 5 nā (know) |
+| aññātuṃ | verb | inf | to know; learn | √ñā 5 nā (know) |
 
 **To learn the meaning of this saying.**
 
@@ -67,19 +67,19 @@
 | tīṇi | card | nt.nom.pl | three | |
 | imāni | pron | nt.nom.pl | these | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
-| nidānāni | noun | nt.nom.pl | sources, causes | √dā 3 ya (tie, bind) |
-| kammānaṃ | noun | nt.gen.pl | of actions, of kamma | √kar 7 o (do, make) |
+| nidānāni | noun | nt.nom.pl | sources; causes | √dā 3 ya (tie, bind) |
+| kammānaṃ | noun | nt.gen.pl | of actions; of kamma | √kar 7 o (do, make) |
 | samudayāya | noun | masc.dat.sg | for the arising | √i 1 a (come, go) |
 
 **Monks, [there are] these three origins for the arising of kamma.**
 
 5. [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
-   yaṃ aniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ, etaṃ mama, esohamasmi, eso me attā'ti?
+   yaṃ aniccaṃ dukkhaṃ vipariṇāmadhammaṃ, kallaṃ nu taṃ samanupassituṃ, etaṃ mama, eso'ham'asmi, eso me attā'ti?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yaṃ | pron | nt.nom.sg | whatever | |
-| aniccaṃ | adj | nt.nom.sg | not stable, impermanent | |
+| aniccaṃ | adj | nt.nom.sg | not stable; impermanent | |
 | dukkhaṃ | adj | nt.nom.sg | unsatisfactory | √dukkh 1 a (be painful) |
 | vipariṇāma- / dhammaṃ | adj | nt.nom.sg | changing-nature; subject to change | |
 
@@ -90,11 +90,11 @@
 | kallaṃ | ind | - | is it suitable? | |
 | nu | ind | interr | ? | |
 | taṃ | pron | nt.acc.sg | that | |
-| samanupassituṃ | verb | inf | to see, to regard, to consider | √dis 1 a (see) |
+| samanupassituṃ | verb | inf | to see; to regard; to consider | √dis 1 a (see) |
 
 **Is it suitable to regard that [as]:**
 
-etaṃ mama, esohamasmi, eso me attā'ti?
+etaṃ mama, eso'ham'asmi, eso me attā'ti?
 
 **"This is mine, I am this, this is my self"?**
 
@@ -111,7 +111,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | katamāni | pron | nt.nom.pl | what? | |
 | cattāri | card | nt.nom.pl | four | |
 
-**Monks, [there are] these four [ways] [of] answering questions. What four?**
+**Monks, [there are] these four [ways of] answering questions. What four?**
 
 7. [AN3.66](https://s.dhamma.gift/an/an3/index.html#an3.65)
    alaṃ hi vo, kālāmā, kaṅkhituṃ alaṃ vicikicchituṃ
@@ -124,17 +124,17 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | kālāmā | noun | masc.voc.pl | Kālāmas | |
 | kaṅkhituṃ | verb | inf | to doubt | √kaṅkh 1 a (doubt) |
 | alaṃ | ind | - | it is suitable | |
-| vicikicchituṃ | verb | inf | to be unsure, be confused | √cit 8 sa (think, intend) |
+| vicikicchituṃ | verb | inf | to be unsure; be confused | √cit 8 sa (think, intend) |
 
-**It is definitely suitable for you, Kālāmas, to doubt, it is suitable to be unsure.**
+**It is definitely suitable for you, Kālāmas, to doubt; it is suitable to be unsure.**
 
 8. [MN13](https://s.dhamma.gift/mn/mn13/index.html)
-   atha kho tesaṃ bhikkhūnaṃ etadahosi, atippago sāvatthiyaṃ piṇḍāya carituṃ, yaṃnūna mayaṃ yena paribbājakānaṃ ārāmo tena upasaṅkameyyāmā'ti
+   atha kho tesaṃ bhikkhūnaṃ etad'ahosi, atippago sāvatthiyaṃ piṇḍāya carituṃ, yaṃnūna mayaṃ yena paribbājakānaṃ ārāmo tena upasaṅkameyyāmā'ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | atha kho | ind | adv | and then | |
-| tesaṃ | pron | masc.dat.pl | to those, for those | |
+| tesaṃ | pron | masc.dat.pl | to those; for those | |
 | bhikkhūnaṃ | noun | masc.dat.pl | to monks | √bhikkh 1 a (beg) |
 | etad | pron | nt.nom.sg | this | |
 | ahosi | verb | aor.3rd.sg | it was (this thought occurred to) | √hū 1 a (be) |
@@ -143,7 +143,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| atippago | ind | adv | too early, too soon | |
+| atippago | ind | adv | too early; too soon | |
 | sāvatthiyaṃ | noun | fem.loc.sg | in Sāvatthī | |
 | piṇḍāya | noun | masc.dat.sg | for alms | √piṇḍ 8 \*e (collect) |
 | carituṃ | verb | inf (+loc) | to walk | √car 1 a (move, walk) |
@@ -174,10 +174,10 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | vatthena | noun | nt.instr.sg | with a cloth | √vas 8 \*e (wear, dress) |
 | sasīsaṃ | ind | adv | up to the head | |
 | pārupetvā | verb | abs | having covered; having wrapped oneself | √var 1 \*e (cover, dress, restrain) |
-| nisinno | pp | masc.nom.sg | seated, sat down | √sad 1 a (sink, sit, settle) |
+| nisinno | pp | masc.nom.sg | seated; sat down | √sad 1 a (sink, sit, settle) |
 | assa | verb | opt.3rd.sg | he would be | √as 1 a (be) |
 
-**Imagine if, monks, a man would be seated, covered with a white cloth up to the head.**
+**Imagine if, monks, a man were seated, covered with a white cloth up to the head.**
 
 10. [DN5](https://s.dhamma.gift/dn/dn5/index.html)
     samaṇo gotamo arahati bhavantaṃ kūṭadantaṃ dassanāya upasaṅkamituṃ
@@ -187,7 +187,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | samaṇo | noun | masc.nom.sg | the ascetic | √sam 3 ya (exert, strive) |
 | gotamo | noun | masc.nom.sg | Gotama | |
 | arahati | verb | pr.3rd.sg | should; ought (to) | √arah 1 a (deserve, be worthy) |
-| bhavantaṃ | noun | masc.acc.sg | master, sir | √bhū 1 a (be, become) |
+| bhavantaṃ | noun | masc.acc.sg | master; sir | √bhū 1 a (be, become) |
 | kūṭadantaṃ | noun | masc.acc.sg | Kūṭadanta (lit. crooked tooth) | |
 | dassanāya | noun | nt.dat.sg [dat of purpose] | to see; to look at | √dis 1 a (see) |
 | upasaṅkamituṃ | verb | inf | to visit; to approach | √kam 1 a (go) |
@@ -217,7 +217,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | vajjesu | noun | nt.loc.pl | in faults (lit. to be avoided) | √vajj 8 \*e (turn, avoid) |
 | bhayaṃ | noun | nt.acc.sg | danger | √bhī 1 a (fear) |
 | dassāvī | adj | masc.nom.sg | seeing; knowing | √dis 1 a (see) |
-| samādāya | verb | abs | undertaking; taking up | √ādā 3 ya (take, seize) |
+| samādāya | verb | ger | undertaking; taking up | √ādā 3 ya (take, seize) |
 | sikkhāhi | verb | imp.2nd.sg | train yourself | √sikkh 1 a (learn, train) |
 | sikkhāpadesu | noun | nt.loc.pl | in the training rules | √sikkh 1 a (learn, train) |
 
@@ -363,11 +363,11 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| bhagavā | noun | masc.nom.sg | The Blessed One | √bhaj 1 a (divide, distribute) |
+| bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | pana | ind | conj | moreover; but | |
 | bhante | noun | masc.voc.sg | Venerable Sir | √bhū 1 a (be, become) |
-| arahaṃ | noun | masc.nom.sg | Worthy one | √arah 1 a (deserve, be worthy) |
-| sammāsambuddho | noun | masc.nom.sg | Perfectly enlightened one | |
+| arahaṃ | noun | masc.nom.sg | Worthy One | √arah 1 a (deserve, be worthy) |
+| sammāsambuddho | noun | masc.nom.sg | Perfectly Enlightened One | |
 | pahoti | verb | pr.3rd.sg | is able to | √hū 1 a (be) |
 | tathā | ind | adv | thus; in such a way | |
 | kātuṃ | verb | inf | to do; to make | √kar 7 o (do, make) |
@@ -444,22 +444,22 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 **"Am I? Am I not? What am I? How am I? From where has this living being come? Where will he be heading?"**
 
 23. [SN12.63](https://s.dhamma.gift/sn/sn12/index.html#sn12.63)
-    atha puriso āgaccheyya jīvitu'kāmo amaritu'kāmo sukhakāmo dukkhappaṭikūlo
+    atha puriso āgaccheyya jīvitukāmo amaritukāmo sukhakāmo dukkhappaṭikūlo
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | atha | ind | adv | then | |
 | puriso | noun | masc.nom.sg | a man; a person | |
 | āgaccheyya | verb | opt.3rd.sg | could/would come along | √gam 1 a (go) |
-| jīvitu'kāmo | adj | masc.nom.sg | wishing to live; wishing to stay alive | |
-| amaritu'kāmo | adj | masc.nom.sg | not wishing to die | |
+| jīvitukāmo | adj | masc.nom.sg | wishing to live; wishing to stay alive | |
+| amaritukāmo | adj | masc.nom.sg | not wishing to die | |
 | sukhakāmo | adj | masc.nom.sg | wishing for ease | |
 | dukkhappaṭikūlo | adj | masc.nom.sg | averse to suffering | |
 
 **Then a man would come along, wishing to live, not wishing to die, wishing for ease, averse to suffering.**
 
 24. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
-    taṃ kiṃ maññasi, brāhmaṇa, idha puriso āgaccheyya rājagahaṃ gantu'kāmo. so taṃ upasaṅkamitvā evaṃ vadeyya, "icchāmi ahaṃ, bhante, rājagahaṃ gantuṃ, tassa me rājagahassa maggaṃ upadisā'ti.
+    taṃ kiṃ maññasi, brāhmaṇa, idha puriso āgaccheyya rājagahaṃ gantukāmo. so taṃ upasaṅkamitvā evaṃ vadeyya, "icchāmi ahaṃ, bhante, rājagahaṃ gantuṃ, tassa me rājagahassa maggaṃ upadisā'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -471,7 +471,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | puriso | noun | masc.nom.sg | a man | |
 | āgaccheyya | verb | opt.3rd.sg | would come along | √gam 1 a (go) |
 | rājagahaṃ | noun | nt.acc.sg | Rājagaha | |
-| gantu'kāmo | adj | masc.nom.sg (+acc) | wishing to go to | |
+| gantukāmo | adj | masc.nom.sg (+acc) | wishing to go to | |
 | so | pron | masc.nom.sg | he | |
 | taṃ | pron | 2nd.acc.sg | you (object) | |
 | upasaṅkamitvā | verb | abs | having approached | √kam 1 a (go) |
@@ -488,7 +488,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | maggaṃ | noun | masc.acc.sg | the way; the path | √magg 1 a (seek, search) |
 | upadisā'ti | verb | imp.2nd.sg | show; point out | √dis 1 a (point out, explain) |
 
-**What do you think [about] this, brahmin; here, a man would come along wishing to go to Rājagaha. Having approached you, he would say, "Venerable Sir, I wish to go to Rājagaha. Point out the way to Rājagaha to me."**
+**What do you think [about] this, brahmin? Here, a man would come along wishing to go to Rājagaha. Having approached you, he would say, "Venerable Sir, I wish to go to Rājagaha. Point out the way to Rājagaha to me."**
 
 25. [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
     yasmā ca kho, bhikkhave, rūpaṃ anattā, tasmā rūpaṃ ābādhāya saṃvattati
@@ -524,7 +524,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | no | ind | neg | not | |
 | gahaṇ'atthāya | noun | masc.dat.sg [dat of purpose] | for the purpose of holding onto; grasping | |
 
-**Monks, the Dhamma explained by me [is] similar to a raft, it is for the purpose of crossing over and not holding onto.**
+**In the same way, monks, the Dhamma explained by me [is] similar to a raft, for the purpose of crossing over, not for the purpose of holding onto.**
 
 ## Class 9 Extra
 
@@ -569,7 +569,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | vosānaṃ | noun | nt.acc.sg | perfection; attainment | √sā 1 a (complete, accomplish) |
 | idha | ind | adv | here [i.e. in this world] | |
 | adhigacchati | verb | pr.3rd.sg | gets to; finds; attains | √gam 1 a (go) |
-| abyositattā | noun | nt.abl.sg | from state of not being perfected; not being accomplished | |
+| abyositattā | noun | nt.abl.sg | from the state of not being perfected; of not being accomplished | |
 | hi | ind | emph | because; for | |
 | bhav'ābhavesu | noun | masc.loc.pl | in existences or non-existences; any states of existence | |
 | pāpāni | adj | nt.acc.pl | evil | |
@@ -619,7 +619,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | na | ind | neg | not | |
 | vaḍḍhati | verb | pr.3rd.sg | increases | √vaḍḍh 1 a (grow, increase) |
 
-**An unlearned man ages like an ox, his flesh increases, his wisdom does not increase.**
+**An unlearned man ages like an ox: his flesh increases, his wisdom does not increase.**
 
 5. [VIN PAT SA 6](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4) (simpl)
    sārambhe ce bhikkhu vatthusmiṃ aparikkamane saññācikāya kuṭiṃ kāreyya bhikkhū vā anabhineyya vatthuṃ desanāya pamāṇaṃ vā atikkāmeyya, saṅghādiseso.
@@ -644,7 +644,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | atikkāmeyya | verb | opt.3rd.sg | should exceed; could go over | √kam 1 \*e (go) |
 | saṅghādiseso | noun | masc.nom.sg | offence requiring suspension | |
 
-**If a monk by his own begging should build a hut on a harmful site and not accessible (i.e. not having a surrounding space), or [if] he should not invite monks for allocating a place, or [if] he should exceed the measurement, it is an offence requiring suspension.**
+**If a monk by his own begging should build a hut on a harmful and inaccessible site (i.e. not having a surrounding space), or [if] he should not invite monks for allocating a place, or [if] he should exceed the measurement, it is an offence requiring suspension.**
 
 6. [AN8.49](https://s.dhamma.gift/an/an8/index.html#an8.49) (simpl)
    tattha sā dakkhā hoti analasā tatr'upāyāya vīmaṃsāya samannāgatā alaṃ kātuṃ alaṃ saṃvidhātuṃ.
@@ -657,7 +657,7 @@ etaṃ mama, esohamasmi, eso me attā'ti?
 | hoti | verb | pr.3rd.sg | she is | √hū 1 a (be) |
 | analasā | adj | fem.nom.sg | active; energetic | √las 1 a (shine, be active) |
 | tatr'upāyāya | adj | fem.instr.sg | relevant to that; related to that | |
-| vīmaṃsāya | noun | fem.instr.sg | judgment; discrimination | √man 3 sa (think) |
+| vīmaṃsāya | noun | fem.instr.sg | judgement; discrimination | √man 3 sa (think) |
 | samannāgatā | pp | fem.nom.sg (+instr) | endowed with; possessing | √gam 1 a (go) |
 | alaṃ | ind | - | she is able | |
 | kātuṃ | verb | inf | to do; to make | √kar 7 o (do, make) |

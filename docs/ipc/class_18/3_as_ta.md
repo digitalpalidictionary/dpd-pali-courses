@@ -50,7 +50,7 @@ This occurs with the **past participle** or **adjectives** ending -ta,
 | ni + √mujj + ta | nimu**gg**a | pp. immersed |
 | ud + √vij + ta | ubbi**gg**a | pp. startled |
 
-**jj![](../../assets/images/sandhi-turn.png)t \> ṭṭh**
+**j / jj![](../../assets/images/sandhi-turn.png)t \> ṭṭh**
 
 | | | |
 | --- | --- | --- |

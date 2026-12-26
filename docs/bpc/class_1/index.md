@@ -18,8 +18,8 @@ If you have one, make sure you know the literal and figurative meaning of your P
 2.  Homeless work[^1]
     - Grammar Exercises (3–6 h / class)
     - Daily Vocabulary and Grammar Revision (Anki Decks) (20–40 min / day)
-        - Vocab Pāḷi Class
-        - Grammar Pāḷi Class
+        - Vocab Pali Class
+        - Grammar Pali Class
 3.  Weekly student meeting (1h / class)
 4.  How to use digital tools
 5.  Extra Reading for those who want to broaden and deepen their understanding.
@@ -46,8 +46,8 @@ If you have one, make sure you know the literal and figurative meaning of your P
 2.  [Anki](https://docs.ankiweb.net/)
 
 3.  [Anki Decks](../../anki/index.md):
-    - Vocab Pāḷi Class
-    - Grammar Pāḷi Class
+    - Vocab Pali Class
+    - Grammar Pali Class
 
 4.  Additional Anki Decks:
     - [SBS Pāḷi English Recitations](https://sasanarakkha.github.io/study-tools/5-anki/1-sbs/1-sbs-vocab/)
@@ -61,8 +61,8 @@ If you have one, make sure you know the literal and figurative meaning of your P
 ## Homeless work
 
 1.  Set up digital tools for yourself (and help your classmates)
-2.  Learn the basic Buddhist vocabulary from class 1 using Anki Deck “Vocab Pāḷi Class”
-3.  Learn abbreviations from “Grammar Pāḷi Class”
+2.  Learn the basic Buddhist vocabulary from class 1 using Anki Deck “Vocab Pali Class”
+3.  Learn abbreviations from “Grammar Pali Class”
 
 **Extra:**
 

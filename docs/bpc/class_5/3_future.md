@@ -4,7 +4,7 @@ The future tense in Pāḷi has the same meaning as in English – an action tha
 
 **brāhmaṇā karissanti …**
 
-Brahmans will do …
+Brahmins will do …
 
 “bhavissati” often expresses the idea of “should be”.
 
@@ -56,13 +56,13 @@ vi + √har + issa + tha \> viharissatha (you all will live)
 | 2nd | bhav**issasi** | you will be | bhav**issatha** | you all will be |
 | 1st | bhav**issāmi** | I will be | bhav**issāma** | we will be |
 
-For verbs with bases ending in **-e** from **group 8** and **causative verbs** etc, just add “ssa” between the base and the verbal ending.
+For verbs with bases ending in **-e** from **group 8** and **causative verbs** etc., just add “ssa” between the base and the verbal ending.
 
 √dhar 8 \*e (wear, hold, carry) \> dhāre
 
 dhār**e** + **ssa** + ti \> **dhāressati** (he will hold)
 
-√dis 8 \*e (point out, explain) \> dese
+√dis 1 \*e (point out, explain) \> dese
 
 des**e** + **ssa** + āma \> des**essāma** (we will preach)
 

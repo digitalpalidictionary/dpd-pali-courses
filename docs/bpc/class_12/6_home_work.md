@@ -1,9 +1,9 @@
 # Homeless work
 
 1.  Exercises for class 12
-2.  Learn the vocabulary from class 12 using Anki Deck “Vocab Pāḷi Class”
-3.  Learn conjugations and declensions from class 12 using Anki Deck “Grammar Pāḷi Class”
-4.  Learn the most common roots from “Common Roots Pāḷi Class” or/and “Roots Class”
+2.  Learn the vocabulary from class 12 using Anki Deck “Vocab Pali Class”
+3.  Learn conjugations and declensions from class 12 using Anki Deck “Grammar Pali Class”
+4.  Learn the most common roots from “Common Roots Pāḷi Class” and/or “Roots Class”
 
 **Extra:**
 

@@ -135,7 +135,7 @@
 | abhinanditabbaṃ | | | | |
 | abhivaditabbaṃ | | | | |
 | ajjhositabbaṃ | | | | |
-| eso + eva + anto | | | | |
+| es'ev'anto | | | | |
 | paṭigha- | | | | |
 | -anusayānaṃ | | | | |
 | |
@@ -657,7 +657,7 @@
 | |
 
 2. [VIN PAT NP 22](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm6)
-   tena bhikkhunā so patto bhikkhuparisāya nissajjitabbo, yo ca tassā bhikkhuparisāya pattapariyanto, so tassa bhikkhuno padātabbo, ‘‘ayaṃ te bhikkhu patto yāva bhedanāya dhāretabbo'ti, ayaṃ tattha sāmīci.
+   tena bhikkhunā so patto bhikkhuparisāya nissajjitabbo, yo ca tassā bhikkhuparisāya pattapariyanto, so tassa bhikkhuno padātabbo, ayaṃ te bhikkhu patto yāva bhedanāya dhāretabbo'ti, ayaṃ tattha sāmīci.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

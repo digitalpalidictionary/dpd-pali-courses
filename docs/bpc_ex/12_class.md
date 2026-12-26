@@ -45,7 +45,7 @@
 | |
 
 3.  [UD45](https://s.dhamma.gift/kn/ud/index.html#ud5.5)
-   seyyathāpi, bhikkhave, mahāsamuddo **eka**raso loṇaraso, evameva kho, bhikkhave, ayaṃ dhammavinayo **eka**raso vimuttiraso
+   seyyathāpi, bhikkhave, mahāsamuddo **eka**raso loṇaraso, evam'eva kho, bhikkhave, ayaṃ dhammavinayo **eka**raso vimuttiraso
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -92,7 +92,7 @@
 | aññaṃ | | | | |
 | eka- | | | | |
 | -dhammam | | | | |
-| ‘pi | | | | |
+| 'pi | | | | |
 | samanupassāmi | | | | |
 | yena | | | | |
 | anuppanno | | | | |
@@ -387,7 +387,7 @@
 | |
 
 21.  [SN12.61](https://s.dhamma.gift/sn/sn12/index.html#sn12.61)
-    dissati ayaṃ, bhikkhave, cātumahābhūtiko kāyo ekaṃ api vassaṃ tiṭṭhamāno dve api vassāni tiṭṭhamāno tīṇi ... cattāri ... pañca ... dasa ... vīsatiṃ ... tiṃsaṃ ... cattārīsaṃ api vassāni tiṭṭhamāno paññāsaṃ api vassāni tiṭṭhamāno vassasataṃ api tiṭṭhamāno, bhiyyo api tiṭṭhamāno.
+    dissati ayaṃ, bhikkhave, cātumahābhūtiko kāyo ekaṃ api vassaṃ tiṭṭhamāno dve api vassāni tiṭṭhamāno tīṇi … cattāri … pañca … dasa … vīsatiṃ … tiṃsaṃ … cattārīsaṃ api vassāni tiṭṭhamāno paññāsaṃ api vassāni tiṭṭhamāno vassasataṃ api tiṭṭhamāno, bhiyyo api tiṭṭhamāno.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

@@ -7,7 +7,7 @@
 | --- | --- | --- | --- | --- |
 | bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | bhikkhū | noun | masc.acc.pl | the monks | √bhikkh 1 a (beg) |
-| āmantesi | verb | aor.3rd.sg | he spoke to, addressed | √mant 8 \*e (counsel, invite) |
+| āmantesi | verb | aor.3rd.sg | he spoke to; addressed | √mant 8 \*e (counsel, invite) |
 | bhikkhavo'ti | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 
 **The Blessed One addressed the monks, "O monks!"**
@@ -19,9 +19,9 @@
 | --- | --- | --- | --- | --- |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | assutavā | adj | masc.nom.sg | unlearned | √su 4 ṇā (hear) |
-| puthujjano | noun | masc.nom.sg | common person, ordinary man | |
+| puthujjano | noun | masc.nom.sg | common person; ordinary man | |
 | na | ind | neg | not | |
-| parimuccati | verb | pr.3rd.sg | is freed, is liberated | √muc 2 ya (release, free) |
+| parimuccati | verb | pr.3rd.sg | is freed; is liberated | √muc 2 ya (release, free) |
 | jātiyā | noun | fem.abl.sg | from birth | √jan 3 ya (be born, produce) |
 
 **Monks, an unlearned common person is not liberated from birth.**
@@ -61,7 +61,7 @@
 | kiñci | pron | nt.acc.sg | something | |
 | avacuttha | verb | aor.2nd.pl (neg imp) | you all spoke = speak | √vac 1 a (say, speak) |
 | kalyāṇaṃ | adj | nt.acc.sg | good | |
-| vā | ind | conj | either, or | |
+| vā | ind | conj | either; or | |
 | pāpakaṃ | adj | nt.acc.sg | bad | |
 | vā | ind | conj | or | |
 
@@ -75,7 +75,7 @@
 | satthārā | noun | masc.instr.sg | by a teacher | √sās 1 a (order, instruct) |
 | karaṇīyaṃ | ptp | nt.nom.sg | what should be done | √kar 7 o (do, make) |
 | sāvakānaṃ | noun | masc.dat.pl | for (his) disciples | √su 4 ṇā (hear) |
-| kataṃ | pp | nt.nom.sg | has been done, complete | √kar 7 o (do, make) |
+| kataṃ | pp | nt.nom.sg | has been done; complete | √kar 7 o (do, make) |
 | vo | pron | 2nd.dat.pl | for you | |
 | taṃ | pron | nt.nom.sg | that | |
 | mayā | pron | 1st.instr.sg | by me | |
@@ -88,16 +88,16 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| ye keci | pron | masc.nom.pl | whichever, any | |
+| ye keci | pron | masc.nom.pl | whichever; any | |
 | pāṇabhūtā | noun | masc.nom.pl | living beings (lit. breathing beings) | |
 | atthi | verb | pr.3rd.pl | there are | √as 1 a (be) |
-| tasā | adj | masc.nom.pl | moving, shaking, trembling | √tas 1 a (tremble, fear) |
+| tasā | adj | masc.nom.pl | moving; shaking; trembling | √tas 1 a (tremble, fear) |
 | vā | ind | conj | whether; or | |
-| thāvarā | adj | masc.nom.pl | firm, not moving | √ṭhā 1 a (stand) |
+| thāvarā | adj | masc.nom.pl | firm; not moving | √ṭhā 1 a (stand) |
 | vā | ind | conj | or | |
-| anavasesā | adj | masc.nom.pl | without remainder, without exception | √sis 8 \*e (remain, distinguish) |
+| anavasesā | adj | masc.nom.pl | without remainder; without exception | √sis 8 \*e (remain, distinguish) |
 
-**Whatever living beings there are, whether moving or not moving without exception.**
+**Whatever living beings there are, whether moving or not moving, without exception.**
 
 8. [DN16](https://s.dhamma.gift/dn/dn16/index.html) (simpl)
    dve kassakā bhātaro hatā, cattāro ca balibaddā
@@ -121,9 +121,9 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| ye | pron | masc.nom.pl | whoever, any person | |
+| ye | pron | masc.nom.pl | whoever; any person | |
 | dadanti | verb | pr.3rd.pl | they give; offer | √dā 1 a (give) |
-| upassayaṃ | noun | masc.acc.sg | home, dwelling | √si 1 a (depend on, associate with) |
+| upassayaṃ | noun | masc.acc.sg | home; dwelling | √si 1 a (depend on, associate with) |
 | tesaṃ | pron | masc.dat.pl | for them | |
 | divā | ind | adv | by day | |
 | ca | ind | conj | and | |
@@ -191,7 +191,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yasmiṃ | pron | masc.loc.sg | at whichever | |
-| bhikkhave | noun | masc.voc.pl | o monks | √bhikkh 1 a (beg) |
+| bhikkhave | noun | masc.voc.pl | O monks | √bhikkh 1 a (beg) |
 | samaye | noun | masc.loc.sg | at time; occasion | |
 | corā | noun | masc.nom.pl | thieves | √cur 8 \*e (steal) |
 | balavanto | adj | masc.nom.pl | powerful | √bal 1 a (be strong, live) |
@@ -241,7 +241,7 @@
 | niccaṃ | adj | nt.nom.sg | permanent | |
 | vā | ind | conj | or | |
 | aniccaṃ | adj | nt.nom.sg | impermanent | |
-| vā'ti | ind | conj | or" | |
+| vā'ti | ind | conj | or | |
 
 **"What do you think, Rāhula, is the eye permanent or impermanent?"**
 
@@ -327,7 +327,7 @@
 | aṭṭhi | noun | nt.nom.sg | bone | |
 | ca | ind | conj | and | |
 | avasissatu | verb | imp.3rd.sg | let it remain | √sis 8 ya (remain, distinguish) |
-| sarīre | noun | nt.loc.sg | on the body | |
+| sarīre | noun | nt.loc.sg | in the body | |
 | upasussatu | verb | imp.3rd.sg | let it dry up | √sus 3 ya (dry, wither) |
 | maṃsalohitaṃ | noun | nt.nom.sg | flesh and blood | |
 
@@ -376,7 +376,7 @@
 | paññavanto | adj | masc.nom.pl | wise; insightful | √ñā 5 nā (know) |
 | bhavissanti | verb | fut.3rd.pl | will be; should be | √bhū 1 a (be, become) |
 
-**Monks should be conscientious, they should be feeling shame, they should be mindful, they should be wise.**
+**Monks should have a sense of shame, they should be conscientious, they should be mindful, they should be wise.**
 
 26. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
     sukhino vā khemino hontu,
@@ -401,14 +401,14 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | ime | pron | masc.nom.pl | these | |
-| bhikkhave | noun | masc.voc.pl | o monks | √bhikkh 1 a (beg) |
+| bhikkhave | noun | masc.voc.pl | O monks | √bhikkh 1 a (beg) |
 | dhammā | noun | masc.nom.pl | principles | √dhar 1 a (hold, carry, endure) |
 | sekhassa | noun | masc.gen.sg | of a trainee | √sikkh 1 a (learn, train) |
 | bhikkhuno | noun | masc.gen.sg | of a monk | √bhikkh 1 a (beg) |
 | aparihānāya | noun | nt.dat.sg | for the non-decline | √hā 3 ya (decrease) |
 | saṃvattanti | verb | pr.3rd.pl | they are conducive to; lead to | √vatt 1 a (be, proceed) |
 
-**These principles, o monks, are conducive to the non-decline of a monk who is a trainee.**
+**These principles, O monks, are conducive to the non-decline of a monk who is a trainee.**
 
 28. [VIN PAT SA 4](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4) (simpl)
     mādisaṃ sīlavantaṃ kalyāṇadhammaṃ brahmacāriṃ paricara
@@ -515,7 +515,7 @@
 | āgāmino | adj | masc.nom.pl | who return | √gam 1 a (go) |
 | honti | verb | pr.3rd.pl | they are | √hū 1 a (be) |
 | āgantāro | noun | masc.nom.pl | returners, who come back | √gam 1 a (go) |
-| itthattaṃ | noun | nt.acc.sg | to the present state of existence, to this existence | |
+| itthattaṃ | noun | nt.acc.sg | to the present state of existence; to this existence | |
 
 **Living beings [who] have passed away from that group are returners, who come back to this existence.**
 
@@ -568,7 +568,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | nidhīnaṃ | noun | masc.gen.pl | of treasures | √dhā 1 a (place, support) |
-| va | ind | adv | as, like | |
+| va | ind | adv | as; like | |
 | pavattāraṃ | noun | masc.acc.sg | who points out | √vac 1 a (say, speak) |
 | vajjadassinaṃ | adj | masc.acc.sg | who sees faults | |
 | niggayhavādiṃ | noun | masc.acc.sg | one who reproves | |
@@ -599,7 +599,7 @@
 | mānaṃ | noun | masc.acc.sg | pride; conceit | √man 3 ya (think) |
 | karohi | verb | imp.2nd.sg | do; make | √kar 7 o (do, make) |
 
-**Towards mother and father, and also towards the eldest brother; and towards the teacher. Do not show conceit towards them.**
+**Towards mother and father, and also towards the eldest brother, and towards the teacher: do not show conceit towards them.**
 
 8. [MN131](https://s.dhamma.gift/mn/mn131/index.html) (simpl)
    tena mahāsenena maccunā saṅgaraṃ na hoti
@@ -616,4 +616,4 @@
 **There is no bargaining with that death, with [his] great army.**
 
 [^4]: This is a common Pāḷi idiom.
-[^5]: Originally puttadārassa saṅgaho
+[^5]: Originally puttadārassa saṅgaho.

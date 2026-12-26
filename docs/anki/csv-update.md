@@ -8,8 +8,8 @@ __! Important !__ Before updating, synchronise your collection across all device
 
 Download the latest `.csv` file for your deck from the links below:
 
-- [Vocab Pāli Class](https://github.com/sasanarakkha/study-tools/releases/latest/download/vocab-pali-class.csv)
-- **Grammar Pāli Class** (Download all 3):
+- [Vocab Pali Class](https://github.com/sasanarakkha/study-tools/releases/latest/download/vocab-pali-class.csv)
+- **Grammar Pali Class** (Download all 3):
     - [note:pali class abbrev](https://github.com/sasanarakkha/study-tools/releases/latest/download/grammar-pali-class-abbr.csv)
     - [note:pali class Grammar](https://github.com/sasanarakkha/study-tools/releases/latest/download/grammar-pali-class-gramm.csv)
     - [note:pali class Sandhi](https://github.com/sasanarakkha/study-tools/releases/latest/download/grammar-pali-class-sandhi.csv)

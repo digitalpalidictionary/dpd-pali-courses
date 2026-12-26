@@ -6,9 +6,9 @@
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | anekavihitaṃ | adj | masc.acc.sg | many different | |
-| pubbenivāsaṃ | noun | masc.acc.sg | previous lives, former existence | |
+| pubbenivāsaṃ | noun | masc.acc.sg | previous lives; former existence | |
 | anussarāmi | verb | pr.1st.sg | I remember | √sar 1 a (remember) |
-| seyyathidaṃ | sandhi | pron+adv+pron | like this, e.g. | |
+| seyyathidaṃ | sandhi | pron+adv+pron | like this; e.g. | |
 | ekam'pi | card | fem.acc.sg | even one | |
 | jātiṃ | noun | fem.acc.sg | birth | √jan 3 ya (be born, produce) |
 | dve'pi | card | x.acc.pl | even two | |
@@ -35,7 +35,7 @@
 | --- | --- | --- | --- | --- |
 | seyyathāpi | ind | - | just like | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
-| kukkuṭiyā | noun | fem.gen.sg | of a hen, chicken | |
+| kukkuṭiyā | noun | fem.gen.sg | of a hen; chicken | |
 | aṇḍāni | noun | nt.nom.pl | eggs | |
 | aṭṭha | card | x.nom.pl | eight | |
 | vā | ind | conj | or | |
@@ -54,11 +54,11 @@
 | --- | --- | --- | --- | --- |
 | seyyathāpi | ind | - | just like | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
-| mahāsamuddo | noun | masc.nom.sg | great ocean, mighty sea | |
+| mahāsamuddo | noun | masc.nom.sg | great ocean; mighty sea | |
 | ekaraso | adj | masc.nom.sg | having one taste; with a single flavour | |
 | loṇaraso | adj | masc.nom.sg | salty; salt-flavoured; briny | |
 
-**Monks, just as the great ocean has one taste, the taste of salt**
+**Monks, just as the great ocean has one taste, the taste of salt,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -81,7 +81,7 @@
 | sakkesu | noun | masc.loc.pl | among the Sakyans | √sak 4 ṇo (be able, be powerful) |
 | viharati | verb | pr.3rd.sg | he lives; dwells | √har 1 a (live) |
 
-**On one occasion, the Blessed One was dwelling among the Sakyans**
+**On one occasion, the Blessed One was dwelling among the Sakyans,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -90,7 +90,7 @@
 | pañcamattehi | adj | nt.instr.pl | with five in number; five measures | |
 | bhikkhusatehi | noun | nt.instr.pl | with hundreds of monks | |
 | sabbehi | pron | masc.instr.pl | with all | |
-| eva | ind | emph | just, only; exclusively | |
+| eva | ind | emph | just; only; exclusively | |
 | arahantehi | noun | masc.instr.pl | with deserving ones; worthy ones | √arah 1 a (deserve, be worthy) |
 
 **With a community of monks, five hundred monks, all exclusively arahants.**
@@ -109,14 +109,14 @@
 | 'pi | ind | ind | even | |
 | samanupassāmi | verb | pr.1st.sg | I see | √dis 1 a (see) |
 
-**I don't see even one single other thing, monks**
+**I don't see even one single other thing, monks,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yena | ind | adv | because of which | |
 | anuppanno | pp | masc.nom.sg | unarisen | √pad 3 ya (go, step) |
 | vā | ind | conj | or | |
-| byāpādo | noun | masc.nom.sg | ill-will, dislike | √pad 3 ya (go, step) |
+| byāpādo | noun | masc.nom.sg | ill-will; dislike | √pad 3 ya (go, step) |
 | uppajjati | verb | pr.3rd.sg | it arises | √pad 3 ya (go, step) |
 | uppanno | pp | masc.nom.sg | arisen | √pad 3 ya (go, step) |
 | vā | ind | conj | or | |
@@ -125,7 +125,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| yathayidaṃ | ind | adv | like, such as this | |
+| yathayidaṃ | ind | adv | like; such as this | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | paṭighanimittaṃ | noun | nt.nom.sg | conflict-image; disliked image [in the mind] | |
 
@@ -143,7 +143,7 @@
 | katamāni | pron | nt.nom.pl | which? what? | |
 | cattāri | card | nt.nom.pl | four | |
 
-**Monks, [there are] these four noble truths, which four?**
+**Monks, [there are] these four noble truths. Which four?**
 
 7. [SN12.63](https://s.dhamma.gift/sn/sn12/index.html#sn12.63)
    kabaḷīkāro āhāro oḷāriko vā sukhumo vā, phasso dutiyo, manosañcetanā tatiyā, viññāṇaṃ catutthaṃ
@@ -154,29 +154,29 @@
 | āhāro | noun | masc.nom.sg | food | √har 1 a (take, seize) |
 | oḷāriko | adj | masc.nom.sg | solid; heavy; substantial | √ar 1 a (move, attain) |
 | vā | ind | conj | or | |
-| sukhumo | adj | masc.nom.sg | refined, subtle | |
+| sukhumo | adj | masc.nom.sg | refined; subtle | |
 | vā | ind | conj | or | |
 
-**Heavy or refined edible food**
+**Heavy or refined edible food,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | phasso | noun | masc.nom.sg | sense contact | √phus 1 a (touch) |
 | dutiyo | ordin | masc.nom.sg | second | |
 
-**Sense contact is the second**
+**Sense contact is the second,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| mano- | noun | masc | mind, heart | √man 3 ya (think) |
-| -sañcetanā | noun | fem.nom.sg | intention, volition | √cit 8 \*e (think, intend) |
+| mano- | noun | masc | mind; heart | √man 3 ya (think) |
+| -sañcetanā | noun | fem.nom.sg | intention; volition | √cit 8 \*e (think, intend) |
 | tatiyā | ordin | fem.nom.sg | third | |
 
-**Mental volition is the third**
+**Mental volition is the third,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| viññāṇaṃ | noun | nt.nom.sg | consciousness, awareness, sentience | √ñā 5 nā (know) |
+| viññāṇaṃ | noun | nt.nom.sg | consciousness; awareness; sentience | √ñā 5 nā (know) |
 | catutthaṃ | ordin | nt.nom.sg | fourth | |
 
 **Consciousness is the fourth.**
@@ -189,10 +189,10 @@
 | ayaṃ | pron | masc.nom.sg | this | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | imasmiṃ | pron | masc.loc.sg | in this; with respect to this | |
-| dhammavinaye | noun | masc.loc.sg | in teaching and discipline | |
+| dhammavinaye | noun | masc.loc.sg | in the teaching and discipline | |
 | chaṭṭho | ordin | masc.nom.sg | sixth | |
-| acchariyo | adj | masc.nom.sg | wonderful, incredible | |
-| abbhuto | adj | masc.nom.sg | marvellous, amazing | |
+| acchariyo | adj | masc.nom.sg | wonderful; incredible | |
+| abbhuto | adj | masc.nom.sg | marvellous; amazing | |
 | dhammo | noun | masc.nom.sg | quality | √dhar 1 a (hold, carry, endure) |
 
 **Monks, this is the sixth wonderful and amazing quality in this teaching and discipline.**
@@ -204,22 +204,22 @@
 | --- | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he | |
 | mettā- | noun | fem | goodwill | √mitt 1 a (be friendly) |
-| -sahagatena | adj | masc.instr.sg | with full of; accompanied by | |
+| -sahagatena | adj | masc.instr.sg | full of; accompanied by | |
 | cetasā | noun | masc.instr.sg | with a mind | √cit 8 \*e (think, intend) |
 | ekaṃ | card | fem.acc.sg | one | |
 | disaṃ | noun | fem.acc.sg | direction | |
 | pharitvā | verb | abs | having pervaded | √phar 1 a (suffuse, pervade) |
-| viharati | verb | pr.3rd.sg | he remains, dwells | √har 1 a (live) |
+| viharati | verb | pr.3rd.sg | he remains; dwells | √har 1 a (live) |
 
 **He dwells/abides having pervaded one direction with a mind accompanied by goodwill.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| tathā | ind | adv | like this, likewise | |
+| tathā | ind | adv | like this; likewise | |
 | dutiyaṃ | ordin | fem.acc.sg | the second (direction) | |
-| tathā | ind | adv | like this, likewise | |
+| tathā | ind | adv | like this; likewise | |
 | tatiyaṃ | ordin | fem.acc.sg | the third (direction) | |
-| tathā | ind | adv | like this, likewise | |
+| tathā | ind | adv | like this; likewise | |
 | catutthaṃ | ordin | nt.acc.sg | the fourth (direction) | |
 
 **Likewise, the second, third and fourth.**
@@ -230,7 +230,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | eke | adj | masc.nom.pl | some | |
-| samaṇabrāhmaṇā | noun | masc.nom.pl | ascetics and Brahmans; monks and priests | |
+| samaṇabrāhmaṇā | noun | masc.nom.pl | ascetics and brahmins; monks and priests | |
 | evaṃvādino | adj | masc.nom.pl | who hold the view (lit. speaking thus) | |
 | evaṃdiṭṭhino | adj | masc.nom.pl | of the opinion; of such view | |
 
@@ -259,7 +259,7 @@
 | vuttā | pp | fem.nom.pl | spoken; mentioned | √vac 1 a (say, speak) |
 | pariyāyena | noun | masc.instr.sg | by a method of presentation | √i 1 a (come, go) |
 
-**Also I have spoken of thirty-six feelings by [another] way,**
+**Also I have spoken of thirty-six feelings in [another] way,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -270,7 +270,7 @@
 | vuttā | pp | fem.nom.pl | spoken | √vac 1 a (say, speak) |
 | pariyāyena | noun | masc.instr.sg | by a method of presentation | √i 1 a (come, go) |
 
-**Also I have spoken of one hundred and eight feelings by [another] way.**
+**Also I have spoken of one hundred and eight feelings in [another] way.**
 
 12. [SN56.11](https://s.dhamma.gift/sn/sn56/index.html#sn56.11) (simpl)
     yāvakīvañ'ca me, bhikkhave, imesu catūsu ariyasaccesu saha tīhi parivaṭṭehi saha dvādasahi ākārehi yathābhūtaṃ ñāṇadassanaṃ na suvisuddhaṃ ahosi,
@@ -295,7 +295,7 @@
 | suvisuddhaṃ | adj | nt.nom.sg | completely pure; perfectly purified | √sudh 3 ya (be pure) |
 | ahosi | verb | aor.3rd.sg | was | √hū 1 a (be) |
 
-**Monks, as long as for me, knowledge and vision was not perfectly purified with regard to the Four Noble Truths as they truly are in [their] three phases together with [their] twelve aspects….**
+**Monks, as long as for me, knowledge and vision was not perfectly purified with regard to the Four Noble Truths as they truly are in [their] three phases together with [their] twelve aspects…**
 
 13. [VIN PAT SA 11](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4)
     tassa eva kho pana bhikkhussa bhikkhū honti, anuvattakā vaggavādakā, eko vā dve vā tayo vā, te evaṃ vadeyyuṃ
@@ -305,7 +305,7 @@
 | tassa | pron | masc.gen.sg | of that | |
 | eva | ind | emph | just; only | |
 | kho pana | idiom | ind + ind | and now; but; and next | |
-| bhikkhussa | noun | masc.gen.sg | of monk | √bhikkh 1 a (beg) |
+| bhikkhussa | noun | masc.gen.sg | of a monk | √bhikkh 1 a (beg) |
 | bhikkhū | noun | masc.nom.pl | monks | √bhikkh 1 a (beg) |
 | honti | verb | pr.3rd.pl | there are | √hū 1 a (be) |
 | anuvattakā | adj | masc.nom.pl | who side with; followers | √vatt 1 a (be, proceed) |
@@ -368,7 +368,7 @@
 | sahassānaṃ | card | nt.dat.pl | for thousands | |
 | tasmiṃ | pron | nt.loc.sg | in that | |
 | eva | ind | emph | only; just; very | |
-| āsane | noun | nt.loc.sg | in seat; fig. in place | √ās 1 a (sit) |
+| āsane | noun | nt.loc.sg | in the seat; fig. in the place | √ās 1 a (sit) |
 | virajaṃ | adj | nt.nom.sg | pure; stainless; untainted | √raj 1 a (colour) |
 | vītamalaṃ | adj | nt.nom.sg | spotless | |
 | dhammacakkhuṃ | noun | nt.nom.sg | understanding of the way things are; insight into the nature of reality (lit. Dhamma eye) | |
@@ -394,7 +394,7 @@
 | sabb'ākāraparipūro | adj | masc.nom.sg | complete in every aspect | |
 | ca | ind | conj | and | |
 
-**Surely, monks, a monk endowed with these ten qualities is one who inspires confidence in every way and complete in every aspect.**
+**Surely, monks, a monk endowed with these ten qualities is one who inspires confidence in every way and is complete in every aspect.**
 
 18. [AN10.61](https://s.dhamma.gift/an/an10/index.html#an10.61)
     pañca'pi ahaṃ, bhikkhave, nīvaraṇe sāhāre vadāmi, no anāhāre. ko ca āhāro pañcannaṃ nīvaraṇānaṃ? tīṇi duccaritāni
@@ -405,10 +405,10 @@
 | ahaṃ | pron | 1st.nom.sg | I | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | nīvaraṇe | noun | masc.acc.pl | hindrances | √var 1 a (cover, dress, restrain) |
-| sāhāre | adj | masc.acc.pl | with fuel; nutriment | √har 1 a (take, seize) |
+| sāhāre | adj | masc.acc.pl | with fuel; with nutriment | √har 1 a (take, seize) |
 | vadāmi | verb | pr.1st.sg | I speak; say | √vad 1 a (say, speak) |
 | no | ind | neg | not | |
-| anāhāre | adj | masc.acc.pl | without fuel; nutriment | √har 1 a (take, seize) |
+| anāhāre | adj | masc.acc.pl | without fuel; without nutriment | √har 1 a (take, seize) |
 
 **Monks, I speak of the five hindrances too [as] with nutriment, [they are] not without nutriment.**
 
@@ -461,7 +461,7 @@
 **Homage to the Blessed One, homage to the seven Perfectly Enlightened Ones.**
 
 21. [SN12.61](https://s.dhamma.gift/sn/sn12/index.html#sn12.61)
-    dissati ayaṃ, bhikkhave, cātumahābhūtiko kāyo ekaṃ api vassaṃ tiṭṭhamāno dve api vassāni tiṭṭhamāno tīṇi ... cattāri ... pañca ... dasa ... vīsatiṃ ... tiṃsaṃ ... cattārīsaṃ api vassāni tiṭṭhamāno paññāsaṃ api vassāni tiṭṭhamāno vassasataṃ api tiṭṭhamāno, bhiyyo api tiṭṭhamāno.
+    dissati ayaṃ, bhikkhave, cātumahābhūtiko kāyo ekaṃ api vassaṃ tiṭṭhamāno dve api vassāni tiṭṭhamāno tīṇi … cattāri … pañca … dasa … vīsatiṃ … tiṃsaṃ … cattārīsaṃ api vassāni tiṭṭhamāno paññāsaṃ api vassāni tiṭṭhamāno vassasataṃ api tiṭṭhamāno, bhiyyo api tiṭṭhamāno.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -557,12 +557,12 @@
 | samaṇā | noun | masc.nom.pl | ascetics | √sam 3 ya (exert, strive) |
 | na | ind | neg | not | |
 | pañcamo | ordin | masc.nom.sg | fifth | |
-| atthi | verb | pr.3rd.sg | there is, it is | √as 1 a (be) |
-| te | pron | masc.acc.pl | those, they | |
-| te | pron | 2nd.dat.sg | to you, for you | |
-| āvikaromi | verb | pr.1st.sg | I make open, clarify | |
+| atthi | verb | pr.3rd.sg | there is; it is | √as 1 a (be) |
+| te | pron | masc.acc.pl | those; them | |
+| te | pron | 2nd.dat.sg | to you; for you | |
+| āvikaromi | verb | pr.1st.sg | I make open; clarify | |
 | sakkhi- | ind | adv | face to face | |
-| -puṭṭho | pp | masc.nom.sg | asked, questioned | √pucch 1 a (ask, question) |
+| -puṭṭho | pp | masc.nom.sg | asked; questioned | √pucch 1 a (ask, question) |
 
 **There are four [kinds of] ascetics, there is not a fifth.**
 **Questioned face to face, I clarify those for you.**
@@ -595,7 +595,7 @@
 | --- | --- | --- | --- | --- |
 | ye | pron | masc.nom.pl | who | |
 | ariyasaccāni | noun | nt.acc.pl | Noble Truths | |
-| vibhāvayanti | verb | pr.3rd.pl | understand clearly (lit. intensively cultivate) | |
+| vibhāvayanti | verb | pr.3rd.pl | understand clearly (lit. intensively cultivate) | √bhū 1 \*aya (be, become) |
 | gambhīrapaññena | adj | masc.instr.sg | by one with profound wisdom | |
 | sudesitāni | adj | nt.acc.pl | well taught | √dis 1 \*e (point out, explain) |
 
@@ -606,7 +606,7 @@
 | kiñ'c'āpi | ind | ind+ind+ind | although; even though | |
 | te | pron | masc.nom.pl | they | |
 | honti | verb | pr.3rd.pl | are | √hū 1 a (be) |
-| bhusaṃ | ind | adv | exceedingly; very | √bhus 1 a (fall heavily) |
+| bhusaṃ | ind | adv | exceedingly; very | √bhus 3 ya (fall heavily) |
 | pamattā | pp | masc.nom.pl | heedless; negligent | √mad 3 ya (be mad, be intoxicated) |
 | na | ind | neg | not | |
 | te | pron | masc.nom.pl | they | |
@@ -679,7 +679,7 @@
 | --- | --- | --- | --- | --- |
 | tassa | pron | masc.gen.sg | of that | |
 | assu | verb | opt.3rd.pl | there would be | √as 1 a (be) |
-| gaṇḍassa | noun | masc.gen.sg | of boil | |
+| gaṇḍassa | noun | masc.gen.sg | of the boil | |
 | nava | card | x.nom.pl | nine | |
 | vaṇamukhāni | noun | nt.nom.pl | the openings of the wound (lit. wound mouth) | |
 | nava | card | x.nom.pl | nine | |

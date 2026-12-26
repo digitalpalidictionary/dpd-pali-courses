@@ -8,13 +8,13 @@ When used by themselves, they behave like a noun.
 
 na **sabbe** dhammaṃ jānissanti.
 
-Not **everyone** will understand the dhamma.
+Not **everyone** will understand the Dhamma.
 
 When they are used with another noun, they behave like an adjective.
 
 na **sabbe** **manussā** dhammaṃ jānissanti.
 
-Not **all people** will understand the dhamma.
+Not **all people** will understand the Dhamma.
 
 Pronouns are declined in **all three genders** when standing by themselves.
 
@@ -46,7 +46,7 @@ When used together with other nouns, they agree with the noun in **gender**, **c
 | --- | --- |
 | **tehi** pañcahi bhikkhusatehi | **with those** 500 monks |
 | **tamhi tamhi** satta-nikāye | in whichever class of beings / (literally: **in that in that**) |
-| **tesaṃ** bhikkhūnaṃ etadahosi | this occurred **to those** monks |
+| **tesaṃ** bhikkhūnaṃ etad'ahosi | this occurred **to those** monks |
 | namo **tassa** bhagavato | homage **to him**, to the Blessed One |
 | **tamhā** gāmā nikkhamitvā | having left **from** **that** village |
 | **tesu** dhammesu | in those teachings |
@@ -95,7 +95,7 @@ It is declined exactly like ta, but with an initial “**e**”.
 | | |
 | --- | --- |
 | **etad** ahosi | lit. **this** was / (this thought occurred) |
-| **etena** brāhmaṇo hoti | he is a Brahman **by this** |
+| **etena** brāhmaṇo hoti | he is a brahmin **by this** |
 | **etassa** bhāsitassa attho | the meaning **of this** saying |
 
 ## ima “this” masculine
@@ -141,7 +141,7 @@ Grammars give **many** forms, but these are the most common ones in the Tipiṭa
 | --- | --- |
 | **imā** aṭṭha parisā | **these** eight assemblies |
 | **imāhi** gāthāhi | **with these** verses |
-| **imāya** dhammadesanāya | **from this** dhamma talk |
+| **imāya** dhammadesanāya | **from this** Dhamma talk |
 | **imissā** pathaviyā | **of this** earth |
 | **imāsaṃ** dvinnaṃ diṭṭhīnaṃ | **of these** two views |
 | **imāsu** chasu dhātūsu | **in these** six elements |
@@ -255,7 +255,7 @@ The good news is that all the rest of the pronouns follow the same declension pa
 | ete | these |
 | ayaṃ | this |
 | ime | these |
-| asu | so and so |
+| asu | so-and-so |
 | sabbo | all, every |
 | ubho[^21] | both |
 | kati | how many? |

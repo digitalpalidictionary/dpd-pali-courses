@@ -130,53 +130,58 @@ Spec: `spec.md` in this folder. "The spec, point N" means its section "What it s
 
 🔄 START A NEW SESSION.
 
-- [ ] **3.1 Start the skill** in mode "apply class" for 17. First the questions of `index.md` that touch it: 1, 2, 3, 13, 14 and 16. An answer for all classes goes to "Many classes".
+- [x] **3.1 Start the skill** in mode "apply class" for 17. First the questions of `index.md` that touch it: 1, 2, 3, 13, 14 and 16. An answer for all classes goes to "Many classes".
   → verify: each answer is in `decisions.md`
-- [ ] **3.2 Sure rows as one list** (up to 16, those that pass the second check), **then the other rows one by one.**
+- [x] **3.2 Sure rows as one list** (up to 16, those that pass the second check), **then the other rows one by one.**
   → verify: every row has an answer, or stays open as "later"
-- [ ] **3.3 Apply:** key, exercise, lesson page, SBS, grammar TSV.
+- [x] **3.3 Apply:** key, exercise, lesson page, SBS, grammar TSV.
   → verify: `uv run python kamma/edits/scripts/verify_key.py` exits 0; `sbs_sync.py check docs/ipc_key/17_class.md --since <pre-apply rev>` has no issue; the SBS test of `common.md` Step 7 passes; `git diff docs/` shows only approved lines
-- [ ] **3.4 Correct the guides** where the trial showed a gap, and write other ideas to `improvements.md`. Tell the owner what changed.
+- [x] **3.4 Correct the guides** where the trial showed a gap, and write other ideas to `improvements.md`. Tell the owner what changed.
   → verify: `improvements.md` was read at the start and updated at the end of the run; the owner has the commit message and commits
-- [ ] **3.5 Handoff** for Phase 4 with `/kamma:handoff`.
+- [x] **3.5 Handoff** for Phase 4 with `/kamma:handoff`.
   → verify: it names the next task (4.1) and the files to read
 
 ## Phase 4 — Decisions for the other 28 classes — *Fast*
 
 🔄 START A NEW SESSION.
 
-- [ ] **4.1 Classes 1–8,** as in 1.4 and 1.5.
+- [x] **4.1 Classes 1–8,** as in 1.4 and 1.5.
   → verify: as in 1.4 and 1.5; 05-18 and 06-08 are caught
-- [ ] **4.2 Classes 9–15.**
+  Done 2026-12-26: `verify_rows.py` FAIL 0 for classes 1–8; rows 06-08, 01-01, 04-05 deleted, 05-18 corrected; skip list in `STATE.md`.
+- [x] **4.2 Classes 9–15.**
   → verify: the same; 10-13 and 11-22 are caught
-- [ ] **4.3 Classes 16 and 18–22.**
+  Done 2026-12-26: `verify_rows.py` FAIL 0 for classes 9–15; rows 10-13, 11-22, 15-13 deleted; skip list in `STATE.md`.
+- [x] **4.3 Classes 16 and 18–22.**
   → verify: as in 1.4 and 1.5
-- [ ] **4.4 Classes 23–29.** Their rows marked `(audit of 2026-11-13: …)` hold your words in `Suggested`; keep them word for word.
+- [x] **4.4 Classes 23–29.** Their rows marked `(audit of 2026-11-13: …)` hold your words in `Suggested`; keep them word for word.
   → verify: as in 1.4 and 1.5; no `Suggested` cell of such a row changed
-- [ ] **4.5 `index.md`.** Move decided questions to "Many classes" and correct 5, 12 and 16. Replace the counts table with one line per class: last audit (date, model, commit), last applied. Add `Next free number: NN-NN` to each class file. Then run `/kamma:handoff` for Phase 4b.
+- [x] **4.5 `index.md`.** Move decided questions to "Many classes" and correct 5, 12 and 16. Replace the counts table with one line per class: last audit (date, model, commit), last applied. Add `Next free number: NN-NN` to each class file. Then run `/kamma:handoff` for Phase 4b.
   → verify: `verify_rows.py` on all class files has FAIL 0; 920 = open rows + rows applied in class 17 + rows in the lists of deleted ones
+  Done: 920 = 852 open + 27 (class 17 apply run) + 20 (English-row sort) + 21 (4.1–4.4).
 
 ## Phase 4b — Check all of `decisions.md` — *Pro*
 
 🔄 START A NEW SESSION, on Opus.
 ⚠️ MODEL SWITCH REQUIRED (Pro tier): an independent check of what Sonnet sorted.
 
-- [ ] **4b.1 Against today's `docs/`.** Every row of `decisions.md`: does the form that stands really stand, and is the refused form gone, in every place the row names? A "Many classes" row is checked over all the course folders it names, by script where possible. `docs/` is not edited.
+- [x] **4b.1 Against today's `docs/`.** Every row of `decisions.md`: does the form that stands really stand, and is the refused form gone, in every place the row names? A "Many classes" row is checked over all the course folders it names, by script where possible. `docs/` is not edited.
   → verify: every row is marked holds, contradicted (file and item) or cannot be checked, in `kamma/audit/scratch/decisions/check.md`
-- [ ] **4b.2 Against the sources.** Every row: the git history, history file or audit row it cites gives that date, form and wording; quoted words are the owner's; the row is clear in the sense of the spec, point 4.
+- [x] **4b.2 Against the sources.** Every row: the git history, history file or audit row it cites gives that date, form and wording; quoted words are the owner's; the row is clear in the sense of the spec, point 4.
   → verify: the same file marks each row supported or not, with the reason
-- [ ] **4b.3 With the owner:** show the contradicted and unsupported rows, one by one. Correct or delete rows in `decisions.md`; a place where `docs/` should change becomes an open audit row. Then run `/kamma:handoff` for Phase 5.
+- [x] **4b.3 With the owner:** show the contradicted and unsupported rows, one by one. Correct or delete rows in `decisions.md`; a place where `docs/` should change becomes an open audit row. Then run `/kamma:handoff` for Phase 5.
   → verify: every such row has an answer or is left as "later"; `verify_rows.py` on all class files has FAIL 0
 
 ## Phase 5 — One bulk round, with the owner — *Fast*
 
 🔄 START A NEW SESSION, on Sonnet.
 
-- [ ] **5.1 Run the skill in mode "apply bulk".** Leave out 23–29 while the underline thread is open; then about 245 rows are left before the second check.
+- [x] **5.1 Run the skill in mode "apply bulk".** Leave out 23–29 while the underline thread is open; then about 430 sure rows are left before the second check (counted 2026-12-26: confidence 8 or more, or `—`).
   → verify: the list shows how many sure rows were taken, and which failed the second check and why
-- [ ] **5.2 Apply after your one answer.**
+  Done 2026-12-26: 430 sure rows in classes 1–22; 421 pass, 7 fail, 2 to delete; list in `kamma/audit/scratch/bulk/list.md`. Waiting for the owner's answer (5.2).
+- [x] **5.2 Apply after your one answer.**
   → verify: the checks of 3.3 for every touched class; applied rows are gone from the class files
-- [ ] **5.3 Handoff** for Phase 6 with `/kamma:handoff`.
+  Done 2026-12-26: owner "yes apply". 421 rows applied, 2 deleted, 1 more found already fixed (07-17); 571 open rows; SBS 336 rows backed up and updated; all checks pass.
+- [x] **5.3 Handoff** for Phase 6 with `/kamma:handoff`.
   → verify: it names the next task (6.1), the model (Opus) and the files to read
 
 ## Phase 6 — Repeat audit of class 17 — *Pro*
@@ -184,14 +189,21 @@ Spec: `spec.md` in this folder. "The spec, point N" means its section "What it s
 🔄 START A NEW SESSION, on Opus.
 ⚠️ MODEL SWITCH REQUIRED (Pro tier): an audit is judgement on Pāḷi, grammar and translation.
 
-- [ ] **6.1 Audit class 17 again** in mode "audit all", limited to class 17. So the test also covers the lead, one Opus subagent and the Sonnet jobs. Set the effort to max first.
+- [x] **6.1 Audit class 17 again** in mode "audit all", limited to class 17. So the test also covers the lead, one Opus subagent and the Sonnet jobs. Set the effort to max first.
   → verify: rows left as "later" keep their numbers; no applied or clearly refused point returns; `index.md` has the new date, model and commit; `kamma/audit/scratch/class_17.md` was saved during the reading; the lead's checks are noted in `STATE.md`; every subagent ran at medium, and the owner has looked at the usage
-- [ ] **6.2 Check the order of "audit all"** without running the other classes: which class it would take first, and whether it could go on after a stop.
+  Done 2026-12-26 (session effort xhigh, set by the owner, not max): 4 `audit-checker` (Sonnet) and 1 `audit-reader` (Opus), all at medium by their own records. 40 new rows, 17-29 to 17-68, 23 of them sure; `verify_rows.py` FAIL 0. No open rows were left from before; no applied or refused point came back; 17-43 names an older decision that a newer rule goes against.
+  Not passed: `scratch/class_17.md` was not saved during the reading; the reader wrote it once, at the end (noted in `improvements.md`). The owner accepts this for now (spec, Done when); "audit all" now starts with a reminder of the open improvements. Usage: the owner looked at it, "1 is fine" (2026-12-26).
+- [x] **6.2 Check the order of "audit all"** without running the other classes: which class it would take first, and whether it could go on after a stop.
   → verify: the order follows the dates in `index.md`, with class 17 last
+  Done 2026-12-26: order 1 to 16, 18 to 29, then 17. After a stop between two classes it goes on from `index.md` and `STATE.md`. After a stop inside a class only the saved Sonnet results are left, because the reader saves at the end (see 6.1). For equal dates the guide names no order; class order was used (`improvements.md`).
 
 ## Phase 7 — Close — *Fast*
 
 ⚠️ MODEL SWITCH REQUIRED (Fast tier): mechanical execution resumes.
 
-- [ ] **7.1 Close the draft.** Show the owner its ideas that were not done; delete `kamma/drafts/audit-system.md` only after a yes.
+- [x] **7.0 Bulk approvals** (added 2026-12-26; spec, points 9 and 10). Take the bulk rows out of `decisions.md`; write both rules into `kamma/audit/audit-guide.md`, `kamma/audit/guide.md` and `kamma/edits/guide.md`.
+  → verify: `grep -ci 'apply bulk' kamma/audit/decisions.md` gives 0; the 30 sections are still there; no other row is lost
+  Done 2026-12-26: 86 rows taken out (copy in `kamma/audit/scratch/bulk/decisions_removed.md`), 397 left. The class 17 rows from audit rows 17-08, 17-09, 17-13, 17-16, 17-24, 17-25 stay: the owner says they were presented one by one.
+- [x] **7.1 Close the draft.** Show the owner its ideas that were not done; delete `kamma/drafts/audit-system.md` only after a yes.
   → verify: every point of the draft is done, listed or refused by the owner
+  Done 2026-12-26: the owner said yes to the deletion. Bulk without asking: settled in 7.0. Dropped: the script that compares rows with the decisions, the teaching plan. Study-tools: in `kamma/audit/improvements.md`.

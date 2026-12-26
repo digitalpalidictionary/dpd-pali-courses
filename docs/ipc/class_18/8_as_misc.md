@@ -17,7 +17,7 @@ When prefixes **ud-, dur-, nir-** combine with roots beginning with a consonant,
 
 Some roots which in Sanskrit have a consonant cluster become one consonant in Pāḷi. The first consonant of such a root may duplicate in combination with a prefix(es) ending in a vowel.
 
-| **prefix** | **sk root** | **pāli root** | **word** | **meaning** |
+| **prefix** | **sk root** | **pāḷi root** | **word** | **meaning** |
 | --- | --- | --- | --- | --- |
 | pa | √kram | √kam | pa**kk**amati | goes away |
 | upa | √sthā | √ṭhā | upa**ṭṭh**āpeti | establishes |

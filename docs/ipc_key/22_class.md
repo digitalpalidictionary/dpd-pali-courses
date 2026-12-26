@@ -23,14 +23,14 @@
 | kv'ajja | sandhi | | where today? | |
 | kva- | ind | adv | where | |
 | -ajja | ind | adv | today | |
-| sessaṃ | verb | fut.reflx.1st.sg | I myself sleep | √sī 1 a (lie, sleep) |
+| sessaṃ | verb | fut.reflx.1st.sg | I myself will sleep | √sī 1 a (lie, sleep) |
 | ete | pron | masc.acc.pl | these | |
 | vitakke | noun | masc.acc.pl | reflections; thoughts | √takk 8 \*e (think) |
 | paridevaneyye | adj (ptp) | masc.acc.pl | sorrowful; lamentable | √dev 1 a (lament) |
 | vinayetha | verb | opt.reflx.3rd.sg | he should remove; dispel | √nī 1 a (lead, carry) |
 | sekho | noun | masc.nom.sg | a trainee | √sikkh 1 a (learn, train) |
 | aniketacārī | noun | masc.nom.sg | [one who is] wandering homeless | kammadhāraya |
-| aniketa- | adj | masc. | homeless (lit. one who is without a home) | |
+| aniketa- | adj | | homeless (lit. one who is without a home) | |
 | -cārī | noun | masc.nom.sg | one who is wandering | √car 1 a (move, walk) |
 
 **What will I eat? Where will I [myself] eat? Alas, I slept badly! Where will I [myself] sleep today? A trainee, one who is wandering without a home, should dispel these lamentable thoughts.**
@@ -45,7 +45,7 @@
 | -iti | ind | quotation mark | "" | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | maññitam'etaṃ | sandhi | | this is imagination | |
-| maññitaṃ- | pp (as noun) | nt.nom.sg | imagination (lit. what is thought) | √man 3 ya (think) |
+| maññitaṃ- | noun | nt.nom.sg | imagination (lit. what is thought) | √man 3 ya (think) |
 | -etaṃ | pron | nt.nom.sg | this | |
 | ayam'aham'asmī'ti | sandhi | | "this I am" | |
 | ayaṃ- | pron | masc.nom.sg | this | |
@@ -105,7 +105,7 @@
 | paññāya | noun | fem.instr.sg | with knowing, wisdom | √ñā 5 nā (know) |
 | dacchaṃ | verb | fut.reflx.1st.sg | I myself will know; will see | √dis 1 a (see) |
 | tad'idaṃ | sandhi | | this state | |
-| tad- | pron | nt.acc.sg | that | |
+| taṃ- | pron | nt.acc.sg | that | |
 | -idaṃ | pron | nt.acc.sg | this | |
 | kadā | ind | interr | when | |
 | me | pron | 1st.dat.sg | for me | |
@@ -141,10 +141,10 @@
 | sammādiṭṭhiṃ- | noun | fem.acc.sg | right view | kammadhāraya |
 | sammā-- | ind | adv | right | |
 | --diṭṭhiṃ | noun | fem.acc.sg | view | √dis 1 a (see) |
-| -samādānā | noun | nt.nom.pl[^49] | undertaking; taking upon oneself, acquiring | |
+| -samādāna | noun | [^49] | undertaking; taking upon oneself, acquiring | |
 | sabbaṃ[^50] | pron | nt.acc.sg | all | |
 | dukkhaṃ | noun | nt.acc.sg | suffering | √dukkh 1 a (be painful) |
-| upaccagun'ti | sandhi | | "...they overcame" | |
+| upaccagun'ti | sandhi | | "…they overcame" | |
 | upaccaguṃ- | verb | imperf.3rd.pl | they overcame (lit. they went past) | √gam 1 a (go) |
 | -iti | ind | quotation mark | "" | |
 
@@ -164,7 +164,7 @@
 | --- | --- | --- | --- | --- |
 | hirīnisedho | adj | masc.nom.sg | restrained by conscience; constrained by a sense of shame | tatiyā tappurisa > bahubbīhi |
 | hiriyā- | noun | fem.instr.sg | by conscience; by a sense of shame | √hir 3 ya (be ashamed) |
-| -nisedho | noun (as adj) | masc.nom.sg | restrained (by); controlled, (by); held back (by) | √sidh 1 a (prevent, prohibit) |
+| -nisedho | noun (as adj) | masc.nom.sg | restrained (by); controlled (by); held back (by) | √sidh 1 a (prevent, prohibit) |
 | puriso | noun | masc.nom.sg | a person | |
 | koci | pron | masc.nom.sg | any; some(one) | |
 | lokasmiṃ | noun | masc.loc.sg | in the world | √lok 8 \*e (look) |
@@ -212,7 +212,7 @@
 
 [^51]: vidvā + [m] + anubrūhaye.
 
-8. [TH206](https://s.dhamma.gift/kn/thag/index.html#thag5.9)
+8. [TH206](https://s.dhamma.gift/kn/thag/index.html#thag5.1)
    satiyā taṃ **nibandhissaṃ**,
    payutto te **damessāmi**,
    vīriyadhuraniggahito,
@@ -258,12 +258,12 @@
 | bhagavato | noun | masc.gen.sg | of the Blessed One | √bhaj 1 a (divide, distribute) |
 | vicitrāni | adj | nt.acc.pl | varied | √cit 1 a (mark) |
 | pañhapaṭibhānāni | noun | nt.acc.pl | intelligent answers to a question; eloquent responses to a question; lucid replies to a question | kammadhāraya |
-| pañha- | noun | nt. | question | √pañh 1 a (ask, question) |
+| pañha- | noun | nt | question | √pañh 1 a (ask, question) |
 | -paṭibhānāni | noun | nt.acc.pl | wit; ingenuity; lit. speaking back | √bhaṇ 1 a (talk, speak) |
 | sotukāmo | adj | masc.nom.sg | wishing to hear | tuṃpaccaya tappurisa |
 | sotuṃ- | verb | inf | to hear | √su 4 ṇā (hear) |
 | -kāmo | adj | masc.nom.sg | wishing | √kam 8 \*e (desire) |
-| ev'āhaṃ[^52] | sandhi | | I just | |
+| ev'āhaṃ[^52] | sandhi | | so I; thus I | |
 | evaṃ- | ind | | thus | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
 | bhagavantaṃ | noun | masc.acc.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
@@ -287,22 +287,22 @@
 | bhikkhu | noun | masc.voc.sg | monk | √bhikkh 1 a (beg) |
 | attabhāvapaṭilābho | noun | masc.nom.sg | personal existence | chaṭṭhī tappurisa |
 | attabhāvassa- | noun | masc.gen.sg | incarnation; personal existence; individual being | kammadhāraya |
-| atta-- | noun | masc. | self | |
-| --bhāvaṃ | noun | masc. | condition; state | √bhū 1 a (be, become) |
+| atta-- | noun | masc | self | |
+| --bhāvassa | noun | masc.gen.sg | condition; state | √bhū 1 a (be, become) |
 | -paṭilābho | noun | masc.nom.sg | acquiring (of); obtaining (of) | √labh 1 a (get) |
 | abhavissa | verb | cond.3rd.sg | if it would be | √bhū 1 a (be, become) |
 | nicco | adj | masc.nom.sg | permanent | |
 | dhuvo | adj | masc.nom.sg | stable | |
 | sassato | adj | masc.nom.sg | eternal | |
 | avipariṇāmadhammo | adj | masc.nom.sg | unchanging nature | kammadhāraya > bahubbīhi |
-| avipariṇāma- | adj | masc. | without change | √nam 1 a (bend) |
+| avipariṇāma- | adj | | without change | √nam 1 a (bend) |
 | -dhammo | noun | masc.nom.sg | nature | √dhar 1 a (hold, carry, endure) |
 | na'y'idaṃ[^53] | sandhi | | not this | |
 | na- | ind | neg | not | |
 | -idaṃ | ind | adv | here; in this case | |
 | brahmacariyavāso | noun | masc.nom.sg | living the holy life | dutiyā tappurisa |
 | brahmacariyaṃ- | noun | nt.acc.sg | holy life | kammadhāraya |
-| brahma-- | adj | nt. | holy | √brah 1 a (increase) |
+| brahma-- | adj | | holy | √brah 1 a (increase) |
 | --cariyaṃ | noun | nt.acc.sg | way of behaving; state of life | √car 1 a (act, behave) |
 | -vāso | noun | masc.nom.sg | living | √vas 1 a (live) |
 | paññāyetha | verb | opt.pass.reflx.3rd.sg | would be evident | √ñā 5 ya (know) |
@@ -421,7 +421,7 @@
 [^56]: na + [y] + idha.
 
 14. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
-    tassa n'ev'assa puratthimāya disāya udakassa āyamukhaṃ ... devo ca na kālena kālaṃ sammādhāraṃ **anuppaveccheyya**.
+    tassa n'ev'assa puratthimāya disāya udakassa āyamukhaṃ … devo ca na kālena kālaṃ sammādhāraṃ **anuppaveccheyya**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -434,7 +434,7 @@
 | disāya | noun | fem.abl.sg | from the direction | √dis 1 a (point out, explain) |
 | udakassa | noun | nt.gen.sg | of the water | √ud 2 ṃa (be wet) |
 | āyamukhaṃ | noun | nt.nom.sg | inflow | kammadhāraya |
-| āya- | noun | masc. | coming in | |
+| āya- | noun | masc | coming in | |
 | -mukhaṃ | noun | nt.nom.sg | mouth; source | |
 | devo | noun | masc.nom.sg | rain cloud | |
 | ca | ind | conj | and | |
@@ -446,7 +446,7 @@
 | -dhāraṃ | noun | fem.acc.sg | rain shower | √dhar 1 a (hold, carry, endure) |
 | anuppaveccheyya | verb | opt.3rd.sg | would give; would bestow | √yam 1 a (support, stretch) |
 
-**For it, there would not even be a water inflow from the eastern direction... and the rain cloud would not provide thorough downpour from time to time.**
+**For it, there would not even be a water inflow from the eastern direction… and the rain cloud would not provide thorough downpour from time to time.**
 
 ## Class 22 Extra Examples
 
@@ -484,7 +484,7 @@
 | kiñcimattaṃ | noun | nt.acc.sg | a little something | kammadhāraya |
 | kiñci- | pron | nt.acc.sg | anything; something | |
 | -mattaṃ | noun | nt.acc.sg | amount; measure | √mā 5 nā (measure) |
-| anupadajjeyyāmā'ti | sandhi | | "...we should give." | |
+| anupadajjeyyāmā'ti | sandhi | | "…we should give." | |
 | anupadajjeyyāma- | verb | opt.1st.pl (+acc) | we should give | √dā 1 a (give) |
 | -iti | ind | quotation mark | "" | |
 | evañ'ca | sandhi | | and thus | |
@@ -500,9 +500,9 @@
 | antamaso | ind | adv | even so much as | |
 | piṇḍapātamattam'pi | sandhi | | just morsel of alms food | |
 | piṇḍapātamattaṃ- | noun | masc.acc.sg | mere alms food | kammadhāraya |
-| piṇḍapātassa-- | noun | masc.gen.sg | of alms food | dutiyā tappurisa |
+| piṇḍapāta-- | noun | masc | alms food | dutiyā tappurisa |
 | piṇḍaṃ--- | noun | masc.acc.sg | lump; bit of food; alms | √piṇḍ 8 \*e (collect) |
-| ---pātaṃ | noun | masc.acc.sg | a dropping | √pat 1 a (fall) |
+| ---pāta | noun | masc | a dropping | √pat 1 a (fall) |
 | --mattaṃ | adj | masc.acc.sg | mere; simple | √mā 5 nā (measure) |
 | -api | ind | | just; only | |
 | nissaggiyaṃ | adj | nt.nom.sg | involving forfeiture | √sajj 1 a (relinquish, let loose) |
@@ -523,7 +523,7 @@
 | akāsi | verb | aor.3rd.sg | he did | √kar 7 o (do, make) |
 | me | pron | 1st.dat.sg | for me | |
 | ñātimittā | noun | masc.nom.pl | family and friends | dvanda |
-| ñāti- [ca] | noun | masc.nom.sg | family | √ñā 5 nā (know) |
+| ñāti- [ca] | noun | masc | family | √ñā 5 nā (know) |
 | -mittā [ca] | noun | masc.nom.pl | friends | √mitt 1 a (be friendly) |
 | sakhā | noun | masc.nom.sg | companion | |
 | ca | ind | conj | and | |
@@ -551,11 +551,11 @@
 | ekāsanabhojanaṃ | noun | nt.acc.sg | a meal in one sitting | sattamī tappurisa |
 | ekāsanasmiṃ- | noun | nt.loc.sg | one sitting; one time; lit. one seat | |
 | eka-- | card | | one | |
-| --āsana | noun | nt. | sitting; seat | √ās 1 a (sit) |
+| --āsanasmiṃ | noun | nt.loc.sg | sitting; seat | √ās 1 a (sit) |
 | -bhojanaṃ | noun | nt.acc.sg | meal | √bhuj 2 ṃa (use, eat, enjoy) |
 | bhuñjatha | verb | imp.2nd.pl | you all should eat | √bhuj 2 ṃa (use, eat, enjoy) |
 | ekāsanabhojanaṃ | noun | nt.acc.sg | a meal in one sitting | |
-| kho | ind | | | |
+| kho | ind | emph | indeed | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | tumhe'pi | sandhi | | you all too | |
 | tumhe- | pron | 2nd.nom.pl | you all | |
@@ -563,28 +563,28 @@
 | bhuñjamānā | prp | masc.nom.pl | eating | √bhuj 2 ṃa (use, eat, enjoy) |
 | appābādhatañ'ca | sandhi | | good health and | |
 | appābādhataṃ- | noun | fem.acc.sg | good health (lit. little illness state) | kammadhāraya |
-| appa-- | adj | masc. | few | |
-| --ābādha-- | noun | masc. | disease; sickness; illness; affliction | √bādh 1 a (press, oppress) |
+| appa-- | adj | | few | |
+| --ābādha-- | noun | masc | disease; sickness; illness; affliction | √bādh 1 a (press, oppress) |
 | --tā | suffix | | state of | |
 | -ca | ind | conj | and | |
 | sañjānissatha | verb | fut.2nd.pl | you will perceive; experience | √ñā 5 nā (know) |
 | appātaṅkatañ'ca | sandhi | | well-being and | |
 | appātaṅkataṃ- | noun | fem.acc.sg | health; well-being | kammadhāraya |
-| appa-- | adj | masc. | few | |
+| appa-- | adj | | few | |
 | --ātaṅka-- | noun | masc | disease; illness; sickness | |
 | --tā | suffix | | state of | |
 | -ca | ind | conj | and | |
 | lahuṭṭhānañ'ca | sandhi | | physical lightness | |
 | lahuṭṭhānaṃ- | noun | nt.acc.sg | physical lightness | kammadhāraya |
-| lahu-- | adj | nt. | light | |
-| --uṭṭhānaṃ | noun | nt. | rising; effort | √ṭhā 1 a (stand) |
+| lahu-- | adj | | light | |
+| --uṭṭhānaṃ | noun | nt.acc.sg | rising; effort | √ṭhā 1 a (stand) |
 | -ca | ind | conj | and | |
 | balañ'ca | sandhi | | strength and | |
 | balaṃ- | noun | nt.acc.sg | strength | √bal 1 a (be strong, live) |
 | -ca | ind | conj | and | |
 | phāsuvihārañ'cā'ti | sandhi | | comfortable existence | |
 | phāsuvihāraṃ- | noun | masc.acc.sg | comfortable dwelling | kammadhāraya |
-| phāsu-- | adj | masc. | comfortable | √phus 1 a (touch) |
+| phāsu-- | adj | | comfortable | √phus 1 a (touch) |
 | --vihāraṃ | noun | masc.acc.sg | mode of living | √har 1 a (live) |
 | -ca- | ind | conj | and | |
 | -iti | ind | quotation mark | "" | |
@@ -650,15 +650,15 @@
 | nibbānaṃ- | noun | nt.acc.sg | to nibbāna | √vā 1 a (blow, emit odour) |
 | -pabbhārā | adj | masc.nom.pl | inclining; sloping | |
 
-**Similarly, monks, if you don't veer towards the near bank, nor veer towards the far bank, not sink down in the middle, nor wash up on dry land, nor be grabbed by humans, nor be grabbed by non-humans, nor be grabbed by a whirlpool, nor become rotten inside, like this you will be sloping to going out (nibbāna), slanting to going out, inclining to going out.**
+**Similarly, monks, if you don't veer towards the near bank, nor veer towards the far bank, nor sink down in the middle, nor wash up on dry land, nor be grabbed by humans, nor be grabbed by non-humans, nor be grabbed by a whirlpool, nor become rotten inside, like this you will be sloping to going out (nibbāna), slanting to going out, inclining to going out.**
 
 6. [AN2.9](https://s.dhamma.gift/an/an2/index.html#an2.9)
-   ime kho, bhikkhave, dve sukkā dhammā lokaṃ na **pāleyyuṃ**, na'y'idha **paññāyetha** mātāti vā mātucchāti vā mātulānīti vā ācariyabhariyāti vā garūnaṃ dārāti vā. sambhedaṃ loko **agamissa**, yathā ajeḷakā kukkuṭasūkarā soṇasiṅgālā.
+   ime kho, bhikkhave, dve sukkā dhammā lokaṃ na **pāleyyuṃ**, na'y'idha **paññāyetha** mātā'ti vā mātucchā'ti vā mātulānī'ti vā ācariyabhariyā'ti vā garūnaṃ dārā'ti vā. sambhedaṃ loko **agamissa**, yathā ajeḷakā kukkuṭasūkarā soṇasiṅgālā.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | ime | pron | masc.nom.pl | these | |
-| kho | ind | | | |
+| kho | ind | emph | indeed | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | dve | card | x.nom.pl | two | |
 | sukkā | adj | masc.nom.pl | bright, white; wholesome | √suc 1 a (be pure, be bright) |
@@ -696,13 +696,13 @@
 | agamissa | verb | cond.3rd.sg | would have gone, would become | √gam 1 a (go) |
 | yathā | ind | | like | |
 | ajeḷakā | noun | masc.nom.pl | goats and sheep | dvanda |
-| ajā- [ca] | noun | masc.nom.pl | goats | |
+| aja- [ca] | noun | masc | goats | |
 | -eḷakā [ca] | noun | masc.nom.pl | sheep | |
 | kukkuṭasūkarā | noun | masc.nom.pl | chickens and pigs | dvanda |
-| kukkuṭā- [ca] | noun | masc.nom.pl | chickens | |
+| kukkuṭa- [ca] | noun | masc | chickens | |
 | -sūkarā [ca] | noun | masc.nom.pl | pigs | |
 | soṇasiṅgālā | noun | masc.nom.pl | dogs and jackals | dvanda |
-| soṇā- [ca] | noun | masc.nom.pl | dogs | |
+| soṇa- [ca] | noun | masc | dogs | |
 | -siṅgālā [ca] | noun | masc.nom.pl | jackals | |
 
 **If these two wholesome principles did not protect the world, it would not be clear, [this is my] mother, [this is my] mother's sister, [this is my] uncle's wife, [this is my] teacher's wife, [these are] wives of teachers. The world would become confused like goats and sheep, chickens and pigs, dogs and jackals.**

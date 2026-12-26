@@ -61,7 +61,7 @@ In the case of **group 8 verbs** (*e, aya*) and **causative verbs**, *-tuṃ* is
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √bhū | bhāve | + tuṃ | bhāvetuṃ | to develop |
-| √dhar | dhāre | + tuṃ | dhāretuṃ | to hold, carry |
+| √dhar | dhāre | + tuṃ | dhāretuṃ | to hold; carry |
 | √dis | dese | + tuṃ | desetuṃ | to point out |
 | √mar | māre | + tuṃ | māretuṃ | to kill |
 | √pūj | pūje | + tuṃ | pūjetuṃ | to worship |
@@ -86,23 +86,23 @@ Ascetic Gotama *ought* **to approach** Sir Crooked Tooth.
 | --- | --- | --- |
 | alaṃ | ind | it is suitable (to); one is able (to) |
 | atippago | adv | too early (to) |
-| jegucchī | masc | who detests |
+| jegucchī | adj | who detests (to) |
 | icchati | pr | wishes (for); desires (to) |
-| kallaṃ | ind | it is suitable (to), it is proper (to) |
+| kallaṃ | ind | it is suitable (to); it is proper (to) |
 | (a)bhabba | ptp | (un)able (to); (in)capable (of) |
 | pahoti | pr | is able (to) |
-| sahati | pr | is able (to), is possible (to) |
+| sahati | pr | is able (to); is possible (to) |
 | sakkā | ind | it is possible (to) |
 | sakkoti | pr | is able (to) |
 | sakkuṇāti | pr | is able (to) |
 | visahati | pr | dares (to) |
-| samattha[^20] | adj | able (to), capable (to) |
+| samattha[^20] | adj | able (to); capable (to) |
 | varatara | adj | better (to) |
-| vaṭṭati | pr | it is suitable (to), it is right (to) |
-| anucchavika | adj | suitable (to), proper (to) |
-| kāmatā | fem | desire (to), longing (to), wish (to) |
+| vaṭṭati | pr | it is suitable (to); it is right (to) |
+| anucchavika | adj | suitable (to); proper (to) |
+| kāmatā | fem | desire (to); longing (to); wish (to) |
 
-[^20]: Words from here onwards are present mostly in later literature
+[^20]: Words from here onwards are present mostly in later literature.
 
 Some other words can also occasionally take +inf.
 

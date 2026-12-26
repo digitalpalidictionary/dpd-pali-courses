@@ -3,8 +3,8 @@
 1.  Exercises for class 3
 
 2.  Make 5 sentences (English – Pāḷi) using [vocabulary](../../generated/vocab/class-03.md) from class 3.
-3.  Learn the vocabulary from class 3 using Anki Deck “Vocab Pāḷi Class”
-4.  Learn conjugation of pr. from class 3 using Anki Deck “Grammar Pāḷi Class”
+3.  Learn the vocabulary from class 3 using Anki Deck “Vocab Pali Class”
+4.  Learn conjugation of pr. from class 3 using Anki Deck “Grammar Pali Class”
 
 **Extra:**
 
