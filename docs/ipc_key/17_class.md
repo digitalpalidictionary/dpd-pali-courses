@@ -40,6 +40,7 @@
 | saññamayanta | saṃ + √yam + \*aya + nta |
 | paṭicchāda | pati + √chad + \*a |
 | sallakkhetvā | saṃ + √lakkh + \*e + tvā |
+| saṃlitta | saṃ + √lip + ta |
 
 **Key to Exercises**
 
@@ -67,8 +68,9 @@
 | purisa- | noun | masc | person | |
 | -puggalo | noun | masc.nom.sg | individual | |
 | lok'āmis'ādhimutto | adj | masc.nom.sg | focused on material pleasure | sattamī tappurisa |
-| loka- | noun | masc | the world | √lok 8 \*e (look) |
-| -āmisa- | noun | nt | worldly thing; material stuff | |
+| lokāmise- | noun | nt.loc.sg | on material pleasure | chaṭṭhī tappurisa |
+| lokassa-- | noun | masc.gen.sg | of the world | √lok 8 \*e (look) |
+| --āmise | noun | nt.loc.sg | worldly thing; material stuff | |
 | -adhimutto | pp | masc.nom.sg | focused on | √muc 2 ṃa (release, free) |
 | assa | verb | opt.3rd.sg | would be | √as 1 a (be) |
 
@@ -94,7 +96,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | bahukāro | adj | masc.nom.sg | very useful; extremely helpful | kammadhāraya |
-| bahu- | adj | masc | much | |
+| bahu- | adj | | much | |
 | -kāro | noun | masc.nom.sg | service | √kar 7 o (do, make) |
 | kho | ind | emph | indeed | |
 | me | pron | 1st.dat.sg | for me | |
@@ -120,8 +122,8 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| ev'āhaṃ | sandhi | | so I; just I | |
-| eva- | ind | emph | so; just | |
+| ev'āhaṃ | sandhi | | so I; thus I | |
+| evaṃ- | ind | adv | so; thus | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
 | ajānanto | prp | masc.nom.sg | not knowing | √ñā 5 nā (know) |
 | evarūpaṃ | adj | fem.acc.sg | of such a kind | kammadhāraya |
@@ -141,14 +143,14 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| phalam'icchaṃ'va | sandhi | | wishing only for fruit | |
+| phalam'icchaṃ'va | sandhi | | like [one] wishing for fruit | |
 | phalaṃ- | noun | nt.acc.sg | fruit | √phal 1 a (fruit, ripen) |
 | -icchaṃ- | prp (adj) | masc.nom.sg | wishing for | √is 1 a (wish for) |
-| -eva | ind | emph | only | |
+| -iva | ind | | like; as | |
 | vanasmi[ṃ] | noun | nt.loc.sg | in a forest grove | |
 | vānaro | noun | masc.nom.sg | a monkey | |
 
-**[Like] a monkey wishing only for fruit in a forest grove.**
+**Like a monkey wishing for fruit in a forest grove.**
 
 5. [VIN PAT PA 2](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm3)
    coro'si, bālo'si, mūḷho'si, theno'sī'ti, tathārūpaṃ bhikkhu adinnaṃ ādiyamāno, ayam'pi pārājiko hoti asaṃvāso.
@@ -185,10 +187,10 @@
 | na- | prefix | neg | not | |
 | -saṃvāso | noun | masc.nom.sg | living together; co-habitation | √vas 1 a (live) |
 
-**"You are a robber! You are a fool! You are a deluded man! You are a thief!", a monk, taking what has not been given of such a kind, this one also is defeated, unaffiliated.**
+**"You are a robber! You are a fool! You are a deluded man! You are a thief!" – a monk taking what has not been given of such a kind, this one also is defeated, unaffiliated.**
 
 6. [UD45](https://s.dhamma.gift/kn/ud/index.html#ud5.5)
-   tatiyam'pi kho āyasmā ānando abhikkantāya rattiyā ... yena bhagavā ten'añjaliṃ paṇāmetvā bhagavantaṃ etad'avoca.
+   tatiyam'pi kho āyasmā ānando abhikkantāya rattiyā … yena bhagavā ten'añjaliṃ paṇāmetvā bhagavantaṃ etad'avoca.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -198,7 +200,7 @@
 | kho | ind | emph | indeed; surely | |
 | āyasmā | noun | masc.nom.sg | venerable | √i 1 a (come, go) |
 | ānando | noun | masc.nom.sg | Ānanda | √nand 1 a (delight, enjoy) |
-| abhikkantāya | pp (adj) | fem.loc.sg (loc abs) | progressing; moving on; advanced, passed | √kam 1 a (go) |
+| abhikkantāya | pp (as adj) | fem.loc.sg (loc abs) | progressing; moving on; advanced, passed | √kam 1 a (go) |
 | rattiyā | noun | fem.loc.sg (loc abs) | the night (idiom: as the night progressed, was advanced) | |
 | yena | ind | adv | where | |
 | bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
@@ -208,7 +210,7 @@
 | paṇāmetvā | verb | abs (caus) | having stretched out | √nam 1 \*e (bend) |
 | bhagavantaṃ | noun | masc.acc.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | etad'avoca | sandhi | | this said | |
-| etad- | pron | nt.acc.sg | this | |
+| etaṃ- | pron | nt.acc.sg | this | |
 | -avoca | verb | aor.3rd.sg | said | √vac 1 a (say, speak) |
 
 **Again, for the third time, as the night was [already] advanced, the venerable Ānanda, holding [hands forward in] añjali towards the Blessed One, said this to the Blessed One:**
@@ -250,8 +252,8 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | etādisāni | adj | nt.acc.pl | of this kind | alutta dutiyā tappurisa |
-| eta- | pron | nt | this | |
-| -ādisāni | adj | nt.acc.pl | of kind | |
+| etaṃ- | pron | nt.acc.sg | this | |
+| -disāni | adj | nt.acc.pl | like | |
 | katvāna | verb | abs (+acc) | having done | √kar 7 o (do, make) |
 | sabbattha'm'aparājitā[^12] | adj | masc.nom.pl | unconquered everywhere | |
 | sabbattha- | ind | adv | everywhere; in every place | |
@@ -280,7 +282,7 @@
 | bhikkhu | noun | masc.voc.sg | monk | √bhikkh 1 a (beg) |
 | indriyesu | noun | nt.loc.pl | in regard to the sense faculties | |
 | guttadvāro | adj | masc.nom.sg (+loc) | [one] guarding the door(s) [of] | kammadhāraya > bahubbīhi |
-| gutta- | pp | masc | guarded | √gup 1 a (guard) |
+| gutta- | pp | | guarded | √gup 1 a (guard) |
 | -dvāro | noun | masc.nom.sg | the door | √dvar 1 a (obstruct, prohibit) |
 | hohi | verb | imp.2nd.sg | be | √hū 1 a (be) |
 | cakkhunā | noun | nt.instr.sg | with the eye | √cakkh 1 a (see) |
@@ -288,7 +290,7 @@
 | disvā | verb | abs | having seen | √dis 1 a (see) |
 | mā | ind | neg | do not | |
 | nimittaggāhī | adj | masc.nom.sg | enticed by appearances (lit. grasping signs) | dutiyā tappurisa |
-| nimitta- | noun | nt | sign | √mā 5 nā (measure) |
+| nimittaṃ- | noun | nt.acc.sg | sign | √mā 5 nā (measure) |
 | -gāhī | adj | masc.nom.sg (+acc) | [one] grasping | √gah 6 ṇhā (grasp) |
 | hohi | verb | imp.2nd.sg | be | √hū 1 a (be) |
 | m'ānubyañjanaggāhī | sandhi | | don't be [one] enticed by the details | |
@@ -334,7 +336,7 @@
 | ātāpinī | adj | fem.nom.sg | ardent, lit. burning | √tap 1 a (burn, radiate heat) |
 | pahitattā | adj | fem.nom.sg | resolute; determined; applying oneself; lit. applied self | kammadhāraya > bahubbīhi |
 | pahita- | pp | | applied; directed; exercised; lit. placed forward | √dhā 1 a (place, support) |
-| -atta | noun | masc | self | |
+| -atta | noun | | self | |
 | vihareyyan'ti | sandhi | | I could live" | |
 | vihareyyaṃ- | verb | opt.reflx.1st.sg | I could live | √har 1 a (live) |
 | -iti | ind | quotation mark | "" | |
@@ -350,7 +352,9 @@
 | kho | ind | | indeed | |
 | so | pron | masc.nom.sg | that | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
-| ariyasāvako | noun | masc.nom.sg | a disciple of the noble one | |
+| ariyasāvako | noun | masc.nom.sg | a disciple of the noble one | chaṭṭhī tappurisa |
+| ariyassa- | noun | masc.gen.sg | of the noble one | |
+| -sāvako | noun | masc.nom.sg | a disciple | √su 4 ṇā (hear) |
 | iti | ind | adv | thus | |
 | paṭisañcikkhati | verb | pr.3rd.sg | he reflects, considers | √cikkh 1 a (show, tell) |
 | na | ind | neg | not | |
@@ -359,7 +363,9 @@
 | ahaṃ- | pron | 1st.nom.sg | I | |
 | -eva- | ind | | just | |
 | -eko | adj | masc.nom.sg | one, alone | |
-| jarādhammo | adj | masc.nom.sg | of a nature to get old | |
+| jarādhammo | adj | masc.nom.sg | of a nature to get old | kammadhāraya > bahubbīhi |
+| jarā- | noun | fem | old age | √jar 1 a (age) |
+| -dhammo | noun | masc.nom.sg | nature | √dhar 1 a (hold, carry, endure) |
 | jaraṃ | noun | fem.acc.sg | old age | √jar 1 a (age) |
 | anatīto | pp | masc.nom.sg | not passed, not overcome, subject to | √i 1 a (come, go) |
 
@@ -416,7 +422,7 @@
 | manoseṭṭhā | adj | masc.nom.pl | ruled by mind | kammadhāraya |
 | mano- | noun | masc | mind | √man 3 ya (think) |
 | -seṭṭhā | adj | masc.nom.pl | first, foremost, chief, leader | |
-| manomayā | adj | masc.nom.pl | created by mind | kammadhāraya |
+| manomayā | adj | masc.nom.pl | created by mind | |
 | mano- | noun | masc | mind | √man 3 ya (think) |
 | -mayā | adj | masc.nom.pl | made by | √mā 5 nā (measure) |
 
@@ -436,7 +442,9 @@
 | tad'api | sandhi | | that even | |
 | taṃ- | pron | nt.nom.sg | that | |
 | -api | ind | | even, just | |
-| kusalamūlaṃ | noun | nt.nom.sg | wholesome root | |
+| kusalamūlaṃ | noun | nt.nom.sg | wholesome root | chaṭṭhī tappurisa |
+| kusalānaṃ- | adj | nt.gen.pl | of wholesome [things] | |
+| -mūlaṃ | noun | nt.nom.sg | root | √mūl 1 a (support) |
 | yad'api | sandhi | | whatever even | |
 | yaṃ- | pron | nt.acc.sg | whatever | |
 | -api | ind | | even, just | |
@@ -499,17 +507,21 @@
 | -ca | ind | conj | and | |
 | paññāpemi | verb | pr.1st.sg | I declare, I state, I define | √ñā 5 \*āpe (know) |
 | lokasamudayañ'ca | sandhi | | and the source of the world | |
-| lokassa- | noun | masc.gen.sg | of the world | √lok 8 \*e (look) |
-| -samudayaṃ- | noun | masc.acc.sg | arising, source | √i 1 a (come, go) |
+| lokasamudayaṃ- | noun | masc.acc.sg | source of the world | chaṭṭhī tappurisa |
+| lokassa-- | noun | masc.gen.sg | of the world | √lok 8 \*e (look) |
+| --samudayaṃ | noun | masc.acc.sg | arising, source | √i 1 a (come, go) |
 | -ca | ind | conj | and | |
 | lokanirodhañ'ca | sandhi | | and the end of the world | |
-| lokassa- | noun | masc.gen.sg | world | √lok 8 \*e (look) |
-| -nirodhaṃ- | noun | masc.acc.sg | end | √rudh 2 ṃa (obstruct) |
+| lokanirodhaṃ- | noun | masc.acc.sg | end of the world | chaṭṭhī tappurisa |
+| lokassa-- | noun | masc.gen.sg | world | √lok 8 \*e (look) |
+| --nirodhaṃ | noun | masc.acc.sg | end | √rudh 2 ṃa (obstruct) |
 | -ca | ind | conj | and | |
 | lokanirodhagāminiñ'ca | sandhi | | and leading to the end of the world | |
-| lokassa- | noun | masc.gen.sg | of world | √lok 8 \*e (look) |
-| -nirodhaṃ- | noun | masc.acc.sg | end | √rudh 2 ṃa (obstruct) |
-| -gāminiṃ- | adj | fem.acc.sg | leading to | √gam 1 a (go) |
+| lokanirodhagāminiṃ- | adj | fem.acc.sg | leading to the end of the world | dutiyā tappurisa |
+| lokanirodhaṃ-- | noun | masc.acc.sg | end of the world | chaṭṭhī tappurisa |
+| lokassa--- | noun | masc.gen.sg | of world | √lok 8 \*e (look) |
+| ---nirodhaṃ | noun | masc.acc.sg | end | √rudh 2 ṃa (obstruct) |
+| --gāminiṃ | adj | fem.acc.sg | leading to | √gam 1 a (go) |
 | -ca | ind | conj | and | |
 | paṭipadan'ti | sandhi | | path of practice, way | |
 | paṭipadaṃ- | noun | fem.acc.sg | path of practice, way | √pad 3 ya (go, step) |
@@ -535,7 +547,7 @@
 | idappaccayā | ind | abl.sg | on account of this; due to this (lit. from condition of this) | |
 | idaṃ- | pron | | this | |
 | -paccayā | noun | masc.abl.sg | from cause, from condition | √i 1 a (come, go) |
-| avijjā'ti | sandhi | | ignorance"" | |
+| avijjā'ti | sandhi | | ignorance" | |
 | avijjā- | noun | fem.nom.sg | ignorance | √vid 3 ya (know, understand) |
 | -iti | ind | quotation mark | "" | |
 
@@ -585,16 +597,17 @@
 | ukkaṭṭhāyaṃ | noun | fem.loc.sg | in Ukkaṭṭhā | √kas 1 a (drag, draw) |
 | viharāmi | verb | pr.1st.sg | I dwell (here: I was dwelling) | √har 1 a (live) |
 | subhagavane | noun | nt.loc.sg | in the blessed wood | kammadhāraya |
-| subhaga- | adj | nt | blessed | √bhaj 1 a (divide, distribute) |
+| subhaga- | adj | | blessed | √bhaj 1 a (divide, distribute) |
 | -vane | noun | nt.loc.sg | wood | |
 | sālarājamūle | noun | nt.loc.sg | at the root of a king of sāl trees | chaṭṭhī tappurisa |
-| sāla- | noun | masc | sāl tree | |
-| -rāja- | noun | masc | king | √rāj 1 a (rule, shine) |
+| sālarañño- | noun | masc.gen.sg | of a king of sāl trees | chaṭṭhī tappurisa |
+| sālānaṃ-- | noun | masc.gen.pl | of sāl trees | |
+| --rañño | noun | masc.gen.sg | of a king | √rāj 1 a (rule, shine) |
 | -mūle | noun | nt.loc.sg | at the root | √mūl 1 a (support) |
 
 **On this one occasion, monks, I was dwelling in the blessed wood, in Ukkaṭṭhā, at the root of a king of sāl trees.**
 
-3. [DN13.8](https://s.dhamma.gift/dn/dn13/index.html)
+3. [DN13](https://s.dhamma.gift/dn/dn13/index.html)
    iti uddham'adho tiriyaṃ sabbadhi sabbattatāya sabbāvantaṃ lokaṃ mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjhena pharitvā viharati
 
 | | | | | |
@@ -616,7 +629,7 @@
 | cetasā | noun | masc.instr.sg | with a mind | √cit 8 \*e (think, intend) |
 | vipulena | adj | masc.instr.sg | with vast; extensive; expansive | √pul 8 \*e (increase) |
 | mahaggatena | adj | masc.instr.sg | with enlarged; exalted | dutiyā tappurisa |
-| maha- | adj | masc | great; large | √mah 1 a (venerate) |
+| mahantaṃ- | adj | nt.acc.sg | great; large | √mah 1 a (venerate) |
 | -gatena | pp | masc.instr.sg | with become; gone into (a state) | √gam 1 a (go) |
 | appamāṇena | adj | masc.instr.sg | with immeasurable | kammadhāraya |
 | na- | prefix | neg | not | |
@@ -626,7 +639,7 @@
 | -verena | noun | nt.instr.sg | with ill-will; hatred | √vīr 8 \*e (be heroic, be hostile) |
 | abyāpajjhena | adj | masc.instr.sg | free from ill-will | kammadhāraya |
 | na- | prefix | neg | not | |
-| -byāpajjhena | noun | masc.instr.sg | with malevolence | √bādh 1 a (press, oppress) |
+| -byāpajjhena | adj | masc.instr.sg | malicious | √pad 3 ya (go, step) |
 | pharitvā | verb | abs | having suffused; having pervaded | √phar 1 a (suffuse, pervade) |
 | viharati | verb | pr.3rd.sg | he dwells | √har 1 a (live) |
 
@@ -717,7 +730,7 @@
 | isi | noun | masc.nom.sg | sage, seer | |
 | ahosiṃ | verb | aor.1st.sg | I was | √hū 1 a (be) |
 | bhojaputto | noun | masc.nom.sg | resident of the Bhoja country; lit. son of Bhoja | chaṭṭhī tappurisa |
-| bhoja- | noun | masc | Bhoja (a country) | |
+| bhojānaṃ- | noun | masc.gen.pl | of the Bhojas | |
 | -putto | noun | masc.nom.sg | son | |
 | iddhimā | adj | masc.nom.sg | with psychic powers | √idh 3 ya (succeed, accomplish) |
 | vehāsaṅgamo | noun | masc.nom.sg | sky walker; air walker; lit. going by air | alutta dutiyā tappurisa |

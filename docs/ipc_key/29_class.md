@@ -788,7 +788,7 @@ sa mānam'eti na hi tammayo so.
 | -eti | verb | pr.3rd.sg | goes to | |
 | na | ind | neg | not | |
 | hi | ind | | indeed; truly | |
-| tammayo | adj | masc.nom.sg | identified (with) (lit. made of that) | alutta dutiyā tappurisa |
+| tammayo | adj | masc.nom.sg | identified (with) (lit. made of that) | |
 | taṃ- | pron | masc.acc.sg | that | |
 | -mayo | adj | masc.nom.sg | made of | |
 | so | pron | masc.nom.sg | he | |

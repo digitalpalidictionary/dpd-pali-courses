@@ -29,3 +29,12 @@ A unit is a class.
 - Keys and exercises: `uv run python kamma/edits/scripts/verify_key.py` (must exit 0).
 - SBS: `uv run python kamma/edits/scripts/sbs_sync.py check <key file> --since <pre-apply rev>`, and the steps of `kamma/edits/common.md`.
 - Lesson pages: the grammar TSVs in `../dpd-db/shared_data/pali_class/grammar/` (`kamma/edits/guide.md` → Grammar TSV sync).
+
+## English fixes need no approval (owner rule)
+
+The owner does not review English fixes (category D: punctuation, capitals, British spelling, grammar, syntax), so nobody checks them after the model. Each one is yes or no:
+
+- **Audit:** list a fix only if you are sure it is right and an improvement. If you are not sure, or it is only a matter of taste, drop it: no row, no note, no question.
+- **Apply:** look at the source again. Yes: apply it without asking. No: delete the row. Tell the owner only how many were applied. Nothing goes to the decisions file.
+- **Older D rows with a confidence number:** ignore the number and decide yes or no in the same way.
+- **Not an English fix:** anything that would change the meaning of a translation, or touches Pāḷi, a grammar tag, a root or a gloss. It goes under its own category with a confidence, and the owner is asked.

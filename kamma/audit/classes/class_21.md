@@ -8,7 +8,6 @@ Approve by number, e.g. "apply 21-01 to 21-10, not 21-04". Below confidence 8: c
 
 | No. | Location | Current | Problem | Suggested | Conf. |
 | --- | --- | --- | --- | --- | --- |
-| 21-01 D | ipc/class_21/2_voices.md:83 | `**just for the sake of the meter** of the verse` | US spelling; class 18 has `metre` | `metre` | 9 |
 | 21-02 D | ipc/class_21/4_pres.md:39 | `very often reflexive can be translated without this reflexive pronoun` | No article, no full stop | `very often the reflexive can be translated without this reflexive pronoun.` | 8 |
 | 21-03 D | ipc/class_21/8_imperf.md:9 | `some common roots like √gam √chid √dis √vac etc, and mostly in poetry` | No commas in the list | `√gam, √chid, √dis, √vac, etc., and mostly in poetry` | 7 |
 

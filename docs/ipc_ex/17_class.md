@@ -93,17 +93,17 @@
 | |
 
 3. [MN70](https://s.dhamma.gift/mn/mn70/index.html)
-   evāhaṁ ajānanto evarūpaṁ sukhaṁ vedanaṁ pajahathāti vadeyyaṁ
+   evāhaṃ ajānanto evarūpaṃ sukhaṃ vedanaṃ pajahathāti vadeyyaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| evāhaṁ | | | | |
+| evāhaṃ | | | | |
 | ajānanto | | | | |
-| evarūpaṁ | | | | |
-| sukhaṁ | | | | |
-| vedanaṁ | | | | |
+| evarūpaṃ | | | | |
+| sukhaṃ | | | | |
+| vedanaṃ | | | | |
 | pajahathāti | | | | |
-| vadeyyaṁ | | | | |
+| vadeyyaṃ | | | | |
 | |
 
 4. [DHP334](https://s.dhamma.gift/kn/dhp/index.html#dhp334)
@@ -136,7 +136,7 @@
 | |
 
 6. [UD45](https://s.dhamma.gift/kn/ud/index.html#ud5.5)
-   tatiyampi kho āyasmā ānando abhikkantāya rattiyā ... yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca.
+   tatiyampi kho āyasmā ānando abhikkantāya rattiyā … yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -407,7 +407,7 @@
 | sālarājamūle | | | | |
 | |
 
-3. [DN13.8](https://s.dhamma.gift/dn/dn13/index.html)
+3. [DN13](https://s.dhamma.gift/dn/dn13/index.html)
    iti uddhamadho tiriyaṃ sabbadhi sabbattatāya sabbāvantaṃ lokaṃ mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjhena pharitvā viharati
 
 | | | | | |

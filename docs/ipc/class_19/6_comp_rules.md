@@ -22,8 +22,6 @@ hatthī + damaka \> hatth**i**damaka (elephant tamer)
 
 5.  **go-** (cow) remains unchanged before a consonant, but becomes **gav-** before a vowel.
 
-go + maya \> gomaya (made of cow = cow dung)
-
 go + pāla \> gopāla (cow protector = cowboy)
 
 go + assa \> gavassa (cows and horses)

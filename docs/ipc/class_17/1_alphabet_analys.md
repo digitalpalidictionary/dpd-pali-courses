@@ -42,9 +42,8 @@ Please make sure your tongue is in the correct place when you pronounce each let
 
 They are also grouped according to whether each letter is
 
-1\. voiced or unvoiced
-
-2\. aspirated or unaspirated.
+1. voiced or unvoiced
+2. aspirated or unaspirated
 
 | Unvoiced / (*aghosa*) | | Voiced / (*ghosavant*) | | |
 | --- | --- | --- | --- | --- |

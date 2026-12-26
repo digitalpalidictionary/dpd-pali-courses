@@ -4,7 +4,7 @@ A **vowel** before a **consonant**
 
 can be **lengthened** or **shortened**
 
-for the sake of meter in verse.
+for the sake of metre in verse.
 
 **Kaccāyana (25, 37)**: **dīghaṃ**[^36]; (26, 38) **rassaṃ**[^37]
 

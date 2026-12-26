@@ -451,7 +451,7 @@
 | kho | ind | | indeed | |
 | āyasmā | noun | masc.nom.sg | venerable | |
 | ānando | noun | masc.nom.sg | Ānanda | √nand 1 a (delight, enjoy) |
-| abhikkantāya | pp (adj) | fem.loc.sg (loc abs) | progressing; moving on; advanced, passed | √kam 1 a (go) |
+| abhikkantāya | pp (as adj) | fem.loc.sg (loc abs) | progressing; moving on; advanced, passed | √kam 1 a (go) |
 | rattiyā | noun | fem.loc.sg (loc abs) | when night | |
 | nikkhante | pp | masc.loc.sg (loc abs) | when elapsed; passed; finished; over | √kam 1 a (go) |
 | pacchime | adj | masc.loc.sg (loc abs) | last, final | |

@@ -1,10 +1,10 @@
 # Possibility #4 — so & eso Become sa & esa
 
-The **o** in **so,** **eso & n'eso** may be changed to **a**
+The **o** in **so**, **eso** and **n'eso** may be changed to **a**
 
 when followed by a consonant
 
-for the sake of meter in verse.
+for the sake of metre in verse.
 
 **Kaccāyana (27, 39)**: **lopañ'ca tatr'ākāro.**[^38]
 
@@ -34,7 +34,7 @@ na vedagū diṭṭhiyāyako na mutiyā,
 
 **esa m**aggo anuttaro.
 
-([DN19.12](https://s.dhamma.gift/dn/dn19/index.html))
+([DN19](https://s.dhamma.gift/dn/dn19/index.html))
 
 sabbe saṅkhārā dukkhā'ti,
 
@@ -54,6 +54,6 @@ sampassataṃ brāhmaṇa **n'esa d**hammo.
 
 **Counter-examples:**
 
-All the normal cases when the word remains **so**, **eso**, or **n'eso**
+All the normal cases when the word remains **so**, **eso**, or **n'eso**.
 
 [^38]: And (there is) elision, and there (in that place) the a-vowel.

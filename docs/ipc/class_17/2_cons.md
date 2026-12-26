@@ -10,4 +10,4 @@ There are three basic types of Consonant Sandhi, which appear in five possibilit
 
 3.  Lengthening
 
-Reduplication and shortening occur commonly in prose, while shortening and lengthening often occur for the sake of meter in verse.
+Reduplication and shortening occur commonly in prose, while shortening and lengthening often occur for the sake of metre in verse.

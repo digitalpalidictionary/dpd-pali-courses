@@ -44,8 +44,8 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 
 **Parts of sandhi and compounds (owner rule).** In the first cell of a row, a part of a sandhi or compound is marked with hyphens on the joining side, never `\#` (ipc lists the whole word in the row above its parts; bpc lists only the parts: `sammā-` / `-sambuddhassa`): the hyphen count is the depth (`na-`, `-ahaṃ`; parts of a part `brahma--`, `--cariyassa`; third level `x---`, `---y`). The first part is `x-`, the last `-x`, a middle part `-x-`; siblings are the consecutive rows of the same depth under one parent (deeper rows may sit between them). The hyphen sits next to the Pāḷi word: inside bold (`**-phuseyyaṃ**`), before an annotation or footnote ref (`**samaṇa-** [ca]`, `sutā-[^14]`); no bold is added. Each course folder explains the notation once per depth, in a footnote at the first part of that depth (bpc: class 1 `sammā-`, key and exercise). The one-off conversion is `kamma/archive/20261202_sandhi-comp-parts-marking/convert_parts.py`.
 
-**Form of the parts (owner rule).** In a kammadhāraya (also `kammadhāraya > bahubbīhi`) the first part is given in its dictionary form, with the gender but no case or number; every other part keeps its declined form, tagged in full. In all other compounds and in sandhi, every part keeps its declined form, the first one too. Indeclinables and prefixes stay as they are. Examples (`docs/ipc_key/20_class.md`):
-- kammadhāraya: `vītarāgesu` → `vīta-` (`masc.`) / `-rāgesu` (`masc.loc.pl`), not `vītesu-`.
+**Form of the parts (owner rule).** In a kammadhāraya (also `kammadhāraya > bahubbīhi`) and in a dvanda the first part is given in its dictionary form, with no case or number; a noun or pronoun also has its gender (`masc`, `fem`, `nt`, no full stop), a participle or adjective has none; every other part keeps its declined form, tagged in full. In all other compounds and in sandhi, every part keeps its declined form, the first one too. Indeclinables and prefixes stay as they are. Where the gender of the last part does not match the gender of the whole word, give that part in its dictionary form with no grammar tag (`pahitattā` fem: `| -atta | noun | | self |`, `atta` being masc). Examples (`docs/ipc_key/20_class.md`):
+- kammadhāraya: `vītarāgesu` → `vīta-` (no gender: it is a `pp`) / `-rāgesu` (`masc.loc.pl`), not `vītesu-`.
 - other compound (catutthī tappurisa): `sabbapāṇabhūtahit'ānukampī` → first part `sabbapāṇabhūtānaṃ-` (`masc.dat.pl`), not `sabbapāṇabhūta-`.
 - sandhi: `visuddham'attānaṃ` → `visuddhaṃ-` (`masc.acc.sg`) / `-attānaṃ` (`masc.acc.sg`), not `visuddha-`.
 
@@ -79,7 +79,9 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 
 One approval per edit: the proposal table (Step 3) covers both the file changes and the SBS commands. Wait for explicit approval before touching the files or the DB.
 
-If anything turns up that is not in the approved table (another out-of-sync row, a dry run that differs from the approved one, a new file to change), stop and ask again before doing it.
+Approval of a change covers the database (SBS, grammar TSV) write of the same text, also where the question showed only the text: do not ask again after the dry run; back up first and show what was written.
+
+If anything turns up that goes beyond the approved text (a different value, a dry run that differs from it, another file to change), stop and ask again before doing it.
 
 ## Model
 
@@ -88,6 +90,8 @@ The skill runs on the fast model (Sonnet). When a grammatical point needs discus
 - If the owner agrees: write the progress to `handoff.md` (open request, current step, approval, and the question under "Decision for Pro"), so the request stays open, and stop.
 - The Pro session resumes the request only to decide that question with the owner. It writes the decision under "Decision for Pro", changes no other files and no SBS rows, and suggests switching back to the fast model.
 - The fast session resumes the request with the decision and does the work.
+
+A question the owner keeps for Pro without stopping the current work goes to `handoff.md` → "For the Pro model (owner)", one line each (date, place, question, what was found, recommendation). Name these lines at the start of a Pro session; when the owner has decided it, also when the answer is to keep things as they are, record it in the record of decisions, remove or correct the open audit row, and remove the line (see `guide.md` for where these are). The section is kept when the top block is reset.
 
 ## Steps
 
@@ -124,6 +128,8 @@ Nothing open.
 - Approval (pending / given):
 - Pre-apply rev:
 - Decision for Pro (question / decision):
+
+## For the Pro model (owner)
 
 ## Postponed (owner)
 

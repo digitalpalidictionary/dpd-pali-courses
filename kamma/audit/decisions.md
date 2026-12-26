@@ -42,6 +42,17 @@ A rule already in `common.md`, `guide.md` or `AGENTS.md` is not repeated here.
 | 2026-12-03 | all courses, renderings of `āsava`, `hirottappa`, `domanassa` | changed: effluent; conscience and concern; displeasure; not taint or the other forms | owner's choice; history 20261203_02 |
 | 2026-12-16 | ipc lesson pages classes 16–18, sandhi symbols | changed: one image per process; blast lengthening, snowflake shortening, merge, turn (also ā + e > ari), insert, ×2 doubling | owner chose; history 20261216_03, _04, _05 |
 | 2026-12-25 | ipc_key, sandhi part before a hyphen | changed: no consonant except `ṃ` before the hyphen; reveal the sandhi (`bhāvan'ānuyogaṃ-`). Owner: "make sure we do not have anywhere consonant before the `-` , the sandhi should be revealed" | owner's words in ipc-key-audit (committed 7ab03b9a, written earlier; date of writing not recorded) |
+| 2026-12-25 | all courses, grammar tag of pubbakiriyā forms | changed: `abs` for `-tvā`, `-itvā`, `-tvāna`; `ger` for `-ya`, `-iya`, `-tya`; not one tag for both. Owner: "very clear where it is ger where it is abs" | `docs/bpc/class_8/2_abs_ger.md`, Practical Distinction; class 17 apply run; index question 1 |
+| 2026-12-25 | all keys, first part of a dvanda | kept: dictionary form with gender; not declined | not recorded; class 17 apply run; index question 2 |
+| 2026-12-25 | all keys and exercises, gender tag of a stem part | changed: `masc`, `fem`, `nt`; not `masc.`, `fem.`, `nt.`. Owner: "no fullstop" | not recorded; class 17 apply run; index question 3 |
+| 2026-12-25 | lesson pages, name of the Anki vocabulary deck | changed: `Vocab Pali Class`; not `Vocab Pāli Class` or `Vocab Pāḷi Class` | deck name in the dpd-db deck config; class 17 apply run; index question 13 |
+| 2026-12-25 | all courses, ellipsis | changed: `…`; not `...` | not recorded; class 17 apply run; index question 14 |
+| 2026-12-25 | ipc keys and exercises, Thag and Thig links | kept: link to the first poem of the nipāta | not recorded; class 17 apply run; index question 16 |
+| 2026-12-25 | all courses, UK or US spelling | changed: British English (`metre`); not American (`meter`). Apply such fixes without asking. Owner: "BR EN always wins - no need to ask for those in the future" | the courses already use British spelling; audit row 17-03 |
+| 2026-12-26 | all courses, English punctuation, capitals, grammar and syntax | changed: fix them without asking, then report. Owner: "All those things you need to correct without even my attention!" | the course is about Pāḷi; audit row 17-10 |
+| 2026-12-26 | all keys, last part of a compound whose gender differs from the whole word (`pahitattā`: `-atta`) | changed: dictionary form, grammar cell empty; not a declined form or tag. Owner: "we just keep the dictionary form and no grammar" | to avoid confusion; audit row 17-15 |
+| 2026-12-26 | all keys and exercises, gender of the first part of a compound | changed: gender only for a noun or pronoun; none for a `pp`, `adj` or other participle (`pahita-`: empty). Owner: "gender for the first part of comp need to be only for nouns/pronouns" | not recorded; audit row 17-15 |
+| 2026-12-26 | all ipc keys, words in `-maya` (`manomayā` class 17, `tammayo` class 29) | changed: compound type empty, part rows kept; not `kammadhāraya`, not `alutta dutiyā tappurisa` | `maya` is a taddhita suffix (lesson class 25); class 25 key `sovaṇṇamayaṃ` etc. have no type; DPD `manomaya 1`, `tammaya` have none; audit row 17-17 |
 
 ## Class 1
 
@@ -153,6 +164,15 @@ A rule already in `common.md`, `guide.md` or `AGENTS.md` is not repeated here.
 | 2026-12-02 | ipc_key class 17, `m'ānubyañjanaggāhī` | changed: `sandhi` row with compound rows below | not recorded; ipc-key-audit, commit 5f18c375 |
 | 2026-12-02 | ipc_key class 17, translation "fathom-long body" (`byāmamatte`) | changed: "in this very fathom-long body, with its perception and mind, I declare the world, …" | not recorded; ipc-key-audit, commit 5f18c375 |
 | 2026-12-02 | ipc_key class 17, `idappaccayā` | kept: `ind` (a compound); not a `sandhi` row | compound, not sandhi (note in the audit row); ipc-key-audit, commit 5f18c375 |
+| 2026-12-25 | ipc_key class 17, `ev'āhaṃ` | changed: `evaṃ- \| ind \| adv` "so; thus", sandhi gloss "so I; thus I"; not `eva- \| emph` | DPD `evāhaṃ` = evaṃ + ahaṃ; audit row 17-09 |
+| 2026-12-25 | ipc_key class 17, `-byāpajjhena` in `abyāpajjhena` | changed: `adj \| masc.instr.sg` "malicious", `√pad 3 ya`; split kept; not noun "with malevolence", `√bādh`. Owner: "use the recommended row" | DPD `abyāpajjha 2.2` = na + byāpajjha; audit row 17-21 |
+| 2026-12-25 | ipc_key class 17, `phalam'icchaṃ'va` | changed: `-iva` "like; as", "Like a monkey wishing for fruit in a forest grove."; not `-eva` "only" | the lesson page lists it under `iva`; audit row 17-24 |
+| 2026-12-26 | ipc_key class 17, `lok'āmis'ādhimutto` | changed: two levels, `lokāmise-` (`chaṭṭhī tappurisa`) with `lokassa--`, `--āmise`; not three equal parts | DPD `lokāmisa 1`; audit row 17-08 |
+| 2026-12-26 | ipc_key class 17, `etādisāni` | changed: `etaṃ- \| nt.acc.sg`, `-disāni` "like"; not `eta-`, `-ādisāni`; type `alutta` kept | DPD `etādisa` = etaṃ + disa; audit row 17-13 |
+| 2026-12-26 | ipc_key class 17, first parts of `nimittaggāhī`, `mahaggatena`, `bhojaputto` | changed: `nimittaṃ- \| nt.acc.sg`, `mahantaṃ- \| nt.acc.sg`, `bhojānaṃ- \| masc.gen.pl`; not bare stems, not `bhojassa` | tappurisa parts are declined; DPD compound types; audit row 17-14 |
+| 2026-12-26 | ipc_key class 17, `ariyasāvako`, `jarādhammo`, `kusalamūlaṃ` | changed: compound type and part rows added (`chaṭṭhī tappurisa`; `kammadhāraya > bahubbīhi`; `chaṭṭhī tappurisa`) | DPD types; audit row 17-16 |
+| 2026-12-26 | ipc_key class 17, `sālarājamūle` | changed: two levels, `sālarañño-` (`chaṭṭhī tappurisa`) with `sālānaṃ--`, `--rañño`; not three equal parts, not `sālarājassa` | DPD `sālarājamūla` = sālarañño + mūla; audit row 17-19 |
+| 2026-12-26 | ipc_key class 17, `lokasamudayañ'ca`, `lokanirodhañ'ca`, `lokanirodhagāminiñ'ca` | changed: a row with type for the compound inside the sandhi, its parts one level deeper; not parts level with `-ca` | DPD compound types; audit row 17-25 |
 
 ## Class 18
 
@@ -163,6 +183,7 @@ A rule already in `common.md`, `guide.md` or `AGENTS.md` is not repeated here.
 
 | Date | Place | Decision | Why / source |
 | --- | --- | --- | --- |
+| 2026-12-26 | ipc class 19, `6_comp_rules.md`, rule 5 (`go-`) | changed: example `go + maya > gomaya` removed; `gopāla`, `gavassa` stay. Owner: "we have already 2 other examples" | `-maya` words are not treated as compounds; `gomaya` stays in the class 25 suffix table; found with audit row 17-17 |
 
 ## Class 20
 

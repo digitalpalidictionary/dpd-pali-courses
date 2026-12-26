@@ -93,11 +93,11 @@ A **clear decision** is one that is recorded in the decisions file.
 
 1. Run `verify_rows.py` on the unit file; delete rows that are already fixed.
 2. Compare each row with the clear decisions.
-3. Ask first the index questions that touch this unit.
+3. Ask first the index questions that touch this unit. Each answer that changes this unit joins the sure rows, so it is applied in the same run.
 4. Show the sure rows as one list for one answer.
 5. Show the rest one by one: current text, new text, reason, DPD, recommendation. Answers: yes, no, other wording, later. The same change in many places is one question.
 6. Write each answer to the decisions file at once, if it is of a kind that is recorded. "Later" leaves the row open.
-7. Apply with Steps 3 to 8 of the edit guide, database and other synced files included. Database commands need approval after their dry run.
+7. Apply with Steps 3 to 8 of the edit guide, database and other synced files included. The owner's approval of a change covers the database write of the same text (edit guide → Owner gate): do not ask again; back up first and show what was written.
 8. Delete applied and refused rows; write the date in the index; draft the commit message.
 
 ### Apply bulk
@@ -113,6 +113,8 @@ For all units, or those the owner names.
 ### Sure row
 
 A row is sure when its confidence is 8, 9 or 10, and still so after the second check; it has one exact new text, with no "or", "verify" or "owner decision"; nothing in it goes against a clear decision; and no content of the source is lost.
+
+A D row (English) has no confidence: it is sure, or it is deleted. This also holds for the second check, and for older D rows with a number. Whether the owner is asked about D rows stands in the local guide.
 
 ## Improvements
 
@@ -131,7 +133,7 @@ Class file: `| No. | Location | Current | Problem | Suggested | Conf. |`, where 
 - **Location:** path relative to the source root plus line number(s), e.g. `class_17/5_cons_3.md:15`. For a single data file, the file name plus line (`patimokkha_word_by_word.tsv:5827`). For a second file in the same row, give its line number too, otherwise the excerpt check cannot confirm it.
 - **Current:** verbatim from the source, in backticks, so it can be grep-checked. Never paraphrase inside backticks. Use `…` to skip text. A table pipe is written `¦` in slice files and converted to `\|` by the merge.
 - **Suggested:** the exact replacement text or value, so the owner can accept it without further research. Pointing at a problem is not enough: a finding without a concrete suggestion (`(?)`, "check this", "unclear") cannot be approved or applied. Use `DPD lookup` / `verify` / `owner decision` only when the fix really cannot be known from the sources, and say what must be looked up or decided. If no clear suggestion can be made, put the row under category H, not A–F.
-- **Conf.:** 1–10. Below 8 means "check before changing".
+- **Conf.:** 1–10. Below 8 means "check before changing". Category D rows have no confidence: write `—`. List a D row only if you are sure of the fix; drop a doubtful one without a note.
 - **Resolved findings are deleted, not marked.** A row that is fixed leaves the file, so the audit lists only what is still open. Keep a resolution note inside the row only while part of the finding is open (`Done <date> …; left: …`), and delete the row once nothing is left.
 
 ## Categories
@@ -141,7 +143,7 @@ Class file: `| No. | Location | Current | Problem | Suggested | Conf. |`, where 
 | A | Pāli and grammar content errors: wrong form, wrong root, wrong rule, misspelt term |
 | B | Tables, paradigms and lists that disagree with each other or with themselves |
 | C | Translation and gloss problems |
-| D | English typos and grammar |
+| D | English typos, punctuation, capitals, spelling, grammar and syntax; only sure fixes that leave the meaning as it is (a change of meaning is C) |
 | E | Markdown defects that change rendering: misplaced `*`, split or misplaced bold, header rows, list numbering |
 | F | Convention drift: same thing written two ways |
 | G | Links |
