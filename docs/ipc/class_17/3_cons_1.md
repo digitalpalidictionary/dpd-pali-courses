@@ -8,7 +8,7 @@ There are thousands of such examples.
 
 e.g. pañc**a**![](../../assets/images/sandhi-double.png)**kh**andha \> pañca**kkh**andha
 
-**Kaccāyana (28, 40)**: **para dvebhāvo ṭhāne**[^31]; (29) **vagge ghosāghosānaṃ tatiyapaṭhamā.**[^32]
+**Kaccāyana (28, 40)**: **para dvebhāvo ṭhāne.**[^31]; (29, 42) **vagge ghosāghosānaṃ tatiyapaṭhamā.**[^32]
 
 **vowel![](../../assets/images/sandhi-double.png)k**
 
@@ -139,7 +139,7 @@ e.g. pañc**a**![](../../assets/images/sandhi-double.png)**kh**andha \> pañca**
 | | | | |
 | --- | --- | --- | --- |
 | na \> **a** | **p**amāda | a**pp**amāda | masc. carefulness |
-| at**i** | **p**ago | ati**pp**ago | adv. very early |
+| at**i** | **p**ago | ati**pp**ago | adv. too early (to) |
 | āy**u** | **p**amāṇa | āyu**pp**amāṇa | nt. length of life |
 
 **vowel![](../../assets/images/sandhi-double.png)ph**
@@ -149,7 +149,7 @@ e.g. pañc**a**![](../../assets/images/sandhi-double.png)**kh**andha \> pañca**
 | pat**i** | **ph**arati | paṭi**pph**arati | pr. blasts back |
 | p**a** | **ph**oṭetvā | pa**pph**oṭetvā | abs. having shaken out |
 
-after a vowel, **v** can become **bb**
+After a vowel, **v** can become **bb**.
 
 **vowel![](../../assets/images/sandhi-double.png)v**
 

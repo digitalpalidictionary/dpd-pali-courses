@@ -357,6 +357,22 @@ Last maintenance: 2026-12-27
 | 2026-12-26 | ipc_key class 17, `ariyasāvako`, `jarādhammo`, `kusalamūlaṃ` | changed: compound type and part rows added (`chaṭṭhī tappurisa`; `kammadhāraya > bahubbīhi`; `chaṭṭhī tappurisa`) | DPD types; audit row 17-16 |
 | 2026-12-26 | ipc_key class 17, `sālarājamūle` | changed: two levels, `sālarañño-` (`chaṭṭhī tappurisa`) with `sālānaṃ--`, `--rañño`; not three equal parts, not `sālarājassa` | DPD `sālarājamūla` = sālarañño + mūla; audit row 17-19 |
 | 2026-12-26 | ipc_key class 17, `lokasamudayañ'ca`, `lokanirodhañ'ca`, `lokanirodhagāminiñ'ca` | changed: a row with type for the compound inside the sandhi, its parts one level deeper; not parts level with `-ca` | DPD compound types; audit row 17-25 |
+| 2026-12-27 | ipc class 17, `8_nig_1.md`, `ṃ` before dental `th` | changed: `āyasmantaṃ theraṃ` "the venerable elder"; not `catutthasmiṃ ṭhāne`, not `catutthasmiṃ thane`. Owner: "I dont want have anything funny and spend time on explaining context" | SN41.2; a plain example that needs no context; audit row 17-34 |
+| 2026-12-27 | ipc class 17 lesson pages, second rule of a Kaccāyana citation | changed: both numbers, `(29, 42)`, `(26, 38)`, `(28, 40)`, `(15, 17)`; not one number | the citation style `(n, n)` of 2026-12-03; audit row 17-31 |
+| 2026-12-27 | ipc class 17, `13_nig_6.md`, `yaññadeva` in the `ṃ` > `d` table; Anki card `m_sandhi` 47271 | changed: `yaṃ yaṃ` + `eva`; not `yaṃ yad` + `eva` | the table must show the change from `ṃ`; audit row 17-38 |
+| 2026-12-27 | ipc class 17, `17_nig_10.md`, rule of ṃ insertion, example `ekamāsīna` | changed: "according to **Possibility #2** or **Possibility #6**"; not #2 alone | the example `ekamāsīna` shows #6; audit row 17-39 |
+| 2026-12-27 | ipc class 17, `17_nig_10.md`, gloss of `yāvañc'idha` | changed: "and as far as here"; not "and as long as" | `idha` "here" was missing; audit row 17-40 |
+| 2026-12-27 | ipc_key class 17, translation "This raft, indeed" (MN22) | changed: "was extremely helpful" without brackets; not `[was]` | implied `hoti` takes no brackets; audit row 17-42 |
+| 2026-12-27 | ipc_key class 17, translation "Not knowing [this]" (MN70) | changed: "Not knowing [this], I could myself say thus, …"; not `Not knowing thus`, not "[then] say" | `thus` covers `evaṃ` and belongs to the quoted words; audit row 17-44 |
+| 2026-12-27 | ipc_key class 17, part `-idaṃ` of `yāvañ'c'idaṃ` | changed: `nt.nom.sg`; not `nt` alone, not `nt.acc.sg` | as most `-idaṃ` rows of the IPC keys; audit row 17-47 |
+| 2026-12-27 | ipc_key class 17, translation "Having heard the Blessed One's teaching" (AN8.53) | changed: "Having heard that teaching of the Blessed One"; not "whichever teaching", not `the Blessed One's teaching` | `yaṃ` points back to the teaching; audit row 17-50 |
+| 2026-12-27 | ipc_key class 17, `manopubbaṅgamā` (DHP2) | changed: two levels, `-pubbaṅ'gamā` (`alutta dutiyā tappurisa`) with `pubbaṃ--`, `--gamā`; not three equal parts, not `-pubba(ṃ)-` | DPD `pubbaṅgama 1` = pubbaṃ + gama; audit row 17-51 |
+| 2026-12-27 | ipc_key class 17, gloss of `paṭipadan'ti` (AN4.45) | changed: "path of practice, way\"" with the closing quote mark | as the other `'ti` rows; audit row 17-54 |
+| 2026-12-27 | ipc_key class 17, subhagavane (MN49) | changed: "in the Subhaga Wood; lit. in the blessed wood", translation "in the Subhaga Wood"; not `in the blessed wood`; no "(a name)" note | DPD `subhagavana`: name of a wood; audit row 17-58 |
+| 2026-12-27 | ipc_key class 17, translation of `abyāpajjhena` (DN13) | changed: "[and] not malicious"; not `not with malevolence` | adjective, DPD `abyāpajjha 2.2`; audit row 17-63 |
+| 2026-12-27 | ipc_key class 17, `iddhimā` (SN2.26) | kept: `adj` "with psychic powers"; not `noun` "who has psychic powers". Owner: "no, keep it as adj" | it describes the sage, as `satimā`, `balavā`; audit row 17-66, refused |
+| 2026-12-27 | ipc_ex class 17, `atha ca pana` (AN10.61) | changed: one row `atha ca pana`; not three rows `atha`, `ca`, `pana` | as the key and bpc_ex class 10; audit row 17-68 |
+| 2026-12-27 | ipc_key class 17, `etad'avoca`, `idam'avoca` | changed: "he said this" in both; not `this said`, not `said that; this`, not "said this" | as the other `etad'avoca` rows of the IPC keys; audit row 17-46 |
 
 ## Class 18
 

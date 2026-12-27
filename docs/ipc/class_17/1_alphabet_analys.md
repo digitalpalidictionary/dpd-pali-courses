@@ -54,7 +54,7 @@ They are also grouped according to whether each letter is
 | **t** | **th** | **d** | **dh** | **n** |
 | **p** | **ph** | **b** | **bh** | **m** |
 
-[^30]: Please note the nasals of each group, you will need this information later on.
+[^30]: Please note the nasals of each group; you will need this information later on.
 
 In the end, we can combine the consonants into a complex table like this, which you should learn and understand.
 
@@ -69,6 +69,6 @@ In the end, we can combine the consonants into a complex table like this, which 
 
 You should know things like:
 
-1\. what is the unaspirate of the letter kh?
+1. What is the unaspirate of the letter kh?
 
-2\. what is the nasal of the cavagga (Palatals)?
+2. What is the nasal of the cavagga (Palatals)?

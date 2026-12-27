@@ -26,7 +26,7 @@ e.g. eva**ṃ v**utte \> eva**ṃ v**utte
 | ekamanta**ṃ** | | **ṭh**ito | standing to one side |
 | kāyasmi**ṃ** | | **ḍ**āho | burning in the body |
 | ya**ṃ** | | **t**aṃ | whatever that |
-| catutthasmi**ṃ** | | **ṭh**āne | in the fourth place |
+| āyasmanta**ṃ** | | **th**eraṃ | the venerable elder |
 | apāya**ṃ** | | **d**uggatiṃ | hell, a bad destination |
 | ima**ṃ** | | **dh**ammaṃ | this teaching |
 | ekamanta**ṃ** | | **n**isīdi | sat down on one side |
@@ -47,6 +47,6 @@ e.g. eva**ṃ v**utte \> eva**ṃ v**utte
 
 Why make a rule if it remains unchanged?[^42]
 
-[^41]: Before a letter, the *niggahita* (stays as) **aṃ**.
+[^41]: Before a consonant, the *niggahita* (stays as) **aṃ**.
 
 [^42]: Because **ṃ** changes in the other possibilities, the rule records that staying unchanged is also a normal option.

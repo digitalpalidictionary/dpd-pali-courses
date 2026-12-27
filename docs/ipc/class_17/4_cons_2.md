@@ -8,9 +8,9 @@ and the following **consonant** **reduplicated**.
 
 **ā**![](../../assets/images/sandhi-snowflake.png)![](../../assets/images/sandhi-double.png)**kh**āta \> **akkh**āta
 
-**Kaccāyana (28, 40)**: **para dvebhāvo ṭhāne**[^34]
+**Kaccāyana (28, 40)**: **para dvebhāvo ṭhāne.**[^34]
 
-and (26) **rassaṃ**.[^35]
+and (26, 38) **rassaṃ.**[^35]
 
 **long vowel![](../../assets/images/sandhi-snowflake.png)![](../../assets/images/sandhi-double.png)consonant**
 

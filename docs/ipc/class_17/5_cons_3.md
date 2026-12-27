@@ -6,7 +6,7 @@ can be **lengthened** or **shortened**
 
 for the sake of metre in verse.
 
-**Kaccāyana (25, 37)**: **dīghaṃ**[^36]; (26, 38) **rassaṃ**[^37]
+**Kaccāyana (25, 37)**: **dīghaṃ.**[^36]; (26, 38) **rassaṃ.**[^37]
 
 **lengthened**:
 

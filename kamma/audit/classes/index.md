@@ -43,7 +43,7 @@ Open rows per class: `grep -c '^| [0-9][0-9]-' kamma/audit/classes/class_*.md`.
 | [14](class_14.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
 | [15](class_15.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
 | [16](class_16.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [17](class_17.md) | 2026-12-26, Opus 5.6, ad468eec | 2026-12-26 |
+| [17](class_17.md) | 2026-12-26, Opus 5.6, ad468eec | 2026-12-27 |
 | [18](class_18.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
 | [19](class_19.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
 | [20](class_20.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |

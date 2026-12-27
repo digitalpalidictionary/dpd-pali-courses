@@ -328,7 +328,7 @@
 | bhikkhu | | | | |
 | bahulamanuvitakketi | | | | |
 | anuvicāreti | | | | |
-| tathā | | | | |
+| tathā tathā | | | | |
 | nati | | | | |
 | hoti | | | | |
 | cetaso | | | | |
@@ -363,9 +363,7 @@
 | evañcetaṃ | | | | |
 | bhikkhave | | | | |
 | vuccati | | | | |
-| atha | | | | |
-| ca | | | | |
-| pana | | | | |
+| atha ca pana | | | | |
 | paññāyati | | | | |
 | idappaccayā | | | | |
 | avijjāti | | | | |
