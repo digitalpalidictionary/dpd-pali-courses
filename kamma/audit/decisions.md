@@ -505,6 +505,7 @@ Last maintenance: 2026-12-27
 | 2026-12-03 | ipc class 26, `3_state.md`, `brahmañña` | changed: "brahmin state, holy life"; not "brahman state, celibacy" | DPD; ipc-audit, commit fd66a023 |
 | 2026-12-03 | ipc class 26, `3_state.md`, `*a (state of)` table | changed: `tāpasa` (austere state, ascetic) and `sorata` (mild state, politeness) removed; `āneñja` stands as an example | ipc-audit, commit fd66a023 |
 | 2026-12-27 | ipc_key class 26, MN39 sentence, `nacchādesi` | kept: one `verb` row; not `sandhi` with sub-rows. Confirms the decision of 2026-12-25 | DPD lists it as one word; word with `na` (`kamma/edits/common.md`); ipc-key-audit, commit 7ab03b9a; owner, thread 20261227_skill_maintenance |
+| 2026-12-27 | ipc_key class 26, AN7.6, `hirī ottappiyaṃ` | changed: `hirī` "conscience", `ottappiyaṃ` "shame in wrongdoing", also in the translation; not "sense of shame", "fear of wrongdoing" | owner; the general row on `ottappa` of 2026-12-27; audit row 26-61 |
 
 ## Class 27
 

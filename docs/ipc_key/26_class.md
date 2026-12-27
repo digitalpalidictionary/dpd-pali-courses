@@ -210,8 +210,8 @@
 | sīladhanaṃ | noun | nt.nom.sg | value of good behaviour; treasure of conduct | kammadhāraya |
 | sīla- (eva) | noun | nt. | ethical conduct | |
 | -dhanaṃ | noun | nt.nom.sg | wealth; value | |
-| hirī | noun | fem.nom.sg | sense of shame; conscience | |
-| ottappiyaṃ | noun | nt.nom.sg | fear of wrongdoing | |
+| hirī | noun | fem.nom.sg | conscience | |
+| ottappiyaṃ | noun | nt.nom.sg | shame in wrongdoing | |
 | dhanaṃ | noun | nt.nom.sg | wealth; value | |
 | sutadhanañ'ca | sandhi | | and the value of learning | |
 | sutadhanaṃ- | noun | nt.nom.sg | value of learning; treasure of knowledge | kammadhāraya |
@@ -225,7 +225,7 @@
 | **sattamaṃ** | adj | nt.nom.sg | seventh | satta + ma |
 | dhanaṃ | noun | nt.nom.sg | virtue; value; quality | |
 
-**Wealth of faith, wealth of ethical conduct, [the wealth of] sense of shame [and] fear of wrongdoing, wealth of learning [and] generosity, and wisdom, indeed, the seventh [kind of] wealth.**
+**Wealth of faith, wealth of ethical conduct, [the wealth of] conscience [and] shame in wrongdoing, wealth of learning [and] generosity, and wisdom, indeed, the seventh [kind of] wealth.**
 
 10. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
     ahaṃ kho pubbe ābādhiko ahosiṃ dukkhito bāḷhagilāno, bhattañ'ca me nacchādesi, na ca me āsi kāye balamattā
