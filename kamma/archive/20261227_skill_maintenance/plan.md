@@ -56,10 +56,11 @@ Related to #6. Read `spec.md` in this folder first: it has the settled answers, 
   - Refuse and remove row 21-17 (splitting `nappaṭiggaṇhāti`). Correct open rows that a settled answer changes: 08-20, 13-33, 14-13, 17-57, 17-59, 19-18, 23-12, 23-18, 23-22, 25-17, 27-10, 28-21, 28-36.
   → verify: `uv run python kamma/audit/scripts/verify_rows.py` passes on every changed class file.
 - [x] 1.9 Remove questions 4 to 12, 15, 17, 18 and 19 from `kamma/audit/classes/index.md`. The sweep of `[is]` / `[are]` (19) becomes a line under "Postponed" in `handoff.md`.
+  Changed (2026-12-27, R14): no postponed line; the places became audit rows of their classes.
   → verify: `grep -rn "index question" kamma/audit/classes` finds no row that waits for an answer.
 - [x] 1.10 Phase check: a fresh Sonnet helper lists every row that was removed or changed between `decisions_before.md` and `decisions.md`, with the reason.
   → verify: no row is missing without a reason; the list is shown to the owner.
-  Result (2026-12-27): 67 old rows changed or gone: 22 corrected, 19 replaced, 14 merged into a general row, 12 repeated a rule, 0 lost (`kamma/audit/scratch/dec14/changes.md`). The row on English fixes was restored, because the guide has it only for audits; two dead references and one unnamed exception corrected. Two more were merged by task 2.4 (`brāhmaṇa`, `vitakka` in class 20). 385 rows.
+  Result (2026-12-27): 67 old rows changed or gone: 22 corrected, 19 replaced, 14 merged into a general row, 12 repeated a rule, 0 lost (`kamma/audit/scratch/dec14/changes.md`). The row on English fixes was restored, because the guide has it only for audits; two dead references and one unnamed exception corrected. Two more were merged by task 2.4 (`brāhmaṇa`, `vitakka` in class 20); the general row on `brāhmaṇa` named only the Anki deck until the review widened it to all courses. 385 rows.
 
 ## Phase 2 — Script `kamma/edits/scripts/decisions.py` — *Fast*
 
@@ -104,10 +105,12 @@ Related to #6. Read `spec.md` in this folder first: it has the settled answers, 
   → verify: both skills name the section; `status` prints nothing after the date is written.
 - [x] 4.2 Bug `sbs_sync.py` `_is_boundary`: an indented Pāli line that starts and ends with `**` is taken for a translation. First a failing test in `tests/test_sbs_sync.py`.
   → verify: the test fails for this reason; paste the output here.
+  Output (run in the review, new tests on the scripts of e03f4a3d): `ValueError: not enough values to unpack (expected 1, got 0)`, `FAILED tests/test_sbs_sync.py::test_indented_pali_line_in_bold_is_part_of_the_sentence`.
 - [x] 4.3 Fix `_is_boundary`: only an unindented `**…**` line is a boundary.
   → verify: `uv run pytest tests/test_sbs_sync.py -v` passes; `sbs_sync.py check` on two IPC keys reports no new ORPHAN.
 - [x] 4.4 Bug `verify_roots.py`: a wrong root meaning passes when the form belongs to headwords with two roots of the same spelling (`mahantaṃ`). First a failing test in `tests/test_verify_roots.py`.
   → verify: the test fails for this reason; paste the output here.
+  Output (run in the review, new tests on the scripts of e03f4a3d): `Right contains one more item: ('CONFLICT', 'be great', '√mah 1')`, `FAILED tests/test_verify_roots.py::test_part_of_speech_chooses_between_two_headwords`.
 - [x] 4.5 Fix `verify_roots.py`: use the part-of-speech cell to choose the headword; if that is not enough, list the case in the report.
   Changed (2026-12-27): the last part is dropped. After the part of speech, 87 rows have a word that fits two roots (`assa`, `samaya`, `cariya`, …); the glosses read plausibly, and a list of them in every run would hide the real findings.
   → verify: `uv run pytest tests/test_verify_roots.py -v` passes; the run on `docs/ipc_key` lists `mahantaṃ-` in class 17.
@@ -119,13 +122,16 @@ Related to #6. Read `spec.md` in this folder first: it has the settled answers, 
 
 ## Phase 5 — Trial — *Pro*
 
-- [ ] 5.1 One real edit with `edit-all`, chosen by the owner. Best one that touches a recorded decision.
+- [x] 5.1 One real edit with `edit-all`, chosen by the owner. Best one that touches a recorded decision.
   Chosen (owner, 2026-12-27): `ottappiyaṃ` in ipc_key class 26, "shame in wrongdoing" (audit row 26-61); allowed although thread `20261222_key_syntax_underline` is open. Run in its own new Sonnet session, not inside `kamma:2-do`.
   → verify: "Decisions checked" comes first, and the owner says that the warning was useful.
-- [ ] 5.2 One real "apply one unit" with `course-audit`, chosen by the owner. Suggestion: BPC class 13 or 14, where the passive signs are restored.
-  Agreed (owner, 2026-12-27): BPC class 13; the owner may take class 17 instead. Run in its own new Sonnet session.
+  Result (2026-12-27): commit 85bee1dd, 3 lines in the key, 7 SBS rows; the owner on both trials: "all seems in order". The edit agreed with the decision, so the stop at a conflict was seen only in the dry run of 3.1.
+- [x] 5.2 One real "apply one unit" with `course-audit`, chosen by the owner. Suggestion: BPC class 13 or 14, where the passive signs are restored.
+  Chosen (owner, 2026-12-27): IPC class 17 instead of the suggested BPC class 13. Run in its own new Sonnet session.
   → verify: `uv run python kamma/edits/scripts/verify_key.py` exits 0; the class file has no applied row left.
-- [ ] 5.3 Correct in the guides what did not work.
+  Result (2026-12-27): commit 83eb0110. No open row left in class 17 (17-66 refused by the owner, 17-84 added and applied in the run); `verify_key.py` exits 0; SBS `check` 0 issues.
+- [x] 5.3 Correct in the guides what did not work.
   → verify: each problem from 5.1 and 5.2 is named here with its fix.
-- [ ] 5.4 Write the date of this round into `decisions.md`, and the request text for the study-tools thread into `improvements.md` (the open study-tools point).
+  Result: (1) row 26-15 still quoted the old gloss: corrected, and Step 8 of `guide.md` now runs `verify_rows.py`. (2) The edit recorded a decision that the general row on `ottappa` already had: removed, and the rule now says so; the general row moved from Class 2 to Many classes. (3) `decisions.py check` did not say why a note looked stale: the message and the rule now name the backticks.
+- [x] 5.4 Write the date of this round into `decisions.md`, and the request text for the study-tools thread into `improvements.md` (the open study-tools point).
   → verify: `decisions.py status` prints nothing; the request names the shared files, the local files and the undecided policies in `kamma/audit/sbs-per-audit/`.

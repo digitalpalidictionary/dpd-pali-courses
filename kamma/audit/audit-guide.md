@@ -96,7 +96,7 @@ A **clear decision** is one that is recorded in the decisions file.
 1. Run `verify_rows.py` on the unit file; delete rows that are already fixed.
 2. Compare each row with the clear decisions.
 3. Ask first the index questions that touch this unit. Each answer that changes this unit joins the sure rows, so it is applied in the same run.
-4. Do the second check (→ Sure row). Show the sure rows as one list for one answer, without those that the local guide applies without asking.
+4. Do the second check (→ Sure row). Rows of the unit that touch the same source line are read together and must not ask for different things; the one that follows a recorded decision wins, and the other is corrected or deleted. Show the sure rows as one list for one answer, without those that the local guide applies without asking.
 5. Show the rest one by one: current text, new text, reason, DPD, recommendation. Answers: yes, no, other wording, later. The same change in many places is one question.
 6. Write each answer to the decisions file at once, if it is of a kind that is recorded. "Later" leaves the row open. The one answer to the list of step 4 is not recorded (→ Apply bulk, step 6).
 7. Apply: read the local edit guide and `kamma/edits/common.md`, do the Start of session, then Steps 1 to 8, with one history file for the unit, database and other synced files included. The answers of steps 4 and 5 are the approval of Step 3. The owner's approval of a change covers the database write of the same text (`kamma/edits/common.md` → Owner gate): do not ask again; back up first and show what was written.
@@ -107,7 +107,7 @@ A **clear decision** is one that is recorded in the decisions file.
 For all units, or those the owner names.
 
 1. Collect the sure rows; leave out units that another open thread is changing.
-2. Compare each with the clear decisions, then check it again in the source and in DPD. A row that fails stays in its unit file with a lower confidence.
+2. Compare each with the clear decisions, then check it again in the source and in DPD. Rows on the same source line: as in "Apply one unit", step 4. A row that fails stays in its unit file with a lower confidence.
 3. Save one list to `kamma/audit/scratch/bulk/list_<date>.md`, by unit, with A, B and C rows marked and the database dry runs. In the chat, give the path, the counts and the A, B and C rows.
 4. The owner answers once: "all", or "all except …".
 5. Apply unit by unit, then finish each as in steps 7 and 8 of "Apply one unit".

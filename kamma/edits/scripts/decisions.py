@@ -6,7 +6,10 @@ Usage (from the root of the repo whose decisions are meant; study-tools links th
     uv run python kamma/edits/scripts/decisions.py status
 
 - find: every decision in which the word occurs. Apostrophes, hyphens, bold and case do not matter.
-- check: broken rows, two decisions on one word that do not name each other, and notes
+  A word of up to 3 letters must stand alone. If nothing is found, the ending is cut off letter by
+  letter (`ottappaṃ` finds `ottappa`), and the output names the stem that was used.
+- check: a wrong maintenance date, broken rows, two decisions on one word that do not name each other
+  (in one section by date, otherwise by date or section), and notes
   "(open audit row until applied)" whose row is gone. Exit 1 if there is a finding.
 - status: one line when a limit is reached (see LIMITS), otherwise nothing.
 """
@@ -14,6 +17,7 @@ Usage (from the root of the repo whose decisions are meant; study-tools links th
 import argparse
 import re
 import sys
+import unicodedata
 from dataclasses import dataclass
 from datetime import date
 from itertools import combinations
@@ -27,6 +31,7 @@ IMPROVEMENTS = Path("kamma/edits/improvements.md")
 HANDOFF = Path("kamma/edits/handoff.md")
 LIMITS = {"improvements": 10, "notes": 10, "decisions": 40}
 
+SHORT = 3
 MANY = "Many classes"
 VERDICTS = ("kept", "changed", "refused")
 CELL = re.compile(r"(?<!\\)\|")
@@ -57,6 +62,7 @@ class Decision:
 
 def normalise(text: str) -> str:
     """Drop what may differ between two spellings of one word; used on both sides of every comparison."""
+    text = unicodedata.normalize("NFC", text)
     return re.sub(r"['’‘\-*\\]", "", text).casefold().strip()
 
 
@@ -100,12 +106,35 @@ def parse(text: str) -> tuple[list[Decision], list[str]]:
 
 def find(rows: list[Decision], word: str) -> list[Decision]:
     wanted = normalise(word)
-    return [r for r in rows if wanted and wanted in normalise(r.text)]
+    if not wanted:
+        return []
+    pattern = re.escape(wanted)
+    if len(wanted) <= SHORT:
+        pattern = rf"\b{pattern}\b"
+    return [r for r in rows if re.search(pattern, normalise(r.text))]
+
+
+def find_stem(rows: list[Decision], word: str) -> tuple[str, list[Decision]]:
+    """Cut up to 4 letters off the end until a decision is found; at least 4 letters stay."""
+    wanted = normalise(word)
+    for n in range(1, 5):
+        stem = wanted[:-n]
+        if len(stem) <= SHORT:
+            break
+        if found := find(rows, stem):
+            return stem, found
+    return "", []
 
 
 def names(a: Decision, b: Decision) -> bool:
-    """True if row a points to row b, by its date or by its section."""
-    return b.date in a.text or b.section.casefold() in a.text.casefold()
+    """True if row a points to row b by its date, or by its section if that is another one.
+
+    In one section the section name proves nothing: nearly every place says "class 17".
+    """
+    if b.date in a.text:
+        return True
+    section = rf"\b{re.escape(b.section)}\b"
+    return a.section != b.section and bool(re.search(section, a.text, re.I))
 
 
 def double_decisions(rows: list[Decision]) -> list[str]:
@@ -146,13 +175,17 @@ def stale_notes(rows: list[Decision], classes: Path) -> list[str]:
         audit = class_rows(classes, r.section)
         if not any(w in audit for w in spans):
             out.append(
-                f"line {r.line}: note on an open audit row, but no open row has {', '.join(sorted(spans)) or 'its word'}"
+                f"line {r.line}: note on an open audit row, but no open row has {', '.join(sorted(spans)) or 'its word (put the word in backticks in the Place)'}"
             )
     return out
 
 
 def check(repo: Path) -> list[str]:
-    rows, faults = parse((repo / DECISIONS).read_text(encoding="utf-8"))
+    text = (repo / DECISIONS).read_text(encoding="utf-8")
+    rows, faults = parse(text)
+    last = MAINTENANCE.search(text)
+    if not last or not valid_date(last[1]):
+        faults.insert(0, "no valid date in the line `Last maintenance: YYYY-MM-DD`")
     return faults + double_decisions(rows) + stale_notes(rows, repo / CLASSES)
 
 
@@ -189,7 +222,8 @@ def print_found(rows: list[Decision], words: list[str]) -> None:
         pr.green_title(word)
         found = find(rows, word)
         if not found:
-            pr.white("none")
+            stem, found = find_stem(rows, word)
+            pr.white(f"none; found with the stem `{stem}`:" if found else "none")
         for r in found:
             mark = ""
             if 'Owner: "' in r.text or 'owner: "' in r.text:

@@ -45,8 +45,8 @@ Course content. Each becomes a rule or a row in `decisions.md`:
 11. **`n'eva` in the BPC keys:** `ind | neg+emph`.
 12. **Small words, all keys:** `ca`, `vā`, `pana` `conj`; `eva`, `kho`, `hi` `emph` (`hi` "because; for" is `conj`); `ce`, `sace` `cond`; `api` `emph` ("even, also, just"), `conj` ("but, if"), `interr` in a question.
 13. **`sakkā`:** `ind | adv (+inf)`.
-14. **No change:** `verb.caus` in the BPC keys; parts in round brackets in classes 14 and 15; root column in classes 16 to 22 and construction column in 23 to 29.
-15. **`[is]`, `[are]` in "this is that" sentences:** one sweep with `edit-all`, after this thread.
+14. **No change:** `verb.caus` in the BPC keys (replaced by R12: one style, `verb` with `pr.caus…`); parts in round brackets in classes 14 and 15; root column in classes 16 to 22 and construction column in 23 to 29.
+15. **`[is]`, `[are]` in "this is that" sentences:** one sweep with `edit-all`, after this thread. (Replaced by R14: audit rows written in this thread, no sweep.)
 
 The skills:
 

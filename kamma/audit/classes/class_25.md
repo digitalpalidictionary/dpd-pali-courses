@@ -60,7 +60,6 @@ Next free number: 25-58
 | 25-34 B | ipc_key/25_class.md:537, 538, 539, 542, 543, 544 | `\| bahussutaka \| noun \| masc.voc.sg \| learned scholar \| \|` / `\| bahu- \| adj \| \| much; lots of \| \|` / `\| -suta \| pp \| \| learned; heard \| \|` / `\| te- \| card \| \| three \| \|` / `\| -vijjā \| noun \| fem. \| knowledge \| \|` | Parts are given but no type (card and adj parts take no grammar) | `kammadhāraya` and `digu > bahubbīhi` (DPD) | 7 |
 | 25-35 C | ipc_key/25_class.md:568 | `\| sotthiye \| noun \| masc.acc.pl \| brahmin, learned man \| \|` | Plural | `learned brahmins; learned men` | 8 |
 | 25-36 B | ipc_key/25_class.md:569 | `\| veyagghapañcamaṃ \| adj \| masc.acc.sg \| having a tiger as the fifth \| bahubbīhi \|` | DPD: `kammadhāraya > bahubbīhi`, the form used elsewhere | `kammadhāraya > bahubbīhi` | 8 |
-| 25-37 D | ipc_key/25_class.md:575,584 | `Brahman` / `**The Brahman wanders untroubled.**` | "brahmin" at 536 and in class 24 | `brahmin`; `**The brahmin wanders untroubled.**` | — |
 | 25-44 F | ipc_key/25_class.md:434 | `\| -dvārāni \| noun \| nt.nom.pl \|` | The last part has another gender than the whole word (Many classes 2026-12-26: dictionary form, no grammar) | `\| -dvāra \| noun \| \|` | 8 |
 | 25-51 C | ipc_key/25_class.md:575, 584 | `\| brāhmaṇo \| noun \| masc.nom.sg \| Brahman \| \|` / `**The Brahman wanders untroubled.**` | "brahmin", not "Brahman" (Many classes, 2026-12-27) | `brahmin` in both lines | 9 |
 
