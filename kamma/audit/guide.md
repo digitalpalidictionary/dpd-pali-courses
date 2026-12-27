@@ -4,7 +4,7 @@ Read `kamma/audit/audit-guide.md` first; this file adds what is specific to this
 
 ## Start of a run
 
-Ask which mode (audit one unit, audit all, apply one unit, apply bulk) and which class, unless the request says so.
+Ask which mode (audit one unit, audit all, apply one unit, apply bulk) and which class, unless the request says so. Run `uv run python kamma/edits/scripts/decisions.py status`; if it prints a line, tell the owner (`kamma/edits/common.md` → Maintenance) and go on.
 
 ## Units and files
 
@@ -20,12 +20,12 @@ A unit is a class.
 - Unit file: `kamma/audit/classes/class_NN.md`. Class files are updated in place and never archived.
 - Index: `kamma/audit/classes/index.md`.
 - Decisions file: `kamma/audit/decisions.md`. Print what concerns class 17: `awk -v n=17 '/^## /{p=($2=="Many"||$3==n)} p' kamma/audit/decisions.md`
-- Improvements: `kamma/audit/improvements.md`.
+- Improvements: `kamma/edits/improvements.md`, one file for both skills.
 - State of a run: `kamma/audit/scratch/STATE.md`.
 
 ## Course checks
 
-- Edit guide: `kamma/edits/guide.md` (apply modes). Its rules on what to record are in → Rules, Record of decisions.
+- Edit guide: `kamma/edits/guide.md` (apply modes). What to record as a decision: `kamma/edits/common.md` → Rules, Record of decisions.
 - Keys and exercises: `uv run python kamma/edits/scripts/verify_key.py` (must exit 0).
 - SBS: `uv run python kamma/edits/scripts/sbs_sync.py check <key file> --since <pre-apply rev>`, and the steps of `kamma/edits/common.md`.
 - Lesson pages: the grammar TSVs in `../dpd-db/shared_data/pali_class/grammar/` (`kamma/edits/guide.md` → Grammar TSV sync).
@@ -41,6 +41,6 @@ The owner does not review English fixes (category D: punctuation, capitals, Brit
 
 ## Sure E, F and G rows need no approval (owner rule)
 
-Markdown (E), one form in all places (F) and links (G): a sure row (`kamma/audit/audit-guide.md` → Sure row) that passes the second check is applied without asking, with its SBS and grammar TSV rows (back up first). Before the commit, list these rows for the owner in a file and give its path. The owner accepts that a few may be wrong and looks for them in the git diff.
+Markdown (E), one form in all places (F) and links (G): a sure row (`kamma/audit/audit-guide.md` → Sure row) that passes the second check is applied without asking, with its SBS and grammar TSV rows (back up first). Before the commit, list these rows for the owner in `kamma/audit/scratch/bulk/list_<date>.md` and give the path. The owner accepts that a few may be wrong and looks for them in the git diff.
 
-- Sure rows of A, B, C and H: one list, one answer, as in `audit-guide.md` → Apply bulk.
+- Sure rows of A, B, C, H and I: one list, one answer, as in `audit-guide.md` → Apply bulk.

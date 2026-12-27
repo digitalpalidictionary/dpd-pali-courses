@@ -27,12 +27,12 @@ This guide and `kamma/audit/scripts/` are shared by several projects. They live 
 
    Add the project's own checks where they exist (see Scripts → Project-specific checks).
 2. **Line-by-line read, one slice at a time.** A slice is one or two files, about 500–1 000 lines. Print the files with line numbers and blank lines dropped (`grep -n "" file | grep -v "^[0-9]*:$"`).
-   - **Check every suspicious Pāli form, grammar tag, root, compound type or gloss in DPD before writing it down.** Do not rely on memory. Run `uv run python kamma/edits/scripts/dpd_lookup.py <lemma> …` (read-only; needs a local `dpd.db`, path from `$DPD_DB`, default `/Users/deva/Documents/dpd-db/dpd.db`). It prints pos, grammar, root, compound type, construction and meaning per headword. Drop the finding if DPD agrees with the text; lower the confidence or put `DPD lookup` in `Suggested` if DPD is silent or ambiguous. **DPD example (owner rule):** see `kamma/edits/common.md` → Rules. Check with `uv run python kamma/edits/scripts/dpd_lookup.py <word> --sentence "<text sentence>"`: matching headwords are prefixed `EXAMPLE`. Root meanings (`root_meaning`) come from `dpd_lookup.py --root <root>`; a root gloss in the course must equal it (`kamma/edits/common.md` → Rules, Root meanings). Inflection for each entry is in `dpd_headword` table in clumn `inflections` and `inflections_html`.
+   - **Check every suspicious Pāli form, grammar tag, root, compound type or gloss in DPD before writing it down.** Do not rely on memory. Run `uv run python kamma/edits/scripts/dpd_lookup.py <lemma> …` (read-only; needs a local `dpd.db`, path from `$DPD_DB`, default `/Users/deva/Documents/dpd-db/dpd.db`). It prints pos, grammar, root, compound type, construction and meaning per headword. Drop the finding if DPD agrees with the text; lower the confidence or put `DPD lookup` in `Suggested` if DPD is silent or ambiguous. **DPD example (owner rule):** see `kamma/edits/common.md` → Rules. Check with `uv run python kamma/edits/scripts/dpd_lookup.py <word> --sentence "<text sentence>"`: matching headwords are prefixed `EXAMPLE`. Root meanings (`root_meaning`) come from `dpd_lookup.py --root <root>`; a root gloss in the course must equal it (`kamma/edits/common.md` → Rules, Root meanings). The inflected forms of each entry are in the table `dpd_headwords`, column `inflections` and `inflections_html`.
 3. **Save after every slice.** Write that slice's findings to its own file in `kamma/audit/scratch/` before reading the next slice.
 4. **Verify the excerpts by script** once all slices are in: `uv run python kamma/audit/scripts/verify_rows.py <source root> kamma/audit/scratch/<slice files>`. Every backtick excerpt in `Current` must be found in the cited file within 2 lines of the cited line. Fix the rows that fail.
 5. **Merge by script** into the final file: `uv run python kamma/audit/scripts/merge_audit.py kamma/audit/scratch/merge.toml`. It groups by category, keeps slice order and computes the summary table. Do not merge by hand. Then run step 4 once more on the final file.
-   - One file per class: `merge_audit.py` does not build this layout. Keep one slice file per class and merge with a small script in `scratch/`. Merge only once: after the owner has applied rows, a new merge would bring them back and change the numbers.
-6. **Delete `scratch/`** only after the final file is generated and checked by you.
+   - One file per class: `merge_audit.py` does not build this layout. If a class has no file yet, keep one slice file per class and merge with a small script in `scratch/`; if it has one, edit it directly (→ Modes). Merge only once: after the owner has applied rows, a new merge would bring them back and change the numbers.
+6. **Clean up `scratch/`** after the final file is generated and checked by you: delete only the slice and job files of this run, never `STATE.md`, a backup, or a file of another run.
 
 ## Limits and safety (learned the hard way)
 
@@ -62,8 +62,8 @@ Limits:
 
 - **Effort: medium for every subagent, no matter what the session runs on.** Use only the agent types `audit-reader` (Opus) and `audit-checker` (Sonnet), and also pass `effort: medium` in every call. Never use `fork`: it ignores the setting and runs at the session's effort. Never leave the effort out. If medium cannot be set, start no subagent and tell the owner.
 - At one time: at most 2 Opus and 5 Sonnet subagents. Only the lead starts subagents. At a limit warning, start no new one.
-- Every job is complete in itself: files, exact question, form of the answer. No subagent edits the source, the unit file, the decisions or the index. A Sonnet subagent returns text and the lead saves it. An Opus subagent saves after each file it has read to `kamma/audit/scratch/<unit>.md` and returns a short report; the lead checks that the file is there.
-- A subagent's result is a hint. In "Audit one unit" the lead looks at the source before it becomes a row. In "Audit all" the lead checks every A, B, C and D row (nobody checks D rows after the lead) and a sample of the others, compares all rows with the decisions, and only then updates the unit file.
+- Every job is complete in itself: files, exact question, form of the answer. No subagent edits the source, the unit file, the decisions or the index. A Sonnet subagent writes its results (in "Apply bulk" its verdicts, with the exact new lines) to a file in `kamma/audit/scratch/` that the job names, and returns only counts and problems. An Opus subagent gets a part of the unit per job: first the lesson pages, then key and exercise. It creates `kamma/audit/scratch/<unit>.md` before it reads, saves after each file, and returns a short report; the lead checks that the file is there and grows.
+- A subagent's result is a hint. In "Audit one unit" the lead looks at the source before it becomes a row. In "Audit all" the lead checks every A, B, C and D row (nobody checks D rows after the lead) and a sample of the others; for each A, B and C row it runs `dpd_lookup.py <word> --sentence "<sentence>"` itself, because DPD may quote the sentence. It compares all rows with the decisions, and only then updates the unit file.
 
 ## Modes
 
@@ -82,13 +82,13 @@ A **clear decision** is one that is recorded in the decisions file.
 
 ### Audit all
 
-**Reminder first (owner rule).** Before step 1, read `kamma/audit/improvements.md`. If it has open points, tell the owner each of them in one line, say which ones should be done before this run, and ask: do one first, or go on? Start no script and no subagent before the answer.
+**Reminder first (owner rule).** Before step 1, read `kamma/edits/improvements.md`. If it has open points, tell the owner each of them in one line, say which ones should be done before this run, and ask: do one first, or go on? Start no script and no subagent before the answer.
 
 1. Run the mechanical checks once for all folders.
-2. Take the units in order of their last audit, oldest first. For each, have the Sonnet jobs done first, then give the unit to an Opus subagent. While two units are read, the Sonnet jobs for the next ones can run.
+2. Take the units in order of their last audit, oldest first; with the same date, in the order of the units. For each, have the Sonnet jobs done first, then give the unit to an Opus subagent. While two units are read, the Sonnet jobs for the next ones can run.
 3. Check the rows as in Models, then finish the unit with steps 4 to 6 of "Audit one unit".
 4. After the first unit, stop. Tell the owner how many subagents ran, with model and effort, and ask them to look at their usage. Go on only after a yes.
-5. The index line shows that a unit is done; `STATE.md` in `scratch/` shows which are under way. The next session goes on with the next oldest, and first uses any finished scratch file.
+5. The index line shows that a unit is done; `STATE.md` in `scratch/` shows which are under way. The next session goes on with the next oldest, and first uses any finished scratch file. A scratch file older than the last audit of its unit in the index is out of date: ignore it, also in "Audit one unit".
 6. At the end, list in the index the new questions that concern many units.
 
 ### Apply one unit
@@ -96,11 +96,11 @@ A **clear decision** is one that is recorded in the decisions file.
 1. Run `verify_rows.py` on the unit file; delete rows that are already fixed.
 2. Compare each row with the clear decisions.
 3. Ask first the index questions that touch this unit. Each answer that changes this unit joins the sure rows, so it is applied in the same run.
-4. Show the sure rows as one list for one answer.
+4. Do the second check (→ Sure row). Show the sure rows as one list for one answer, without those that the local guide applies without asking.
 5. Show the rest one by one: current text, new text, reason, DPD, recommendation. Answers: yes, no, other wording, later. The same change in many places is one question.
 6. Write each answer to the decisions file at once, if it is of a kind that is recorded. "Later" leaves the row open. The one answer to the list of step 4 is not recorded (→ Apply bulk, step 6).
-7. Apply with Steps 3 to 8 of the edit guide, database and other synced files included. The owner's approval of a change covers the database write of the same text (edit guide → Owner gate): do not ask again; back up first and show what was written.
-8. Delete applied and refused rows; write the date in the index; draft the commit message.
+7. Apply: read the local edit guide and `kamma/edits/common.md`, do the Start of session, then Steps 1 to 8, with one history file for the unit, database and other synced files included. The answers of steps 4 and 5 are the approval of Step 3. The owner's approval of a change covers the database write of the same text (`kamma/edits/common.md` → Owner gate): do not ask again; back up first and show what was written.
+8. Delete applied and refused rows. Check the other open rows on the same sentences: correct a row whose current text has changed. Take the note "(open audit row until applied)" out of the decisions that are now applied; `uv run python kamma/edits/scripts/decisions.py check` must exit 0. Write the date in the index; draft the commit message.
 
 ### Apply bulk
 
@@ -108,20 +108,20 @@ For all units, or those the owner names.
 
 1. Collect the sure rows; leave out units that another open thread is changing.
 2. Compare each with the clear decisions, then check it again in the source and in DPD. A row that fails stays in its unit file with a lower confidence.
-3. Save one list to a file, by unit, with A, B and C rows marked and the database dry runs. In the chat, give the path, the counts and the A, B and C rows.
+3. Save one list to `kamma/audit/scratch/bulk/list_<date>.md`, by unit, with A, B and C rows marked and the database dry runs. In the chat, give the path, the counts and the A, B and C rows.
 4. The owner answers once: "all", or "all except …".
 5. Apply unit by unit, then finish each as in steps 7 and 8 of "Apply one unit".
 6. **Nothing from the list goes to the decisions file (owner rule).** One answer for a whole list is trust, not a decision: the owner has not read the rows one by one, and looks for mistakes in the git diff. So a later audit may question any of these places again. Recorded are only a row that the owner names in the answer (refused, or with other wording) and a general principle discussed with the owner, which is one point even if it changes many places.
 
 ### Sure row
 
-A row is sure when its confidence is 8, 9 or 10, and still so after the second check; it has one exact new text, with no "or", "verify" or "owner decision"; nothing in it goes against a clear decision; and no content of the source is lost.
+A row is sure when its confidence is 8, 9 or 10, and still so after the second check, which looks at the source, DPD and the decisions again and also opens every place the row cites as a precedent ("same treatment as class N"); it has one exact new text, with no "or", "verify" or "owner decision"; nothing in it goes against a clear decision; and no content of the source is lost.
 
 A D row (English) has no confidence: it is sure, or it is deleted (→ English rows). This also holds for the second check, and for older D rows with a number. Whether the owner is asked about D rows, or about sure rows of other categories, stands in the local guide.
 
 ## Improvements
 
-`kamma/audit/improvements.md` lists improvements to this skill that are not for now: one line each with date, repo, what, where. Name the open points at the start of a run and add new ones at the end. A point is worked on only when the owner says so, and its line is removed when it is done or dropped. A problem in the edit steps or edit scripts goes to `kamma/edits/improvements.md` instead. A run is never stopped to do an improvement.
+`kamma/edits/improvements.md` lists improvements to this skill that are not for now: one line each with date, repo, what, where. Before "Audit all", name the open points one by one (→ Audit all, Reminder first); in the other modes give only their number. Add new ones at the end of a run. A point is worked on only when the owner says so, and its line is removed when it is done or dropped. The file also holds the points of the edit skill. A run is never stopped to do an improvement.
 
 ## Row format
 
@@ -192,9 +192,6 @@ Format:
 ## Recurring owner decisions (do not decide these in the audit)
 
 - Raw HTML used for layout (a line-break tag in a table cell, `{: .align-right }`) against the project's plain-Markdown rule: settled for the six English course folders — a stacked cell uses ` / `, an attribution starts with `— ` (`kamma/tech.md` → Clean markup conventions) — and still open in sources that have not been converted.
-- `Pāli` or `Pāḷi` in running text.
-- Kaccāyana citation style.
-- UK or US spelling.
 
 ## Scripts
 

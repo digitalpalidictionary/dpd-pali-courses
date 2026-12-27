@@ -516,7 +516,7 @@ def parse_key(text: str) -> list[Sentence]:
             bare = re.match(r"^\d+\\?\.\s+([^\[].*)$", lines[j]) if j >= 0 else None
             if bare:
                 block.insert(0, bare.group(1).strip())
-            follows_tr = j >= 0 and re.match(r"^\*\*[^*].*\*\*\s*$", lines[j].strip())
+            follows_tr = j >= 0 and re.match(r"^\*\*[^*].*\*\*\s*$", lines[j])
             if not block and cur is not None and cur.translation and follows_tr:
                 more = (
                     True  # a split sentence: this table and its bold line continue cur
@@ -553,11 +553,12 @@ def parse_key(text: str) -> list[Sentence]:
 
 
 def _is_boundary(line: str) -> bool:
+    """A bold translation line is not indented; an indented bold line is Pāli."""
     s = line.strip()
     return (
         s.startswith(("|", "#", "---"))
         or bool(re.match(r"^\d+\\?\.\s", s))
-        or bool(re.match(r"^\*\*.*\*\*$", s))
+        or bool(re.match(r"^\*\*.*\*\*\s*$", line))
     )
 
 

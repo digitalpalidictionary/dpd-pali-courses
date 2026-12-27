@@ -4,7 +4,7 @@ Audit of 2026-12-25. This is a list only: nothing in `docs/` was changed. Paths 
 
 Approve by number, e.g. "apply 07-01 to 07-10, not 07-04". Below confidence 8: check first. A row that is applied leaves the file. Points that concern many classes stand in `kamma/audit/classes/index.md`.
 
-Next free number: 07-38
+Next free number: 07-39
 
 ## Key (and the same sentence in the exercise)
 
@@ -36,3 +36,4 @@ Next free number: 07-38
 | No. | Location | Current | Problem | Suggested | Conf. |
 | --- | --- | --- | --- | --- | --- |
 | 07-34 F | bpc_ex/7_class.md:203, 255, 257, 442, 461 | `\| nt. \|` | A gender tag with a full stop (Many classes 2026-12-25: "no fullstop"). Some of these are prompts for whole words, not stem parts | `\| nt \|` | 7 |
+| 07-38 F | bpc_key/7_class.md:43, 52; bpc_ex/7_class.md:40, 49 | `kūṭāgāra` / `kūṭāgāra` / `kūṭāgāra` / `kūṭāgāra` | A compound marks the sandhi between its parts with an apostrophe (`kamma/edits/guide.md`, Apostrophe inside a compound) | `kūṭāgāra` > `kūṭ'āgāra`. In the sentence and in the word rows; bold and the other cells stay; the split rows below stay; SBS text follows the key | 9 |

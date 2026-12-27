@@ -9,6 +9,7 @@ Exit 0 when every mention equals the DB; exit 1 otherwise. The rule is in kamma/
 Which dpd_roots row a mention means (a root can have several rows, e.g. √har 1 … √har 4), in this order:
     UNIQUE / SAME-MEANING  the root has one row, or all rows have the same meaning
     BY-WORD     a table row or key line names Pāli words; the DPD headwords of these words give one root_key
+                (in a key row only the headwords with the row's part of speech count, if there are any)
     EXACT-GLOSS the text's gloss equals one row's meaning
     BY-GROUP    the text gives the root group and sign (`√har 1 a`) and one row has them
     BY-GLOSS    one row's meaning shares the most words with the text's gloss
@@ -40,6 +41,7 @@ from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 
+from kamma.edits.scripts.dpd_check import headword_key_pos
 from tools.printer import printer as pr
 
 DB = os.environ.get("DPD_DB", "/Users/deva/Documents/dpd-db/dpd.db")
@@ -66,6 +68,9 @@ HEADER = [
 ]
 
 
+ROW_POS = {"noun", "adj", "verb", "pron", "ind", "pp", "prp", "ptp", "card", "ordin"}
+
+
 @dataclass
 class Mention:
     file: str
@@ -78,6 +83,7 @@ class Mention:
     words: list[str]
     generic: bool
     paren: bool = False  # cell gloss was written in brackets: `(to hide)`
+    pos: str = ""  # part of speech of a key row, "" elsewhere
 
 
 Root = tuple[str, int, str, str]  # root, group, sign, root_meaning
@@ -108,16 +114,16 @@ def load_roots(con: sqlite3.Connection) -> dict[str, list[Root]]:
 
 
 class WordRoots:
-    """root_key set of the DPD headwords of a form, cached."""
+    """root_key set of the DPD headwords of a form, cached; a part of speech narrows it if any headword has it."""
 
     def __init__(self, con: sqlite3.Connection) -> None:
         self.con = con
-        self.cache: dict[str, set[str]] = {}
+        self.cache: dict[str, set[tuple[str, str]]] = {}
 
-    def get(self, word: str) -> set[str]:
+    def get(self, word: str, pos: str = "") -> set[str]:
         word = word.lower()
         if word not in self.cache:
-            found: set[str] = set()
+            found: set[tuple[str, str]] = set()
             row = self.con.execute(
                 "select headwords from lookup where lookup_key = ?", (word,)
             ).fetchone()
@@ -125,14 +131,15 @@ class WordRoots:
                 ids = json.loads(row[0])
                 marks = ",".join("?" * len(ids))
                 found = {
-                    r[0]
+                    (r[0], headword_key_pos(r[1]))
                     for r in self.con.execute(
-                        f"select root_key from dpd_headwords where id in ({marks}) and root_key != ''",
+                        f"select root_key, pos from dpd_headwords where id in ({marks}) and root_key != ''",
                         ids,
                     )
                 }
             self.cache[word] = found
-        return self.cache[word]
+        found = self.cache[word]
+        return {r for r, p in found if p == pos} or {r for r, _ in found}
 
 
 def pali_words(text: str) -> list[str]:
@@ -150,6 +157,12 @@ def form_words(cell: str) -> list[str]:
                 if len(w) > 2 and w not in forms:
                     forms.append(w)
     return forms
+
+
+def row_pos(cells: list[str]) -> str:
+    """The part of speech in the second cell of a key row (`pp (as adj)` gives `pp`), "" if there is none."""
+    first = re.match(r"[a-z]+", cells[1]) if len(cells) > 1 else None
+    return first[0] if first and first[0] in ROW_POS else ""
 
 
 def find_mentions(path: Path, rel: str, roots: dict[str, list[Root]]) -> list[Mention]:
@@ -204,7 +217,9 @@ def find_mentions(path: Path, rel: str, roots: dict[str, list[Root]]) -> list[Me
         if is_table:
             first = form_words(cells[0]) if cells else []
             spans = [(c, first if i else []) for i, c in enumerate(cells)]
+            pos = row_pos(cells)
         else:
+            pos = ""
             spans = [(line, [w for w in pali_words(re.sub(r"\(.*?\)", "", line))][:12])]
         for text, words in spans:
             text = clean_keep_group(text)
@@ -235,6 +250,7 @@ def find_mentions(path: Path, rel: str, roots: dict[str, list[Root]]) -> list[Me
                         gloss,
                         words,
                         folder in LESSON_FOLDERS and not is_table,
+                        pos=pos,
                     )
                 )
     return found
@@ -260,7 +276,7 @@ def pick(
     if mention.words and not mention.generic:
         keys: set[str] = set()
         for word in mention.words:
-            keys |= word_roots.get(word)
+            keys |= word_roots.get(word, mention.pos)
         by_word = [r for r in rows if r[0] in keys]
         if len(by_word) == 1:
             if conflicting(by_word[0], rows, mention, gloss):

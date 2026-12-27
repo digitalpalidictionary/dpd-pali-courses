@@ -1,6 +1,6 @@
 # Edit skill: shared rules
 
-Shared by the `edit-all` skill in two repos: dpd-pali-courses (courses) and study-tools (pali-class). These live in dpd-pali-courses and are symlinked into study-tools (edit them here): `kamma/edits/common.md` (this file), `learnings.md`, `improvements.md` and the whole `kamma/edits/scripts/` folder. Local to each repo: `kamma/edits/guide.md` (scope, places, commands; it says "Read `common.md` first"), `handoff.md`, `history/`, `backups/` and the `edit-all` skill.
+Shared by the `edit-all` skill in two repos: dpd-pali-courses (courses) and study-tools (pali-class). These live in dpd-pali-courses and are symlinked into study-tools (edit them here): `kamma/edits/common.md` (this file), `improvements.md` and the whole `kamma/edits/scripts/` folder. Local to each repo: `kamma/edits/guide.md` (scope, places, commands; it says "Read `common.md` first"), `handoff.md`, `history/`, `backups/` and the `edit-all` skill.
 
 **Sibling-skill note.** The skill exists in two repos. When you improve either skill (its local `guide.md` too, not only this file), consider whether the sibling needs the same change, and log it in `kamma/edits/improvements.md`.
 
@@ -10,8 +10,8 @@ One edit = one owner request. It may touch several sentences. Never write DPD he
 
 Edits come in large numbers. Never read past edits; read only the files named in item 1.
 
-1. Read `kamma/edits/guide.md`, `kamma/edits/common.md` (this file), `kamma/edits/handoff.md`, `kamma/edits/learnings.md` and `kamma/edits/improvements.md`. Nothing else. Never read `kamma/edits/history/`: it is a write-only log.
-2. **Warn first.** Start your first reply with a short warning, one line each, naming: the open request in `handoff.md` if there is one (the first non-title line is not "Nothing open."), the lines under "Postponed" and "Noticed in docs/", and the open points in `improvements.md`. If the open request or a postponed one was partly applied (files or SBS already written), say so.
+1. Read `kamma/edits/guide.md`, `kamma/edits/common.md` (this file), `kamma/edits/handoff.md` and `kamma/edits/improvements.md`. Nothing else. Never read `kamma/edits/history/`: it is a write-only log.
+2. **Warn first.** Start your first reply with a short warning, one line each: the open request in `handoff.md` if there is one (the first non-title line is not "Nothing open."), named in full; every line under "Postponed", named in full; the number of lines under "Noticed in docs/" and of open points in `improvements.md`, not the lines themselves. Add the line that `uv run python kamma/edits/scripts/decisions.py status` prints, if it prints one (→ Maintenance). If the open request or a postponed one was partly applied (files or SBS already written), say so.
 3. **The owner decides.** If there is an open request, ask the owner: resume, postpone or drop. Resume only when the owner says so.
    - Postpone: move it to `handoff.md` → "Postponed" as one line (date, request, step reached, approval, pre-apply rev, backup if any), reset the top block to "Nothing open." and start the new request at Step 1.
    - Drop: remove only the open request: reset the top block to "Nothing open." (the rest of `handoff.md` stays as it is) and start the new request at Step 1.
@@ -49,6 +49,8 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 - other compound (catutthī tappurisa): `sabbapāṇabhūtahit'ānukampī` → first part `sabbapāṇabhūtānaṃ-` (`masc.dat.pl`), not `sabbapāṇabhūta-`.
 - sandhi: `visuddham'attānaṃ` → `visuddhaṃ-` (`masc.acc.sg`) / `-attānaṃ` (`masc.acc.sg`), not `visuddha-`.
 
+**Words with `na` (owner rule).** A word made of the negative `na` and another word (`averena`, `adinnaṃ`, `anatīto`, `nacchādesi`, `nappaṭiggaṇhāti`) is treated as one word: one row with the meaning of the whole word, no `na-` part row and no compound type. The same holds inside a longer compound: `appiya-` is one part, without `na--` / `--piya-` below it. DPD rarely has the second part without `na`, and the split trains nothing. Where the table has a construction column, that column keeps `na + …`. A sandhi with an apostrophe (`n'atthi`, `n'eso`) is split as usual: `na-` / `-atthi`. Classes that teach compounds may be an exception; the local `guide.md` names them.
+
 **Supplied words in square brackets (owner rule).** In an English translation, words added for the English that are not in the Pāḷi go in square brackets (`[he speaks words that are] reasoned`), in every key of every course (`bpc_key`, `ipc_key`). Round brackets are only for notes and alternatives (`(lit.)`, `(thus said …)`). The copula of a "this is that" sentence (implied `hoti`) takes no brackets.
 
 **Grammar abbreviations (owner rule).** Grammar labels (gender, case, POS, verb forms) use the abbreviations of `docs/generated/abbreviations.md` (`masc`, `fem`, `nt`, `instr`, …) from dpd-pali-courses (courses).
@@ -65,7 +67,7 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 - **Spelling.** Write the root exactly as `dpd_roots` spells it (`√dhū`, not `√dhu`).
 - **Literal and figurative sense.** When the word is in DPD under that root, use DPD's root meaning even if the word's sense differs from it (`√kas` drag, draw for `kasī` farming). Tell the owner only when the word is not in DPD, or when DPD's root for the word looks wrong (a DPD change is only a suggestion, see top of this file).
 
-**Reference labels (owner rule).** References to SNP, UD, TH, THI and ITI use the running number of the text (`SNP7`, `UD45`, `TH206`), never vagga.sutta (`UD5.10`). The link target keeps its own form (`#ud5.5`).
+**Reference labels (owner rule).** References to SNP, UD, TH, THI, DHP and ITI use the running number of the text (`SNP7`, `UD45`, `TH206`), never vagga.sutta (`UD5.10`). DN and MN labels give the sutta number only (`DN22`, never `DN22.18`). The link target keeps its own form (`#ud5.5`).
 
 **AN3 sutta link shift (owner rule).** `s.dhamma.gift` follows SuttaCentral numbering, which is one lower than DPD/CST from AN3.48 onward. For AN3 links:
 - `AN3.1`–`AN3.47`: use the same number.
@@ -75,9 +77,23 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 - Never compute this number from the last part of `cst_code` (local vagga numbering); use `dpd_code` or `cst_paranum`.
 - Verify with `uv run python scripts/check_sutta_links.py`.
 
+**Record of decisions (owner rule).** `kamma/audit/decisions.md` holds the owner's decisions on the texts of the repo. Audits and edits read it, so a later run does not ask again or go against it. A repo without this file skips every step that names it or runs `decisions.py find` or `decisions.py check`; `decisions.py status` works there too.
+- Sections: see the local `guide.md`. Columns: `Date | Place | Decision | Why / source`.
+  - Place: file, item and word. Never a line number.
+  - Decision: starts with `kept`, `changed` or `refused`, then the exact form that stands and the form that was refused. The owner's own words in quotes where they exist.
+  - Why / source: the reason, or `not recorded`; then the audit row, history file or commit.
+- Record a choice that a later audit could question (spelling, tag, gloss, root, compound type, translation, layout), and every refusal. Not typos, links or footnote numbers. A decision that is already a rule in `common.md`, `guide.md` or `AGENTS.md` is not repeated.
+- Only clear decisions go in: it stands in a history file, or the owner reworded the audit row, or the owner removed the row and the text is unchanged. Leave out anything else.
+- **What counts as a decision (owner rule):**
+  - Recorded: a point discussed with the owner one by one; a change the owner asked for with the edit skill; a general principle discussed with the owner (e.g. how to mark `ger` and `abs`). A principle is one point, even if it changes many places: it goes to the section for many units.
+  - Not recorded: a row approved in bulk (one answer for a whole list) or applied without asking, because the owner has not read it. Only a row that the owner names in the answer (refused, or with other wording) is. Owner: "none of that should go to the decisions because I didn't read them, I just trust you".
+- **Before a row is recorded,** run `uv run python kamma/edits/scripts/decisions.py find <word>`. The new row replaces the old one, or both rows name the exception. Afterwards `decisions.py check` must exit 0.
+- **A change of notation in many places** (a tag, a root sign, a label) is first compared with DPD and the lesson pages, and shown to the owner as its own question, never as one row in a list. A wrong passive sign got into 15 root cells through one row in an approved list.
+- Never invent a reason, a date or the owner's words.
+
 ## Owner gate
 
-One approval per edit: the proposal table (Step 3) covers both the file changes and the SBS commands. Wait for explicit approval before touching the files or the DB.
+One approval per edit: the proposal table (Step 3) covers both the file changes and the SBS commands. Wait for explicit approval before touching the files or the DB. Exception: audit rows that the local audit guide applies without asking; their approval covers the database too, after a backup.
 
 Approval of a change covers the database (SBS, grammar TSV) write of the same text, also where the question showed only the text: do not ask again after the dry run; back up first and show what was written.
 
@@ -98,13 +114,18 @@ A question the owner keeps for Pro without stopping the current work goes to `ha
 Each local `guide.md` fills in the commands.
 
 1. **Request.** Restate the owner's change in one line; list every affected sentence (file, item, source). Create the history file (see Record).
-2. **Locate.** For each sentence find the table row, the Pāli line, the translation line, and the SBS rows: `uv run python kamma/edits/scripts/sbs_sync.py find "<text>" --group <group>` / `show <id> --group <group>`. Run `uv run python kamma/edits/scripts/dpd_lookup.py <word> --sentence "<text sentence>"` for every word whose reading changes. Draft the exact `set` / `replace` / `move` / `clear` commands for the SBS rows and run them as a dry run (no `--apply`: reads only).
-3. **Proposal (owner gate).** One table: place | current → exact new text | reason, with the file rows first and then the SBS commands with their dry-run output. Include the translation line whenever a reading changes. Wait for approval.
+2. **Locate.** If the word is not in the place the owner named, stop: say so, name the nearest places, and ask which one is meant. For each sentence find the table row, the Pāli line, the translation line, and the SBS rows: `uv run python kamma/edits/scripts/sbs_sync.py find "<text>" --group <group>` / `show <id> --group <group>`. Run `uv run python kamma/edits/scripts/dpd_lookup.py <word> --sentence "<text sentence>"` for every word whose reading changes. Run `uv run python kamma/edits/scripts/decisions.py find <word> …` for every word the edit touches (the old and the new form, and the English word if a translation changes). Draft the exact `set` / `replace` / `move` / `clear` commands for the SBS rows and run them as a dry run (no `--apply`: reads only).
+3. **Proposal (owner gate).** Start with "Decisions checked": "none", or each decision on these words with date, place and text. If a decision or a rule of the guides goes against the edit, stop here: show it, give a recommendation, and ask the owner to choose. Change no text, database or decision before the answer.
+   1. Reconsider the edit: the decision stands.
+   2. Change the decision everywhere: list the other places that must change too.
+   3. An exception for this place only: both rows then name each other.
+
+   Otherwise go on with one table: place | current → exact new text | reason, with the file rows first and then the SBS commands with their dry-run output. Include the translation line whenever a reading changes. Wait for approval.
 4. **Apply to the files.** Exactly the approved text. Record the pre-apply revision (`git rev-parse HEAD`) in the history file and in the handoff.
 5. **Verify files.** Run the local verification command (see `guide.md`); `git diff` shows only the approved lines.
-6. **Apply SBS.** Back up the full touched rows as JSON (`show` is a lossy summary, not a backup): `test -e kamma/edits/backups/sbs_backup_edit_<id>.json && echo "BACKUP EXISTS" || sqlite3 -json /Users/deva/Documents/dpd-db/dpd.db "select * from sbs where id in (<id>, …)" > kamma/edits/backups/sbs_backup_edit_<id>.json` (use `$DPD_DB` instead of the path if it is set; the `test -e` guard never overwrites an existing backup: if the file exists, stop and ask). Include the target id of every `move`; if a target has no sbs row yet, note that in the history file (`move` creates it, and the backup cannot hold a row that did not exist). Run the approved commands with `--apply`. Then re-check every row of the same group and source for the old value: `sbs_sync.py find "<old text>" --group <group>` must list nothing; run the local comparison command (see `guide.md`). Anything outside the approved table: stop and ask (Owner gate).
-7. **Test consistency.** Use script which check consistency in SBS table `/Users/deva/Documents/dpd-db/db_tests/sbs_consistency_tests.py`. If test is FAILED correct issues. If something unclear ask.
-8. **Record.** Finish the history file; update or reset `handoff.md`; add a lesson to `learnings.md` only if it qualifies; add any improvement to the skill (guide, folder, scripts) found but not done now to `improvements.md`. Draft a commit message; the owner commits.
+6. **Apply SBS.** Back up the full touched rows as JSON (`show` is a lossy summary, not a backup): `test -e kamma/edits/backups/sbs_backup_edit_<id>.json && echo "BACKUP EXISTS" || sqlite3 -json /Users/deva/Documents/dpd-db/dpd.db "select * from sbs where id in (<id>, …)" > kamma/edits/backups/sbs_backup_edit_<id>.json` (use `$DPD_DB` instead of the path if it is set; the `test -e` guard never overwrites an existing backup: if the file exists, stop and ask). Include the target id of every `move`; if a target has no sbs row yet, note that in the history file (`move` creates it, and the backup cannot hold a row that did not exist). Run the approved commands with `--apply`. Then re-check every row of the same group and source for the old value: `sbs_sync.py find "<old text>" --group <group>` must list nothing. `find` and `check` ignore apostrophes, punctuation and case: if only these change, or if the new text contains the old one, look for the literal old text instead, which must give no row of this source: `sqlite3 -readonly /Users/deva/Documents/dpd-db/dpd.db "select id, <source field> from sbs where instr(replace(replace(<field>, '<b>', ''), '</b>', ''), '<old text>')"` (write an apostrophe in the text twice: `yāva''d''eva`). Then run the local comparison command (see `guide.md`). Anything outside the approved table: stop and ask (Owner gate).
+7. **Test consistency.** Run the SBS consistency test (read-only) once before the first `--apply` and once after the last: `(cd /Users/deva/Documents/dpd-db && uv run python db_tests/sbs_consistency_tests.py)`. If it fails because of this edit, correct it within the approved text; anything beyond that, and failures that were there before, go to the owner (Owner gate).
+8. **Record.** Record the decision (→ Rules, Record of decisions); finish the history file; update or reset `handoff.md`; a lesson that will change later edits becomes a rule in this file or in the local guide (ask the owner); add any improvement to the skill (guide, folder, scripts) found but not done now to `improvements.md`. Draft a commit message; the owner commits.
 
 ## Record
 
@@ -136,14 +157,22 @@ Nothing open.
 ## Noticed in docs/ (outside a request, for the owner)
 ```
 
-"Nothing open." is the marker for the request: if the first non-title line is anything else, there is an open request, and the owner decides whether to resume, postpone or drop it (Start of session). A "Postponed" line is removed when the owner resumes or drops it. The "Noticed in docs/" list does not count as open work: it is shown to the owner (Start of session), and a line is removed when the owner turns it into a request or drops it. One line each: date, what, where (file and item; no line numbers).
-
-## Learnings
-
-`kamma/edits/learnings.md` keeps only lessons that apply broadly and will change future decisions (a recurring trap, a check that catches a class of misses). One-off decisions stay in that edit's history record. Each entry names its repo. When a lesson turns into a rule, move it into this file or the local guide and remove it from learnings.
+"Nothing open." is the marker for the request: if the first non-title line is anything else, there is an open request, and the owner decides whether to resume, postpone or drop it (Start of session). A "Postponed" line is removed when the owner resumes or drops it. A problem seen in one unit (outside the request) becomes an audit row in the file of that unit at once, if the repo has such files (see the local `guide.md`; the form of a row: `kamma/audit/audit-guide.md` → Row format). "Noticed in docs/" keeps only what fits no unit. It does not count as open work: a line is removed when the owner turns it into a request or drops it, at the latest in the next maintenance. One line each: date, what, where (file and item; no line numbers).
 
 ## Improvements
 
-`kamma/edits/improvements.md` lists improvements to this skill found during an edit that are not for now: the guides (an unclear or missing step or rule), the structure of `kamma/edits/`, and the scripts in `kamma/edits/scripts/` (a bug, a gap, a missing check). Not content of the texts: a problem in `docs/` outside the request is told to the owner and written to `handoff.md` → Noticed in docs/, not listed here. One line each: date, repo, what, where (file, and item if needed; no line numbers). An improvement that may affect both skills says "both" (see the sibling-skill note). Do not stop the edit to do them. Every session starts with a warning that names the open points (Start of session). When a point is done or the owner drops it, remove its line.
+`kamma/edits/improvements.md` lists improvements to this skill found during an edit that are not for now: the guides (an unclear or missing step or rule), the structure of `kamma/edits/`, and the scripts in `kamma/edits/scripts/` (a bug, a gap, a missing check). Not content of the texts: a problem in the texts outside the request is told to the owner and becomes an audit row or a "Noticed" line (→ Handoff), not listed here. One line each: date, repo, what, where (file, and item if needed; no line numbers). An improvement that may affect both skills says "both" (see the sibling-skill note). Do not stop the edit to do them. Every session starts with their number (Start of session). When a point is done or the owner drops it, remove its line.
 
 Learnings change how future edits are decided; improvements are work still to do.
+
+## Maintenance
+
+One round looks after both skills, audit and edit. `uv run python kamma/edits/scripts/decisions.py status` prints one line when a round is due: 10 open improvements, 10 "Noticed" lines, or 40 decisions since the last round. Tell the owner that line; only the owner starts a round, in its own thread. It runs on the Pro model, because it compares decisions.
+
+1. `uv run python kamma/edits/scripts/decisions.py check`: correct every finding.
+2. Compare the decisions since the last round with the older ones, with the rules, with DPD and with the lesson pages. Begin with those whose reason is "not recorded". Show each conflict to the owner with a recommendation.
+3. A decision that stands for several units becomes one general row, or a rule in a guide; the single rows go.
+4. Do or drop every line of `improvements.md`.
+5. Empty "Noticed in docs/": each line becomes an audit row, a request, or is dropped. Ask again about every "Postponed" line.
+6. Settle the open questions in the index of the audit files.
+7. Write the date in `kamma/audit/decisions.md` → `Last maintenance: YYYY-MM-DD`.

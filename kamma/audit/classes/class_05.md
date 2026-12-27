@@ -4,7 +4,7 @@ Audit of 2026-12-25. This is a list only: nothing in `docs/` was changed. Paths 
 
 Approve by number, e.g. "apply 05-01 to 05-10, not 05-04". Below confidence 8: check first. A row that is applied leaves the file. Points that concern many classes stand in `kamma/audit/classes/index.md`.
 
-Next free number: 05-26
+Next free number: 05-28
 
 ## Key (and the same sentence in the exercise)
 
@@ -12,6 +12,8 @@ Next free number: 05-26
 | --- | --- | --- | --- | --- | --- |
 | 05-08 C | bpc_key/5_class.md:28 | `**[When] that is given up by you, it will be beneficial and comfortable [for you].**` | Rows: `for benefit`, `for happiness` | `**[When] that is given up by you, it will be for [your] benefit and happiness.**` | 7 |
 | 05-09 C | bpc_key/5_class.md:40, 375 | `**Our lifestyle should be purified.**` / `**Our bodily behaviour will be pure/purified.**` | The same construction in two ways; the lesson 3_future explains it with this sentence as "should be purified"; a slash in the translation | `**Our bodily behaviour should be purified.**` | 7 |
+| 05-26 F | bpc_key/5_class.md:71, 493, 513 | `\| n'eva \| ind \| ind+neg \| neither; not \| \|` | `n'eva` has the decided tag `neg+emph` (S11) | `\| n'eva \| ind \| neg+emph \| neither; not \| \|` | 9 |
+| 05-27 F | bpc_key/5_class.md:615 | `This [is] my advice` | The copula of a "this is that" sentence takes no brackets (`kamma/edits/common.md`, Supplied words) | `This is my advice` | 9 |
 
 ## Exercise only
 

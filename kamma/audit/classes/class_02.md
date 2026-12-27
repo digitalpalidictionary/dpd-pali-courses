@@ -4,7 +4,7 @@ Audit of 2026-12-25. This is a list only: nothing in `docs/` was changed. Paths 
 
 Approve by number, e.g. "apply 02-01 to 02-10, not 02-04". Below confidence 8: check first. A row that is applied leaves the file. Points that concern many classes stand in `kamma/audit/classes/index.md`.
 
-Next free number: 02-20
+Next free number: 02-21
 
 ## Key (and the same sentence in the exercise)
 
@@ -13,6 +13,7 @@ Next free number: 02-20
 | 02-03 C | bpc_key/2_class.md:55, 58 | `\| ñāṇadassanassa \| noun \| nt.gen.sg \| of knowing and seeing \|` / `**A superhuman state, a distinction in knowledge and vision worthy of the noble ones.**` | Row and translation use different words | `of knowledge and vision` | 6 |
 | 02-04 C | bpc_key/2_class.md:66 | `\| sāmisena \| adj \| masc.instr.sg \| soiled; dirty \|` | Instrumental without "with"; the next row has it | `with a soiled; with a dirty` | 5 |
 | 02-05 G | bpc_key/2_class.md:74; bpc_ex/2_class.md:69 | `[VIN PAT NID](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm2)` | All other links with this label (classes 3, 4, 11, 14 and 27) go to `#pli-tv-bu-pm1` | One anchor for all; open the page to see which of the two begins the Nidāna | 6 |
+| 02-20 F | bpc_key/2_class.md:107 | `He [is] the Blessed One` | The copula of a "this is that" sentence takes no brackets (`kamma/edits/common.md`, Supplied words) | `He is the Blessed One` | 9 |
 | 02-08 C | bpc_key/2_class.md:380 | `**[These] things/qualities [lead] to dispassion.**` | Two versions with a slash in a running translation | `**[These] qualities [lead] to dispassion.**` | 6 |
 
 ## Exercise only

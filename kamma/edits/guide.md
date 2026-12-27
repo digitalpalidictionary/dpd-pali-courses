@@ -28,7 +28,11 @@ Check every place for every edit.
 - BPC: the exercise also has some prefilled values in the grammatical analysis. Keep the prefilled values that were deliberately chosen for material not yet covered at the time of that sentence. When you change some grammar in the key, double-check whether the exercise has that grammar prefilled too; if so, correct it and sync it with the key.
 - IPC: the exercise has no grammatical analysis, but it still has tables, and something from the change may be relevant there.
 
-**Sandhi apostrophes, IPC (owner rule).** The IPC key marks every sandhi with an apostrophe, in the sentence and in its table rows (`n'eso`, `c'āhaṃ`, `evañ'ca`, `seyyathā'pi`). The IPC exercise sentence has none: finding the sandhi is the student's task. `key_vs_ex.py` ignores apostrophes. Sandhi drill tables (`tattha + ahaṃ | tatthāhaṃ`) show the joined form without an apostrophe.
+**Sandhi apostrophes, IPC (owner rule).** The IPC key marks every sandhi with an apostrophe, in the sentence and in its table rows (`n'eso`, `c'āhaṃ`, `evañ'ca`, `seyyathā'pi`). The IPC exercise sentence has none: finding the sandhi is the student's task. `kamma/audit/scripts/key_vs_ex.py` ignores apostrophes. Sandhi drill tables (`tattha + ahaṃ | tatthāhaṃ`) show the joined form without an apostrophe.
+
+**Words with `na`, exceptions (owner rule).** The rule is in `common.md` → Rules, Words with `na`. IPC classes 19 and 20 teach compounds: there such a word keeps its compound type and its part rows (`na-`, `prefix`, `neg`). BPC class 15 keeps the split of `nappaṭikaroti` and `nappaṭiggaṇhāti`, because the exercise asks for it.
+
+**Apostrophe inside a compound (owner rule).** In the keys, an apostrophe marks every sandhi between the parts of a compound: a lost vowel (`lok'āmisa`, `cakkhu'ndriya`), `ṃ` that changes or is lost (`atthaṅ'gama`, `ekam'antaṃ`, `gantu'kāmo`), an inserted consonant (`sa'd'attha`). Exceptions, written without: set terms (`saṅghādisesa`, `satipaṭṭhāna`, `suttanta`, `ajjhatta`, `idappaccayā`, `mahesi`, `ekodi`), words with `na` (`anāsava`), and forms like `evarūpa`, `kīdisa`. `uttar'āsaṅga` and `lok'uttara` are not set terms. A doubled consonant alone gets no mark (`pañc'upādānakkhandhā`). The BPC exercises follow the key; the IPC exercises have no apostrophes.
 
 **SBS sync, courses.** Every key sentence is stored in the SBS table as `class_*` fields (`class_anki` = class number). The translation column is `class_example_translation`, the Pāli text `class_example`. `uv run python kamma/edits/scripts/sbs_sync.py check <key file> --since <rev>` lists what the edit put out of sync.
 
@@ -47,18 +51,7 @@ Check every place for every edit.
 3. SBS: set `class_extra=extra` on the item's rows when it moves to Extra, `class_extra=` (empty) when it moves to main: `uv run python kamma/edits/scripts/sbs_sync.py set <id> class_extra=extra` (dry run, then `--apply` after approval and a backup). `check` does not compare `class_extra`; confirm with a query on `class_anki` + `class_source`.
 4. Run `uv run python kamma/edits/scripts/verify_key.py`; it must exit 0.
 
-**Record of decisions (owner rule).** `kamma/audit/decisions.md` holds the owner's decisions on course material. Audits and edits read it, so a later run does not ask again or go against it.
-- Sections: `## Many classes`, `## Class 1` … `## Class 29`. Columns: `Date | Place | Decision | Why / source`.
-  - Place: file, item and word. Never a line number.
-  - Decision: starts with `kept`, `changed` or `refused`, then the exact form that stands and the form that was refused. The owner's own words in quotes where they exist.
-  - Why / source: the reason, or `not recorded`; then the audit row, history file or commit.
-  - Example: `2026-11-29 | bpc_key + bpc_ex class 5, Raṭṭhapāla sentence, aññadatthu | changed: aññadatthu; not añña'd'atthu | DPD headword; bpc-key audit`
-- Record a choice that a later audit could question (spelling, tag, gloss, root, compound type, translation, layout), and every refusal. Not typos, links or footnote numbers. A decision that is already a rule in `common.md`, `guide.md` or `AGENTS.md` is not repeated.
-- Only clear decisions go in: it stands in a history file, or the owner reworded the audit row, or the owner removed the row and the text is unchanged. Leave out anything else.
-- **What counts as a decision (owner rule):**
-  - Recorded: a point discussed with the owner one by one; a change the owner asked for with the edit skill; a general principle discussed with the owner (e.g. how to mark `ger` and `abs`). A principle is one point, even if it changes many places: it goes to `## Many classes`.
-  - Not recorded: a row approved in bulk (one answer for a whole list) or applied without asking, because the owner has not read it. Only a row that the owner names in the answer (refused, or with other wording) is. Owner: "none of that should go to the decisions because I didn't read them, I just trust you".
-- Never invent a reason, a date or the owner's words.
+**Record of decisions, sections.** The rule is in `common.md` → Rules, Record of decisions. The file here is `kamma/audit/decisions.md`, with the sections `## Many classes`, `## Class 1` … `## Class 29`. Example: `2026-11-29 | bpc_key + bpc_ex class 5, Raṭṭhapāla sentence, aññadatthu | changed: aññadatthu; not añña'd'atthu | DPD headword; bpc-key audit`
 
 ### Rules in AGENTS.md
 
@@ -78,8 +71,8 @@ AGENTS.md is always loaded; these rules apply to every edit. Read them there:
 The steps are in `common.md` → Steps. Course specifics:
 
 - **Step 1, Request.** List each affected sentence as file, class, item, source.
-- **Step 2, Locate.** `uv run python kamma/edits/scripts/sbs_sync.py find "<text>" --class <N>` / `show <id>`; the text sentence is the key sentence. Find the exercise row too (`docs/bpc_ex/` or `docs/ipc_ex/`). Print the class's decisions: `awk -v n=<N> '/^## /{p=($2=="Many"||$3==n)} p' kamma/audit/decisions.md`. Look for open audit rows on the same words in `kamma/audit/classes/class_NN.md`.
-- **Step 3, Proposal.** Include the exercise row when it is prefilled, and `class_extra` for a main ↔ Extra move. If the request reverses a decision, name it (date, place). The owner's new decision wins and replaces the old row.
-- **Step 5, Verify files.** `uv run python kamma/edits/scripts/verify_key.py` exits 0; `git diff docs/` shows only the approved lines.
+- **Step 2, Locate.** `uv run python kamma/edits/scripts/sbs_sync.py find "<text>" --class <N>` / `show <id>`; the text sentence is the key sentence. Find the exercise row too (`docs/bpc_ex/` or `docs/ipc_ex/`). Look for open audit rows on the same words in `kamma/audit/classes/class_NN.md`.
+- **Step 3, Proposal.** Include the exercise row when it is prefilled, and `class_extra` for a main ↔ Extra move.
+- **Step 5, Verify files.** `uv run python kamma/edits/scripts/verify_key.py` exits 0; `git diff docs/` shows only the approved lines. A new footnote takes the next free number of the whole folder, with one definition for each reference (two words never share one); then run `uv run python kamma/audit/scripts/mech_checks.py docs/<folder> --folder-footnotes`.
 - **Step 6, Apply SBS.** Re-check with `uv run python kamma/edits/scripts/sbs_sync.py find "<old text>" --class <N> --source <source>` (must list nothing) and, for each touched key file, `uv run python kamma/edits/scripts/sbs_sync.py check <key file> --since <pre-apply rev>` (optionally `--class <N>`, `--only TRANS PALI POS ORPHAN NO-SBS`): no issue. `check` does not compare `class_extra`: confirm it with a query.
 - **Step 8, Record.** Write the decision to `kamma/audit/decisions.md` (Rules → Record of decisions), then remove or correct the open audit rows for the same place.

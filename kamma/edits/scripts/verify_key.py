@@ -38,7 +38,7 @@ Key table format (what edits touch): row `| word | pos | grammar | gloss | root 
 - Word cell may be `**word**`, or a sandhi/compound part row `na-` / `-ahaṃ` / `brahma--` (older: `\\#word`); compare after stripping hyphens, `\\#` and `*`.
 - Split cells on `|` (not ` | `): rows with an empty root cell end `| |`.
 - Root cells use DPD style `√kar 7 \\*e (do, make)` (the `･`/`×` mark is removed in BPC and IPC), not bare `√kar`.
-- Causatives: POS `verb.caus`, grammar without "caus" (e.g. `opt.3rd.sg`).
+- Passive and causative: POS `verb`, voice after the tense in the grammar cell (`pr.pass.3rd.sg`, `opt.caus.3rd.sg`).
 - Keep backslash escapes (`\\#`, `\\*`, `\\|`) and a table cell's spaced ` / ` (a line break) verbatim; do not lose the trailing `|`.
 """
 
