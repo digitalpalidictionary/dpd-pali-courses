@@ -93,7 +93,7 @@ A **clear decision** is one that is recorded in the decisions file.
 
 ### Apply one unit
 
-1. Run `verify_rows.py` on the unit file; delete rows that are already fixed.
+1. Look in the `spec.md` files under `kamma/threads/` whether another open thread is changing this unit. If so, stop, name the thread and ask the owner. Then run `verify_rows.py` on the unit file; delete rows that are already fixed.
 2. Compare each row with the clear decisions.
 3. Ask first the index questions that touch this unit. Each answer that changes this unit joins the sure rows, so it is applied in the same run.
 4. Do the second check (→ Sure row). Rows of the unit that touch the same source line are read together and must not ask for different things; the one that follows a recorded decision wins, and the other is corrected or deleted. Show the sure rows as one list for one answer, without those that the local guide applies without asking.
