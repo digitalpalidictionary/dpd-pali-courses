@@ -22,7 +22,7 @@ Spec: `spec.md` in this folder.
 
 ## Notes for the executor
 
-- Read `spec.md` first: decisions D1–D5, constraints and checked facts are there.
+- Read `spec.md` first: decisions D1–D6, constraints and checked facts are there.
 - Scratch clone: `git clone` this repo into the session scratchpad, then `uv sync --frozen` there. Uncommitted changes are not in a clone: copy the changed files in.
 - A hook blocks bare `pytest`. Write each file name in full, e.g. `uv run pytest tests/test_verify_key.py -v`.
 - Do not run `uv sync` in the main folder before task 21: it removes `pre-commit`.
@@ -65,7 +65,7 @@ concurrency:
   cancel-in-progress: false
 ```
 
-Task 13, light test files: `test_check_frequencies.py`, `test_check_sutta_links.py`, `test_clean_markup.py`, `test_convert_br_markup.py`, `test_dpd_lookup.py`, `test_fix_heading_hierarchy.py`, `test_fixing_tables.py`, `test_generate_indexes.py`, `test_generate_mkdocs_yaml.py`, `test_markup_hook.py`, `test_renumber_footnotes.py`, `test_restyle.py`, `test_rewrite_sutta_links.py`, `test_sbs_sync.py`, `test_ssg_scripts.py`, `test_update_dpd_lists.py`, `test_verify_key.py`, `test_verify_roots.py`. `test_update_css` in `test_ssg_scripts.py` fails until task 20, so do task 20 before this step is pushed.
+Task 13, light test files: `test_check_frequencies.py`, `test_check_sutta_links.py`, `test_clean_markup.py`, `test_convert_br_markup.py`, `test_decisions.py`, `test_dpd_lookup.py`, `test_fix_heading_hierarchy.py`, `test_fixing_tables.py`, `test_generate_indexes.py`, `test_generate_mkdocs_yaml.py`, `test_markup_hook.py`, `test_renumber_footnotes.py`, `test_restyle.py`, `test_rewrite_sutta_links.py`, `test_sbs_sync.py`, `test_ssg_scripts.py`, `test_update_dpd_lists.py`, `test_verify_key.py`, `test_verify_roots.py`. `test_update_css` in `test_ssg_scripts.py` fails until task 20, so do task 20 before this step is pushed.
 
 ## Phase 1 — Protect the content — *Fast*
 
@@ -95,14 +95,14 @@ Task 13, light test files: `test_check_frequencies.py`, `test_check_sutta_links.
 
 ## Phase 3 — Save what exists only locally — *Fast*
 
-- [ ] 11. Repair tests. `test_renumber_footnotes.py`: pass the `warnings` list (8 tests). `test_restyle.py`: the image rule now has `sandhi-`, not `arrow`. `test_ssg_scripts.py`: class index pages are not generated. `test_generate_docx.py` and `test_generate_pdfs.py`: replace `bpc_hi` with an allowed folder that is missing (4 tests), and expect the license notice in the empty DOCX test.
-  → verify: these files pass, except `test_update_css` (task 20) and `test_pdf_copy_paste_pali_diacritics` (task 15).
+- [ ] 11. Repair tests. `test_renumber_footnotes.py`: pass the `warnings` list (8 tests). `test_restyle.py`: the image rule now has `sandhi-`, not `arrow`. `test_ssg_scripts.py`: class index pages are not generated. `test_generate_docx.py` and `test_generate_pdfs.py`: replace `bpc_hi` with an allowed folder that is missing (4 tests), and expect the license notice in the empty DOCX test. Then make the test files that stay pass the commit hooks, without changing what they check: remove the unused `import pytest` in `test_fix_heading_hierarchy.py` and `test_fixing_tables.py`; format these two and `test_dedup.py`; in `test_update_dpd_lists.py`, annotate the `rows` lists with the type that `cardinal_rows` and `large_rows` expect (4 pyrefly errors).
+  → verify: these files pass, except `test_update_css` (task 20) and `test_pdf_copy_paste_pali_diacritics` (task 15); `ruff check`, `ruff format --check`, pyright and pyrefly are clean on every test file that will be tracked.
 - [ ] 12. Move files that test nothing current to the local `archive/tests/`: the four `debug_*.py`, `test_regex.py`, `test_table_fixer_fragments.py`, `test_remove_hrs.py`, `test_sutta_links.py` (these test only code copied into themselves), `test_class_9_fragment.py`, `test_list_converter.py`, `test_clean_docs.py`, `test_sbs_preexisting.py`, `test_5_class.md`, `test_key_ex.md`.
   → verify: all 14 files are in `archive/tests/`; no script or remaining test mentions them.
 - [ ] 13. Remove `tests/` from `.gitignore`; correct the "tests are local" note in `kamma/tech.md`. Do not add `test_npc3_check.py`. In `deploy_site.yaml`, run the light test files by name (not PDF, DOCX or npc3).
   → verify: that exact command passes in a fresh clone.
-- [ ] 14. `.gitignore` (after D3): replace `archive/` with `/archive/`, `/conductor/archive/`, `kamma/archive/**`, `!kamma/archive/**/`, `!kamma/archive/**/*.md`; replace `.claude/` with `.claude/*`, `!.claude/skills/`, `!.claude/agents/`; remove `skills` and `agents`. Update the note in `kamma/lessons.md`.
-  → verify: `git add -n kamma/archive .claude` lists only `.md` files, and `settings.local.json` stays ignored. Show you the list before adding.
+- [ ] 14. `.gitignore` (after D3): replace `archive/` with `/archive/`, `/conductor/archive/`, `kamma/archive/**`, `!kamma/archive/**/`, `!kamma/archive/**/*.md`; replace `.claude/` with `.claude/*`, `!.claude/skills/`, `!.claude/agents/`; remove `skills` and `agents`. Update the note in `kamma/lessons.md`. In `kamma/workflow.md` → Project Rules, change the Archive rule to: "The `.md` files in `kamma/archive/` are tracked, other files there are ignored. Commit a finished thread's folder only when the owner asks."
+  → verify: `git add -n kamma/archive .claude` lists only `.md` files, and `settings.local.json` stays ignored; `kamma/workflow.md` no longer says `git add -f`. Show you the list before adding.
 
 ## Phase 4 — The PDF font (after D4) — *Fast*
 
@@ -115,8 +115,8 @@ Task 13, light test files: `test_check_frequencies.py`, `test_check_sutta_links.
 
 - [ ] 17. Compare `website_analisis.md`, `pdf_docx_generation.md` and `conductor/` with the code. Write the facts that are true and not in `kamma/tech.md` to `old-docs-facts.md` in the thread folder.
   → verify: each fact names the file that proves it. Then wait for your answer on the list.
-- [ ] 18. Add the approved facts to `kamma/tech.md`; `git mv` the documents to `kamma/archive/old-docs/`; remove `conductor` from the pytest settings and `/conductor/archive/` from `.gitignore`.
-  → verify: `git status` shows renames, not deletions; no live file links to the old places.
+- [ ] 18. Add the approved facts to `kamma/tech.md`. Move the ignored `conductor/archive/` to the local `archive/conductor/` first (D6: `git mv conductor` would take it along, and its `.md` files would no longer be ignored). Then `git mv` the documents to `kamma/archive/old-docs/`; remove `conductor` from the pytest settings and `/conductor/archive/` from `.gitignore`.
+  → verify: `archive/conductor/` holds all 60 files and is ignored; `git status` shows renames, not deletions, and no untracked file from the old `conductor/archive/`; no live file links to the old places.
 
 ## Phase 6 — Paths and small cleanup — *Fast*
 
