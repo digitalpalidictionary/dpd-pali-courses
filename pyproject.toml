@@ -8,8 +8,7 @@ dependencies = [
     "mkdocs-material>=9.5.0",
     "rich>=13.0.0",
     "PyYAML>=6.0",
-    "pytest>=8.0.0",
-    "pytest-cov>=4.0.0",
+    "requests>=2.32.0",
     "weasyprint>=68.1",
     "markdown>=3.10.2",
     "beautifulsoup4>=4.14.3",
@@ -20,7 +19,6 @@ dependencies = [
     "fonttools>=4.62.1",
     "python-dotenv>=1.2.2",
     "language-tool-python>=3.3.0",
-    "pyrefly>=1.1.1",
 ]
 
 [tool.hatch.build.targets.wheel]
@@ -32,12 +30,16 @@ build-backend = "hatchling.build"
 
 [dependency-groups]
 dev = [
+    "pre-commit>=4.0.0",
+    "pyrefly>=1.1.1",
+    "pytest>=8.0.0",
+    "pytest-cov>=4.0.0",
     "pyright>=1.1.408",
     "ruff>=0.15.8",
 ]
 
 [tool.pytest.ini_options]
-norecursedirs = ["tests", "archive", "scripts/archive", "conductor", "site", ".venv"]
+norecursedirs = ["tests", "archive", "scripts/archive", "site", ".venv"]
 
 [tool.pyrefly]
 search-path = ["kamma/audit/scripts", "kamma/edits/scripts"]

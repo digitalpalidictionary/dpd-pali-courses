@@ -68,9 +68,9 @@ Monks, these four times **being** well **developed,** being well rotated, cause 
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| √dhar | wear, hold, carry | \*e + iya | dh**ā**riya | dhāriyati[^107] | is carried |
+| √dhar | wear, hold, carry | \*e + iya | dh**ā**riya | dhāriyati[^108] | is carried |
 
-[^107]: These bases mostly exist in participle forms.
+[^108]: These bases mostly exist in participle forms.
 
 ## Irregular Causative Passive Bases
 

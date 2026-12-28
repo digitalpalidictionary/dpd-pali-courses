@@ -37,7 +37,7 @@
 **Reverence and humility, satisfaction and gratitude, hearing the teaching at the right time; this is the highest blessing.**
 
 2. [SN1.51](https://s.dhamma.gift/sn/sn1/index.html#sn1.51)
-   **sīlaṃ**[^86] yāva **jarā** **sādhu**,
+   **sīlaṃ**[^88] yāva **jarā** **sādhu**,
    **saddhā** sādhu **patiṭṭhitā**,
    **paññā** narānaṃ ratanaṃ,
    puññaṃ **corehi** **dūharan**'ti.
@@ -173,10 +173,10 @@
 | mahābrahmā | noun | masc.nom.sg | great God almighty; supreme spirit | kammadhāraya |
 | mahanta- | adj | masc. | great | |
 | -brahmā | noun | masc.nom.sg | god | |
-| **abhibhū** | noun | masc.nom.sg | overlord; supreme being[^87] | abhi + √bhū + ū |
+| **abhibhū** | noun | masc.nom.sg | overlord; supreme being[^89] | abhi + √bhū + ū |
 | anabhibhūto | pp | masc.nom.sg | unconquered; unvanquished | na + abhi + √bhū + ta |
 | añña'd'atthu**daso** | adj | masc.nom.sg | all seeing | kammadhāraya |
-| añña'd'atthu- | ind | adv | only, exclusively, absolutely[^88] | |
+| añña'd'atthu- | ind | adv | only, exclusively, absolutely[^90] | |
 | añña-- | pron | | something more | |
 | --atthu | verb | imp.3rd.sg | may it be!; may there be! | |
 | **-daso** | adj | masc.nom.sg | seeing | √dis + a + a |
@@ -522,6 +522,6 @@
 
 **Head hair plaited eightfold, eyes with eyeliner. It is enough for the delusion of a fool, but not for those seeking the far shore.**
 
-[^86]: These are simple predicative sentences with the copula hoti being understood. The remaining part of each line is the predicate.
-[^87]: In connection with the following attribute, "conqueror, vanquisher" seems the more likely sense here.
-[^88]: añña + [d] + atthu.
+[^88]: These are simple predicative sentences with the copula hoti being understood. The remaining part of each line is the predicate.
+[^89]: In connection with the following attribute, "conqueror, vanquisher" seems the more likely sense here.
+[^90]: añña + [d] + atthu.

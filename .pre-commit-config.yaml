@@ -28,3 +28,10 @@ repos:
         language: system
         types: [python]
         pass_filenames: true
+
+      - id: verify-key
+        name: verify answer keys
+        entry: uv run python kamma/edits/scripts/verify_key.py
+        language: system
+        files: ^docs/(bpc|ipc)_(key|ex)/
+        pass_filenames: false

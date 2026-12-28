@@ -476,7 +476,7 @@
 **[And] will proceed, having undertaken the training rules as they have been laid down.**
 
 25. [AN7.49](https://s.dhamma.gift/an/an7/index.html#an7.49)
-    āhāre paṭikūlasaññāya paricitena[^10], bhikkhave, bhikkhuno cetasā bahulaṃ viharato, rasataṇhāya cittaṃ patilīyati patikuṭati pativattati, na sampasāriyati, upekkhā vā pāṭikulyatā vā saṇṭhāti.
+    āhāre paṭikūlasaññāya paricitena[^13], bhikkhave, bhikkhuno cetasā bahulaṃ viharato, rasataṇhāya cittaṃ patilīyati patikuṭati pativattati, na sampasāriyati, upekkhā vā pāṭikulyatā vā saṇṭhāti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -872,4 +872,4 @@
 
 **"Look here, man! Did you not see a woman or man among human beings ill, afflicted, extremely ill, lying down immersed in his own urine and excrement, being lifted up by others, being laid down by others?"**
 
-[^10]: Originally āhāre paṭikūlasaññāparicitena.
+[^13]: Originally āhāre paṭikūlasaññāparicitena.

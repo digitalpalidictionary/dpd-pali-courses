@@ -7,15 +7,15 @@
 
 ## Roots ending in -ā change to -ī
 
-**Kaccāyana (502, 493)**: **yamhi dā dhā mā ṭhā hā pā maha-math'ādīnam'ī.**[^100]
+**Kaccāyana (502, 493)**: **yamhi dā dhā mā ṭhā hā pā maha-math'ādīnam'ī.**[^101]
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
 | √dā | give | (ī)ya | d**ī**ya | dīyati | is given |
-| √dhā | place, support | (ī)ya | dh**ī**ya | dhīyati[^101] | is held |
+| √dhā | place, support | (ī)ya | dh**ī**ya | dhīyati[^102] | is held |
 | √pā | drink | (ī)ya | p**ī**ya | pīyati | is drunk |
 
-[^100]: Before **ya**, (the vowel) of **dā, dhā, mā, ṭhā, hā, pā, maha, math** etc. (becomes) **ī**.
+[^101]: Before **ya**, (the vowel) of **dā, dhā, mā, ṭhā, hā, pā, maha, math** etc. (becomes) **ī**.
 
 ## In roots ending in a short vowel, that vowel gets lengthened
 
@@ -26,7 +26,7 @@
 | √lu | cut, reap, mow | ya | l**ū**ya | lūyati | is reaped |
 | √su | hear | ya | s**ū**ya | sūyati | is heard |
 
-## Group 2 rudhādigaṇa roots sometimes keep their conjugational sign ṃa[^102]
+## Group 2 rudhādigaṇa roots sometimes keep their conjugational sign ṃa[^103]
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
@@ -54,17 +54,17 @@
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
-| √yaj | honour, sacrifice | ya | ijja | ijjati[^103] | is sacrificed |
+| √yaj | honour, sacrifice | ya | ijja | ijjati[^104] | is sacrificed |
 
-[^101]: Example from Kaccāyana
+[^102]: Example from Kaccāyana
 
-[^102]: Bases marked with \* mostly exist in participle forms.
+[^103]: Bases marked with \* mostly exist in participle forms.
 
-[^105]: In **phuṭa** and **pabhuti** the change is **pha \> phu** and **bha \> bhu**.
+[^106]: In **phuṭa** and **pabhuti** the change is **pha \> phu** and **bha \> bhu**.
 
 ## Some roots with va- change to vu- or u-
 
-**Kaccāyana (487, 478)**: **vaca vasa vah'ādīnam'ukāro vassa ye.**[^104]
+**Kaccāyana (487, 478)**: **vaca vasa vah'ādīnam'ukāro vassa ye.**[^105]
 
 | | | | | | |
 | --- | --- | --- | --- | --- | --- |
@@ -93,9 +93,9 @@ While on the topic, **va \> vu** is a very common phonetic change in Pāḷi, es
 | √**va**ss | rain | fem | **vu**ṭṭhi | rain |
 | √**va**tt | be, proceed | fem | **vu**tti | way of life |
 | √**va**tt | be, proceed | adj | **vu**ttika | living (in comps) |
-| √**pha**r | suffuse, pervade | pp | **phu**ṭa[^105] | pervaded |
+| √**pha**r | suffuse, pervade | pp | **phu**ṭa[^106] | pervaded |
 | √**bha**r | carry, support | adj | pa**bhu**ti | beginning with |
 
-[^103]: Not a textual example
+[^104]: Not a textual example
 
-[^104]: Before **ya**, for (the roots) **vaca, vasa, vah** etc., (there is) the **u**-vowel (in place) of **va**.
+[^105]: Before **ya**, for (the roots) **vaca, vasa, vah** etc., (there is) the **u**-vowel (in place) of **va**.

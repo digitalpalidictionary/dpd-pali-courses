@@ -4,10 +4,13 @@ import argparse
 import os
 import re
 import sqlite3
+from pathlib import Path
 
 from sbs_sync import example_matches
 
-DB = os.environ.get("DPD_DB", "/Users/deva/Documents/dpd-db/dpd.db")
+DB = os.environ.get(
+    "DPD_DB", str(Path(__file__).resolve().parents[4] / "dpd-db" / "dpd.db")
+)
 
 ap = argparse.ArgumentParser(description=__doc__)
 ap.add_argument("words", nargs="+", help="lemmas or inflected forms")

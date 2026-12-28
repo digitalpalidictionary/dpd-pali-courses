@@ -217,7 +217,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| tathārūpā'ssa[^15] | sandhi | | of such kind, for him | |
+| tathārūpā'ssa[^16] | sandhi | | of such kind, for him | |
 | tathārūpā- | adj | masc.nom.pl | of such quality | kammadhāraya |
 | tathā-- | ind | adv | so, thus, in such a way | |
 | --rūpā | adj | masc.nom.pl | of quality, of kind | |
@@ -225,7 +225,7 @@
 | dhammā | noun | masc.nom.pl | teachings | √dhar 1 a (hold, carry, endure) |
 | bahussutā | adj | masc.nom.pl | well learned | kammadhāraya |
 | bahu- | adj | | much; great | |
-| -sutā[^16] | pp | masc.nom.pl | learned | √su 4 ṇā (hear) |
+| -sutā[^17] | pp | masc.nom.pl | learned | √su 4 ṇā (hear) |
 | honti | verb | pr.3rd.pl | they are | √hū 1 a (be) |
 | dhātā | pp | masc.nom.pl | remembered, retained | √dhar 8 \*e (wear, hold, carry) |
 | vacasā | noun | masc.instr.sg | by voice | √vac 1 a (say, speak) |
@@ -238,8 +238,8 @@
 
 **Teachings of such quality are well-learned by him, remembered, verbally practised, mentally reflected upon, and thoroughly understood by view.**
 
-[^15]: The reading tathārūpassa also exists.
-[^16]: In compounds the root √su 4 ṇā (hear) appears as ssu; sutā is formed with +ta+ā.
+[^16]: The reading tathārūpassa also exists.
+[^17]: In compounds the root √su 4 ṇā (hear) appears as ssu; sutā is formed with +ta+ā.
 
 8. [DN22.6](https://s.dhamma.gift/dn/dn22/index.html)
    puna caparaṃ, bhikkhave, bhikkhu imam'eva kāyaṃ yathāṭhitaṃ yathāpaṇihitaṃ dhātuso paccavekkhati, atthi imasmiṃ kāye pathavīdhātu āpodhātu tejodhātu vāyodhātū'ti.
@@ -420,7 +420,7 @@
 | -iti | ind | quotation mark | "" | |
 | saññāvipallāso | noun | masc.nom.sg | distortion of perception | chaṭṭhī tappurisa |
 | saññā- | noun | fem | perception | √ñā 5 nā (know) |
-| -vipallāso[^17] | noun | masc.nom.sg | distortion, inversion | √as 3 ya (throw, hurl) |
+| -vipallāso[^18] | noun | masc.nom.sg | distortion, inversion | √as 3 ya (throw, hurl) |
 | cittavipallāso | noun | masc.nom.sg | distortion of mind | chaṭṭhī tappurisa |
 | citta- | noun | nt | mind, thought, cognition | √cit 8 \*e (think, intend) |
 | -vipallāso | noun | masc.nom.sg | distortion, inversion | √as 3 ya (throw, hurl) |
@@ -430,7 +430,7 @@
 
 **In regard to what is not self, monks, [the notion] "This is self" is the distortion of perception, the distortion of thought, the distortion of view.**
 
-[^17]: The word vipallāsa is analysed as vi + pari > pali > paly > pall + √as > ās + \*a.
+[^18]: The word vipallāsa is analysed as vi + pari > pali > paly > pall + √as > ās + \*a.
 
 ## Class 18 Extra Examples
 
@@ -443,14 +443,14 @@
 | tattha- | ind | adv | in that regard; in that case | |
 | -ayaṃ | pron | masc.nom.sg | this | |
 | samayo | noun | masc.nom.sg | the time; occasion | √i 1 a (come, go) |
-| diyaḍḍho[^18] | adj | masc.nom.sg | one and a half (lit. two half) | |
+| diyaḍḍho[^19] | adj | masc.nom.sg | one and a half (lit. two half) | |
 | dvi- > di | card | masc.nom.pl | two | |
 | -aḍḍho | adj | masc.nom.sg | half | |
 | māso | noun | masc.nom.sg | month | √mā 5 nā (measure) |
 | seso | noun | masc.nom.sg | [what] remains, (is) remaining | √sis 8 \*e (remain, distinguish) |
 | gimhānan'ti | sandhi | | "…hot season and so" | |
 | gimhānaṃ- | noun | masc.gen.pl | of the hot [months] | |
-| -iti | ind | quotation mark[^19] | this is; and so; thus | |
+| -iti | ind | quotation mark[^20] | this is; and so; thus | |
 | vassānassa | noun | masc.gen.sg | of the rainy season | √vass 1 a (rain) |
 | paṭhamo | ordin | masc.nom.sg | first | |
 | māso | noun | masc.nom.sg | month | √mā 5 nā (measure) |
@@ -465,8 +465,8 @@
 
 **This is the time in this case: One-and-a-half months are remaining of the hot season and the first month of the rainy season, thus these two-and-a-half months, …**
 
-[^18]: The compound is formed as dvi > di + [y] + aḍḍha.
-[^19]: The iti could here also simply indicate a list, cf. Cone s.v.: "a single word or name or expression; a list".
+[^19]: The compound is formed as dvi > di + [y] + aḍḍha.
+[^20]: The iti could here also simply indicate a list, cf. Cone s.v.: "a single word or name or expression; a list".
 
 2. [AN5.140](https://s.dhamma.gift/an/an5/index.html#an5.140)
    idha, bhikkhave, rañño nāgo yam'enaṃ hatthidammasārathi kāraṇaṃ kāreti, yadi vā katapubbaṃ yadi vā akatapubbaṃ, taṃ aṭṭhiṃ katvā manasi katvā sabbaṃ cetasā samannāharitvā ohitasoto suṇāti.

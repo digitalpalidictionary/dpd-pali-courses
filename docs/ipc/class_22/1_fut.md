@@ -1,6 +1,6 @@
 # Future Tense (bhavissantī)
 
-**Kaccāyana (421, 473)**: **anāgate bhavissantī.**[^88]
+**Kaccāyana (421, 473)**: **anāgate bhavissantī.**[^89]
 
 Please conjugate the word **gacchati** in the future tense active voice. What’s another form?
 
@@ -28,4 +28,4 @@ Now, let’s look at the future tense **reflexive** **voice** and **passive voic
 | 2 majjhima | haññ**issase** | haññ**issavhe** |
 | 1 uttama | haññ**issaṃ** | haññ**issāmhe** / haññ**issāmase** |
 
-[^88]: When not arrived, future tense.
+[^89]: When not arrived, future tense.

@@ -39,7 +39,8 @@ All files placed in `scripts/cl/` MUST be made executable with `chmod +x` immedi
 - Use `icecream` (`from icecream import ic`) for debug output, not `print()`.
 
 ## Key Verification
-- Before any commit touching `docs/bpc_key/`, `docs/bpc_ex/`, `docs/ipc_key/` or `docs/ipc_ex/`, run `uv run python kamma/edits/scripts/verify_key.py`; it must exit 0. `--dpd` is optional, local-only and advisory.
+- Before any commit touching `docs/bpc_key/`, `docs/bpc_ex/`, `docs/ipc_key/` or `docs/ipc_ex/`, run `uv run python kamma/edits/scripts/verify_key.py`; it must exit 0. `--dpd` is optional, local-only and advisory. The `verify-key` pre-commit hook and both GitHub workflows run it too.
+- Run `bash scripts/web_preprocessing.sh` before any commit that touches `docs/`: both workflows stop if pre-processing would change a file there.
 - The DPD layer is `kamma/edits/scripts/dpd_check.py`. It and `sbs_sync.py` are shared: edit them here; they are linked into study-tools (`../sasanarakkha/study-tools`).
 
 ## Course Audits (`kamma/audit/`)
@@ -61,7 +62,7 @@ All files placed in `scripts/cl/` MUST be made executable with `chmod +x` immedi
 ## Sibling scripts in study-tools
 The sibling repo `../sasanarakkha/study-tools` has its own versions of some scripts. After a serious change (bug fix, new check, changed behaviour) to a script listed here, tell the owner and suggest the matching change there; don't edit study-tools without approval.
 
-- **Same name in `scripts/`:** `check_sutta_links.py`, `clean_dead_links.py`, `fix_heading_hierarchy.py`, `generate_docx.py`, `generate_indexes.py`, `generate_mkdocs_yaml.py`, `generate_pdfs.py`, `web_preprocessing.sh`
+- **Same name in `scripts/`:** `check_sutta_links.py`, `fix_heading_hierarchy.py`, `generate_docx.py`, `generate_indexes.py`, `generate_mkdocs_yaml.py`, `generate_pdfs.py`, `web_preprocessing.sh`
 - **Different name (courses ↔ study-tools):** `scripts/fixing_tables.py` ↔ `scripts/fix_pali_tables.py`; `scripts/compare_md_sources.py` ↔ `scripts/compare_pali_sources.py`; `kamma/edits/scripts/verify_key.py` ↔ `scripts/verify_key.py`
 - **Same hook, different folder scope:** `tools/markup_hook.py`
 - **Shared by symlink, real file here:** `tools/clean_markup.py`, `scripts/verify_pdf_content.py`, `kamma/edits/scripts/`, `kamma/audit/scripts/`. A change to `clean_markup.py` also reaches the study-tools site at its next build.

@@ -325,7 +325,7 @@
 | --- | --- | --- | --- | --- |
 | avijjāya | | | | |
 | tv'eva | tu + eva | ind + ind | but thus; however | |
-| asesa- | adj |  | complete | |
+| asesa- | adj | | complete | |
 | -virāga- | | | | |
 | -nirodhā | | | | |
 | saṅkhāra- | | | | |

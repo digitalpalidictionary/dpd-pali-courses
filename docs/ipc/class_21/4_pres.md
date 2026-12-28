@@ -1,6 +1,6 @@
 # Present Tense (vattamānā)
 
-**Kaccāyana (414, 428)**: **vattamānā paccuppanne.**[^70]
+**Kaccāyana (414, 428)**: **vattamānā paccuppanne.**[^71]
 
 Please conjugate the word **gacchati** in the present tense active voice (*parassapada*).
 
@@ -18,7 +18,7 @@ Let’s look at the present tense **reflexive** **voice** (*attanopada*) and **p
 | 2 majjhima | hana**se** | hana**vhe** |
 | 1 uttama | han**e** | han**āmhe** |
 
-**Present Tense Passive Attanopada √han “is killed (by oneself)[^71]”**
+**Present Tense Passive Attanopada √han “is killed (by oneself)[^72]”**
 **(√han + ya \> hañña)**
 
 | | | |
@@ -28,7 +28,7 @@ Let’s look at the present tense **reflexive** **voice** (*attanopada*) and **p
 | 2 majjhima | hañña**se** | hañña**vhe** |
 | 1 uttama | haññ**e** | haññ**āmhe** / hañña**mhase** |
 
-[^70]: Present tense when present-time.
+[^71]: Present tense when present-time.
 
 A practical example of the present attanopada:
 
@@ -36,4 +36,4 @@ pecca so na labha**te** sukhaṃ ([DHP131](https://s.dhamma.gift/kn/dhp/index.ht
 
 after death, he does not **get** happiness (see the Three Voices page for discussion)
 
-[^71]: Please note that very often the reflexive can be translated without this reflexive pronoun.
+[^72]: Please note that very often the reflexive can be translated without this reflexive pronoun.

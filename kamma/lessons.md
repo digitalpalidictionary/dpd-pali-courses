@@ -60,3 +60,4 @@
 - 2026-12-27 [WORKFLOW] the test of a new checker used short made-up rows, so it passed while the check could not report anything in the real form ("ipc_key class 17, …"); the planted fault must have the form of the real data
 - 2026-12-27 [WORKFLOW] a merged decision kept the narrow place of one of its sources, and the list of merges said "0 lost"; compare the place of the merged row with the places of all rows it replaces
 - 2026-12-27 [POSITIVE] trying the skills in fresh sessions by the owner, then a fresh reader and an independent reviewer, found faults that the session which wrote the guides did not see
+- 2026-12-28 [WORKFLOW] replaces the notes of 2026-11-04, 2026-11-05 and 2026-12-22 on ignored folders: the `.md` files in `kamma/archive/` and all of `tests/` are now tracked; `temp/` and the root `archive/` stay ignored

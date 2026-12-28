@@ -6,7 +6,19 @@ on:
       - main
     paths:
       - "docs/**"
+      - "identity/**"
+      - "tools/**"
+      - "scripts/generate_pdfs.py"
+      - "scripts/generate_docx.py"
+      - "scripts/generate_mkdocs_yaml.py"
+      - "scripts/pdf_preprocessing.sh"
+      - "uv.lock"
+      - ".github/workflows/release_class.yaml"
   workflow_dispatch:
+
+concurrency:
+  group: release-documents
+  cancel-in-progress: false
 
 jobs:
   generate-and-release:
@@ -26,11 +38,6 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Fetch printer.py from dpd-db
-        run: |
-          rm -f tools/printer.py
-          curl -fsSL "https://raw.githubusercontent.com/sasanarakkha/dpd-db-sbs/main/tools/printer.py" -o tools/printer.py
-
       - name: Install system dependencies
         run: |
           sudo apt-get update
@@ -49,11 +56,17 @@ jobs:
       - name: Install dependencies
         run: uv sync --frozen
 
+      - name: Check answer keys
+        run: uv run python kamma/edits/scripts/verify_key.py
+
       - name: Run web pre-processing
         run: bash scripts/web_preprocessing.sh
 
+      - name: Check that pre-processing changed nothing
+        run: git diff --exit-code -- docs
+
       - name: Build MkDocs site
-        run: uv run mkdocs build
+        run: uv run mkdocs build --strict
 
       - name: Run pre-processing
         run: bash scripts/pdf_preprocessing.sh
@@ -83,6 +96,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ env.RELEASE_TAG }}
+          target_commitish: ${{ github.sha }}
           name: "Pāli Course Documents — ${{ env.RELEASE_TAG }}"
           body: |
             Course documents generated from latest source files.

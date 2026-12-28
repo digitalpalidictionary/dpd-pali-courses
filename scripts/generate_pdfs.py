@@ -656,6 +656,15 @@ def generate_reference_pdfs(
             pr.no("abbreviations.md not found")
 
 
+def check_font_files(css_path: str) -> None:
+    """Exit with a message when a font file named in the CSS does not exist."""
+    css = Path(css_path)
+    for url in re.findall(r'url\("([^"]+)"\)', css.read_text(encoding="utf-8")):
+        font = css.parent / url
+        if not font.is_file():
+            sys.exit(f"Missing font file: {font}")
+
+
 def main():
     parser = argparse.ArgumentParser(description="Generate PDF course materials")
     parser.add_argument(
@@ -679,6 +688,8 @@ def main():
         "identity/dpd.css",
         "identity/extra.css",
     ]
+    if not args.html_only:
+        check_font_files(css_paths[0])
 
     # Existing course generation
     f_by_dir = get_markdown_files(docs_dir)

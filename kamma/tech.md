@@ -24,9 +24,9 @@ A data table that needs a grouped heading part-way down must not carry it as a b
 
 Two layers:
 - **Structural (gating, exit 1 on any error):** key-vs-exercise numbering, POS and grammar tag vocabulary, root-cell format, IPC compound-type spelling, stray characters. Word-coverage is warnings only and never affects the exit code.
-- **`--dpd` (advisory, never gates):** every row's form/tag/root checked against the local DPD SQLite DB, bucketed IMPOSSIBLE / AMBIGUOUS / CONFIRMED / NOT-FOUND / ROOT-MISMATCH / EXAMPLE-CONFLICT / SKIPPED (NOT-FOUND: the form is not in DPD, or DPD has no reading for it; EXAMPLE-CONFLICT: a DPD headword quotes the key sentence in `example_1`/`example_2` and the key's POS/grammar disagrees with it) and written to a sorted TSV (`temp/key_dpd_report.tsv` by default; `temp/` is git-ignored). The DB lives outside the repo at `/Users/deva/Documents/dpd-db/dpd.db` (2.4 GB, machine-local), so `--dpd` is local-only — other machines pass a path. The `--dpd` layer (tag parsing, DPD readings, buckets) lives in `kamma/edits/scripts/dpd_check.py`, shared with study-tools (edit it here; it is linked there), while the report columns and `row_key` stay in `verify_key.py`.
+- **`--dpd` (advisory, never gates):** every row's form/tag/root checked against the local DPD SQLite DB, bucketed IMPOSSIBLE / AMBIGUOUS / CONFIRMED / NOT-FOUND / ROOT-MISMATCH / EXAMPLE-CONFLICT / SKIPPED (NOT-FOUND: the form is not in DPD, or DPD has no reading for it; EXAMPLE-CONFLICT: a DPD headword quotes the key sentence in `example_1`/`example_2` and the key's POS/grammar disagrees with it) and written to a sorted TSV (`temp/key_dpd_report.tsv` by default; `temp/` is git-ignored). The DB lives outside the repo at `../dpd-db/dpd.db` (2.4 GB, machine-local), so `--dpd` is local-only; `$DPD_DB` or a path after `--dpd` overrides it. The `--dpd` layer (tag parsing, DPD readings, buckets) lives in `kamma/edits/scripts/dpd_check.py`, shared with study-tools (edit it here; it is linked there), while the report columns and `row_key` stay in `verify_key.py`.
 
-Conventions to respect when extending it: the tag vocabulary lives as data (sets/regex constants at the top of the script), so new tags are added there rather than in check logic; the TSV columns and `row_key` format (`course/file/section/item/word/occ`) are a contract with the sentence-review threads, so a column change must update any consumer's spec. Feature rows are meant to be verified by fixture tests in `tests/test_verify_key.py` (`tests/` is git-ignored in this repo — the tests are local).
+Conventions to respect when extending it: the tag vocabulary lives as data (sets/regex constants at the top of the script), so new tags are added there rather than in check logic; the TSV columns and `row_key` format (`course/file/section/item/word/occ`) are a contract with the sentence-review threads, so a column change must update any consumer's spec. Feature rows are meant to be verified by fixture tests in `tests/test_verify_key.py` (`tests/` is tracked; `deploy_site.yaml` runs the light test files).
 
 ### Sentence-level review of the keys (added November 2026)
 The `--dpd` buckets still leave rows DPD alone cannot settle, so a human/agent pass judges each one against its sentence and translation. The tool's usage, buckets, report columns, `row_key` rules and key-table gotchas are documented in the docstring at the top of `kamma/edits/scripts/verify_key.py`; the read-only review process is `kamma/audit/audit-guide.md` (output one file per class, `kamma/audit/classes/class_NN.md`). Standing rules from the first run (BPC + IPC, 2026-11-05): report **errors only** — a tag that is a valid reading of the form stays untouched, so no `UNDECIDED` verdicts and no notes lists; the single approval file is the only thing the user reviews. What needs approval: `kamma/audit/guide.md`.
@@ -48,6 +48,35 @@ The six English course folders hold plain Markdown only: no raw `<br>` and no kr
 - **Exercise tables left-aligned:** table text is centered everywhere except `bpc_ex` and `ipc_ex`. One rule in `identity/extra.css` (`body.bpc_ex` / `body.ipc_ex`) covers web and PDF; the body class is written by `tools/markup_hook.py:on_post_page` (web) and `generate_pdfs.build_html_document` (PDF).
 - **Heading ids:** never written in the source. The `toc` extension generates the slug; a link fragment must match `markdown.extensions.toc.slugify(heading text, "-")`.
 
+## How the outputs are built (added December 2026)
+**Three outputs**
+- The PDF and DOCX builds do not use MkDocs or its hooks. They read only the `nav:` in `mkdocs.yaml`, for the files and their order (`get_markdown_files`), so a change in `tools/*_hook.py` does not reach them.
+- The footnote and list-number protection exists twice: `tools/footnote_hook.py` (web) and `generate_pdfs.py:pre_process_content` (PDF). Change both. DOCX uses Pandoc's own footnotes.
+- `identity/extra.css` serves the website and the PDFs and must load last. PDF-only rules are in its `@media print` block.
+
+**Footnotes and lists**
+- `[^N]` becomes `sup.manual-fn-ref` and its text `div.manual-fn-def`. On the web `identity/footnotes.js` shows the text as a tooltip; in the PDF it becomes a page footnote (`float: footnote`).
+- Two steps in the PDF code look odd but are needed: blank lines are collapsed before the footnote markers are added (otherwise extra `<br>` appear), and footnotes are moved out of `<strong>` (otherwise they do not go to the page foot).
+- A `manual-list-start` marker before each item keeps the source number after a table or other block. The PDF needs both `start` and `counter-reset`.
+
+**PDF and DOCX layout**
+- PDF tables: 7 or more columns get a smaller font (`cols-7` to `cols-10`). In lessons only tables with more than 12 rows may split over pages; in exercises and keys all may. Exercise tables get equal column widths.
+- Headings: lesson PDFs move topic headings one level down and drop a repeated `# Class N`; exercises and keys keep their levels. On the web `baselevel: 2` moves all headings down and `extra.css` hides the `h1`.
+- Table of contents: lesson PDFs use `docs/bpc/index.md` or `docs/ipc/index.md`; exercise and key PDFs collect it from the headings. In DOCX, lessons use Pandoc's; exercises and keys use `build_manual_toc`, where `make_heading_slug` must give the same ids as Pandoc.
+- DOCX exercises: page break before every `## ` heading; a last table row with only one filled cell is merged into one cell.
+- PDFs need the static Inter files: the variable font breaks ṭ, ṃ, ḷ when text is copied.
+
+**Names the code depends on**
+- Lessons are in `class_N/`, exercises and keys in `N_class.md`; the menu and the "Go to Exercises" link depend on this. Pages sort by the number before the first `_`; the menu label is the first `# ` heading.
+- BPC class 15 and IPC class 29 have only exercises and keys, no lesson folder.
+- A symbol image is shown at text height on the web only if its file name contains `pacman` or `sandhi-` (`identity/extra.css` → "Inline Symbols"). A new kind of symbol needs a new rule.
+- The clickable site title (`footnotes.js`) and the search order (`search_order.js`) depend on class names inside the Material theme. Check both after an update of `mkdocs-material`.
+- The feedback link (`tools/nav_hook.py`) fills in a Google Form through fixed field ids. If the form is replaced, change them.
+
+**Working locally**
+- `mkdocs serve` reloads only for changes in `docs/` and `mkdocs.yaml`. Restart it after a change in `identity/` or `tools/`.
+- Pre-processing edits the files in `docs/`, and the order matters: `generate_mkdocs_yaml.py` first, headings before `generate_indexes.py`, which reads them.
+
 ## Frequency and DPD counts (added November 2026)
 `scripts/check_frequencies.py` (GitHub #7) recomputes every quoted frequency and DPD count; definitions live in its module docstring.
 - **Unique-words rule:** a DPD count is distinct `clean(lemma_1)` over rows with `meaning_1 != ''` (`clean` strips the homonym number); roots are counted directly.
@@ -65,7 +94,7 @@ The six English course folders hold plain Markdown only: no raw `<br>` and no kr
 - Palette: three entries in `generate_mkdocs_yaml.py`, automatic first (`material/brightness-auto`, "A"). The toggle cycles auto → light → dark; Material remembers the choice in `localStorage` (`__palette`).
 - Dark-mode images: any `-b.png`/`-d.png` pair, in any folder, is swapped by `identity/theme-images.js`; every other content image is dimmed (`brightness(.85)`) by a rule in `identity/extra.css`, except pacman/arrow. To give a new image a real dark version, add it as a `-b.png`/`-d.png` pair and link the `-b.png`.
 - Project scripts for maintenance and generation in `scripts/`.
-- Static Inter TTFs at `../website_example/identity_dpd/fonts/` (outside the repo, local only).
+- Static Inter 4.0 TTFs and their license in `identity/fonts/`; `generate_pdfs.py` stops when a file is missing.
 
 ## What the output looks like
 - A searchable website at [digitalpalidictionary.github.io/dpd-pali-courses/](https://digitalpalidictionary.github.io/dpd-pali-courses/).

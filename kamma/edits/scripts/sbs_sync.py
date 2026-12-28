@@ -14,7 +14,9 @@ from pathlib import Path
 
 from kamma.edits.scripts.dpd_check import headword_key_pos
 
-DB = os.environ.get("DPD_DB", "/Users/deva/Documents/dpd-db/dpd.db")
+DB = os.environ.get(
+    "DPD_DB", str(Path(__file__).resolve().parents[4] / "dpd-db" / "dpd.db")
+)
 
 GROUPS: dict[str, list[str]] = {
     "class": [

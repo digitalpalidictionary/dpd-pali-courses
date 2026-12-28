@@ -141,8 +141,8 @@
 | sammādiṭṭhiṃ- | noun | fem.acc.sg | right view | kammadhāraya |
 | sammā-- | ind | adv | right | |
 | --diṭṭhiṃ | noun | fem.acc.sg | view | √dis 1 a (see) |
-| -samādāna | noun | [^49] | undertaking; taking upon oneself, acquiring | |
-| sabbaṃ[^50] | pron | nt.acc.sg | all | |
+| -samādāna | noun | [^51] | undertaking; taking upon oneself, acquiring | |
+| sabbaṃ[^52] | pron | nt.acc.sg | all | |
 | dukkhaṃ | noun | nt.acc.sg | suffering | √dukkh 1 a (be painful) |
 | upaccagun'ti | sandhi | | "…they overcame" | |
 | upaccaguṃ- | verb | imperf.3rd.pl | they overcame (lit. they went past) | √gam 1 a (go) |
@@ -150,9 +150,9 @@
 
 **"They saw what is impermanent as impermanent. They saw suffering as suffering. [They saw] what is non-self as non-self, they saw the foul as foul. Having undertaken right view, they overcame all suffering."**
 
-[^49]: Alt. this could be seen as an abl.sg. "from/through the acquiring of Right View".
+[^51]: Alt. this could be seen as an abl.sg. "from/through the acquiring of Right View".
 
-[^50]: Alternatively, an indeclinable reading "entirely; completely".
+[^52]: Alternatively, an indeclinable reading "entirely; completely".
 
 6. [DHP143](https://s.dhamma.gift/kn/dhp/index.html#dhp129)
    hirīnisedho puriso,
@@ -202,7 +202,7 @@
 | asaṅkuppaṃ | ptp | masc.acc.sg | immovable; steady | √kup 3 ya (shake, be angry) |
 | taṃ | pron | masc.acc.sg | that | |
 | vidvā | noun | masc.nom.sg | one who is wise | √vid 1 a (know) |
-| m'anubrūhaye[^51] | sandhi | | would/should cultivate | |
+| m'anubrūhaye[^53] | sandhi | | would/should cultivate | |
 | m- | consonant | | insertion of consonant between two vowels | |
 | -anubrūhaye | verb | opt.3rd.sg | would/should foster; cultivate; develop | √brūh 1 \*aya (increase) |
 
@@ -210,7 +210,7 @@
 **And he understands with insight in each and every case a state which is presently arisen.**
 **One who is wise should cultivate that unmovable and steady [state].**
 
-[^51]: vidvā + [m] + anubrūhaye.
+[^53]: vidvā + [m] + anubrūhaye.
 
 8. [TH206](https://s.dhamma.gift/kn/thag/index.html#thag5.1)
    satiyā taṃ **nibandhissaṃ**,
@@ -263,7 +263,7 @@
 | sotukāmo | adj | masc.nom.sg | wishing to hear | tuṃpaccaya tappurisa |
 | sotuṃ- | verb | inf | to hear | √su 4 ṇā (hear) |
 | -kāmo | adj | masc.nom.sg | wishing | √kam 8 \*e (desire) |
-| ev'āhaṃ[^52] | sandhi | | so I; thus I | |
+| ev'āhaṃ[^54] | sandhi | | so I; thus I | |
 | evaṃ- | ind | | thus | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
 | bhagavantaṃ | noun | masc.acc.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
@@ -273,7 +273,7 @@
 
 **But wishing to hear these varied intelligent answers of the Blessed One, I just thought I should oppose the Blessed One (lit. an opposition should be made).**
 
-[^52]: This can also be split as "eva + ahaṃ" ("I just").
+[^54]: This can also be split as "eva + ahaṃ" ("I just").
 
 10. [SN22.96](https://s.dhamma.gift/sn/sn22/index.html#sn22.96)
     ettako ce'pi, bhikkhu, attabhāvapaṭilābho **abhavissa** nicco dhuvo sassato avipariṇāmadhammo, na'y'idaṃ brahmacariyavāso paññāyetha sammā dukkhakkhayāya.
@@ -297,7 +297,7 @@
 | avipariṇāmadhammo | adj | masc.nom.sg | unchanging nature | kammadhāraya > bahubbīhi |
 | avipariṇāma- | adj | | without change | √nam 1 a (bend) |
 | -dhammo | noun | masc.nom.sg | nature | √dhar 1 a (hold, carry, endure) |
-| na'y'idaṃ[^53] | sandhi | | not this | |
+| na'y'idaṃ[^55] | sandhi | | not this | |
 | na- | ind | neg | not | |
 | -idaṃ | ind | adv | here; in this case | |
 | brahmacariyavāso | noun | masc.nom.sg | living the holy life | dutiyā tappurisa |
@@ -313,7 +313,7 @@
 
 **Monk, even if there were this much personal existence that is permanent, stable, eternal, of unchanging nature, living this holy life for the complete destruction of suffering would not be evident.**
 
-[^53]: na + [y] + idaṃ.
+[^55]: na + [y] + idaṃ.
 
 11. [MN73](https://s.dhamma.gift/mn/mn73/index.html)
     sace hi, bho gotama, imaṃ dhammaṃ bhavaṃ'y'eva gotamo ārādhako **abhavissa**, no ca kho bhikkhū ārādhakā **abhavissaṃsu**. evam'idaṃ brahmacariyaṃ aparipūraṃ **abhavissa** ten'aṅgena.
@@ -326,7 +326,7 @@
 | gotama | noun | masc.voc.sg | Gotama | |
 | imaṃ | pron | masc.acc.sg | this | |
 | dhammaṃ | noun | masc.acc.sg | teaching | √dhar 1 a (hold, carry, endure) |
-| bhavaṃ'y'eva[^54] | sandhi | | only sir | |
+| bhavaṃ'y'eva[^56] | sandhi | | only sir | |
 | bhavaṃ- | noun | masc.nom.sg | sir | √bhū 1 a (be, become) |
 | -eva | ind | emph | only | |
 | gotamo | noun | masc.nom.sg | Gotama | |
@@ -350,7 +350,7 @@
 
 **Sir Gotama, if only Master Gotama were successful in this teaching, but not the monks, this holy life would be incomplete in that regard.**
 
-[^54]: bhavaṃ + [y] + eva.
+[^56]: bhavaṃ + [y] + eva.
 
 12. [SN22.59](https://s.dhamma.gift/sn/sn22/index.html#sn22.59)
     saṅkhārā ca h'idaṃ, bhikkhave, attā **abhavissaṃsu**, na'y'idaṃ saṅkhārā ābādhāya saṃvatteyyuṃ, labbhetha ca saṅkhāresu — 'evaṃ me saṅkhārā hontu, evaṃ me saṅkhārā mā ahesun'ti.
@@ -365,7 +365,7 @@
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | attā | noun | masc.nom.sg | self | |
 | abhavissaṃsu | verb | cond.3rd.pl | they would/could be | √bhū 1 a (be, become) |
-| na'y'idaṃ[^55] | sandhi | | not in this case | |
+| na'y'idaṃ[^57] | sandhi | | not in this case | |
 | na- | ind | neg | not | |
 | -idaṃ | ind | adv | here; in this case | |
 | saṅkhārā | noun | masc.nom.pl | mental processes | √kar 7 o (do, make) |
@@ -389,7 +389,7 @@
 
 **If mental processes were self, monks, in that case mental processes would not lead to affliction; and it would be possible to get with regard to mental processes: "May my mental processes be like this, may my mental processes not be like this."**
 
-[^55]: na + [y] + idaṃ.
+[^57]: na + [y] + idaṃ.
 
 13. [UD73](https://s.dhamma.gift/kn/ud/index.html#ud8.3)
     no c'etaṃ bhikkhave **abhavissa** ajātaṃ abhūtaṃ akataṃ asaṅkhataṃ na'y'idha jātassa bhūtassa katassa saṅkhatassa nissaraṇaṃ **paññāyetha**.
@@ -406,7 +406,7 @@
 | abhūtaṃ | pp (as noun) | nt.nom.sg | unbecome | √bhū 1 a (be, become) |
 | akataṃ | pp (as noun) | nt.nom.sg | unmade | √kar 7 o (do, make) |
 | asaṅkhataṃ | pp (as noun) | nt.nom.sg | unconditioned | √kar 7 o (do, make) |
-| na'y'idha[^56] | sandhi | | not here | |
+| na'y'idha[^58] | sandhi | | not here | |
 | na- | ind | neg | not | |
 | -idha | ind | | here | |
 | jātassa | pp (as noun) | nt.gen.sg | of the born | √jan 3 ya (be born, produce) |
@@ -418,7 +418,7 @@
 
 **Monks, if there were not an unborn, unbecome, unmade and unconditioned, there would be no evident escape from the born, the become, the made and the conditioned.**
 
-[^56]: na + [y] + idha.
+[^58]: na + [y] + idha.
 
 14. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
     tassa n'ev'assa puratthimāya disāya udakassa āyamukhaṃ … devo ca na kālena kālaṃ sammādhāraṃ **anuppaveccheyya**.
@@ -666,7 +666,7 @@
 | lokaṃ | noun | masc.acc.sg | world | √lok 8 \*e (look) |
 | na | ind | neg | not | |
 | pāleyyuṃ | verb | opt.3rd.pl | they would protect | √pāl 8 \*e (protect) |
-| na'y'idha[^57] | sandhi | | not here | |
+| na'y'idha[^59] | sandhi | | not here | |
 | na- | ind | neg | not | |
 | -idha | ind | | here | |
 | paññāyetha | verb | opt.pass.reflx.3rd.sg | it would be evident | √ñā 5 ya (know) |
@@ -707,4 +707,4 @@
 
 **If these two wholesome principles did not protect the world, it would not be clear, [this is my] mother, [this is my] mother's sister, [this is my] uncle's wife, [this is my] teacher's wife, [these are] wives of teachers. The world would become confused like goats and sheep, chickens and pigs, dogs and jackals.**
 
-[^57]: na + [y] + idha.
+[^59]: na + [y] + idha.

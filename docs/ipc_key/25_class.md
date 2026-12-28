@@ -97,7 +97,7 @@
 **He is a speaker of such words that are gentle, pleasing to the ear, and lovable, that go to the heart, are courteous, desired by many and agreeable to many.**
 
 4. [AN10.48](https://s.dhamma.gift/an/an10/index.html#an10.48)
-   **vevaṇṇiy**'amhi ajjhupagato'ti, pabbajitena abhiṇhaṃ paccavekkhitabbaṃ[^69].
+   **vevaṇṇiy**'amhi ajjhupagato'ti, pabbajitena abhiṇhaṃ paccavekkhitabbaṃ[^71].
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -120,7 +120,7 @@
 | --- | --- | --- | --- | --- |
 | tathārūpānaṃ | adj | masc.gen.pl | of such quality; such kind of | kammadhāraya > bahubbīhi |
 | tathā- | ind | adv | thus; in such a way | |
-| -rūpānaṃ | adj[^70] | masc.gen.pl | having the quality of; of kind | |
+| -rūpānaṃ | adj[^72] | masc.gen.pl | having the quality of; of kind | |
 | bhikkhave | noun | masc.voc.pl | monks | |
 | bhikkhūnaṃ | noun | masc.gen.pl | of monks (from monks) | |
 | dhammaṃ | noun | masc.acc.sg | the doctrine | |
@@ -140,8 +140,8 @@
 
 **Monks, [when] one has heard the doctrine from (lit. of) monks of such quality, he dwells in seclusion, withdrawn by means of two ways: bodily seclusion and mental seclusion.**
 
-[^69]: The syntax of the sentence is a little tricky. The (content of the) ti-clause is the grammatical subject for the ptp, which stands in the position of the predicate. The logical subject or agent is pabbajita in the instr. Cf. Māgadhabhāsā, p. 128: "The future passive participle can also function as a verb, with the same syntactical function as a finite verb (Oberlies, 2019: 571, f.n. 1); in fact, as "a rule it is employed as a sentence verb," perhaps there being "a tendency to use tabba with the gerundive [i.e. future passive participle] functioning as sentence verb and anīya in other cases" (Hendriksen, 1944: 11–2)."
-[^70]: The DPD understands an adj. rūpa, which has not been seen elsewhere. PED and MW take rūpa here ifc. Cf. PED and MW s.v. The adjectival function of the compound is due to the bahubbīhi. MW: "rūpa n. (perhaps connected with varpa, varpas; ifc. f.(ā), rarely (ī)) any outward appearance or phenomenon or colour (often pl.), form, shape, figure, RV. \&c. \&c. (rūpeṇa ifc. in the form of ; rūpam-√kṛ or √bhū, to assume a form; often ifc. = 'having the form or appearance or colour of', 'formed or composed of', 'consisting of', 'like to'; sometimes used after an adj. or p.p. to emphasise its meaning or almost redundantly cf. ghora-r°; or connected with a verb, e.g. pacati-rūpam, he cooks very well cf. Pāṇ. viii, 1, 57)".
+[^71]: The syntax of the sentence is a little tricky. The (content of the) ti-clause is the grammatical subject for the ptp, which stands in the position of the predicate. The logical subject or agent is pabbajita in the instr. Cf. Māgadhabhāsā, p. 128: "The future passive participle can also function as a verb, with the same syntactical function as a finite verb (Oberlies, 2019: 571, f.n. 1); in fact, as "a rule it is employed as a sentence verb," perhaps there being "a tendency to use tabba with the gerundive [i.e. future passive participle] functioning as sentence verb and anīya in other cases" (Hendriksen, 1944: 11–2)."
+[^72]: The DPD understands an adj. rūpa, which has not been seen elsewhere. PED and MW take rūpa here ifc. Cf. PED and MW s.v. The adjectival function of the compound is due to the bahubbīhi. MW: "rūpa n. (perhaps connected with varpa, varpas; ifc. f.(ā), rarely (ī)) any outward appearance or phenomenon or colour (often pl.), form, shape, figure, RV. \&c. \&c. (rūpeṇa ifc. in the form of ; rūpam-√kṛ or √bhū, to assume a form; often ifc. = 'having the form or appearance or colour of', 'formed or composed of', 'consisting of', 'like to'; sometimes used after an adj. or p.p. to emphasise its meaning or almost redundantly cf. ghora-r°; or connected with a verb, e.g. pacati-rūpam, he cooks very well cf. Pāṇ. viii, 1, 57)".
 
 6. [DN17](https://s.dhamma.gift/dn/dn17/index.html)
    kusāvatiyā, ānanda, rājadhāniyā catunnaṃ vaṇṇānaṃ dvārāni ahesuṃ. ekaṃ dvāraṃ sovaṇṇamayaṃ, ekaṃ rūpiyamayaṃ, ekaṃ veḷuriyamayaṃ, ekaṃ phalikamayaṃ.
@@ -472,7 +472,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | bhūtapubb'āhaṃ | sandhi | | formerly I; in the past I | |
-| bhūtapubbaṃ- | ind | adv | formerly; previously | bhūta + pubba + aṃ[^71] |
+| bhūtapubbaṃ- | ind | adv | formerly; previously | bhūta + pubba + aṃ[^73] |
 | -ahaṃ | pron | 1st.nom.sg | I | |
 | pāpima | adj (as noun) | masc.voc.sg | evil one; wicked one | |
 | dūsī | noun | masc.nom.sg | a corrupter | √dus + \*e + ī |
@@ -520,7 +520,7 @@
 
 **After that, Pessa, the son of an elephant rider, and Kandaraka, a wandering ascetic, approached the Blessed One.**
 
-[^71]: Kammadhāraya.
+[^73]: Kammadhāraya.
 
 5. [DN3.13](https://s.dhamma.gift/dn/dn3/index.html)
    aho vata re amhākaṃ paṇḍitaka, aho vata re amhākaṃ bahussutaka, aho vata re amhākaṃ tevijjaka

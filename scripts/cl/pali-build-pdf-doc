@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 # Generate PDF and DOCX documents from Markdown source files with automatic pre-processing.
+# --refresh-vocab also regenerates docs/generated/ from dpd-db (see scripts/regenerate_pages.sh).
+
+set -e
 
 echo "Starting DPD Pāḷi Courses PDF/DOCX build process..."
 
@@ -9,7 +12,9 @@ PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." >/dev/null 2>&1 && pwd
 # Change to the project root
 cd "$PROJECT_ROOT" || exit 1
 
-uv run bash scripts/regenerate_pages.sh
+if [[ "$1" == "--refresh-vocab" ]]; then
+    uv run bash scripts/regenerate_pages.sh
+fi
 
 uv run bash scripts/pdf_preprocessing.sh
 

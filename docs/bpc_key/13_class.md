@@ -377,7 +377,7 @@
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
 | na | ind | neg | not | |
-| munī[^13] | noun | masc.nom.sg | sage; monk | √mun 5 nā (think, know) |
+| munī[^11] | noun | masc.nom.sg | sage; monk | √mun 5 nā (think, know) |
 | gāmaṃ | noun | masc.acc.sg | village | |
 | āgamma | verb | ger (+acc) | coming; arriving | √gam 1 a (go) |
 | kulesu | noun | nt.loc.pl | among households | √kul 1 a (be close) |
@@ -483,7 +483,7 @@
 **And, indeed, this gift that has been given, [and is] well placed among the community of monks, would be for the benefit for a long time, and [also] is serving immediately.**
 
 6. [VIN PAT NP 10](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm6) (simpl)
-   catukkhattuṃ pañcakkhattuṃ chakkhattuṃ[^9] paramaṃ tuṇhībhūto uddissa tiṭṭhamāno taṃ cīvaraṃ abhinipphādeyya, iccetaṃ kusalaṃ
+   catukkhattuṃ pañcakkhattuṃ chakkhattuṃ[^12] paramaṃ tuṇhībhūto uddissa tiṭṭhamāno taṃ cīvaraṃ abhinipphādeyya, iccetaṃ kusalaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -679,6 +679,6 @@
 
 **Therefore, you, Bāhiya, [are] neither here, nor in another world, nor in-between the two; just this is the end of suffering."**
 
-[^13]: The final i is lengthened for the metre.
+[^11]: The final i is lengthened for the metre.
 
-[^9]: Originally chakkhattuparamaṃ.
+[^12]: Originally chakkhattuparamaṃ.

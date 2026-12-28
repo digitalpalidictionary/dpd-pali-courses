@@ -118,7 +118,7 @@ Furthermore, this compound can also be **used independently** as a noun with an 
 
 āraddhavīriy**aṃ** cittaṃ (a mind that has aroused energy)
 
-What type of compound is this?[^66]
+What type of compound is this?[^67]
 
 Similarly …
 
@@ -264,10 +264,10 @@ The most important thing to remember with bahubbīhi compounds is that often the
 
 Perhaps you can understand what **Kaccāyana (328, 352)** means now:
 
-aññapad'atthesu bahubbīhi.[^67][^68]
+aññapad'atthesu bahubbīhi.[^68][^69]
 
-[^66]: It is a *bahubbīhi*: *āraddha* (aroused) + *vīriya* (energy) describes someone else, “one whose energy is aroused”.
+[^67]: It is a *bahubbīhi*: *āraddha* (aroused) + *vīriya* (energy) describes someone else, “one whose energy is aroused”.
 
-[^67]: When the meaning is another word — *bahubbīhi*. (or) When the meaning of another (i.e. external) word (*ya*, *ima*, etc.) (is predominant) — it is called *bahubbīhi samāsa*.
+[^68]: When the meaning is another word — *bahubbīhi*. (or) When the meaning of another (i.e. external) word (*ya*, *ima*, etc.) (is predominant) — it is called *bahubbīhi samāsa*.
 
-[^68]: Some grammatical sources recognise a complete *bahubbīhi* only when it is a noun.
+[^69]: Some grammatical sources recognise a complete *bahubbīhi* only when it is a noun.

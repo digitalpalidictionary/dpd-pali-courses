@@ -73,39 +73,9 @@ sudo apt-get install python3-pip python3-cffi python3-brotli libpango-1.0-0 libp
 sudo apt-get install pandoc libxml2-dev libxslt1-dev
 ```
 
-### Generating Documents Locally
-
-1. **Install Python Dependencies**:
-   The Python version is pinned in `.python-version` (uv installs and uses it automatically) — do not bump it without re-locking, since pre-built wheels are locked per Python version.
-   Ensure your local environment is up to date:
-   ```bash
-   uv sync
-   ```
-2. **Run the Scripts**:
-   ```bash
-   # Generate PDFs
-   uv run python scripts/generate_pdfs.py
-
-   # Generate DOCX
-   uv run python scripts/generate_docx.py
-   ```
-   The generated files will be placed in the `pdf_exports/` and `docx_exports/` directories respectively.
-
 ## Maintenance & Generation Scripts
 
 All scripts are located in the `scripts/` directory and can be run using `uv run python scripts/<script_name>.py` (for Python scripts) or `uv run bash scripts/<script_name>.sh` (for shell scripts).
-
-### Quick Start Commands
-
-**Build the website locally:**
-```bash
-./scripts/cl/pali-build-website
-```
-
-**Generate PDFs and DOCX documents:**
-```bash
-./scripts/cl/pali-build-pdf-doc
-```
 
 ### Content Verification & Validation
 
@@ -137,14 +107,11 @@ All scripts are located in the `scripts/` directory and can be run using `uv run
 - **`renumber_footnotes.py`**: Renumbers footnotes sequentially across all files in a course folder. The counter starts at 1 and continues across files in course order, correcting duplicate numbers and out-of-order references automatically.
   - Usage: `uv run python scripts/renumber_footnotes.py [--dry-run]`
 
-- **`check_frequencies.py`**: Checks every corpus frequency and DPD count quoted in the BPC and IPC lessons against the local DPD database and the CST frequency JSON, and prints a report (`OK` / `CHANGED` / `NOT FOUND`). Needs the local DPD database (`$DPD_DB`, default `/Users/deva/Documents/dpd-db/dpd.db`). With `--write` it rewrites the numbers in place, sets the year in the two footnotes that carry it (`bpc/class_2/3_decl_nouns.md`, `ipc/class_21/8_imperf.md`) to the current year, may move sections between the two IPC class 28 kita pages (sorted by count), and renumbers footnotes. All definitions are in the script docstring.
+- **`check_frequencies.py`**: Checks every corpus frequency and DPD count quoted in the BPC and IPC lessons against the local DPD database and the CST frequency JSON, and prints a report (`OK` / `CHANGED` / `NOT FOUND`). Needs the local DPD database (`$DPD_DB`, default `../dpd-db/dpd.db`). With `--write` it rewrites the numbers in place, sets the year in the two footnotes that carry it (`bpc/class_2/3_decl_nouns.md`, `ipc/class_21/8_imperf.md`) to the current year, may move sections between the two IPC class 28 kita pages (sorted by count), and renumbers footnotes. All definitions are in the script docstring.
   - Usage: `uv run python scripts/check_frequencies.py [--write]`
 
 - **`check_renumber.py`**: Detects and corrects numbering inconsistencies in Pāḷi sentence lists. Supports dry-run and automatic re-numbering of exercises and answer keys.
   - Usage: `uv run python scripts/check_renumber.py [--dry-run]`
-
-- **`clean_dead_links.py`**: Finds and removes dead links in Markdown files. Specifically targets list items in index files that link to removed `.md` files.
-  - Usage: `uv run python scripts/clean_dead_links.py`
 
 - **`rewrite_sutta_links.py`**: Rewrites old `find.dhamma.gift/bw/...` sutta and Vinaya links in `docs/` to their `s.dhamma.gift` equivalents (link target only; link text untouched). Dry run by default; any old URL with no mapping is reported and exits 1.
   - Usage: `uv run python scripts/rewrite_sutta_links.py [--write]`
@@ -171,9 +138,6 @@ All scripts are located in the `scripts/` directory and can be run using `uv run
 - **`generate_indexes.py`**: Generates `index.md` pages for course categories, creating a Table of Contents based on individual lesson headings.
   - Usage: `uv run python scripts/generate_indexes.py`
 
-- **`update_css.py`**: Synchronizes CSS variables from source configurations to the Identity stylesheet directory.
-  - Usage: `uv run python scripts/update_css.py`
-
 - **`vocab_abbrev_pali_course.py`** (in `dpd-db`): Generates Markdown vocabulary and abbreviation reference pages from the DPD database. These pages are published in the "Reference" section of the website.
   - Usage: `cd ../dpd-db && uv run python scripts/export/vocab_abbrev_pali_course.py`
 
@@ -181,7 +145,7 @@ All scripts are located in the `scripts/` directory and can be run using `uv run
 
 Pre-processing scripts run a series of checks and corrections before building the website or documents:
 
-- **`web_preprocessing.sh`**: Runs all pre-processing steps required before building the MkDocs website (generates metadata, renumbers content, cleans links, rewrites sutta links, converts `<br>`/`{: … }` markup, updates CSS).
+- **`web_preprocessing.sh`**: Runs all pre-processing steps required before building the MkDocs website (generates metadata, renumbers content, rewrites sutta links, converts `<br>`/`{: … }` markup, fixes headings and tables, generates index pages).
   - Usage: `uv run bash scripts/web_preprocessing.sh`
 
 - **`pdf_preprocessing.sh`**: Runs pre-processing steps required before generating PDF and DOCX documents (including the sutta-link rewrite and the markup conversion).
@@ -189,11 +153,11 @@ Pre-processing scripts run a series of checks and corrections before building th
 
 ### Content Improvement & Writing
 
-- **`rewrite_english.py`**: Interactive AI-assisted English rewriting for markdown files using OpenRouter, with Pāḷi awareness. *(symlinked from study-tools)*
+- **`rewrite_english.py`**: Interactive AI-assisted English rewriting for markdown files using OpenRouter, with Pāḷi awareness. *(symlinked from study-tools; needs that repo at `../sasanarakkha/study-tools`)*
   - Usage: `uv run scripts/rewrite_english.py [--test] <file_or_folder>`
   - Add `--test` or `-t` to use free models during development.
 
-- **`grammar_check.py`**: Grammar and spelling check for markdown files using LanguageTool (offline, no API key needed). *(symlinked from study-tools)*
+- **`grammar_check.py`**: Grammar and spelling check for markdown files using LanguageTool (offline, no API key needed). *(symlinked from study-tools; needs that repo at `../sasanarakkha/study-tools`)*
   - Usage: `uv run scripts/grammar_check.py <file_or_folder>`
   - Pāḷi terms with diacritics are automatically ignored.
 
@@ -221,7 +185,7 @@ Scripts for owner-requested course edits live in `kamma/edits/scripts/`; the pro
 
 - **`verify_key.py`**: Verifies the BPC and IPC answer keys (`docs/bpc_key/`, `docs/ipc_key/`) against the exercise files and the tag vocabulary: numbering, POS/Grammar tags, root-cell format, compound-type spelling, stray characters. Exits 1 on any error; word-coverage warnings never affect the exit code. With `--dpd`, also checks each row's form, tag and root against the local DPD database (bucket `EXAMPLE-CONFLICT`: a DPD headword quotes the key sentence in `example_1`/`example_2` but the key's POS/grammar disagrees with it) and writes a TSV report (advisory only, never affects the exit code; local-only because the DB lives outside the repo).
   - Usage: `uv run python kamma/edits/scripts/verify_key.py [--course bpc|ipc|all] [--warnings] [--dpd [PATH]] [--report PATH]`
-  - `--course`: which course to check (default `all`). `--warnings`: list the word-coverage warnings instead of only counting them. `--dpd [PATH]`: run the DPD check (default DB `/Users/deva/Documents/dpd-db/dpd.db`). `--report PATH`: TSV report location (default `temp/key_dpd_report.tsv`).
+  - `--course`: which course to check (default `all`). `--warnings`: list the word-coverage warnings instead of only counting them. `--dpd [PATH]`: run the DPD check (default DB: `$DPD_DB`, else `../dpd-db/dpd.db`). `--report PATH`: TSV report location (default `temp/key_dpd_report.tsv`).
 - **`dpd_lookup.py`**: Prints every DPD headword row (pos, grammar, root, compound type, construction, meaning) to check a suspicious form. An inflected form lists all headwords DPD's `lookup` table gives for it (e.g. `pallaṅkena` → `pallaṅka 1`, `pallaṅka 2`, `pallaṅkena`). With `--sentence "<pāli>"`, a headword whose `example_1`/`example_2` quotes that sentence (≥80 % of the shorter side's words) is prefixed `EXAMPLE `. Needs a local `dpd.db` (path from `$DPD_DB`).
   - Usage: `uv run python kamma/edits/scripts/dpd_lookup.py <lemma or form> [<lemma or form> …] [--sentence "<pāli>"]`
   - Roots: `uv run python kamma/edits/scripts/dpd_lookup.py --root <root> [<root> …]` (with or without `√`) prints the `dpd_roots` rows (every homonym: group, sign, `root_meaning`, Sanskrit meaning). `root_meaning` is the wording the course uses for a root (`kamma/edits/common.md` → Rules).
@@ -241,30 +205,32 @@ This project uses `uv` for Python dependency management.
 
 1. **Install uv**: Follow the instructions at [astral.sh/uv](https://astral.sh/uv).
 2. **Install Dependencies**:
+   The Python version is pinned in `.python-version` (uv installs and uses it automatically) — do not bump it without re-locking, since pre-built wheels are locked per Python version.
    ```bash
    uv sync
    ```
-3. **Build and Serve Website Locally**:
-   We recommend using the included unified build script, which handles metadata generation, renumbering, and starting the local server:
+3. **Build and Serve the Website**:
+   The build script handles metadata generation, renumbering and starting the local server:
    ```bash
    ./scripts/cl/pali-build-website
    ```
-   *To run this from anywhere on your system, add `scripts/cl/` to your PATH (e.g., `fish_add_path /path/to/dpd-pali-courses/scripts/cl` in Fish).*
-   
    The site will be available at `http://127.0.0.1:8000`.
-
-4. **Generate Documents Locally**:
+4. **Generate PDFs and DOCX Documents** (needs the system dependencies above):
    ```bash
-   uv run python scripts/generate_pdfs.py
-   uv run python scripts/generate_docx.py
+   ./scripts/cl/pali-build-pdf-doc
    ```
+   The generated files are placed in `pdf_exports/` and `docx_exports/`.
+
+Both build scripts leave dpd-db and `docs/generated/` alone. With `--refresh-vocab` they first run `scripts/regenerate_pages.sh`, which writes `sbs_class` in the dpd-db database and commits `docs/generated/` in this repo. It looks for dpd-db in `../dpd-db`; set `DPD_DIR` to use another folder.
+
+*To run the build scripts from anywhere on your system, add `scripts/cl/` to your PATH (e.g., `fish_add_path /path/to/dpd-pali-courses/scripts/cl` in Fish).*
 
 ## Automated Deployment & Generation
 
-The website, PDF volumes, and DOCX volumes are automatically updated whenever changes are pushed to the `main` branch.
+The website, PDF volumes, and DOCX volumes are automatically updated when a push to the `main` branch changes one of the paths below. Both workflows stop on an answer key error, when pre-processing would change a file in `docs/`, or on a broken link.
 
-- **Website Deployment**: Handled by `.github/workflows/deploy_site.yaml`.
-- **Document Generation**: Handled by a unified workflow that generates both PDF and DOCX artifacts and publishes them to the latest GitHub Release.
+- **Website Deployment**: `.github/workflows/deploy_site.yaml`. It also runs the light tests. Triggers: `docs/`, `identity/`, `scripts/`, `tools/`, `pyproject.toml`, `uv.lock`, `.python-version` and the workflow file.
+- **Document Generation**: `.github/workflows/release_class.yaml` generates the PDF and DOCX files and publishes them as the latest GitHub Release. Triggers: `docs/`, `identity/`, `tools/`, `scripts/generate_pdfs.py`, `scripts/generate_docx.py`, `scripts/generate_mkdocs_yaml.py`, `scripts/pdf_preprocessing.sh`, `uv.lock` and the workflow file.
 
 ---
 

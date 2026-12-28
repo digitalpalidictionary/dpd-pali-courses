@@ -216,7 +216,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| yāvañ'c'idaṃ[^11] | sandhi | | and in this case; and in this regard | |
+| yāvañ'c'idaṃ[^12] | sandhi | | and in this case; and in this regard | |
 | yāva- | ind | adv | as far as | |
 | -ca- | ind | conj | and | |
 | -idaṃ | pron | nt.nom.sg | this; that | |
@@ -237,7 +237,7 @@
 
 **"In this regard, monks, it is quite enough to become disenchanted in regard to all formations, enough to become detached [from them], enough to become free [from them]."**
 
-[^11]: yāva + [ṃ] + ca + idaṃ.
+[^12]: yāva + [ṃ] + ca + idaṃ.
 
 8. [SNP16](https://s.dhamma.gift/kn/snp/index.html#snp2.4)
    etādisāni katvāna,
@@ -251,7 +251,7 @@
 | etaṃ- | pron | nt.acc.sg | this | |
 | -disāni | adj | nt.acc.pl | like | |
 | katvāna | verb | abs (+acc) | having done | √kar 7 o (do, make) |
-| sabbattha'm'aparājitā[^12] | adj | masc.nom.pl | unconquered everywhere | |
+| sabbattha'm'aparājitā[^13] | adj | masc.nom.pl | unconquered everywhere | |
 | sabbattha- | ind | adv | everywhere; in every place | |
 | -aparājitā | pp | masc.nom.pl | unconquered | √ji 1 a (conquer) |
 | sabbattha | ind | adv | everywhere | |
@@ -266,7 +266,7 @@
 
 **"Having done [things] of this kind, unconquered everywhere, they go everywhere safely; this is the highest blessing for them."**
 
-[^12]: sabbattha + [m] + aparājita.
+[^13]: sabbattha + [m] + aparājita.
 
 9. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
    ehi tvaṃ, bhikkhu, indriyesu guttadvāro hohi, cakkhunā rūpaṃ disvā mā nimittaggāhī hohi m'ānubyañjanaggāhī.
@@ -486,7 +486,7 @@
 | ca- | ind | conj | and | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
 | āvuso | ind | voc.sg | friend | |
-| imasmiṃ'y'eva[^13] | sandhi | | in this very, in this exact | |
+| imasmiṃ'y'eva[^14] | sandhi | | in this very, in this exact | |
 | imasmiṃ- | pron | nt.loc.sg | in this | |
 | -eva | ind | emph | just, only | |
 | byāmamatte | adj | nt.loc.sg | in fathom length | kammadhāraya |
@@ -522,14 +522,14 @@
 
 **I also declare, friend, the world, the source of the world, the end of the world, and the path of practice leading to the end of the world, in this very fathom-long body with its perception and mind.**
 
-[^13]: imasmiṃ + [y] + eva.
+[^14]: imasmiṃ + [y] + eva.
 
 19. [AN10.61](https://s.dhamma.gift/an/an10/index.html#an10.61)
     evañ'c'etaṃ, bhikkhave, vuccati, atha ca pana paññāyati, 'idappaccayā avijjā'ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| evañ'c'etaṃ[^14] | sandhi | | even if this | |
+| evañ'c'etaṃ[^15] | sandhi | | even if this | |
 | evaṃ- | ind | adv | thus | |
 | -ce- | ind | cond | if | |
 | -etaṃ | pron | nt.nom.sg | this | |
@@ -546,7 +546,7 @@
 
 **Even if it is spoken this way, monks, it is still evident: "Ignorance is on account of a specific condition."**
 
-[^14]: This can also be split as "evaṃ + ca + etaṃ" ("and this is the case").
+[^15]: This can also be split as "evaṃ + ca + etaṃ" ("and this is the case").
 
 ## Class 17 Extra Examples
 

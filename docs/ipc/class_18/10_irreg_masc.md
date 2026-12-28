@@ -60,9 +60,9 @@ The main feature of this group of nouns is that they take an **-o** ending in co
 | tam**o**nuda | dispelling darkness |
 | tap**o**kamma | ascetic practice |
 | tej**o**dhātu | fire element |
-| vay**o**anuppatto[^120] | reached old age |
+| vay**o**anuppatto[^56] | reached old age |
 
-[^120]: Usually two vowels that meet in a compound are joined by sandhi. Here they are not. There are other such exceptions in the canon, e.g. *tejoanupālitā*, *ubhatoavassute*.
+[^56]: Usually two vowels that meet in a compound are joined by sandhi. Here they are not. There are other such exceptions in the canon, e.g. *tejoanupālitā*, *ubhatoavassute*.
 
 **Declension of go (masc) — cow, cattle**
 

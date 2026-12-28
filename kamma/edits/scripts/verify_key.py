@@ -11,7 +11,8 @@ vocabulary, root-cell format, compound-type spelling (ipc), stray characters. A 
 tag format is caught here.
 
 --dpd [PATH] checks every row against the local DPD SQLite DB (default
-/Users/deva/Documents/dpd-db/dpd.db; local-only; advisory: never affects the exit code).
+$DPD_DB, else ../dpd-db/dpd.db beside this repo; local-only; advisory: never affects
+the exit code).
 --report defaults to temp/key_dpd_report.tsv (git-ignored). Output is deterministic.
 The DPD layer (tag parsing, readings, buckets) lives in dpd_check.py, shared with study-tools;
 the report columns and row_key stay here.
@@ -43,6 +44,7 @@ Key table format (what edits touch): row `| word | pos | grammar | gloss | root 
 """
 
 import argparse
+import os
 import re
 import sys
 from collections import Counter
@@ -506,7 +508,9 @@ def course_rows(course: str) -> list[Row]:
 
 # ---------------------------------------------------------------- 10b: DPD check
 
-DEFAULT_DPD = Path("/Users/deva/Documents/dpd-db/dpd.db")
+DEFAULT_DPD = Path(
+    os.environ.get("DPD_DB", Path(__file__).resolve().parents[4] / "dpd-db" / "dpd.db")
+)
 DEFAULT_REPORT = Path("temp/key_dpd_report.tsv")
 REPORT_COLUMNS = [
     "row_key", "course", "file", "line", "section", "item", "occ", "word", "pos",

@@ -33,14 +33,14 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| ajja't'agge[^37] | ind | adv | from today onwards | abyayībhāva |
+| ajja't'agge[^38] | ind | adv | from today onwards | abyayībhāva |
 | ajja- | ind | adv | today | |
 | -agge | adj | masc.loc.sg | in highest; topmost; foremost; first | |
 | te | pron | 2nd.instr.sg | by you | |
 | āvuso | ind | voc.sg | friend; brother | |
 | samaṇ'uddesa | noun | masc.voc.sg | novice (lit. nearly a monk) | dutiyā tappurisa |
 | samaṇaṃ- | noun | masc.acc.sg | an ascetic | √sam 3 ya (exert, strive) |
-| -uddesa | adj | masc.voc.sg | destined to be | √dis 1 a (point out, explain)[^38] |
+| -uddesa | adj | masc.voc.sg | destined to be | √dis 1 a (point out, explain)[^39] |
 | na | ind | neg | not | |
 | c'eva | sandhi | | and just | |
 | ca- | ind | conj | and | |
@@ -96,7 +96,7 @@
 | nihat'ādhikaraṇaṃ | noun | nt.acc.sg | a legal issue which has been disposed of | kammadhāraya |
 | nihata- | pp | | which has been disposed of | |
 | -adhikaraṇaṃ | noun | nt.acc.sg | legal issue | |
-| punakammāya | noun | nt.dat.sg | for further action | kammadhāraya[^39] |
+| punakammāya | noun | nt.dat.sg | for further action | kammadhāraya[^40] |
 | puna- | ind | adv | further; again | |
 | -kammāya | noun | nt.dat.sg | for action | |
 | ukkoṭeyya | verb | opt.3rd.sg | should agitate; should re-open | √kuṭ 1 \*e (be crooked, be bent) |
@@ -182,9 +182,9 @@
 
 **What do you think, headman? Here there could be a person who kills living beings, takes what is not given, who engages in sexual misconduct, speaks falsely, divisively, harshly, and chatters frivolously, [one] who is covetous, has a malicious mind and holds a wrong view.**
 
-[^37]: ajja + [t] + agga + e.
-[^38]: The relevant meaning of uddesa here would be, cf. Cone s.v.: "that to which one refers, point of authority". Cf. also BHSD s.v. śramaṇoddeśa: "a subordinate of a (Buddhist) monk" and MW s.v. uddeśya: "anything to which one refers or which one has in view". There are analogous formations in attuddesa "intended for oneself" (cf. Cone s.v.) and in aññasatthāruddesa "adopting another teacher". Based on this, the meaning of samaṇuddesa can be taken as "who refers to a samaṇa as his point of authority", analysed as a dutiyā tappurisa. But: cum grano salis.
-[^39]: So also Ñāṇatusita, but puna(r) is an ind. An alternative classification could be abyayībhāva that retains its case ending, cf. Duroiselle: "Sometimes, however, the case-ending is retained; the cases thus retained being mostly the Ablative and the Locative."
+[^38]: ajja + [t] + agga + e.
+[^39]: The relevant meaning of uddesa here would be, cf. Cone s.v.: "that to which one refers, point of authority". Cf. also BHSD s.v. śramaṇoddeśa: "a subordinate of a (Buddhist) monk" and MW s.v. uddeśya: "anything to which one refers or which one has in view". There are analogous formations in attuddesa "intended for oneself" (cf. Cone s.v.) and in aññasatthāruddesa "adopting another teacher". Based on this, the meaning of samaṇuddesa can be taken as "who refers to a samaṇa as his point of authority", analysed as a dutiyā tappurisa. But: cum grano salis.
+[^40]: So also Ñāṇatusita, but puna(r) is an ind. An alternative classification could be abyayībhāva that retains its case ending, cf. Duroiselle: "Sometimes, however, the case-ending is retained; the cases thus retained being mostly the Ablative and the Locative."
 
 7. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
    so pacchābhattaṃ piṇḍapātapaṭikkanto nisīdati pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya parimukhaṃ satiṃ upaṭṭhapetvā
@@ -512,10 +512,10 @@
 | somanassadomanassānaṃ | noun | nt.gen.pl | of satisfaction and displeasure | dvanda |
 | somanassa- [ca] | noun | nt | mental pleasure; satisfaction of mind, joy [and] | √man 3 ya (think) |
 | -domanassānaṃ [ca] | noun | nt.gen.pl | of displeasure [and] | √man 3 ya (think) |
-| atthaṅ'gamā | noun | masc.abl.sg (+gen)[^40] | from the passing away (of); with the disappearance (of) | alutta dutiyā tappurisa |
+| atthaṅ'gamā | noun | masc.abl.sg (+gen)[^41] | from the passing away (of); with the disappearance (of) | alutta dutiyā tappurisa |
 | atthaṃ- | noun | masc.acc.sg | home; rest | |
 | -gamā | adj | masc.abl.sg | going | √gam 1 a (go) |
-| adukkham'asukhaṃ | adj | nt.acc.sg | neither unpleasant nor pleasant | dvanda[^41] |
+| adukkham'asukhaṃ | adj | nt.acc.sg | neither unpleasant nor pleasant | dvanda[^42] |
 | adukkhaṃ- [ca] | adj | nt.acc.sg | without suffering | kammadhāraya |
 | na-- | prefix | neg | not | |
 | --dukkhaṃ | adj | nt.acc.sg | suffering | √dukkh 1 a (be painful) |
@@ -610,8 +610,8 @@
 
 **Now on that occasion, seven dreadlocked ascetics, seven Jains, seven naked ascetics, seven one-robe ascetics, and seven wandering ascetics, with long armpit hair, nails and body hair, and carrying bundles of personal belongings on a pole, passed by near to the Blessed One.**
 
-[^40]: Although -ā is a permitted termination of the instrumental in the -a declension, usually the instrumental takes the ending in -ena. This can be classified as an ablative of cause. Cf. Wijesekara, para. 122: "This use of the abl. brings it into contact with the inst. which as we have seen elsewhere (§67) is also employed to denote reason or cause. Pāṇini has two parallel rules to that effect and Kaccāyana lays down the same rule in both cases, viz. 'hetvatthe' (291 & 277 hetu). […] It may denote the cause proper, in which case it can be rendered by such expressions as "from", "through", "as a result of" or "in consequence of". e.g., āsavānaṃ khayā anāsavaṃ cetovimuttiṃ upasampajja A I.107; D III.102"
-[^41]: As bahubbīhi qual. jhānaṃ.
+[^41]: Although -ā is a permitted termination of the instrumental in the -a declension, usually the instrumental takes the ending in -ena. This can be classified as an ablative of cause. Cf. Wijesekara, para. 122: "This use of the abl. brings it into contact with the inst. which as we have seen elsewhere (§67) is also employed to denote reason or cause. Pāṇini has two parallel rules to that effect and Kaccāyana lays down the same rule in both cases, viz. 'hetvatthe' (291 & 277 hetu). […] It may denote the cause proper, in which case it can be rendered by such expressions as "from", "through", "as a result of" or "in consequence of". e.g., āsavānaṃ khayā anāsavaṃ cetovimuttiṃ upasampajja A I.107; D III.102"
+[^42]: As bahubbīhi qual. jhānaṃ.
 
 4. [MN12](https://s.dhamma.gift/mn/mn12/index.html)
    assosi kho āyasmā sāriputto sunakkhattassa licchaviputtassa vesāliyaṃ parisati evaṃ vācaṃ bhāsamānassa - n'atthi samaṇassa gotamassa uttarimanussadhammā alamariyañāṇadassanaviseso.

@@ -75,12 +75,12 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| cha'y'ime[^20] | sandhi | | these six | |
+| cha'y'ime[^21] | sandhi | | these six | |
 | cha- | card | x.nom.pl | six | |
 | -ime | pron | masc.nom.pl | these | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | dhammā | noun | masc.nom.pl | principles | √dhar 1 a (hold, carry, endure) |
-| sāraṇīyā[^21] | adj | masc.nom.pl | polite; pleasant; charming (lit. to be desired) | |
+| sāraṇīyā[^22] | adj | masc.nom.pl | polite; pleasant; charming (lit. to be desired) | |
 | piyakaraṇā | adj | masc.nom.pl | which create affection | dutiyā tappurisa |
 | piyaṃ- | adj | masc.acc.sg | dear; affection | √pī 5 nā (love, please) |
 | -karaṇā | adj | masc.nom.pl | causing; making | √kar 7 o (do, make) |
@@ -97,11 +97,11 @@
 | -bhāvāya | noun | masc.dat.sg | for the state | √bhū 1 a (be, become) |
 | saṃvattanti | verb | pr.3rd.pl (+dat) | lead to; are conducive to | √vatt 1 a (be, proceed) |
 
-**There are these six principles of cordiality[^22], monks, creating affection and respect, [which] lead to maintaining relationships, non-dispute, concord and unity.**
+**There are these six principles of cordiality[^23], monks, creating affection and respect, [which] lead to maintaining relationships, non-dispute, concord and unity.**
 
-[^20]: The sandhi is split as cha + [y] + ime.
-[^21]: Bh. Bodhi notes: "The correct derivation, however, as PED notes, is from Skt saṃrañjanīya, 'causing delight.'"
-[^22]: "These six delightful practices, monks, creating affection and respect, lead to coherence, harmony, concord and unity."
+[^21]: The sandhi is split as cha + [y] + ime.
+[^22]: Bh. Bodhi notes: "The correct derivation, however, as PED notes, is from Skt saṃrañjanīya, 'causing delight.'"
+[^23]: "These six delightful practices, monks, creating affection and respect, lead to coherence, harmony, concord and unity."
 
 3. [AN3.24](https://s.dhamma.gift/an/an3/index.html#an3.24)
    puggalo āsavānaṃ khayā anāsavaṃ cetovimuttiṃ paññāvimuttiṃ diṭṭh'eva dhamme sayaṃ abhiññā sacchikatvā upasampajja viharati
@@ -126,7 +126,7 @@
 | -eva | ind | emph | even | |
 | dhamme | noun | masc.loc.sg | things | √dhar 1 a (hold, carry, endure) |
 | sayaṃ | ind | adv | by himself | |
-| abhiññā[^23] | verb | ger | directly knowing | √ñā 5 nā (know) |
+| abhiññā[^24] | verb | ger | directly knowing | √ñā 5 nā (know) |
 | sacchikatvā | verb | abs | having personally experienced | |
 | sacchi- | adj | | personal; lit. with eyes | |
 | -katvā | verb | abs | having made; having done | √kar 7 o (do, make) |
@@ -135,7 +135,7 @@
 
 **With the exhaustion of the effluents, an individual dwells having reached, in this very life, the liberation of the mind without effluents and the liberation by wisdom, having experienced it for himself by direct knowledge.**
 
-[^23]: Abhiññā is analysed here as a gerund, "directly knowing". Some read it as the instrumental singular of the noun abhiññā, "by direct knowledge".
+[^24]: Abhiññā is analysed here as a gerund, "directly knowing". Some read it as the instrumental singular of the noun abhiññā, "by direct knowledge".
 
 4. [SN12.22](https://s.dhamma.gift/sn/sn12/index.html#sn12.22)
    alam'eva saddhāpabbajitena kulaputtena vīriyaṃ ārabhituṃ
@@ -162,7 +162,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| sat'ādhipateyyā | adj | masc.nom.pl | ruled by mindfulness | kammadhāraya > bahubbīhi[^24] |
+| sat'ādhipateyyā | adj | masc.nom.pl | ruled by mindfulness | kammadhāraya > bahubbīhi[^25] |
 | sati- [eva] | noun | fem | mindfulness [just] | √sar 1 a (remember) |
 | -ādhipateyya | noun | | authority; influence; power | √pat 3 ya (command, control) |
 | sabbe | pron | masc.nom.pl | all | |
@@ -172,15 +172,15 @@
 | -uttarā | adj | masc.nom.pl | higher; superior | |
 | sabbe | pron | masc.nom.pl | all | |
 | dhammā | noun | masc.nom.pl | things | √dhar 1 a (hold, carry, endure) |
-| vimuttisārā | adj | masc.nom.pl | centred in liberation (lit. have liberation as essence or core) | kammadhāraya > bahubbīhi[^25] |
+| vimuttisārā | adj | masc.nom.pl | centred in liberation (lit. have liberation as essence or core) | kammadhāraya > bahubbīhi[^26] |
 | vimutti- [eva] | noun | fem | liberation [just] | √muc 2 ṃa (release, free) |
 | -sārā | noun | masc.nom.pl | essence; substance | √sar 1 a (go, flow) |
 | amat'ogadhā | adj | masc.nom.pl | flowing into the deathless | sattamī tappurisa |
 | amatasmiṃ- | noun | nt.loc.sg | into the deathless | |
-| -ogadhā | pp | masc.nom.pl | immersed in; plunged into[^26] | √gāh 1 a (dive, plunge) |
+| -ogadhā | pp | masc.nom.pl | immersed in; plunged into[^27] | √gāh 1 a (dive, plunge) |
 | sabbe | pron | masc.nom.pl | all | |
 | dhammā | noun | masc.nom.pl | things | √dhar 1 a (hold, carry, endure) |
-| nibbānapariyosānā | adj | masc.nom.pl | culminating in Nibbāna; (or) having Nibbāna as conclusion[^27] | sattamī tappurisa |
+| nibbānapariyosānā | adj | masc.nom.pl | culminating in Nibbāna; (or) having Nibbāna as conclusion[^28] | sattamī tappurisa |
 | nibbāne- | noun | nt.loc.sg | in extinguishment | |
 | -pariyosānā | noun | nt.nom.pl | conclusion; culmination | |
 | sabbe | pron | masc.nom.pl | all | |
@@ -188,13 +188,13 @@
 | dhammā- | noun | masc.nom.pl | things | √dhar 1 a (hold, carry, endure) |
 | -iti | ind | quotation mark | "" | |
 
-**"All things are governed by mindfulness, all things have understanding as [their] highest, all things have liberation as [their] core, all things are plunged into the deathless, all things are culminating in extinguishment."[^28]**
+**"All things are governed by mindfulness, all things have understanding as [their] highest, all things have liberation as [their] core, all things are plunged into the deathless, all things are culminating in extinguishment."[^29]**
 
-[^24]: As bahubbīhi, qualifying dhammā.
-[^25]: As bahubbīhi.
-[^26]: In the cp. amatogadha, Cone (cf. s.v.) takes ogadha as a noun with the sense "(m.) plunging into, immersion;"
-[^27]: Alternatively, the compound can be analysed as a kammadhāraya.
-[^28]: Alt.: "All things have mindfulness as (their) controlling influence; all things have understanding as (their) highest; all things have liberation as their essence; all things have (their) immersion in the deathless; all things have extinguishment as (their) conclusion."
+[^25]: As bahubbīhi, qualifying dhammā.
+[^26]: As bahubbīhi.
+[^27]: In the cp. amatogadha, Cone (cf. s.v.) takes ogadha as a noun with the sense "(m.) plunging into, immersion;"
+[^28]: Alternatively, the compound can be analysed as a kammadhāraya.
+[^29]: Alt.: "All things have mindfulness as (their) controlling influence; all things have understanding as (their) highest; all things have liberation as their essence; all things have (their) immersion in the deathless; all things have extinguishment as (their) conclusion."
 
 6. [SN55.31](https://s.dhamma.gift/sn/sn55/index.html#sn55.31)
    ayaṃ paṭhamo puññ'ābhisando kusal'ābhisando sukhass'āhāro.
@@ -209,13 +209,13 @@
 | kusal'ābhisando | noun | masc.nom.sg | outflow of the wholesome | chaṭṭhī tappurisa |
 | kusalassa- | noun | nt.gen.sg | of good; wholesome | |
 | -abhisando | noun | masc.nom.sg | result; outcome; outflow | √sand 1 a (flow) |
-| sukhass'āhāro | noun | masc.nom.sg | cause for comfort; support for ease | alutta catutthī tappurisa[^29] |
+| sukhass'āhāro | noun | masc.nom.sg | cause for comfort; support for ease | alutta catutthī tappurisa[^30] |
 | sukhassa- | noun | nt.dat.sg | for ease; for comfort | √sukh 1 a (please, be comfortable) |
 | -āhāro | noun | masc.nom.sg | food; nutriment | √har 1 a (take, seize) |
 
 **This is the first outflow of merit, [the first] outflow of the wholesome, [which is] a cause (or nutriment) for comfort.**
 
-[^29]: Can be simply a regular sandhi of sukhassa+āhāro.
+[^30]: Can be simply a regular sandhi of sukhassa+āhāro.
 
 7. [MN10.3](https://s.dhamma.gift/mn/mn10/index.html)
    samudayadhammānupassī vā kāyasmiṃ viharati, vayadhammānupassī vā kāyasmiṃ viharati, samudayavayadhammānupassī vā kāyasmiṃ viharati.
@@ -241,7 +241,7 @@
 | samudayavayadhammānupassī | adj | masc.nom.sg | seeing the arising and disappearance of phenomena; (or) contemplating the nature of arising and disappearance | dutiyā tappurisa |
 | samudayavayadhamme- | adj | masc.acc.pl | of the nature to appear and disappear | kammadhāraya |
 | samudayavaya-- | noun | masc | rising and disappearing | dvanda |
-| samudaya---[^30] [ca] | noun | masc | rising, origin | √i 1 a (come, go) |
+| samudaya---[^31] [ca] | noun | masc | rising, origin | √i 1 a (come, go) |
 | ---vaya [ca] | noun | masc | decay | √i 1 a (come, go) |
 | --dhamme | noun | masc.acc.pl | phenomena | √dhar 1 a (hold, carry, endure) |
 | -anupassī | adj | masc.nom.sg | looking (at); observing; following | √dis 1 a (see) |
@@ -267,7 +267,7 @@
 
 **samudayavayadhammānupassī < samudayavayadhamme + anupassī (dutiyā tappurisa)**
 
-[^30]: Three hyphens mark the parts of the two-hyphen row above.
+[^31]: Three hyphens mark the parts of the two-hyphen row above.
 
 8. [MN33](https://s.dhamma.gift/mn/mn33/index.html)
    idha, bhikkhave, bhikkhu tathāgatappavedite dhammavinaye desiyamāne na labhati atthavedaṃ, na labhati dhammavedaṃ, na labhati dhammūpasaṃhitaṃ pāmojjaṃ.
@@ -512,9 +512,9 @@
 | gāthaṃ | noun | fem.acc.sg | verse | √gā 3 ya (sing) |
 | abhāsi | verb | aor.3rd.sg | spoke | √bhās 1 a (speak) |
 
-**[This] took place at Sāvatthi[^31]. That deity stood to one side in the presence of the Blessed One, [and] then spoke this verse.**
+**[This] took place at Sāvatthi[^32]. That deity stood to one side in the presence of the Blessed One, [and] then spoke this verse.**
 
-[^31]: Alt.: "The preamble is (that of) Sāvatthi."
+[^32]: Alt.: "The preamble is (that of) Sāvatthi."
 
 2. [MN30](https://s.dhamma.gift/mn/mn30/index.html)
    akuppā cetovimutti – etad'attham'idaṃ, brāhmaṇa, brahmacariyaṃ
@@ -524,7 +524,7 @@
 | akuppā | adj | fem.nom.sg | unshakable | kammadhāraya |
 | na- | prefix | neg | not | |
 | -kuppā | adj | fem.nom.sg | shakeable, lit. to be shaken | √kup 3 ya (shake, be angry) |
-| cetovimutti[^32] | noun | fem.nom.sg | mental liberation; emancipation of heart | chaṭṭhī tappurisa |
+| cetovimutti[^33] | noun | fem.nom.sg | mental liberation; emancipation of heart | chaṭṭhī tappurisa |
 | cetaso- | noun | masc.gen.sg | of mind | √cit 8 \*e (think, intend) |
 | -vimutti | noun | fem.nom.sg | liberation; emancipation | √muc 2 ṃa (release, free) |
 | etad'attham'idaṃ | sandhi | | this is that goal | |
@@ -537,10 +537,10 @@
 | brahma- | adj | | holy | √brah 1 a (increase) |
 | -cariyaṃ | noun | nt.nom.sg | conduct; way of behaving | √car 1 a (act, behave) |
 
-**Unshakable mental liberation, brahmin – this holy life [has] that as a goal[^33].**
+**Unshakable mental liberation, brahmin – this holy life [has] that as a goal[^34].**
 
-[^32]: The first member can also be read as ceto, in which case the compound is a kammadhāraya.
-[^33]: "For the sake of this is this holy life."
+[^33]: The first member can also be read as ceto, in which case the compound is a kammadhāraya.
+[^34]: "For the sake of this is this holy life."
 
 3. [MN70](https://s.dhamma.gift/mn/mn70/index.html)
    kīva dūr'ev'ime, bhikkhave, moghapurisā apakkantā imamhā dhammavinayā.
@@ -572,13 +572,13 @@
 | ye | pron | masc.nom.pl | who | |
 | te | pron | masc.nom.pl | those | |
 | bhikkhū | noun | masc.nom.pl | monks | √bhikkh 1 a (beg) |
-| app'icchā | adj | masc.nom.pl | with/of few wishes | kammadhāraya > bahubbīhi[^34] |
+| app'icchā | adj | masc.nom.pl | with/of few wishes | kammadhāraya > bahubbīhi[^35] |
 | appa- | adj | | few | |
 | -icchā | noun | | wishes | √is 1 a (wish for) |
 | santuṭṭhā | pp | masc.nom.pl | satisfied; content | √tus 3 ya (be content, be pleased) |
 | lajjino | adj | masc.nom.pl | conscientious | √lajj 1 a (be ashamed) |
 | kukkuccakā | adj | masc.nom.pl | principled; scrupulous | √kar 7 o (do, make) |
-| sikkhākāmā | adj | masc.nom.pl | desiring training | catutthī tappurisa > bahubbīhi[^35] |
+| sikkhākāmā | adj | masc.nom.pl | desiring training | catutthī tappurisa > bahubbīhi[^36] |
 | sikkhāya- | noun | fem.dat.sg | for training | √sikkh 1 a (learn, train) |
 | -kāmā | adj | masc.nom.pl | desiring | √kam 8 \*e (desire) |
 | te | pron | masc.nom.pl | they | |
@@ -588,8 +588,8 @@
 
 **Those monks who are of few wishes, content, conscientious, scrupulous, [and] desiring training, find fault, criticise and discuss widely [about Venerable Dhaniya].**
 
-[^34]: Bahubbīhi based on kammadhāraya: "Whose wishes are few, who have few wishes." Te bhikkhū yesaṃ icchā appā hontīti bhikkhū appicchā. Bh. Bodhi puts it nicely: "The bahubbīhi is not a different kind of compound but a compound of any of the preceding types used as an adjective to describe a noun external to itself."
-[^35]: As bahubbīhi.
+[^35]: Bahubbīhi based on kammadhāraya: "Whose wishes are few, who have few wishes." Te bhikkhū yesaṃ icchā appā hontīti bhikkhū appicchā. Bh. Bodhi puts it nicely: "The bahubbīhi is not a different kind of compound but a compound of any of the preceding types used as an adjective to describe a noun external to itself."
+[^36]: As bahubbīhi.
 
 5. [DN22.18](https://s.dhamma.gift/dn/dn22/index.html)
    vitakkavicārānaṃ vūpasamā ajjhattaṃ sampasādanaṃ cetaso ekodibhāvaṃ avitakkaṃ avicāraṃ samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ upasampajja viharati.
@@ -638,7 +638,7 @@
 | tato- | pron | masc.abl.sg | from that | |
 | -nidānaṃ | noun | nt.acc.sg | source; origin; foundation; cause; reason | √dā 3 ya (tie, bind) |
 | purisaṃ | noun | masc.acc.sg | a man | |
-| papañcasaññāsaṅkhā[^36] | noun | fem.nom.pl | proliferation of opinions, concepts and constructs | |
+| papañcasaññāsaṅkhā[^37] | noun | fem.nom.pl | proliferation of opinions, concepts and constructs | |
 | papañca- | noun | masc | proliferation | √pañc 8 \*e (expand, spread) |
 | -saññā- | noun | fem | perceptions | √ñā 5 nā (know) |
 | -saṅkhā | noun | fem.nom.pl | definition; classification; concept; category | √khā 1 a (tell, announce) |
@@ -654,7 +654,7 @@
 
 **Whatever he proliferates about, because of that, proliferations of opinions, concepts and constructs regarding forms perceivable by the eye in the past, future, and present overwhelm a man.**
 
-[^36]: Another reading is "classification of diverse perceptions"; see the DPD entry for papañcasaññāsaṅkhā for further options.
+[^37]: Another reading is "classification of diverse perceptions"; see the DPD entry for papañcasaññāsaṅkhā for further options.
 
 **tatonidānaṃ < tato + nidānaṃ (abyayībhāva)**
 

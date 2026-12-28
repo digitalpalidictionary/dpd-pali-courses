@@ -753,7 +753,7 @@
 | anūhate | pp | masc.loc.sg | when not destroyed; not uprooted | √han 1 a (strike, kill) |
 | na- | prefix | neg | not | |
 | -ūhate | pp | masc.loc.sg | removed; taken away | √han 1 a (strike, kill) |
-| nibbattatī[^93] | verb | pr.3rd.sg | re-arises; re-appears; regrows; is reborn | √vatt 1 a (be, proceed) |
+| nibbattatī[^10] | verb | pr.3rd.sg | re-arises; re-appears; regrows; is reborn | √vatt 1 a (be, proceed) |
 | dukkham'idaṃ | sandhi | | this suffering | |
 | dukkhaṃ- | noun | nt.nom.sg | suffering | √dukkh 1 a (be painful) |
 | -idaṃ | pron | nt.nom.sg | this | |
@@ -765,7 +765,7 @@
 
 [^9]: puna + [r] + eva.
 
-[^93]: nibbattatī = nibbattati, i lengthened for the metre.
+[^10]: nibbattatī = nibbattati, i lengthened for the metre.
 
 4. [VIN PAT SA 6](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4)
    saññācikāya pana bhikkhunā kuṭiṃ kārayamānena, assāmikaṃ att'uddesaṃ, pamāṇikā kāretabbā. tatr'idaṃ pamāṇaṃ: dīghaso dvādasa vidatthiyo sugatavidatthiyā, tiriyaṃ satt'antarā.
@@ -827,7 +827,7 @@
 | makkho | noun | masc.nom.sg | denigrating (lit. smearing) | √makkh 8 \*e (rub, erase) |
 | ca | ind | conj | and | |
 | pātito | pp caus | masc.nom.sg | dropped (lit. caused to fall) | √pat 1 \*e (fall) |
-| sāsapo'r'iva[^10] | sandhi | | like a mustard seed | |
+| sāsapo'r'iva[^11] | sandhi | | like a mustard seed | |
 | sāsapo- | noun | masc.nom.sg | a mustard seed | |
 | -iva | ind | | like; as | |
 | ār'aggā | noun | nt.abl.sg | from the tip of a needle | chaṭṭhī tappurisa |
@@ -841,7 +841,7 @@
 
 **[One] for whom desire and ill-will, conceit and denigrating are dropped (lit. caused to fall), like a mustard seed from the tip of a needle – that one I call a brahmin.**
 
-[^10]: sāsapo + [r] + iva.
+[^11]: sāsapo + [r] + iva.
 
 6. [SN47.12](https://s.dhamma.gift/sn/sn47/index.html#sn47.12)
    atha kiñ'carahi ty'āyaṃ, sāriputta, uḷārā āsabhī vācā bhāsitā, ek'aṃso gahito, sīhanādo nadito

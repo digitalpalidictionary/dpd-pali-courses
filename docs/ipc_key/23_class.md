@@ -68,7 +68,7 @@
 **He enters the new meeting hall together with the royal consort and the chief brahmin priest.**
 
 2. [VIN PAT PC 68](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
-   mā, āyasmā, evaṃ **avaca**. mā bhagavantaṃ **abbhācikkhi**, na hi sādhu[^58] bhagavato **abbhakkhānaṃ**, na hi bhagavā evaṃ vadeyya.
+   mā, āyasmā, evaṃ **avaca**. mā bhagavantaṃ **abbhācikkhi**, na hi sādhu[^60] bhagavato **abbhakkhānaṃ**, na hi bhagavā evaṃ vadeyya.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -92,7 +92,7 @@
 
 **Venerable, do not say so. Do not misrepresent the Blessed One. Misrepresenting the Blessed One [is] not good. The Blessed One would not speak in this way.**
 
-[^58]: The copula (hoti) is unexpressed, but syntactically this is predicative.
+[^60]: The copula (hoti) is unexpressed, but syntactically this is predicative.
 
 3. [AN4.61](https://s.dhamma.gift/an/an4/index.html#an4.61)
    idha, gahapati, ariyasāvako **vigata**malamaccherena cetasā agāraṃ **ajjhāvasati** muttacāgo **payata**pāṇi **vossagga**rato yācayogo dāna**saṃvibhāga**rato. ayaṃ vuccati, gahapati, cāgasampadā.
@@ -199,7 +199,7 @@
 **[One sees the four noble truths with right understanding:] suffering, the origin of suffering, the overcoming of suffering, and the noble eightfold path leading to release from suffering.**
 
 6. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
-   **santussako**[^59] ca **subharo** ca,
+   **santussako**[^61] ca **subharo** ca,
    appakicco ca **sallahuka**vutti,
    sant'indriyo ca nipako ca,
    **appagabbho** kulesu **ananugiddho**.
@@ -229,7 +229,7 @@
 
 **One who is satisfied and easy to support, with few obligations and whose livelihood is frugal; one whose (mental) faculties are calm and who is discerning, courteous among families and not greedy.**
 
-[^59]: All nominatives here belong to the Subject of assa, "one should be".
+[^61]: All nominatives here belong to the Subject of assa, "one should be".
 
 7. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
    araññe rukkhamūlesu,
@@ -272,12 +272,12 @@
 | mahantañ'ca | sandhi | | and great; large | |
 | mahantaṃ- | adj (or as adv) | masc.acc.sg | great (greatly) | |
 | -ca | ind | conj | and | |
-| **sadatthaṃ**[^60] | noun | masc.acc.sg | his own benefit | sa + [d] + attha |
+| **sadatthaṃ**[^62] | noun | masc.acc.sg | his own benefit | sa + [d] + attha |
 | **parihāpeti** | verb | pr.caus.3rd.sg | causes to dwindle; neglects | pari + √hā + āpe + ti |
 
 **He [who is] lazy dwells in suffering, mingled with evil and unskilful things, and great is the personal benefit that he neglects.**
 
-[^60]: sa + [d] + attha.
+[^62]: sa + [d] + attha.
 
 9. [VIN5.4.7](https://s.dhamma.gift/vin/tv/pli-tv-kd14/index.html) tiṇavatthārakaṃ
    yadi saṅghassa pattakallaṃ, saṅgho imaṃ adhikaraṇaṃ tiṇavatthārakena vūpasameyya, ṭhapetvā thullavajjaṃ, ṭhapetvā gihippaṭisaṃyuttan'ti.
@@ -645,7 +645,7 @@
 **I see wealthy persons in the world; having obtained wealth, they do not donate [it], because of delusion. The greedy make a stockpile of wealth; they crave even more sensual pleasures**
 
 3. [SN46.3](https://s.dhamma.gift/sn/sn46/index.html#sn46.3)
-   savanam'p'āhaṃ, bhikkhave, tesaṃ bhikkhūnaṃ[^61] bahukāraṃ vadāmi; upasaṅkamanam'p'āhaṃ … payirupāsanam'p'āhaṃ … anussatim'p'āhaṃ … anupabbajjam'p'āhaṃ
+   savanam'p'āhaṃ, bhikkhave, tesaṃ bhikkhūnaṃ[^63] bahukāraṃ vadāmi; upasaṅkamanam'p'āhaṃ … payirupāsanam'p'āhaṃ … anussatim'p'āhaṃ … anupabbajjam'p'āhaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -679,10 +679,10 @@
 
 **Just hearing of those monks, just approaching [them], just attending closely to [them], just recollecting [them], just following [them] into the monastic life, is very helpful I say.**
 
-[^61]: Formally, this belongs to the object as it qualifies it.
+[^63]: Formally, this belongs to the object as it qualifies it.
 
 4. [AN7.67](https://s.dhamma.gift/an/an7/index.html#an7.67)
-   seyyathā'pi rañño **paccantime** nagare **anupariyāya**patho hoti **ucco** c'eva **vitthato** ca, evam'evaṃ kho, ariyasāvako **ottappī** hoti, **ottappati** kāya**duccaritena** vacīduccaritena manoduccaritena[^62]
+   seyyathā'pi rañño **paccantime** nagare **anupariyāya**patho hoti **ucco** c'eva **vitthato** ca, evam'evaṃ kho, ariyasāvako **ottappī** hoti, **ottappati** kāya**duccaritena** vacīduccaritena manoduccaritena[^64]
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -725,7 +725,7 @@
 
 **Just as the encircling path around the frontier fortress of the king is both high and broad [for protecting its inhabitants]; in the same way, indeed, a noble disciple is afraid of doing wrong and feels conscience about bodily misconduct, verbal misconduct, and mental misconduct.**
 
-[^62]: This can be regarded as an instrumental object, cf. Cone s.v.: "feels ashamed or bashful; is afraid (of doing wrong); is scrupulous (to avoid, with instr., gen., and, rarely, acc.)".
+[^64]: This can be regarded as an instrumental object, cf. Cone s.v.: "feels ashamed or bashful; is afraid (of doing wrong); is scrupulous (to avoid, with instr., gen., and, rarely, acc.)".
 
 5. [SN1.28](https://s.dhamma.gift/sn/sn1/index.html#sn1.28)
    aññam'aññ'**ābhigijjhanti**,

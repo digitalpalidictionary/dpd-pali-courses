@@ -4,7 +4,7 @@ Usage:
     uv run python scripts/check_frequencies.py           # read-only report
     uv run python scripts/check_frequencies.py --write   # update numbers, kita order, footnote years
 
-Data: the local DPD database (``$DPD_DB``, default /Users/deva/Documents/dpd-db/dpd.db,
+Data: the local DPD database (``$DPD_DB``, default ../dpd-db/dpd.db beside this repo,
 opened read-only) and the CST frequency JSON ``<dir of DB>/shared_data/frequency/cst_file_freq.json``.
 
 Counting rule for DPD words: every DPD word count counts unique words that have a meaning,
@@ -62,7 +62,7 @@ from tools.printer import printer as pr
 
 REPO = Path(__file__).resolve().parent.parent
 DOCS = REPO / "docs"
-DEFAULT_DB = "/Users/deva/Documents/dpd-db/dpd.db"
+DEFAULT_DB = str(Path(__file__).resolve().parents[2] / "dpd-db" / "dpd.db")
 
 POS6 = ("pp", "prp", "adj", "masc", "nt", "fem")
 EXPECTED_SECTIONS = 45

@@ -24,6 +24,7 @@ Fix the 12 problems in `kamma/drafts/project-audit-fix-plan.md`: protect course 
 - **D3:** the `.md` files of `kamma/archive/` are tracked in this public repo (116 files on 2026-12-28, 13 of them already tracked; 19 contain `/Users/deva`; no keys or private emails found by a scan). Show the user the `git add -n` list before adding. Confirmed on 2026-12-28 against the newer Archive rule in `kamma/workflow.md` → Project Rules (git-ignored, `git add -f`): D3 wins, and task 14 changes that rule.
 - **D4:** the PDFs use Inter. Page counts change (`bpc.pdf` 229 → 226, `bpc_ex.pdf` 237 → 235, `bpc_key.pdf` 290 → 278, built on this Mac).
 - **D5:** the old documents and `conductor/` move to `kamma/archive/old-docs/`, after the user approves the list of facts to keep.
+- **D7 (user, 2026-12-28: "yes"):** delete the 4 tests that check the removed "sources not on this branch" message, instead of giving them another folder name.
 - **D6 (user, 2026-12-28):** `conductor/archive/` (never in git: 49 `.md` files and 11 others) is not published. It moves to the local, ignored `archive/conductor/` before `conductor/` is moved.
 
 ## Current behaviour: the 12 problems
@@ -60,6 +61,8 @@ Background and evidence: `kamma/drafts/project-audit-fix-plan.md`. Where it diff
 - The test failures are the ones named in tasks 11, 15 and 20. Apart from those, the light tests also pass when all local repos are hidden, as on GitHub.
 - Four test files that task 11 did not name fail the commit hooks. The hooks never saw them, because `tests/` is ignored.
 - `tests/test_decisions.py` is new and needs no database.
+- Corrects the 2026-12-27 facts: `generate_indexes.py` does write the class index pages from class 2 on; only `class_1/index.md` is hand-written and skipped.
+- The skip message "sources not on this branch" was removed on purpose in `d4a8a4a0`, so 4 tests in `test_generate_docx.py` and `test_generate_pdfs.py` check behaviour that no longer exists.
 
 ## Assumptions and uncertainties
 

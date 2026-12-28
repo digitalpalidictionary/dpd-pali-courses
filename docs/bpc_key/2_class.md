@@ -344,7 +344,7 @@
 | --- | --- | --- | --- |
 | avijjāya | noun | fem.gen.sg | of ignorance |
 | tv'eva | sandhi (tu + eva) | ind + ind | but thus; however |
-| asesa- | adj |  | complete |
+| asesa- | adj | | complete |
 | -virāga- | noun | masc | the fading away |
 | -nirodhā | noun | masc.abl.sg | from cessation |
 | saṅkhāra- | noun | masc | volitional formation |

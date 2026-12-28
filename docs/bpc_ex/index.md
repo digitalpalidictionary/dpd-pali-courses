@@ -14,4 +14,4 @@
 - [Class 12 Exercises](12_class.md)
 - [Class 13 Exercises](13_class.md)
 - [Class 14 Exercises](14_class.md)
-- [Class 15](15_class.md)
+- [Class 15 Exercises](15_class.md)

@@ -4,7 +4,7 @@
 
 (lit. kamma “object” + dhāraya “bearer”)
 
-**Kaccāyana (324, 339)**: **dvipade tuly'ādhikaraṇe kammadhārayo.**[^56]
+**Kaccāyana (324, 339)**: **dvipade tuly'ādhikaraṇe kammadhārayo.**[^57]
 
 Kammadhāraya compounds normally consist of two members in the **same case** which modify the meaning of each other. The resulting samāsa can be a **noun**, an **adjective** or an **adverb**.
 
@@ -62,7 +62,7 @@ The first member is what the second is thought, called or taken to be: the conte
 
 **iti**; **evaṃ**; **saṅkhāto**; **hutvā**
 
-dhammo (*iti*) buddhi \> dhammabuddhi[^57] (the notion “Dhamma”)
+dhammo (*iti*) buddhi \> dhammabuddhi[^58] (the notion “Dhamma”)
 
 attā (*iti*) diṭṭhi \> attadiṭṭhi (the view “self”; the view that there is a self)
 
@@ -80,7 +80,7 @@ tathāgato sīho *viya* \> tathāgatasīha (Realised One like a lion \> lion-lik
 
 buddho nāgo *viya* \> buddhanāgo (Buddha Nāga-like)
 
-**ādicca** (sun), **sīha** (lion), **puṅgava** (bull), **usabha** (bull), **nāga** (elephant, dragon) are frequently used (see *APA*[^58] for a lot of examples)
+**ādicca** (sun), **sīha** (lion), **puṅgava** (bull), **usabha** (bull), **nāga** (elephant, dragon) are frequently used (see *APA*[^59] for a lot of examples)
 
 ## avadhāraṇa-pubba-pada
 
@@ -162,8 +162,8 @@ e.g. na + ariyo \> anariyo (ignoble)
 
 e.g. na + kusala \> akusala (not skilful)
 
-[^56]: In (a compound of) two words with the same reference (same case), (it is called) *kammadhāraya*.
+[^57]: In (a compound of) two words with the same reference (same case), (it is called) *kammadhāraya*.
 
-[^57]: Example from Payogasiddhi
+[^58]: Example from Payogasiddhi
 
-[^58]: **APA** is the *Therāpadāna*, Book 10 of the *Khuddaka Nikāya* (Legends of the Elder Monks).
+[^59]: **APA** is the *Therāpadāna*, Book 10 of the *Khuddaka Nikāya* (Legends of the Elder Monks).

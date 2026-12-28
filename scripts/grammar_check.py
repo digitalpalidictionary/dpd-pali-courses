@@ -1,1 +1,1 @@
-/Users/deva/Documents/sasanarakkha/study-tools/scripts/grammar_check.py
+../../sasanarakkha/study-tools/scripts/grammar_check.py

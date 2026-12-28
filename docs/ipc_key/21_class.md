@@ -18,7 +18,7 @@
 | samādhiṃ- | noun | masc.acc.sg | (perfect) peace of mind; stillness of mind | √dhā 1 a (place, support) |
 | -ānantarikaṃ- | adj | masc.acc.sg | immediate; without delay; with immediate results | |
 | -yaṃ- | pron | masc.acc.sg | which | |
-| -āhu | verb | perf.3rd.pl | they say[^42] | √ah 1 a (speak) |
+| -āhu | verb | perf.3rd.pl | they say[^43] | √ah 1 a (speak) |
 
 **The foremost Buddha extolled pure stillness of the mind, which they say [is] with immediate results.**
 
@@ -108,7 +108,7 @@
 | anānupuṭṭho- | pp | masc.nom.sg | unasked | √pucch 1 a (ask, question) |
 | -eva | ind | emph | only; just | |
 | paresa(ṃ) | pron | masc.dat.pl (irreg form) | to others | |
-| pāva | verb | perf.3rd.sg | spoke (about); boasted (about) | √vad 1 a (say, speak)[^43] |
+| pāva | verb | perf.3rd.sg | spoke (about); boasted (about) | √vad 1 a (say, speak)[^44] |
 | anariyadhammaṃ | noun | masc.acc.sg | ignoble nature | kammadhāraya |
 | anariya- | adj | | ignoble | |
 | -dhammaṃ | noun | masc.acc.sg | nature | √dhar 1 a (hold, carry, endure) |
@@ -140,7 +140,7 @@
 | dukkhakkhandhassa | noun | masc.gen.sg | heap of suffering | chaṭṭhī tappurisa |
 | dukkhassa- | noun | nt.gen.sg | of suffering | √dukkh 1 a (be painful) |
 | -khandhassa | noun | masc.gen.sg | of the heap | √khandh 8 \*e (collect, accumulate) |
-| antakiriyā | noun | fem.nom.sg | the making an end of[^44]; ending | dutiyā tappurisa |
+| antakiriyā | noun | fem.nom.sg | the making an end of[^45]; ending | dutiyā tappurisa |
 | antaṃ- | noun | masc.acc.sg | an end | |
 | -kiriyā | noun | fem.nom.sg | making | √kar 7 o (do, make) |
 | paññāyethā'ti | sandhi | | "…it itself would be evident" | |
@@ -165,7 +165,7 @@
 | iti- | ind | adv | thus | |
 | -assa | pron | masc.dat.sg | to him | |
 | bhavanti | verb | pr.3rd.pl | there are | √bhū 1 a (be, become) |
-| vattāro | agent noun | masc.nom.pl | they who say; who speak[^45] | √vac 1 a (say, speak) |
+| vattāro | agent noun | masc.nom.pl | they who say; who speak[^46] | √vac 1 a (say, speak) |
 
 **"Please, Venerable, first you should train yourself bodily", there will be those who say thus to him.**
 
@@ -193,13 +193,13 @@
 | na | ind | neg | not | |
 | passati | verb | pr.3rd.sg | sees | √dis 1 a (see) |
 
-**I myself, a seeker, have come to [the one] of such excellent vision, with a question. How is one viewing the world[^46] [so that] the king of death does not see [him]?**
+**I myself, a seeker, have come to [the one] of such excellent vision, with a question. How is one viewing the world[^47] [so that] the king of death does not see [him]?**
 
-[^42]: Cone s.v. āha, āhu gives āhu as a singular form: "perf. 3. sg. (perf expressing present, past and indefinite time) says, speaks; tells; said, spoke; speaks about; calls, regards as)". Instead CPD and Oberlies 2019 II s.v. list āhu as 3.pl.
-[^43]: A different derivation is suggested by Cone s.v.: "imperf. of pa⁵ + √vac;? or aor. of pa⁵ + avati²;?", but seems to be uncertain.
-[^44]: Slightly different is Cone: "putting an end to; destruction".
-[^45]: Alternatively, this could be interpreted as a periphrastic future inherited from Sanskrit: "They will say to him."
-[^46]: Lokaṃ avekkhantaṃ is object in the acc. for passati, which seems almost untranslatable in English.
+[^43]: Cone s.v. āha, āhu gives āhu as a singular form: "perf. 3. sg. (perf expressing present, past and indefinite time) says, speaks; tells; said, spoke; speaks about; calls, regards as)". Instead CPD and Oberlies 2019 II s.v. list āhu as 3.pl.
+[^44]: A different derivation is suggested by Cone s.v.: "imperf. of pa⁵ + √vac;? or aor. of pa⁵ + avati²;?", but seems to be uncertain.
+[^45]: Slightly different is Cone: "putting an end to; destruction".
+[^46]: Alternatively, this could be interpreted as a periphrastic future inherited from Sanskrit: "They will say to him."
+[^47]: Lokaṃ avekkhantaṃ is object in the acc. for passati, which seems almost untranslatable in English.
 
 9. [SN1.31](https://s.dhamma.gift/sn/sn1/index.html#sn1.31)
    sabbhi'r'eva **samāsetha**,
@@ -209,7 +209,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| sabbhi'r'eva[^47] | sandhi | | just the virtuous | |
+| sabbhi'r'eva[^48] | sandhi | | just the virtuous | |
 | sabbhi- | noun | masc.instr.pl | with virtuous people | √as 1 a (be) |
 | -eva | ind | | just; only | |
 | samāsetha | verb | opt.reflx.3rd.sg | one should associate oneself | √ās 1 a (sit) |
@@ -278,7 +278,7 @@
 
 11. [KHP9](https://s.dhamma.gift/kn/kp/index.html#kp9)
     na paro paraṃ **nikubbetha**,
-    **n'ātimaññetha** katthaci naṃ kiñci[^92],
+    **n'ātimaññetha** katthaci naṃ kiñci[^49],
     byārosanā paṭighasaññā,
     n'āññamaññassa **dukkham'iccheyya**.
 
@@ -603,7 +603,7 @@
 | kiṃ | pron | nt.acc.sg | what? | |
 | labhetho | verb | opt.reflx.2nd.sg | you could get yourself | √labh 1 a (get) |
 | pasūra | noun | masc.voc.sg | Pasūra | |
-| yes'īdha[^48] | sandhi | | in whoever here | |
+| yes'īdha[^50] | sandhi | | in whoever here | |
 | yesu- | pron | masc.loc.pl | in whoever | |
 | -idha | ind | adv | here | |
 | n'atthī | sandhi | | there is not | |
@@ -615,6 +615,6 @@
 
 **But those who wander around at peace, not opposing a view with views, from them what could you get yourself, Pasūra, in whom here there is nothing grasped as the highest?**
 
-[^47]: sabbhi + [r] + eva.
-[^92]: This is the Thai reading. CST reads *na kañci*; the Sinhalese edition reads *naṃ kañci*.
-[^48]: Here yes'īdha is analysed as yesu + idha. Norman and most editors read yesaṃ + idha ("for whom here"), which would also match natthi + genitive.
+[^48]: sabbhi + [r] + eva.
+[^49]: This is the Thai reading. CST reads *na kañci*; the Sinhalese edition reads *naṃ kañci*.
+[^50]: Here yes'īdha is analysed as yesu + idha. Norman and most editors read yesaṃ + idha ("for whom here"), which would also match natthi + genitive.

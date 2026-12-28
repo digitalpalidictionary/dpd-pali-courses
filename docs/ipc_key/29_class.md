@@ -88,7 +88,7 @@ etādisaṃ ce ratanaṃ na icchasi,
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| etādisaṃ[^89] | adj | nt.acc.sg | such as this; of this type | kammadhāraya |
+| etādisaṃ[^91] | adj | nt.acc.sg | such as this; of this type | kammadhāraya |
 | eta- | pron | nt. | this | |
 | -ādisaṃ | adj | nt.nom.sg | kind; quality | |
 | ce | ind | cond | if | |
@@ -136,14 +136,14 @@ bhav'ūpapattiñ'ca vadesi kīdisaṃ.
 | --upapattiṃ | noun | fem.acc.sg | rebirth; re-arising | |
 | -ca | ind | conj | and | |
 | vadesi | verb | pr.2nd.sg | you say; proclaim | √vad + a + si |
-| kīdisaṃ[^90] | adj | nt.acc.sg | of what kind? | kammadhāraya |
+| kīdisaṃ[^92] | adj | nt.acc.sg | of what kind? | kammadhāraya |
 | ka- | pron | nt. | what? | |
 | -ādisaṃ | adj | nt.acc.sg | kind; quality | |
 
 **And re-arising into existence do you proclaim?**
 
-[^89]: This is etad + disa (S. dṛśa), corresponding to S. etādṛśa, tādṛśa. An adjective \*ādisa (S. \*ādṛśa) is listed neither in PED, CPD nor Cone and is also unknown to MW, Apte and Böthlingk, so it seems this is a ghost word in DPD.
-[^90]: See kīdṛśa.
+[^91]: This is etad + disa (S. dṛśa), corresponding to S. etādṛśa, tādṛśa. An adjective \*ādisa (S. \*ādṛśa) is listed neither in PED, CPD nor Cone and is also unknown to MW, Apte and Böthlingk, so it seems this is a ghost word in DPD.
+[^92]: See kīdṛśa.
 
 idaṃ vadāmī'ti na tassa hoti, (māgaṇḍiyā'ti bhagavā)
 dhammesu niccheyya samuggahītaṃ.
@@ -215,7 +215,7 @@ vinicchayā yāni pakappitāni, (iti māgaṇḍiyo)
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| vinicchayā[^91] | noun | masc.nom.pl | evaluations | |
+| vinicchayā[^93] | noun | masc.nom.pl | evaluations | |
 | yāni | pron | nt.nom.pl | whichever (things) | |
 | pakappitāni | pp | nt.nom.pl | what have been imagined; fabricated; fashioned | pa + √kapp + ita |
 | iti | ind | quotation mark | "" | |
@@ -223,7 +223,7 @@ vinicchayā yāni pakappitāni, (iti māgaṇḍiyo)
 
 **"The evaluations, whatever things have been fashioned," ([said] Māgaṇḍiya),**
 
-[^91]: Most translators read vinicchayā as ablative singular, "fashioned from judgement", which fits pakappitāni (nt.pl). The nom.pl subject taken here does not agree with it.
+[^93]: Most translators read vinicchayā as ablative singular, "fashioned from judgement", which fits pakappitāni (nt.pl). The nom.pl subject taken here does not agree with it.
 
 te ve munī brūsi anuggahāya.
 

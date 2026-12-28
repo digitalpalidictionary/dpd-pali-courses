@@ -44,7 +44,9 @@ from pathlib import Path
 from kamma.edits.scripts.dpd_check import headword_key_pos
 from tools.printer import printer as pr
 
-DB = os.environ.get("DPD_DB", "/Users/deva/Documents/dpd-db/dpd.db")
+DB = os.environ.get(
+    "DPD_DB", str(Path(__file__).resolve().parents[4] / "dpd-db" / "dpd.db")
+)
 FOLDERS = ["bpc", "bpc_ex", "bpc_key", "ipc", "ipc_ex", "ipc_key"]
 LESSON_FOLDERS = {"bpc", "ipc"}
 INLINE = re.compile(

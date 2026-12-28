@@ -5,6 +5,7 @@ import glob
 import os
 from tools.printer import printer as pr
 
+
 def normalize_cell_padding(line: str) -> str:
     """Strip excessive whitespace in table cells to single-space padding."""
     if not line.startswith("|"):
@@ -87,7 +88,11 @@ def main() -> None:
     pr.green_tmr("Fixing tables and formatting")
     # docs/generated/ is written by the dpd-db exporter; rewriting its cell padding
     # here only creates diffs that the next export reverts.
-    files = sorted(f for f in glob.glob("docs/**/*.md", recursive=True) if not f.startswith(os.path.join("docs", "generated")))
+    files = sorted(
+        f
+        for f in glob.glob("docs/**/*.md", recursive=True)
+        if not f.startswith(os.path.join("docs", "generated"))
+    )
     count = 0
     for filepath in files:
         if process_file(filepath):

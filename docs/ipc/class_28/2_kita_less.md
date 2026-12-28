@@ -362,7 +362,7 @@ Suffix **as** is used to form **masculine & neuter nouns** of the *mano* group.
 | **masc** | 18 |
 | **total** | **18** |
 
-**+ as mano group masculine & neuter nouns**[^119]
+**+ as mano group masculine & neuter nouns**[^120]
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -653,4 +653,4 @@ Suffix **\*ta** is used to form a few **masculine nouns** and a single **neuter 
 | √pus | nourish, take care | **+ \*ta** | p**o**t**a** | young animal |
 | √kus | fill, enfold | **+ \*ta** | k**oṭṭha** | abdomen |
 
-[^119]: *mano*-group nouns, while neuter in Sanskrit, are considered to be masculine by classical Pāḷi grammars such as Saddanīti. The example given is *mano anicco, mano dukkho'ti*. Counter-examples are *amoghaṃ tapo* and *paramaṃ tapo*.
+[^120]: *mano*-group nouns, while neuter in Sanskrit, are considered to be masculine by classical Pāḷi grammars such as Saddanīti. The example given is *mano anicco, mano dukkho'ti*. Counter-examples are *amoghaṃ tapo* and *paramaṃ tapo*.

@@ -11,13 +11,15 @@ from tools.printer import printer as pr
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DOCS_DIR = ROOT_DIR / "docs"
-DB_PATH = os.environ.get("DPD_DB", "/Users/deva/Documents/dpd-db/dpd.db")
+DB_PATH = os.environ.get(
+    "DPD_DB", str(Path(__file__).resolve().parents[2] / "dpd-db" / "dpd.db")
+)
 
 ALPHABET = (
     "a ā i ī u ū e o k kh g gh ṅ c ch j jh ñ ṭ ṭh ḍ ḍh ṇ t th d dh n p ph b bh "
     "m y r l v s h ḷ ṃ"
 ).split()
-LETTER_RANK = {letter: i for i, letter in enumerate(ALPHABET)}
+LETTER_RANK: dict[str, int] = {letter: i for i, letter in enumerate(ALPHABET)}
 ASPIRATED = {"kh", "gh", "ch", "jh", "ṭh", "ḍh", "th", "dh", "ph", "bh"}
 SUPERSCRIPT = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")
 POWER_RE = re.compile(r"10([⁰¹²³⁴⁵⁶⁷⁸⁹]+)")

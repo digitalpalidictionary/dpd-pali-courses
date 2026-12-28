@@ -9,18 +9,21 @@ on:
       - '.github/workflows/deploy_site.yaml'
       - 'identity/**'
       - 'scripts/**'
+      - 'tools/**'
+      - 'pyproject.toml'
+      - 'uv.lock'
+      - '.python-version'
   workflow_dispatch:
+
+concurrency:
+  group: deploy-site
+  cancel-in-progress: false
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Fetch printer.py from dpd-db
-        run: |
-          rm -f tools/printer.py
-          curl -fsSL "https://raw.githubusercontent.com/sasanarakkha/dpd-db-sbs/main/tools/printer.py" -o tools/printer.py
 
       - name: Install uv
         uses: astral-sh/setup-uv@v5
@@ -33,11 +36,40 @@ jobs:
       - name: Install dependencies
         run: uv sync --frozen
 
+      - name: Run tests
+        run: >
+          uv run pytest
+          tests/test_check_frequencies.py
+          tests/test_check_sutta_links.py
+          tests/test_clean_markup.py
+          tests/test_convert_br_markup.py
+          tests/test_decisions.py
+          tests/test_dpd_lookup.py
+          tests/test_fix_heading_hierarchy.py
+          tests/test_fixing_tables.py
+          tests/test_generate_indexes.py
+          tests/test_generate_mkdocs_yaml.py
+          tests/test_markup_hook.py
+          tests/test_renumber_footnotes.py
+          tests/test_restyle.py
+          tests/test_rewrite_sutta_links.py
+          tests/test_sbs_sync.py
+          tests/test_ssg_scripts.py
+          tests/test_update_dpd_lists.py
+          tests/test_verify_key.py
+          tests/test_verify_roots.py
+
+      - name: Check answer keys
+        run: uv run python kamma/edits/scripts/verify_key.py
+
       - name: Run pre-processing
         run: bash scripts/web_preprocessing.sh
 
+      - name: Check that pre-processing changed nothing
+        run: git diff --exit-code -- docs
+
       - name: Build site
-        run: uv run mkdocs build
+        run: uv run mkdocs build --strict
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
