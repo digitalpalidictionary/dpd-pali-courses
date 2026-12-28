@@ -14,6 +14,8 @@ This project contains materials for Pāḷi language courses, specifically the D
 - **Reserved `— ` (right-aligned attribution):** on every page (unlike ` / `, also in `docs/generated/`), a line starting with `— ` (em dash + space) that is its own paragraph is an attribution: the build right-aligns it (web, PDF and DOCX; implementation in `kamma/tech.md` → Clean markup conventions). Do not start any other paragraph with `— `.
 - **Data Integrity:** All automated changes must be verified against original meaning and structure.
 - **No line numbers in lasting documents:** course files change all the time, so guides, rules, skills and other kept documents never cite `file.md:123`. Name the file and, if needed, the class, item, word or quoted text.
+- **Parity:** keep formatting and numbering (footnotes, lists) consistent across website, PDF and DOCX. A change to one of these formats is checked in all three.
+- **Temporary files:** all temporary files, test fixtures and new script logs go in `temp/` (git-ignored), unless a guide names another place (e.g. `kamma/audit/scratch/`).
 
 ## Project Structure
 - `docs/bpc/`: Beginner Pāḷi Course materials.

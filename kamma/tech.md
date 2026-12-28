@@ -13,7 +13,6 @@
 
 ## Constraints
 - **Content Integrity:** Data preservation is critical; never remove data from `docs/` or cause loss during conversion.
-- **Parity:** Maintain consistent formatting and numbering (footnotes, lists) across website, PDF, and DOCX formats.
 - **Clean Markdown:** Source files must be user-friendly, avoid raw HTML, and rely on scripts/hooks for complex formatting.
 - **Performance:** Ensure high accessibility and fast load times for the static website.
 
@@ -30,7 +29,7 @@ Two layers:
 Conventions to respect when extending it: the tag vocabulary lives as data (sets/regex constants at the top of the script), so new tags are added there rather than in check logic; the TSV columns and `row_key` format (`course/file/section/item/word/occ`) are a contract with the sentence-review threads, so a column change must update any consumer's spec. Feature rows are meant to be verified by fixture tests in `tests/test_verify_key.py` (`tests/` is git-ignored in this repo — the tests are local).
 
 ### Sentence-level review of the keys (added November 2026)
-The `--dpd` buckets still leave rows DPD alone cannot settle, so a human/agent pass judges each one against its sentence and translation. The tool's usage, buckets, report columns, `row_key` rules and key-table gotchas are documented in the docstring at the top of `kamma/edits/scripts/verify_key.py`; the read-only review process is `kamma/audit/audit-guide.md` (output one file per class, `kamma/audit/classes/class_NN.md`). Standing rules from the first run (BPC + IPC, 2026-11-05): report **errors only** — a tag that is a valid reading of the form stays untouched, so no `UNDECIDED` verdicts and no notes lists; the single approval file is the only thing the user reviews; nothing in `docs/` changes until the user confirms it.
+The `--dpd` buckets still leave rows DPD alone cannot settle, so a human/agent pass judges each one against its sentence and translation. The tool's usage, buckets, report columns, `row_key` rules and key-table gotchas are documented in the docstring at the top of `kamma/edits/scripts/verify_key.py`; the read-only review process is `kamma/audit/audit-guide.md` (output one file per class, `kamma/audit/classes/class_NN.md`). Standing rules from the first run (BPC + IPC, 2026-11-05): report **errors only** — a tag that is a valid reading of the form stays untouched, so no `UNDECIDED` verdicts and no notes lists; the single approval file is the only thing the user reviews. What needs approval: `kamma/audit/guide.md`.
 
 ### Owner decisions (added December 2026)
 `kamma/audit/decisions.md` holds the owner's decisions for the `course-audit` and `edit-all` skills. `kamma/edits/scripts/decisions.py` (`find`, `check`, `status`) searches and checks it; the rules are in `kamma/edits/common.md` → Record of decisions and Maintenance.
