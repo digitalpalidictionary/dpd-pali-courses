@@ -11,7 +11,10 @@ import pypandoc
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
+from docx.oxml.xmlchemy import BaseOxmlElement
 from docx.oxml.ns import qn
+from docx.shared import Twips
+from docx.table import Table
 import argparse
 from tools import license_notice
 from tools.clean_markup import stack_table_cells
@@ -37,6 +40,36 @@ PAGEBREAK = '\n\n```{=openxml}\n<w:p><w:r><w:br w:type="page"/></w:r></w:p>\n```
 
 # Pandoc passes an openxml block through verbatim, giving a real line break in a cell.
 OPENXML_BR = "`<w:r><w:br/></w:r>`{=openxml}"
+
+
+# Exercise table column widths in twips, keyed by column count (GitHub #14).
+EXERCISE_TABLE_WIDTH = 9228
+EXERCISE_COLUMN_WIDTHS = {
+    5: (1909, 917, 1303, 3916, 1183),
+    4: (1909, 917, 1303, 5099),
+    2: (4614, 4614),
+}
+TABLE_BORDER_SIDES = ("top", "left", "bottom", "right", "insideH", "insideV")
+# The order Word requires for the children of tblPr.
+TBL_PR_ORDER = (
+    "tblStyle",
+    "tblpPr",
+    "tblOverlap",
+    "bidiVisual",
+    "tblStyleRowBandSize",
+    "tblStyleColBandSize",
+    "tblW",
+    "jc",
+    "tblCellSpacing",
+    "tblInd",
+    "tblBorders",
+    "shd",
+    "tblLayout",
+    "tblCellMar",
+    "tblLook",
+    "tblCaption",
+    "tblDescription",
+)
 
 
 def clean_markdown_content(content: str) -> str:
@@ -137,7 +170,8 @@ def aggregate_markdown(
     lit_content: str = "",
 ) -> str:
     """Combines multiple Markdown files into one."""
-    aggregated = f"# {title}\n\n{license_notice.MARKDOWN}\n\n"
+    notice = license_notice.BYLINE if about_content else license_notice.MARKDOWN
+    aggregated = f"# {title}\n\n{notice}\n\n"
     if about_content:
         aggregated += f"{about_content}\n\n"
     if lit_content:
@@ -192,42 +226,75 @@ def set_license_properties(doc) -> None:
     doc.core_properties.comments = license_notice.SHORT
 
 
-def add_license_footer(doc) -> None:
-    """Put the authors and license in the footer of every section."""
-    for section in doc.sections:
-        footer = section.footer
-        footer.is_linked_to_previous = False
-        paragraph = (
-            footer.paragraphs[0] if footer.paragraphs else footer.add_paragraph()
-        )
-        paragraph.text = license_notice.SHORT
-        paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
-
-
 def stamp_license(docx_path: str) -> None:
-    """Add the authors and license to a finished Word file."""
+    """Add the authors and license to the file properties of a finished Word file."""
     doc = Document(docx_path)
     set_license_properties(doc)
-    add_license_footer(doc)
     doc.save(docx_path)
 
 
+def _word_element(tag: str, **attributes: str) -> BaseOxmlElement:
+    """Make a WordprocessingML element with the given attributes."""
+    element = OxmlElement(f"w:{tag}")
+    for name, value in attributes.items():
+        element.set(qn(f"w:{name}"), value)
+    return element
+
+
+def format_exercise_table(table: Table) -> None:
+    """Give a table all borders and fixed column widths, as Google Docs keeps them."""
+    grid = table._tbl.tblGrid.gridCol_lst
+    widths = EXERCISE_COLUMN_WIDTHS.get(
+        len(grid), (EXERCISE_TABLE_WIDTH // len(grid),) * len(grid)
+    )
+
+    borders = _word_element("tblBorders")
+    for side in TABLE_BORDER_SIDES:
+        borders.append(
+            _word_element(side, val="single", sz="4", space="0", color="000000")
+        )
+    replacements = [
+        _word_element("tblW", w=str(sum(widths)), type="dxa"),
+        _word_element("tblInd", w="-108", type="dxa"),
+        borders,
+        _word_element("tblLayout", type="fixed"),
+    ]
+
+    tbl_pr = table._tbl.tblPr
+    new_tags = {element.tag for element in replacements}
+    kept = [child for child in tbl_pr if child.tag not in new_tags]
+    order = [qn(f"w:{tag}") for tag in TBL_PR_ORDER]
+    for child in list(tbl_pr):
+        tbl_pr.remove(child)
+    for child in sorted(
+        kept + replacements,
+        key=lambda c: order.index(c.tag) if c.tag in order else len(order),
+    ):
+        tbl_pr.append(child)
+
+    for column, width in zip(grid, widths):
+        column.w = Twips(width)
+    for row in table._tbl.tr_lst:
+        start = 0
+        for cell in row.tc_lst:
+            end = start + cell.grid_span
+            cell.width = Twips(sum(widths[start:end]))
+            start = end
+
+
 def post_process_docx(docx_path: str, folder: str) -> None:
-    """Post-process DOCX: merge exercise table footer rows and force field updates."""
+    """Post-process DOCX: format exercise tables and force field updates."""
     doc = Document(docx_path)
     set_license_properties(doc)
-    add_license_footer(doc)
 
     if folder.endswith("_ex"):
         for table in doc.tables:
-            if len(table.rows) < 2:
-                continue
-            last_row = table.rows[-1]
-            if len(last_row.cells) <= 1:
-                continue
-            non_empty = sum(1 for c in last_row.cells if c.text.strip())
-            if non_empty <= 1:
-                last_row.cells[0].merge(last_row.cells[-1])
+            if len(table.rows) >= 2:
+                last_row = table.rows[-1]
+                non_empty = sum(1 for c in last_row.cells if c.text.strip())
+                if len(last_row.cells) > 1 and non_empty <= 1:
+                    last_row.cells[0].merge(last_row.cells[-1])
+            format_exercise_table(table)
 
     update_fields = OxmlElement("w:updateFields")
     update_fields.set(qn("w:val"), "true")

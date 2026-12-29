@@ -401,9 +401,8 @@ def build_html_document(
     def conv(t):
         return md.convert(pre_process_content(t))
 
-    title_html = (
-        f'<div class="pdf-title-page"><h1>{title}</h1>{license_notice.HTML}</div>'
-    )
+    notice = license_notice.BYLINE_HTML if title_md_content else license_notice.HTML
+    title_html = f'<div class="pdf-title-page"><h1>{title}</h1>{notice}</div>'
     about_html = (
         f'<div class="pdf-about-page">{conv(title_md_content)}</div>'
         if title_md_content

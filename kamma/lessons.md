@@ -61,3 +61,5 @@
 - 2026-12-27 [WORKFLOW] a merged decision kept the narrow place of one of its sources, and the list of merges said "0 lost"; compare the place of the merged row with the places of all rows it replaces
 - 2026-12-27 [POSITIVE] trying the skills in fresh sessions by the owner, then a fresh reader and an independent reviewer, found faults that the session which wrote the guides did not see
 - 2026-12-28 [WORKFLOW] replaces the notes of 2026-11-04, 2026-11-05 and 2026-12-22 on ignored folders: the `.md` files in `kamma/archive/` and all of `tests/` are now tracked; `temp/` and the root `archive/` stay ignored
+- 2026-12-29 [CONFUSION] 'licence only once' took three rounds (files, then books, then website footer); for a wording about what readers see, list every output with its current count and ask once before changing
+- 2026-12-29 [POSITIVE] uploading the built DOCX to Google Docs from the agent's browser showed real borders, widths and word wrap that XML checks cannot

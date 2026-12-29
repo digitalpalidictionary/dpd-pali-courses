@@ -1,7 +1,8 @@
 """The one place that holds the authors and the license of the courses.
 
-Every output (website footer, PDF, Word file) reads its notice from here,
-so the wording stays the same everywhere. Change it here, not in the scripts.
+PDF and Word files read their notice from here. The course books and the website
+carry the license text only on the About page (`docs/about.md`); a file without that
+page shows it once, on its first page.
 """
 
 AUTHORS = "Bodhirasa Bhikkhu & Devamitta Bhikkhu"
@@ -11,8 +12,12 @@ LICENSE_FULL_NAME = (
 )
 LICENSE_URL = "https://creativecommons.org/licenses/by-nc-sa/4.0/"
 
-# One line, for footers, page margins and file properties.
+# One line, for file properties and PDF metadata.
 SHORT = f"© {AUTHORS}. Licensed under {LICENSE_NAME}."
+
+# Cover of a course book, whose About page carries the license.
+BYLINE = f"By {AUTHORS}."
+BYLINE_HTML = f"<p class='pdf-license'>{BYLINE}</p>"
 
 # Plain text for a Markdown cover page (Word) and an HTML cover page (PDF).
 MARKDOWN = (

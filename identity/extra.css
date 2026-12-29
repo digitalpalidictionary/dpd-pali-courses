@@ -266,7 +266,7 @@ img[src*="pacman"], img[src*="sandhi-"] {
         margin-left: 10mm;
         margin-right: 10mm;
         @bottom-center {
-            content: "© Bodhirasa Bhikkhu & Devamitta Bhikkhu · CC BY-NC-SA 4.0 · Page " counter(page);
+            content: "Page " counter(page);
             font-family: "Inter", sans-serif;
             font-size: 7pt;
             color: #666;
@@ -587,13 +587,18 @@ body.ipc_ex table td, body.ipc_ex table th {
     background-color: var(--dark-shade);
     color: var(--light);
 }
-/* The footer carries the authors and the license (BY licence: names on every page). */
+
+/* The footer holds one link to the license on the About page (identity/partials/copyright.html). */
 .md-footer-meta .md-copyright {
     width: 100%;
     text-align: center;
     margin: 0;
     padding: 0.4rem 0;
     font-size: 0.7rem;
+}
+
+.md-footer-meta .md-copyright a {
+    text-decoration: underline;
 }
 
 /* Make search bar background transparent in light mode */

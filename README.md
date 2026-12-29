@@ -14,7 +14,7 @@ All the course materials in this repository (lessons, exercises, answer keys, an
 - **NonCommercial (NC):** you may not use the work for commercial purposes.
 - **ShareAlike (SA):** if you copy, translate, adapt or build on the work, you must share your version under the same license, CC BY-NC-SA 4.0.
 
-The notice text for the website, PDF and Word files lives in one file, `tools/license_notice.py`. Change the authors or license there, and in `docs/about.md`, `LICENSE` and this section.
+The website and the two course books carry the license text only on the About page (`docs/about.md`); the website footer links to it (`identity/partials/copyright.html`). The other PDF and Word files show it once, on their first page, with the text from `tools/license_notice.py`. Change the authors or license there, and in `docs/about.md`, `LICENSE` and this section.
 
 ## Repository Contents
 

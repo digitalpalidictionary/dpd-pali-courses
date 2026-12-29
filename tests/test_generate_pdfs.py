@@ -292,6 +292,27 @@ class TestGeneratePDFs(unittest.TestCase):
                 check_font_files(css)
         self.assertIn("Gone.ttf", str(ctx.exception.code))
 
+    def test_pdf_page_footer_has_page_number_without_license(self):
+        """The license is on the cover only; the page footer keeps the page number."""
+        with open("identity/extra.css", encoding="utf-8") as f:
+            css = f.read()
+        footer = css.split("@bottom-center {", 1)[1].split("}", 1)[0]
+        self.assertIn('content: "Page " counter(page);', footer)
+
+    def test_pdf_book_license_is_only_on_the_about_page(self):
+        """A book's cover has the byline only; other files keep the license there."""
+        from html import unescape
+
+        from scripts.generate_pdfs import build_html_document
+        from tools import license_notice
+
+        about = "# About\n\nThis work is licensed under X."
+        book = build_html_document("Book", [], title_md_content=about)
+        other = build_html_document("Exercises", [])
+        for html in (book, other):
+            self.assertEqual(html.count("This work is licensed under"), 1)
+        self.assertIn(license_notice.BYLINE, unescape(book))
+
 
 if __name__ == "__main__":
     unittest.main()

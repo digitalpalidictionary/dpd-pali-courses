@@ -183,6 +183,92 @@ Some text.
             para = next(p for p in doc.paragraphs if p.text.startswith("— "))
             self.assertEqual(para.alignment, WD_ALIGN_PARAGRAPH.RIGHT)
 
+    def test_exercise_table_borders_and_widths(self):
+        """Exercise tables get all borders and fixed full widths; other folders do not."""
+        from docx import Document
+        from docx.oxml.ns import qn
+
+        from scripts.generate_docx import post_process_docx
+
+        def table(cols: int) -> str:
+            head = "|" + " h |" * cols
+            rule = "|" + " --- |" * cols
+            long_row = "|" + f" {'word ' * 30}|" + " |" * (cols - 1)
+            return "\n".join([head, rule, long_row, "| |"])
+
+        md = "\n\n".join(f"Table {n}\n\n{table(n)}" for n in (5, 4, 2, 3))
+        want = {
+            5: [1909, 917, 1303, 3916, 1183],
+            4: [1909, 917, 1303, 5099],
+            2: [4614, 4614],
+            3: [3076, 3076, 3076],
+        }
+        sides = ["top", "left", "bottom", "right", "insideH", "insideV"]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out = os.path.join(tmp, "out.docx")
+            generate_docx(md, out, folder="ipc_ex")
+            post_process_docx(out, "ipc_ex")
+            tables = Document(out).tables
+            self.assertEqual(len(tables), len(want))
+
+            for tbl, widths in zip(tables, want.values()):
+                tbl_pr = tbl._tbl.tblPr
+                borders = tbl_pr.findall(qn("w:tblBorders"))
+                self.assertEqual(len(borders), 1)
+                self.assertEqual(
+                    [(b.tag, b.get(qn("w:val"))) for b in borders[0]],
+                    [(qn(f"w:{side}"), "single") for side in sides],
+                )
+                for tag, attr, value in (
+                    ("w:tblW", "w:w", "9228"),
+                    ("w:tblW", "w:type", "dxa"),
+                    ("w:tblLayout", "w:type", "fixed"),
+                    ("w:tblInd", "w:w", "-108"),
+                ):
+                    found = tbl_pr.findall(qn(tag))
+                    self.assertEqual(len(found), 1, tag)
+                    self.assertEqual(found[0].get(qn(attr)), value, tag)
+                grid = tbl._tbl.tblGrid.findall(qn("w:gridCol"))
+                self.assertEqual([int(g.get(qn("w:w"))) for g in grid], widths)
+                for row in tbl._tbl.tr_lst:
+                    cells = [int(tc.width or 0) // 635 for tc in row.tc_lst]
+                    merged = len(cells) == 1
+                    self.assertEqual(cells, [sum(widths)] if merged else widths)
+
+            key_out = os.path.join(tmp, "key.docx")
+            generate_docx(md, key_out, folder="ipc_key")
+            post_process_docx(key_out, "ipc_key")
+            for tbl in Document(key_out).tables:
+                self.assertIsNone(tbl._tbl.tblPr.find(qn("w:tblBorders")))
+
+    def test_book_license_is_only_on_the_about_page(self):
+        """With an About page the generator adds no notice of its own."""
+        from scripts.generate_docx import aggregate_markdown
+
+        about = "# About\n\nThis work is licensed under X."
+        book = aggregate_markdown("Test", [], about_content=about)
+        self.assertEqual(book.count("This work is licensed under"), 1)
+        self.assertIn(license_notice.BYLINE, book)
+
+    def test_license_appears_only_on_the_cover(self):
+        """Without an About page the license is in the opening text only."""
+        from docx import Document
+
+        from scripts.generate_docx import aggregate_markdown, post_process_docx
+
+        md = aggregate_markdown("Test", [("class_1/topic.md", "# One\nText")])
+        with tempfile.TemporaryDirectory() as tmp:
+            out = os.path.join(tmp, "out.docx")
+            generate_docx(md, out)
+            post_process_docx(out, "bpc")
+            doc = Document(out)
+
+            body = "\n".join(p.text for p in doc.paragraphs)
+            self.assertEqual(body.count("This work is licensed under"), 1)
+            footers = "".join(p.text for s in doc.sections for p in s.footer.paragraphs)
+            self.assertNotIn(license_notice.AUTHORS, footers)
+
 
 if __name__ == "__main__":
     unittest.main()

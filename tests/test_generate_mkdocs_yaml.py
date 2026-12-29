@@ -27,3 +27,13 @@ def test_present_dir_builds_class_nav(tmp_path):
         },
         {"Class 2": f"{b}/class_2/1_a.md"},
     ]
+
+
+def test_footer_links_to_the_license_without_the_tool_credit():
+    with open("identity/partials/copyright.html", encoding="utf-8") as f:
+        footer = f.read()
+    with open("docs/about.md", encoding="utf-8") as f:
+        about = f.read()
+    assert "'about/#license' | url" in footer
+    assert "Material for MkDocs" not in footer
+    assert "\n## License\n" in about
