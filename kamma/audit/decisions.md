@@ -398,6 +398,7 @@ Last maintenance: 2026-12-27
 | 2026-12-27 | ipc_key class 17, `iddhimā` (SN2.26) | kept: `adj` "with psychic powers"; not `noun` "who has psychic powers". Owner: "no, keep it as adj" | it describes the sage, as `satimā`, `balavā`; audit row 17-66, refused |
 | 2026-12-27 | ipc_ex class 17, `atha ca pana` (AN10.61) | changed: one row `atha ca pana`; not three rows `atha`, `ca`, `pana` | as the key and bpc_ex class 10; audit row 17-68 |
 | 2026-12-27 | ipc_key class 17, `etad'avoca`, `idam'avoca` | changed: "he said this" in both; not `this said`, not `said that; this`, not "said this" | as the other `etad'avoca` rows of the IPC keys; audit row 17-46 |
+| 2026-12-29 | ipc class 17, `10_nig_3.md`, `sallekha`, ṃ + l > ll under Kaccāyana (31, 49) | changed: added that the change is not in Kaccāyana's rule itself and comes from the Padarūpasiddhi, rule 49; not the Kaccāyana citation alone | owner: "this rule is not inkaccayana but in the rupasidi under the rule mentioned"; Rūpasiddhi 49 |
 
 ## Class 18
 
