@@ -127,5 +127,5 @@ If the thread references a GitHub issue, the suggested commit message must also 
 
 These rules and the Kamma section of the global `AGENTS.md` win over the text above.
 
-- **Archive:** The `.md` files in `kamma/archive/` are tracked, other files there are ignored. Commit a finished thread's folder only when the owner asks.
+- **Archive:** The `.md` files in `kamma/archive/` are tracked, other files there are ignored. Commit a finished thread's folder together with its changes.
 - **Course edits and audits** follow their own guides, `kamma/edits/guide.md` and `kamma/audit/guide.md`. Where a guide differs from this file, the guide wins.
