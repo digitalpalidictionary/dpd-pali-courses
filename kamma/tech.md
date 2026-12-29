@@ -73,6 +73,9 @@ The six English course folders hold plain Markdown only: no raw `<br>` and no kr
 - A symbol image is shown at text height on the web only if its file name contains `pacman` or `sandhi-` (`identity/extra.css` → "Inline Symbols"). A new kind of symbol needs a new rule.
 - The clickable site title (`footnotes.js`) and the search order (`search_order.js`) depend on class names inside the Material theme. Check both after an update of `mkdocs-material`.
 - The feedback link (`tools/nav_hook.py`) fills in a Google Form through fixed field ids. If the form is replaced, change them.
+- `kamma/edits/scripts/feedback.py` downloads the answers of five forms (the courses, the general SBS form, the vocabulary decks, the Pātimokkha, the Russian dictionary) as CSV. The addresses are in `.env`: `FEEDBACK_COURSES_URL`, `FEEDBACK_SBS_URL`, `FEEDBACK_VOCAB_URL`, `FEEDBACK_PAT_URL`, `FEEDBACK_RUS_URL`. The sheets are shared as "Anyone with the link", and they hold names and emails: never write an address into a tracked file, a commit message or an issue.
+- All rows are in one gitignored file, `kamma/edits/feedback.tsv`, with the marks, which exist nowhere else; study-tools links to it. Before each change the script copies it to `kamma/edits/backups/` and keeps the newest 20 copies. Pictures of the owner's notes are in `kamma/edits/feedback_images/`.
+- A changed question in a form, or a new deck or tool, needs a change in `SHEETS` or `SORTING` at the top of `feedback.py`. A type that is not listed goes to `dpd`.
 
 **Working locally**
 - `mkdocs serve` reloads only for changes in `docs/` and `mkdocs.yaml`. Restart it after a change in `identity/` or `tools/`.

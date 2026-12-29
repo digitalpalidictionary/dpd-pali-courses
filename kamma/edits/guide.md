@@ -4,8 +4,9 @@ Read `kamma/edits/common.md` first; this file adds what is specific to this repo
 
 ## Scope
 
-- English folders only: `docs/bpc*` and `docs/ipc*`.
-- Use this guide for: a key row, an exercise row, a translation, a lesson-page fix, an item moved between main and Extra, the SBS sync of any such change, and applying approved audit fixes.
+- In `docs/` the English folders only: `docs/bpc*` and `docs/ipc*`.
+- The two Pali class Anki decks in dpd-db: the grammar TSVs (grammar deck) and the `class_*` fields of the SBS table (vocabulary deck).
+- Use this guide for: a key row, an exercise row, a translation, a lesson-page fix, an item moved between main and Extra, the SBS sync of any such change, a card of these decks, a feedback row (→ Feedback rows of this repo), and applying approved audit fixes.
 
 ## Places a change can touch
 
@@ -38,7 +39,7 @@ Check every place for every edit.
 
 **SBS sync, courses.** Every key sentence is stored in the SBS table as `class_*` fields (`class_anki` = class number). The translation column is `class_example_translation`, the Pāli text `class_example`. `uv run python kamma/edits/scripts/sbs_sync.py check <key file> --since <rev>` lists what the edit put out of sync.
 
-**Grammar TSV sync, lesson pages.** The grammar tables of the lesson pages (`docs/bpc/`, `docs/ipc/`) and the grammar TSVs in `../dpd-db/shared_data/pali_class/grammar/` (the Anki grammar deck) must agree; they are "other synced data" in `common.md` → Owner gate. When an edit changes a grammar fact in a lesson page (an ending, a form, a grammar tag, a gloss, a sandhi rule), check the TSV of that topic (lesson page ↔ TSV: `grammar-tsv-map.md`) and propose the matching TSV change in the same proposal; when it changes a TSV row, check the lesson page. The TSVs live in dpd-db: edit them only after approval, keep the column layout, existing `id`s and row order of the file, and do not touch `sheet_order.txt` unless a file is added. An `eng` change comes with the matching Russian `native` change. A new row is appended with an `id` unique across all grammar TSVs; its card lands in the parent deck, so give the owner its id to move it into the subdeck by hand. Record every such card (date, TSV, id, example, subdeck from `grammar-tsv-map.md`) in `kamma/drafts/anki-moves.md` in the same edit, so no move is lost before the next deck update; the owner removes a line once the card is moved.
+**Grammar TSV sync, lesson pages.** The grammar tables of the lesson pages (`docs/bpc/`, `docs/ipc/`) and the grammar TSVs in `../dpd-db/shared_data/pali_class/grammar/` (the Anki grammar deck) must agree; they are "other synced data" in `common.md` → Owner gate. When an edit changes a grammar fact in a lesson page (an ending, a form, a grammar tag, a gloss, a sandhi rule), check the TSV of that topic (lesson page ↔ TSV: `grammar-tsv-map.md`) and propose the matching TSV change in the same proposal; when it changes a TSV row, check the lesson page. The TSVs live in dpd-db: change them as in Changing the grammar TSVs (below), keep the column layout, existing `id`s and row order of the file, and do not touch `sheet_order.txt` unless a file is added. An `eng` change comes with the matching Russian `native` change. A new row is appended with an `id` unique across all grammar TSVs; its card lands in the parent deck, so give the owner its id to move it into the subdeck by hand. Record every such card (date, TSV, id, example, subdeck from `grammar-tsv-map.md`) in `kamma/drafts/anki-moves.md` in the same edit, so no move is lost before the next deck update; the owner removes a line once the card is moved.
 
 **Two sandhi symbols side by side (owner rule).** In the IPC lesson pages, where two sandhi images stand together between two letters, the first acts on the left letter and the second on the right (`a`, Pac-Man backward, blast, `a` > `ā`: the left `a` is eaten, the right one lengthened). If both changes affect the same letter, use one symbol: `taṃ`, turn, `eva` > `taññeva`, not turn + ×2.
 
@@ -55,6 +56,34 @@ Check every place for every edit.
 
 **Record of decisions, sections.** The rule is in `common.md` → Rules, Record of decisions. The sections of the courses in `kamma/audit/decisions.md` are `## Many classes` and `## Class 1` … `## Class 29`. Example: ``2026-11-29 | bpc_key + bpc_ex class 5, Raṭṭhapāla sentence, `aññadatthu` | changed: `aññadatthu`; not `añña'd'atthu` | DPD headword; bpc-key audit``
 
+### Changing the grammar TSVs
+
+For every change in `../dpd-db/shared_data/pali_class/grammar/`, whether it starts from a lesson page or from a card.
+
+**How to change a cell**
+- By script, never by hand or in a spreadsheet program. Only what the owner asked for or approved; no scan for other errors on the side.
+- First a dry run: every match with file, row, column and context, so that the owner can strike out false ones. Then only the approved matches.
+- Key: file + id + column + the full old value, with exactly one hit; the id alone is not enough.
+- A cell with several parts (`<br>`): match the exact old part, never its position. `eng` and `native` often have fewer parts than `gramma`, because one part covers several labels. Align parts with labels only when the numbers are equal.
+- Do not count or replace by a piece of text: an old part can be the beginning of its corrected form.
+- Read the TSVs with the normal `csv` quoting: `opt`, `opt_be` and `adv` have cells with line breaks and tabs inside.
+- When the owner approves "all", still leave out the unclear cells and show them on their own.
+
+**Checks**
+- `git diff` on the grammar folder shows exactly the approved cells; row and column counts of the touched files are unchanged, except for an approved new row.
+- `(cd ../dpd-db && uv run python scripts/work_with_csv/anki_class_grammar.py)` ends without an amber or red line. It also writes field lists into study-tools: compare `git status --short` there before and after, and report a change without undoing it.
+- `(cd ../dpd-db && uv run pytest tests/test_anki_class_grammar.py tests/test_anki_class_grammar_feedback.py)`. These tests do not read the real TSVs, so they do not replace the two checks above.
+- Look a doubtful gloss up in DPD (`dpd_lookup.py`) before calling it wrong.
+
+**Conventions of the `eng` and `native` columns**
+- The order of the parts follows `gramma` (acc pl, then loc sg).
+- Placeholder noun in the adjective files: feminine `(вещь)`, masculine and neuter `(предмет)`; a row for all genders keeps `(вещь)`. Adjective and relative pronoun agree with it; plural in the same way (`вещи`, `предметы`).
+- Second person: `ты` for singular, `вы все` for plural.
+- The accusative singular of living beings stays in the dictionary form in `native`.
+- A participle in an oblique case is declined too (gen sg `возникшего`, gen pl `возникших`).
+
+**Left as they are on purpose** (do not report as errors): plurals for feminine only (`великие (вещи)`), and shared parts for several genders in `a_adj` and `a_ptp`.
+
 ### Rules in AGENTS.md
 
 AGENTS.md is always loaded; these rules apply to every edit. Read them there:
@@ -65,6 +94,17 @@ AGENTS.md is always loaded; these rules apply to every edit. Read them there:
 - **Reserved `— `**: AGENTS.md → Project Principles
 - **No line numbers in lasting documents**: AGENTS.md → Project Principles
 - **Key verification**: AGENTS.md → Key Verification
+
+## Feedback rows of this repo
+
+The process is in `common.md` → Feedback from the forms; the own repo is `pali`. The start of the id says where a row comes from.
+
+- **`courses-…`, a course page.** The place is the page: `docs/<place>.md`. Trust it, not the course named in the details, which can be wrong. `[no such page]` or free text: search for the words of the suggestion.
+- **`sbs-…`, a grammar card.** The place is normally the front of the card, the second column of the grammar TSVs: `grep -n "<front>" ../dpd-db/shared_data/pali_class/grammar/*.tsv`. In older rows the front may stand in the correction and the suggestion in the place, and a row can name two cards. Several hits, or none: show what was found and ask. Then check the lesson page (`grammar-tsv-map.md`), the Russian `native` cell and the other TSV rows that name the same form, and follow Changing the grammar TSVs.
+- **`vocab-…`, a vocabulary card.** The place is the headword: `uv run python kamma/edits/scripts/sbs_sync.py show "<headword>"`. The class is `class_anki`; the numbers after the type in the details (`CLASS-12-07`) are the date of the deck.
+  - Example, translation, source or Extra: the key sentence and SBS change together, as in any edit.
+  - Meaning, grammar, root or construction: check it with `dpd_lookup.py`, then hand the row over to `dpd`. If the meaning changes, check the gloss in the key too (`common.md` → Rules, Analysis and translation tell one story).
+- **`note-…`, a quick note of the owner.** The place is what the note or its picture shows; go on as for a row of that kind. How to treat it: `common.md`.
 
 ## Steps, course commands
 

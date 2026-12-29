@@ -63,3 +63,5 @@
 - 2026-12-28 [WORKFLOW] replaces the notes of 2026-11-04, 2026-11-05 and 2026-12-22 on ignored folders: the `.md` files in `kamma/archive/` and all of `tests/` are now tracked; `temp/` and the root `archive/` stay ignored
 - 2026-12-29 [CONFUSION] 'licence only once' took three rounds (files, then books, then website footer); for a wording about what readers see, list every output with its current count and ask once before changing
 - 2026-12-29 [POSITIVE] uploading the built DOCX to Google Docs from the agent's browser showed real borders, widths and word wrap that XML checks cannot
+- 2026-12-29 [CONFUSION] the feedback plan grew to several files, a skill and a weekly job before the owner cut it to one script and one local file; offer the smallest form that meets the request first
+- 2026-12-29 [POSITIVE] an independent reviewer who tried to break the script on a copy found a silent loss (two notes with the same short text) that 73 tests and the writer had missed

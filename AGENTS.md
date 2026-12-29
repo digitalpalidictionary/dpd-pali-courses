@@ -54,7 +54,7 @@ All files placed in `scripts/cl/` MUST be made executable with `chmod +x` immedi
 ## Course Edits
 - Any owner-requested change to course material (key, exercise, translation, lesson page, main ↔ Extra move, SBS sync of a change) or applying approved audit fixes: use the `edit-all` skill, i.e. follow `kamma/edits/guide.md`. The owner's decisions go to `kamma/audit/decisions.md`.
 - The guide links to rules in this file by name and section (guide → Rules in AGENTS.md): data preservation, clean Markdown, reserved ` / ` and `— `, no line numbers, key verification. When you rename, move, add or remove one of these rules, update those links.
-- Shared files: `kamma/edits/common.md` (rules and steps for both repos, record of decisions, maintenance) and `improvements.md` live here and are symlinked into study-tools (`../sasanarakkha/study-tools`); edit them here. `kamma/edits/guide.md` and the `edit-all` skill are local to each repo. When you improve this skill, check whether the sibling skill in study-tools needs the same change (see `common.md`).
+- Shared files: `kamma/edits/common.md` (rules and steps for both repos, record of decisions, maintenance), `improvements.md` and the gitignored `feedback.tsv` (suggestions from the forms) live here and are symlinked into study-tools (`../sasanarakkha/study-tools`); edit them here. `kamma/edits/guide.md` and the `edit-all` skill are local to each repo. When you improve this skill, check whether the sibling skill in study-tools needs the same change (see `common.md`).
 
 ## Sutta Links
 - Sutta and Vinaya references: `kamma/edits/common.md` → Rules, Sutta links. The mapping from reference to link: `kamma/tech.md` → Sutta links.

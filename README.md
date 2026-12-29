@@ -198,6 +198,11 @@ Scripts for owner-requested course edits live in `kamma/edits/scripts/`; the pro
   - Search: `… sbs_sync.py show <lemma|id>…` · `… sbs_sync.py find "<pāli or english>" [--class N] [--source SN22.33] [--group class]`
   - Edit: `… sbs_sync.py replace "<old>" "<new>" --field class_example_translation [--class N] [--source S] [--apply]` (matches through `<b>` tags and keeps the bold on the same letters) · `set <id> field=value … [--apply]` · `move <from_id> <to_id> [--force] [--apply]` (noun → adj/pp row) · `clear <id> [--apply]`
   - Restore: `… sbs_sync.py restore kamma/edits/backups/sbs_backup_edit_<id>.json [--apply]` puts the rows of a `sqlite3 -json` backup back (dry run lists the differing fields; also re-inserts a missing row)
+- **`feedback.py`**: Downloads the answers of the five feedback forms into one local file for this repo, `study-tools` and `dpd-db` (`kamma/edits/feedback.tsv`, gitignored), lists the open rows and marks them. The `edit-all` skill runs it at each start (`kamma/edits/common.md` → Feedback from the forms). Needs the sheet addresses in `.env` (`kamma/tech.md`).
+  - Update: `uv run python kamma/edits/scripts/feedback.py update` adds the new answers and never changes a row that is there; exits 1 if a sheet cannot be read.
+  - List: `uv run python kamma/edits/scripts/feedback.py list [pali|sbs|dpd] [--all] [--count] [--sender]` (open rows; `--all`: also the closed ones; `--sender`: with name and email)
+  - Mark: `uv run python kamma/edits/scripts/feedback.py mark <id> [<id> …] yes|no|open [--repo pali|sbs|dpd] [--note "…"]`
+  - Add a note of the owner: `echo "<text>" | uv run python kamma/edits/scripts/feedback.py add pali|sbs|dpd [--place "…"] [--details "…"] [--image <file> …]`
 
 ## Local Development
 

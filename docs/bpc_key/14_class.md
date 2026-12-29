@@ -168,13 +168,13 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| mā | ind | neg (+aor) | don't | |
+| mā | ind | neg (+aor) | don't let | |
 | āyasmā | noun | masc.nom.sg | venerable | √i 1 a (come, go) |
-| attānaṃ | noun | masc.acc.sg | yourself | |
+| attānaṃ | noun | masc.acc.sg | himself | |
 | avacanīyaṃ | ptp | masc.acc.sg | not to be talked to; unadmonishable | √vac 1 a (say, speak) |
 | akāsi | verb | aor.3rd.sg | did; made | √kar 7 o (do, make) |
 
-**Venerable, don't make yourself unadmonishable.**
+**Let the venerable one not make himself unadmonishable.**
 
 11. [SN12.63](https://s.dhamma.gift/sn/sn12/index.html#sn12.63)
     kathañ'ca, bhikkhave, kabaḷīkāro āhāro daṭṭhabbo?

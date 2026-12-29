@@ -41,3 +41,7 @@ kamma/audit/scratch/
 kamma/edits/handoff.md
 kamma/edits/history/
 kamma/edits/backups/
+# feedback from the forms: names, emails, local marks
+kamma/edits/feedback.tsv
+kamma/edits/feedback.lock
+kamma/edits/feedback_images/
