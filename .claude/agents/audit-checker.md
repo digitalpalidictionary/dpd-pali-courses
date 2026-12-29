@@ -1,6 +1,6 @@
 ---
 name: audit-checker
-description: Runs mechanical checks and lookups for the course-audit skill. Only the lead of that skill starts it.
+description: Runs mechanical checks and lookups for the audit skill. Only the lead of that skill starts it.
 model: sonnet
 effort: medium
 disallowedTools: Agent

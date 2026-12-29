@@ -1,5 +1,5 @@
 ---
-name: course-audit
+name: audit
 description: Use to audit course material (one class or all classes) or to apply audit findings (one class or in bulk) - docs/bpc*, docs/ipc*, kamma/audit/classes.
 ---
 

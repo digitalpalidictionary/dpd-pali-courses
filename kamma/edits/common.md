@@ -1,6 +1,6 @@
 # Edit skill: shared rules
 
-Shared by the `edit-all` skill in two repos: dpd-pali-courses (courses) and study-tools (pali-class). These live in dpd-pali-courses and are symlinked into study-tools (edit them here): `kamma/edits/common.md` (this file), `improvements.md` and the whole `kamma/edits/scripts/` folder. Local to each repo: `kamma/edits/guide.md` (scope, places, commands; it says "Read `common.md` first"), `handoff.md`, `history/`, `backups/` and the `edit-all` skill.
+Shared by the `edit-all` skill in two repos: dpd-pali-courses (courses) and study-tools (pali-class). These live in dpd-pali-courses and are symlinked into study-tools (edit them here): `kamma/edits/common.md` (this file), `improvements.md` and the whole `kamma/edits/scripts/` folder; `kamma/audit/decisions.md`, `audit-guide.md` and the whole `kamma/audit/scripts/` folder; the agents `audit-reader` and `audit-checker` in `.claude/agents/`. Local to each repo: `kamma/edits/guide.md` (scope, places, commands; it says "Read `common.md` first"), `handoff.md`, `history/`, `backups/`, `kamma/audit/guide.md` with the unit files and their index, and the skills `edit-all` and `audit`.
 
 **Sibling-skill note.** The skill exists in two repos. When you improve either skill (its local `guide.md` too, not only this file), consider whether the sibling needs the same change, and log it in `kamma/edits/improvements.md`.
 
@@ -21,7 +21,24 @@ Edits come in large numbers. Never read past edits; read only the files named in
 
 ## Rules
 
-**SBS sync.** Every sentence of the text is also stored in the SBS table of dpd-db (the SBS group of the text), which feeds Anki and the other exports, so the SBS table must correspond to the text. When an edit changes a sentence's translation, its Pāli text, or the POS/headword of a word (e.g. noun → adj/pp, a separate DPD row), find and update the SBS rows with `uv run python kamma/edits/scripts/sbs_sync.py` (`find`, `show`; `replace`, `set`, `move`, `clear` change the DB and are a dry run until `--apply`). Get the owner's approval before writing to the DB. `find`, `show`, `move` and `clear` take `--group`; without it they act on the courses' `class` group, so outside the courses always pass the group named in `guide.md`.
+**Rules win over the pages (owner rule).** The rules in this file and the general decisions (→ Record of decisions, What holds where) hold for every page, also an old one.
+- An edit writes the shared notation, also on a page that still has the old one.
+- An audit checks its unit against all these rules. Each place that does not follow them is a finding, and applying it brings the page in line.
+- Old notation in a page is never a reason for an exception.
+
+**Which key style (owner rule).** The pali-class pages of study-tools follow the IPC keys where the BPC and IPC keys differ:
+
+| Topic | BPC keys | IPC keys and pali-class pages |
+| --- | --- | --- |
+| `n'atthi`, `n'eva` | one row (`verb`; `ind`, `neg+emph`) | `sandhi`, then the parts `na-` and `-atthi`, `-eva` |
+| `seyyathāpi`, `yāvadeva` | one word | `seyyathā'pi`, `yāva'd'eva`: `sandhi` with part rows |
+| word + `'ti` | one row with the tag of the word | `sandhi`, then the parts; the closing `-iti` is `quotation mark` |
+| split compound | only the parts | the whole word first, then its parts |
+| dvanda | no `[ca]` | `[ca]` on every member |
+
+Exception: the columns. Each pali-class page keeps the columns it has.
+
+**SBS sync.** Every sentence of the text is also stored in the SBS table of dpd-db (the SBS group of the text), which feeds Anki and the other exports, so the SBS table must correspond to the text. When an edit changes a sentence's translation, its Pāli text, or the POS/headword of a word (e.g. noun → adj/pp, a separate DPD row), find and update the SBS rows with `uv run python kamma/edits/scripts/sbs_sync.py` (`find`, `show`; `replace`, `set`, `move`, `clear` change the DB and are a dry run until `--apply`). Get the owner's approval before writing to the DB. `find`, `show`, `move` and `clear` take `--group`; without it they act on the courses' `class` group, so outside the courses always pass the group named in `guide.md`. `set` and `replace` take no `--group`: `set <id> <field>=<value>` and `replace <old> <new> --field <field>` use the group's own field names.
 
 **SBS write safety.** Back up the touched rows first. After writing to the SBS table, re-check every row of the same group and source for the old value (spelling variants and `<b>`-split rows are not grouped together).
 
@@ -38,11 +55,11 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 
 **DPD example (owner rule).** If a DPD headword quotes the text sentence (or a near-identical one) in `example_1`/`example_2`, that is strong evidence for the text's reading of the word under that headword (POS, grammar, gloss). Change that reading only for a real grammatical error, not for a different but valid interpretation; at most suggest a change to DPD. Check with `uv run python kamma/edits/scripts/dpd_lookup.py <word> --sentence "<text sentence>"`: matching headwords are prefixed `EXAMPLE`.
 
-**Quotative `ti` (owner rule).** `ti` is always the sandhi `iti > ti`, written `X'ti` (`paramatāyā'ti`), never `X ti` or `X' ti`. A table never has its own `| ti |` row: `'ti` joins the cell of the word before it (`| paramatāyā'ti |`, as `| phāsuvihāro cā'ti |`). Merging deletes the `ti` row, so a fix is an owner-approved edit. SBS examples follow the same rule.
+**Quotative `ti` (owner rule).** `ti` is always the sandhi `iti > ti`, written `X'ti` (`paramatāyā'ti`), never `X ti` or `X' ti`. A table never has a separate `| ti |` row: `'ti` joins the cell of the word before it (`| paramatāyā'ti |`, as `| phāsuvihāro cā'ti |`). In the IPC keys and the pali-class pages the part rows of that word follow, the last one `-iti` (→ Which key style). Merging deletes the `ti` row, so a fix is an owner-approved edit. SBS examples follow the same rule.
 
-**Straight apostrophe in Pāḷi (owner rule).** For consistency, every Pāḷi sentence writes its sandhi apostrophe as the straight `'` (`attā'ti`, `ekam'antaṃ`, `n'eva`), never the curved `’`; the same form in a table row or an SBS example follows the sentence.
+**Straight apostrophes and quotation marks (owner rule).** In Pāḷi and in English, all apostrophes and quotation marks are straight, never curly: `"…"`, and `'…'` only inside another quotation. The sandhi apostrophe of a Pāḷi sentence is the straight `'` (`attā'ti`, `ekam'antaṃ`, `n'eva`); the same form in a table row or an SBS example follows the sentence.
 
-**Parts of sandhi and compounds (owner rule).** In the first cell of a row, a part of a sandhi or compound is marked with hyphens on the joining side, never `\#` (ipc lists the whole word in the row above its parts; bpc lists only the parts: `sammā-` / `-sambuddhassa`): the hyphen count is the depth (`na-`, `-ahaṃ`; parts of a part `brahma--`, `--cariyassa`; third level `x---`, `---y`). The first part is `x-`, the last `-x`, a middle part `-x-`; siblings are the consecutive rows of the same depth under one parent (deeper rows may sit between them). The hyphen sits next to the Pāḷi word: inside bold (`**-phuseyyaṃ**`), before an annotation or footnote ref (`**samaṇa-** [ca]`, `sutā-[^14]`); no bold is added. Each course folder explains the notation once per depth, in a footnote at the first part of that depth (bpc: class 1 `sammā-`, key and exercise). The one-off conversion is `kamma/archive/20261202_sandhi-comp-parts-marking/convert_parts.py`.
+**Parts of sandhi and compounds (owner rule).** In the first cell of a row, a part of a sandhi or compound is marked with hyphens on the joining side, never `\#` (ipc lists the whole word in the row above its parts; bpc lists only the parts: `sammā-` / `-sambuddhassa`): the hyphen count is the depth (`na-`, `-ahaṃ`; parts of a part `brahma--`, `--cariyassa`; third level `x---`, `---y`). The first part is `x-`, the last `-x`, a middle part `-x-`; siblings are the consecutive rows of the same depth under one parent (deeper rows may sit between them). The hyphen sits next to the Pāḷi word: inside bold (`**-phuseyyaṃ**`), before an annotation or footnote ref (`**samaṇa-** [ca]`, `sutā-[^14]`); no bold is added. The one-off conversion is `kamma/archive/20261202_sandhi-comp-parts-marking/convert_parts.py`.
 
 **Form of the parts (owner rule).** In a kammadhāraya (also `kammadhāraya > bahubbīhi`) and in a dvanda the first part is given in its dictionary form, with no case or number; a noun or pronoun also has its gender (`masc`, `fem`, `nt`, no full stop), a participle or adjective has none; every other part keeps its declined form, tagged in full. In all other compounds and in sandhi, every part keeps its declined form, the first one too. Indeclinables and prefixes stay as they are. Where the gender of the last part does not match the gender of the whole word, give that part in its dictionary form with no grammar tag (`pahitattā` fem: `| -atta | noun | | self |`, `atta` being masc). Examples (`docs/ipc_key/20_class.md`):
 - kammadhāraya: `vītarāgesu` → `vīta-` (no gender: it is a `pp`) / `-rāgesu` (`masc.loc.pl`), not `vītesu-`.
@@ -51,7 +68,11 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 
 **Words with `na` (owner rule).** A word made of the negative `na` and another word (`averena`, `adinnaṃ`, `anatīto`, `nacchādesi`, `nappaṭiggaṇhāti`) is treated as one word: one row with the meaning of the whole word, no `na-` part row and no compound type. The same holds inside a longer compound: `appiya-` is one part, without `na--` / `--piya-` below it. DPD rarely has the second part without `na`, and the split trains nothing. Where the table has a construction column, that column keeps `na + …`. A sandhi with an apostrophe (`n'atthi`, `n'eso`) is split as usual: `na-` / `-atthi`. Classes that teach compounds may be an exception; the local `guide.md` names them.
 
-**Supplied words in square brackets (owner rule).** In an English translation, words added for the English that are not in the Pāḷi go in square brackets (`[he speaks words that are] reasoned`), in every key of every course (`bpc_key`, `ipc_key`). Round brackets are only for notes and alternatives (`(lit.)`, `(thus said …)`). The copula of a "this is that" sentence (implied `hoti`) takes no brackets.
+**Sandhi apostrophes (owner rule).** The IPC keys and the pali-class pages mark every sandhi with an apostrophe, in the sentence and in its table rows (`n'eso`, `c'āhaṃ`, `evañ'ca`, `seyyathā'pi`).
+
+**Apostrophe inside a compound (owner rule).** In the keys and the pali-class pages, an apostrophe marks every sandhi between the parts of a compound: a lost vowel (`lok'āmisa`, `cakkhu'ndriya`), `ṃ` that changes or is lost (`atthaṅ'gama`, `ekam'antaṃ`, `gantu'kāmo`), an inserted consonant (`sa'd'attha`). Exceptions, written without: set terms (`saṅghādisesa`, `satipaṭṭhāna`, `suttanta`, `ajjhatta`, `idappaccayā`, `mahesi`, `ekodi`), the joint after `na` in a word with `na` (`anāsava`; a later joint keeps its mark: `analaṅ'katā`), and forms like `evarūpa`, `kīdisa`. `uttar'āsaṅga` and `lok'uttara` are not set terms. A doubled consonant alone gets no mark (`pañc'upādānakkhandhā`).
+
+**Supplied words in square brackets (owner rule).** In an English translation, words added for the English that are not in the Pāḷi go in square brackets (`[he speaks words that are] reasoned`), in every key of every course (`bpc_key`, `ipc_key`) and in the pali-class pages. Round brackets are only for notes and alternatives (`(lit.)`, `(thus said …)`). The copula of a "this is that" sentence (implied `hoti`) takes no brackets.
 
 **Grammar abbreviations (owner rule).** Grammar labels (gender, case, POS, verb forms) use the abbreviations of `docs/generated/abbreviations.md` (`masc`, `fem`, `nt`, `instr`, …) from dpd-pali-courses (courses).
 
@@ -67,7 +88,11 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 - **Spelling.** Write the root exactly as `dpd_roots` spells it (`√dhū`, not `√dhu`).
 - **Literal and figurative sense.** When the word is in DPD under that root, use DPD's root meaning even if the word's sense differs from it (`√kas` drag, draw for `kasī` farming). Tell the owner only when the word is not in DPD, or when DPD's root for the word looks wrong (a DPD change is only a suggestion, see top of this file).
 
+**Prefix + root cells (owner rule).** A table cell that gives a prefix with the root (`pa √as`, `ā + √nī`) follows the root-meaning rule (Root meanings, above): the gloss is the `root_meaning` of the word's homonym, even when the prefix is there. Exception, kept rare: where the prefix gives a sense the root meaning lacks and the row's translation depends on it, give the prefixed verb's meaning, without a leading `to` (`vi + ā + √kar | answer`, `abhi + √nand | approve`, `abhi + √vad | welcome`). `verify_roots.py` checks prefix + root cells; such an exception shares no word with the root meaning, so it is not reported.
+
 **Reference labels (owner rule).** References to SNP, UD, TH, THI, DHP and ITI use the running number of the text (`SNP7`, `UD45`, `TH206`), never vagga.sutta (`UD5.10`). DN and MN labels give the sutta number only (`DN22`, never `DN22.18`). The link target keeps its own form (`#ud5.5`).
+
+**Sutta links (owner rule).** Sutta and Vinaya references link only to `https://s.dhamma.gift/…`. Never write such a link by hand: the mapping from reference to link is in `kamma/tech.md` of each repo. Verify with `uv run python scripts/check_sutta_links.py`.
 
 **AN3 sutta link shift (owner rule).** `s.dhamma.gift` follows SuttaCentral numbering, which is one lower than DPD/CST from AN3.48 onward. For AN3 links:
 - `AN3.1`–`AN3.47`: use the same number.
@@ -77,8 +102,9 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 - Never compute this number from the last part of `cst_code` (local vagga numbering); use `dpd_code` or `cst_paranum`.
 - Verify with `uv run python scripts/check_sutta_links.py`.
 
-**Record of decisions (owner rule).** `kamma/audit/decisions.md` holds the owner's decisions on the texts of the repo. Audits and edits read it, so a later run does not ask again or go against it. A repo without this file skips every step that names it or runs `decisions.py find` or `decisions.py check`; `decisions.py status` works there too.
-- Sections: see the local `guide.md`. Columns: `Date | Place | Decision | Why / source`.
+**Record of decisions (owner rule).** `kamma/audit/decisions.md` holds the owner's decisions on the texts of both repos, in one file. Audits and edits read it, so a later run does not ask again or go against it.
+- **What holds where:** a general decision for "all courses", "all keys" or the IPC keys also holds for the pali-class pages of study-tools; one for the BPC keys, the exercises or the lesson pages alone does not (→ Which key style).
+- Sections: `## Many classes` for what concerns many units, in both repos; then one section per unit: `## Class 17` for a class of the courses, the name of the unit file for study-tools (`## per-03`, `## sn22.59`, `## patimokkha`). Columns: `Date | Place | Decision | Why / source`.
   - Place: file, item and word. Never a line number.
   - Decision: starts with `kept`, `changed` or `refused`, then the exact form that stands and the form that was refused. The owner's own words in quotes where they exist.
   - Why / source: the reason, or `not recorded`; then the audit row, history file or commit.
@@ -88,14 +114,14 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
   - Recorded: a point discussed with the owner one by one; a change the owner asked for with the edit skill; a general principle discussed with the owner (e.g. how to mark `ger` and `abs`). A principle is one point, even if it changes many places: it goes to the section for many units.
   - Not recorded: a row approved in bulk (one answer for a whole list) or applied without asking, because the owner has not read it. Only a row that the owner names in the answer (refused, or with other wording) is. Owner: "none of that should go to the decisions because I didn't read them, I just trust you".
 - **Before a row is recorded,** run `uv run python kamma/edits/scripts/decisions.py find <word>`. If a general row already decides the same, record nothing. Otherwise the new row replaces the old one, or both rows name the exception. A row that holds for many units goes to the section for many units, whatever unit it came from. Put the word that is decided in backticks in the Place: `check` compares these words. Afterwards `decisions.py check` must exit 0.
-- **A change of notation in many places** (a tag, a root sign, a label) is first compared with DPD and the lesson pages, and shown to the owner as its own question, never as one row in a list. A wrong passive sign got into 15 root cells through one row in an approved list.
+- **A change of notation in many places** (a tag, a root sign, a label) that no rule or decision settles yet is first compared with DPD and with the lesson pages (courses) or the IPC keys (study-tools), and shown to the owner as its own question, never as one row in a list. A wrong passive sign got into 15 root cells through one row in an approved list.
 - Never invent a reason, a date or the owner's words.
 
 ## Owner gate
 
-One approval per edit: the proposal table (Step 3) covers both the file changes and the SBS commands. Wait for explicit approval before touching the files or the DB. Exception: audit rows that the local audit guide applies without asking; their approval covers the database too, after a backup.
+One approval per edit: the proposal table (Step 3) covers both the file changes and the SBS commands. Wait for explicit approval before touching the files or the DB. Exception: audit rows that need no approval (`kamma/audit/audit-guide.md` → English fixes; Sure E, F and G rows); their approval covers the database too, after a backup.
 
-Approval of a change covers the database (SBS, grammar TSV) write of the same text, also where the question showed only the text: do not ask again after the dry run; back up first and show what was written.
+Approval of a change covers the write of the same text to the database (SBS) and to other synced data named in the local guide, also where the question showed only the text: do not ask again after the dry run; back up first and show what was written.
 
 If anything turns up that goes beyond the approved text (a different value, a dry run that differs from it, another file to change), stop and ask again before doing it.
 
@@ -125,13 +151,13 @@ Each local `guide.md` fills in the commands.
 5. **Verify files.** Run the local verification command (see `guide.md`); `git diff` shows only the approved lines.
 6. **Apply SBS.** Back up the full touched rows as JSON (`show` is a lossy summary, not a backup): `test -e kamma/edits/backups/sbs_backup_edit_<id>.json && echo "BACKUP EXISTS" || sqlite3 -json /Users/deva/Documents/dpd-db/dpd.db "select * from sbs where id in (<id>, …)" > kamma/edits/backups/sbs_backup_edit_<id>.json` (use `$DPD_DB` instead of the path if it is set; the `test -e` guard never overwrites an existing backup: if the file exists, stop and ask). Include the target id of every `move`; if a target has no sbs row yet, note that in the history file (`move` creates it, and the backup cannot hold a row that did not exist). Run the approved commands with `--apply`. Then re-check every row of the same group and source for the old value: `sbs_sync.py find "<old text>" --group <group>` must list nothing. `find` and `check` ignore apostrophes, punctuation and case: if only these change, look for the literal old text instead, which must give no row of this source: `sqlite3 -readonly /Users/deva/Documents/dpd-db/dpd.db "select id, <source field> from sbs where instr(replace(replace(<field>, '<b>', ''), '</b>', ''), '<old text>')"` (write an apostrophe in the text twice: `yāva''d''eva`). If the new text contains the old one, the old text is always found: check that each row found has the whole new text. Then run the local comparison command (see `guide.md`). Anything outside the approved table: stop and ask (Owner gate).
 7. **Test consistency.** Run the SBS consistency test (read-only) once before the first `--apply` and once after the last: `(cd /Users/deva/Documents/dpd-db && uv run python db_tests/sbs_consistency_tests.py)`. If it fails because of this edit, correct it within the approved text; anything beyond that, and failures that were there before, go to the owner (Owner gate).
-8. **Record.** Record the decision (→ Rules, Record of decisions); finish the history file; update or reset `handoff.md`; a lesson that will change later edits becomes a rule in this file or in the local guide (ask the owner); add any improvement to the skill (guide, folder, scripts) found but not done now to `improvements.md`. Draft a commit message; the owner commits.
+8. **Record.** Record the decision (→ Rules, Record of decisions). Then remove the open audit rows for the same place and correct every other open row that quotes the changed text: `uv run python kamma/audit/scripts/verify_rows.py <source root> <unit file>` must show no FAIL (paths: local `guide.md`). Finish the history file; update or reset `handoff.md`; a lesson that will change later edits becomes a rule in this file or in the local guide (ask the owner); add any improvement to the skill (guide, folder, scripts) found but not done now to `improvements.md`. Draft a commit message; the owner commits.
 
 ## Record
 
 - Each edit writes `kamma/edits/history/YYYYMMDD_NN_slug.md` (NN = running number of the day). Create `history/` if missing. Content: request, proposal, approvals, pre-apply rev, commands run, results.
 - History is a write-only log and gitignored. Do not read it at session start.
-- A local `guide.md` may name a record of decisions. That file is read and updated during an edit; `history/` stays unread.
+- The record of decisions (`kamma/audit/decisions.md`) is read and updated during an edit; `history/` stays unread.
 - SBS backups: `kamma/edits/backups/sbs_backup_edit_<id>.json` (`<id>` = the history file's `YYYYMMDD_NN`; gitignored). Create `backups/` if missing. Only the touched rows of the `sbs` table, every column, as JSON (a few KB), never the whole database. Kept for a month (see Start of session).
 - Restore from a backup (owner approval first, like any DB write): `uv run python kamma/edits/scripts/sbs_sync.py restore kamma/edits/backups/sbs_backup_edit_<id>.json` lists every field that differs from the backup (dry run); add `--apply` to write. It puts every column of each backed-up row back, and inserts a row the backup holds that is now missing. A row that a `move` created (noted in the history file) is not in the backup: empty it with `sbs_sync.py clear <id> --group <group> --apply` (the group of the move).
 
@@ -157,7 +183,7 @@ Nothing open.
 ## Noticed in docs/ (outside a request, for the owner)
 ```
 
-"Nothing open." is the marker for the request: if the first non-title line is anything else, there is an open request, and the owner decides whether to resume, postpone or drop it (Start of session). A "Postponed" line is removed when the owner resumes or drops it. A problem seen in one unit (outside the request) becomes an audit row in the file of that unit at once, if the repo has such files (see the local `guide.md`; the form of a row: `kamma/audit/audit-guide.md` → Row format). "Noticed in docs/" keeps only what fits no unit. It does not count as open work: a line is removed when the owner turns it into a request or drops it, at the latest in the next maintenance. One line each: date, what, where (file and item; no line numbers).
+"Nothing open." is the marker for the request: if the first non-title line is anything else, there is an open request, and the owner decides whether to resume, postpone or drop it (Start of session). A "Postponed" line is removed when the owner resumes or drops it. A problem seen in one unit (outside the request) becomes an audit row in the file of that unit at once (where the files are: local `guide.md`; the form of a row: `kamma/audit/audit-guide.md` → Row format). "Noticed in docs/" keeps only what fits no unit, or a unit that has no file yet. It does not count as open work: a line is removed when the owner turns it into a request or drops it, at the latest in the next maintenance. One line each: date, what, where (file and item; no line numbers).
 
 ## Improvements
 
@@ -167,12 +193,20 @@ Decisions and rules change how future edits are made; improvements are work stil
 
 ## Maintenance
 
-One round looks after both skills, audit and edit. `uv run python kamma/edits/scripts/decisions.py status` prints one line when a round is due: 10 open improvements, 10 "Noticed" lines, or 40 decisions since the last round. Tell the owner that line; only the owner starts a round, in its own thread. It runs on the Pro model, because it compares decisions.
+One round looks after both skills, audit and edit, in both repos: the open improvements, and the "Noticed" lines, "Postponed" lines and index questions of each repo. `uv run python kamma/edits/scripts/decisions.py status` prints one line when a round is due: 10 open improvements, 10 "Noticed" lines, or 40 decisions since the last round. Tell the owner that line; only the owner starts a round, in its own thread. It runs on the Pro model, because it compares decisions.
 
-1. `uv run python kamma/edits/scripts/decisions.py check`: correct every finding.
-2. Compare the decisions since the last round with the older ones, with the rules, with DPD and with the lesson pages. Begin with those whose reason is "not recorded". Show each conflict to the owner with a recommendation.
+1. `uv run python kamma/edits/scripts/decisions.py check` in both repos: correct every finding.
+2. Compare the decisions since the last round with the older ones, with the rules, with DPD and with the lesson pages (courses) or the IPC keys (study-tools). Begin with those whose reason is "not recorded". Show each conflict to the owner with a recommendation.
 3. A decision that stands for several units becomes one general row, or a rule in a guide; the single rows go.
-4. Do or drop every line of `improvements.md`.
-5. Empty "Noticed in docs/": each line becomes an audit row, a request, or is dropped. Ask again about every "Postponed" line.
-6. Settle the open questions in the index of the audit files.
-7. Write the date in `kamma/audit/decisions.md` → `Last maintenance: YYYY-MM-DD`.
+4. **Place of the rules.** Compare the shared guides (this file, `kamma/audit/audit-guide.md`) with the local guides and with the audit, edit and link rules in `AGENTS.md` of both repos. Look for:
+   - a local rule that both repos need
+   - a shared rule that holds for one repo only
+   - a rule that stands twice
+   - a rule that is outdated
+   - two rules that contradict each other
+
+   Show the owner one list (rule, now, goes to, why) and move nothing before the answer. Leave a pointer at the old place where other files cite it.
+5. Do or drop every line of `improvements.md`.
+6. Empty "Noticed in docs/" in both repos: each line becomes an audit row, a request, or is dropped. Ask again about every "Postponed" line.
+7. Settle the open questions in the audit index of each repo.
+8. Write the date in `kamma/audit/decisions.md` → `Last maintenance: YYYY-MM-DD`.

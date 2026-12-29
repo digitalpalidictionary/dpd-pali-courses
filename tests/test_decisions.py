@@ -10,6 +10,7 @@ from kamma.edits.scripts.decisions import (
     DECISIONS,
     HANDOFF,
     IMPROVEMENTS,
+    UNITS,
     check,
     find,
     find_stem,
@@ -124,6 +125,70 @@ def test_check_reports_a_note_whose_audit_row_is_gone(
     findings = check(repo)
     assert len(findings) == int(stale)
     assert all("no open row has" in f for f in findings)
+
+
+OPEN = "kept: a (open audit row until applied)"
+
+
+def section(name: str, row: str) -> str:
+    return f"\n## {name}\n\n{HEAD}{row}\n"
+
+
+def unit_repo(tmp_path: Path, extra: str) -> Path:
+    write(tmp_path / DECISIONS, table(CLEAN) + extra)
+    return tmp_path
+
+
+@pytest.mark.parametrize(
+    ("unit", "number"), [("per-03", "per-03-01 F"), ("sn22.59", "sn22.59-01 F")]
+)
+@pytest.mark.parametrize(("word", "stale"), [("tamenaṃ", False), ("bhikkhu", True)])
+def test_check_reads_the_rows_of_a_unit(
+    tmp_path: Path, unit: str, number: str, word: str, stale: bool
+) -> None:
+    repo = unit_repo(tmp_path, section(unit, f"| 2026-12-02 | `{word}` | {OPEN} | b |"))
+    write(repo / UNITS / f"{unit}.md", f"| {number} | x.md | `tamenaṃ` | a | b | 9 |\n")
+    assert len(check(repo)) == int(stale)
+
+
+def test_check_does_not_take_per_30_for_per_03(tmp_path: Path) -> None:
+    repo = unit_repo(
+        tmp_path, section("per-03", f"| 2026-12-02 | `tamenaṃ` | {OPEN} | b |")
+    )
+    write(repo / UNITS / "per-03.md", "no rows\n")
+    write(
+        repo / UNITS / "per-30.md", "| per-30-01 F | x.md | `tamenaṃ` | a | b | 9 |\n"
+    )
+    assert len(check(repo)) == 1
+
+
+@pytest.mark.parametrize(("name", "stale"), [("per-03", True), ("index", False)])
+def test_check_reads_all_units_but_not_the_index_for_many(
+    tmp_path: Path, name: str, stale: bool
+) -> None:
+    many = [*CLEAN, f"| 2026-12-02 | `tamenaṃ` | {OPEN} | b |"]
+    write(tmp_path / DECISIONS, table(many))
+    write(tmp_path / UNITS / "per-04.md", "no rows\n")
+    write(tmp_path / UNITS / f"{name}.md", "| per-03-01 F | `tamenaṃ` |\n")
+    assert len(check(tmp_path)) == int(not stale)
+
+
+def test_check_skips_a_note_of_a_unit_that_this_repo_does_not_have(repo: Path) -> None:
+    row = f"| 2026-12-02 | `bhikkhu` | {OPEN} | b |"
+    write(repo / DECISIONS, table(CLEAN) + section("Class 9", row))
+    assert check(repo) == []
+
+
+def test_check_skips_the_many_notes_when_the_decisions_are_a_link(
+    tmp_path: Path,
+) -> None:
+    other = tmp_path / "courses" / "decisions.md"
+    write(other, table([*CLEAN, f"| 2026-12-02 | `bhikkhu` | {OPEN} | b |"]))
+    repo = tmp_path / "study"
+    write(repo / UNITS / "per-03.md", "no rows\n")
+    (repo / DECISIONS).parent.mkdir(parents=True, exist_ok=True)
+    (repo / DECISIONS).symlink_to(other)
+    assert check(repo) == []
 
 
 @pytest.mark.parametrize("word", ["natthi", "N'atthi", "n’atthi", "**na**tthi"])

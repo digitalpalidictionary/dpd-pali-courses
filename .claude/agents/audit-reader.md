@@ -1,6 +1,6 @@
 ---
 name: audit-reader
-description: Audits one unit of course material for the course-audit skill. Only the lead of that skill starts it.
+description: Audits one unit of source material for the audit skill. Only the lead of that skill starts it.
 model: opus
 effort: medium
 disallowedTools: Agent

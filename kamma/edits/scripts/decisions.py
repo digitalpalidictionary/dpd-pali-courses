@@ -1,6 +1,10 @@
 """Find the owner's decisions on a word, check the decisions table for faults, and say when the skills need maintenance.
 
-Usage (from the root of the repo whose decisions are meant; study-tools links this folder):
+One decisions file serves both repos; study-tools links it, and this folder too. The audit files are
+one per class (`kamma/audit/classes`) in dpd-pali-courses and one per unit (`kamma/audit/units`) in
+study-tools.
+
+Usage (from the root of the repo whose audit files are meant):
     uv run python kamma/edits/scripts/decisions.py find <word> [<word> …]
     uv run python kamma/edits/scripts/decisions.py check
     uv run python kamma/edits/scripts/decisions.py status
@@ -10,7 +14,9 @@ Usage (from the root of the repo whose decisions are meant; study-tools links th
   letter (`ottappaṃ` finds `ottappa`), and the output names the stem that was used.
 - check: a wrong maintenance date, broken rows, two decisions on one word that do not name each other
   (in one section by date, otherwise by date or section), and notes
-  "(open audit row until applied)" whose row is gone. Exit 1 if there is a finding.
+  "(open audit row until applied)" whose row is gone. Notes of a unit without a file in this repo are
+  skipped, and so are those of `Many classes` where the decisions file is a link: they belong to the
+  repo that holds it. Exit 1 if there is a finding.
 - status: one line when a limit is reached (see LIMITS), otherwise nothing.
 """
 
@@ -27,6 +33,7 @@ from tools.printer import printer as pr
 
 DECISIONS = Path("kamma/audit/decisions.md")
 CLASSES = Path("kamma/audit/classes")
+UNITS = Path("kamma/audit/units")
 IMPROVEMENTS = Path("kamma/edits/improvements.md")
 HANDOFF = Path("kamma/edits/handoff.md")
 LIMITS = {"improvements": 10, "notes": 10, "decisions": 40}
@@ -36,6 +43,8 @@ MANY = "Many classes"
 VERDICTS = ("kept", "changed", "refused")
 CELL = re.compile(r"(?<!\\)\|")
 CODE = re.compile(r"`([^`]+)`")
+# A row of an audit file starts with its unit and a number: `17-03`, `per-03-01`, `sn22.59-01`.
+AUDIT_ROW = re.compile(r"\| (?:[\w.]+-)+\d+ ")
 MAINTENANCE = re.compile(r"^Last maintenance: (\d{4}-\d{2}-\d{2})\b", re.M)
 OPEN_NOTE = re.compile(r"open audit rows? until applied")
 
@@ -153,26 +162,38 @@ def double_decisions(rows: list[Decision]) -> list[str]:
     return out
 
 
-def class_rows(classes: Path, section: str) -> str:
-    """The normalised audit rows of one class, or of all classes for a decision on many."""
+def audit_files(repo: Path, section: str) -> list[Path]:
+    """The audit files of one section, or all of them for a decision on many."""
+    folder = repo / (CLASSES if (repo / CLASSES).is_dir() else UNITS)
+    if section == MANY:
+        return sorted(p for p in folder.glob("*.md") if p.name != "index.md")
     number = re.fullmatch(r"Class (\d+)", section)
-    pattern = f"class_{int(number[1]):02d}.md" if number else "class_*.md"
+    path = folder / (f"class_{int(number[1]):02d}.md" if number else f"{section}.md")
+    return [path] if path.is_file() else []
+
+
+def audit_rows(files: list[Path]) -> str:
+    """The normalised audit rows of these files."""
     lines = (
         line
-        for path in sorted(classes.glob(pattern))
+        for path in files
         for line in path.read_text(encoding="utf-8").splitlines()
-        if re.match(r"\| \d+-\d+ ", line)
+        if AUDIT_ROW.match(line)
     )
     return normalise("\n".join(lines))
 
 
-def stale_notes(rows: list[Decision], classes: Path) -> list[str]:
+def stale_notes(rows: list[Decision], repo: Path) -> list[str]:
+    linked = (repo / DECISIONS).is_symlink()
     out = []
     for r in rows:
-        if not OPEN_NOTE.search(r.text):
+        if not OPEN_NOTE.search(r.text) or (linked and r.section == MANY):
+            continue
+        files = audit_files(repo, r.section)
+        if not files:
             continue
         spans = r.words or {normalise(s) for s in CODE.findall(r.decision)}
-        audit = class_rows(classes, r.section)
+        audit = audit_rows(files)
         if not any(w in audit for w in spans):
             out.append(
                 f"line {r.line}: note on an open audit row, but no open row has {', '.join(sorted(spans)) or 'its word (put the word in backticks in the Place)'}"
@@ -186,7 +207,7 @@ def check(repo: Path) -> list[str]:
     last = MAINTENANCE.search(text)
     if not last or not valid_date(last[1]):
         faults.insert(0, "no valid date in the line `Last maintenance: YYYY-MM-DD`")
-    return faults + double_decisions(rows) + stale_notes(rows, repo / CLASSES)
+    return faults + double_decisions(rows) + stale_notes(rows, repo)
 
 
 def read(path: Path) -> str:
