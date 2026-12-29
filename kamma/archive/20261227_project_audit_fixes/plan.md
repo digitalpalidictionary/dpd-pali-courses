@@ -158,9 +158,9 @@ Not tested: the new workflow steps on GitHub.
 
 ## Leftovers
 
-- New workflow steps, `concurrency` and release tag not run on GitHub: saved, `kamma/drafts/project-audit-leftovers.md` point 13.
-- `--refresh-vocab` tried only with a stub, not the real dpd-db: saved, same file, point 14.
-- `generate_pdfs.py` for all folders in one run not repeated in review: saved, part of point 13.
+- New workflow steps, `concurrency` and release tag not run on GitHub: saved, `kamma/drafts/project-audit-leftovers.md` point 11.
+- `--refresh-vocab` tried only with a stub, not the real dpd-db: saved, same file, point 12.
+- `generate_pdfs.py` for all folders in one run not repeated in review: saved, part of point 11.
 - `tests/test_npc3_check.py` not run: already covered by thread `20261207_npc3_transcription`.
 - Review finding 4 (weak tests, ignore key): saved, same file, points 5, 8 and 9.
-- Other small problems found in this thread: saved, same file, points 1 to 12.
+- Other small problems found in this thread: saved, same file, points 1 to 10; the study-tools points were handled in study-tools commit `13fd6c6c`; its PDF footer point no longer applies.

@@ -26,12 +26,7 @@
 
 10. **`kamma/tech.md`, the dark-mode images line:** says "except pacman/arrow", but `identity/extra.css` excludes pacman and `sandhi-`.
 
-## study-tools (suggest to the owner; do not edit without approval)
-
-11. Its `web_preprocessing.sh` still calls its own `clean_dead_links.py`, which can delete text. Suggest the same removal, the font-file check in `generate_pdfs.py`, and the database default in `scripts/verify_key.py`.
-12. Its PDF footer may also have no font set in `@page` → `@bottom-center`. Not checked.
-
 ## Not yet tried
 
-13. **After the owner's push:** both workflows are green, and the latest release tag names the last commit. A later commit that touches only `tools/` starts both workflows. The published PDFs list Inter in `pdffonts`. This also confirms the build of all PDFs in one run.
-14. **`--refresh-vocab`:** tried only with a stub. Check it at the next real vocabulary refresh with dpd-db.
+11. **After the owner's push:** both workflows are green, and the latest release tag names the last commit. A later commit that touches only `tools/` starts both workflows. The published PDFs list Inter in `pdffonts`. This also confirms the build of all PDFs in one run.
+12. **`--refresh-vocab`:** tried only with a stub. Check it at the next real vocabulary refresh with dpd-db.
