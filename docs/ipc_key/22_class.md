@@ -260,7 +260,7 @@
 | pañhapaṭibhānāni | noun | nt.acc.pl | intelligent answers to a question; eloquent responses to a question; lucid replies to a question | kammadhāraya |
 | pañha- | noun | nt | question | √pañh 1 a (ask, question) |
 | -paṭibhānāni | noun | nt.acc.pl | wit; ingenuity; lit. speaking back | √bhaṇ 1 a (talk, speak) |
-| sotukāmo | adj | masc.nom.sg | wishing to hear | tuṃpaccaya tappurisa |
+| sotukāmo | adj | masc.nom.sg | wishing to hear | tuṃpaccaya tappurisa > bahubbīhi |
 | sotuṃ- | verb | inf | to hear | √su 4 ṇā (hear) |
 | -kāmo | adj | masc.nom.sg | wishing | √kam 8 \*e (desire) |
 | ev'āhaṃ[^54] | sandhi | | so I; thus I | |

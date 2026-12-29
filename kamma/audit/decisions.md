@@ -85,6 +85,7 @@ Last maintenance: 2026-12-27
 | 2026-12-28 | pali-class material, hyphen notation of the parts | changed: by script, only in `docs/6-pali-class/` and the Pātimokkha TSV; no explaining footnote; `- - ` is depth 2, `- - - ` depth 3; also `\>` rows, and the last part that has no mark after `x-` rows; doubtful groups go to the owner as one list | method: `kamma/drafts/sandhi-comp-parts-marking.md` in study-tools; owner, thread 20261228_shared_audit_skill (study-tools); index question 6 |
 | 2026-12-28 | Pātimokkha TSV, part rows and Anki | changed: the TSV gets the hyphens; `pat_for_anki.py` (dpd-db) turns them back into `- word`, so the Anki notes and their review history stay the same; this change comes before the conversion. `- paripucchāmi`, `- paṭidesemi` become `paripucchāmi-`, `paṭidesemi-` | the `pali` cell is the key of the Anki note; the two words are the first part of a sandhi with `iti`, which has no row; owner, thread 20261228_shared_audit_skill (study-tools); index question 7 |
 | 2026-12-28 | pali-class pages, header of the word tables, Pāli / Pāḷi | changed: `Pāḷi`; not `Pāli`. By script with the other notation, no audit rows for single places | "Pāḷi everywhere" (2026-11-13, above) also holds for the table headers; owner, thread 20261228_shared_audit_skill (study-tools); index question 8 |
+| 2026-12-29 | ipc_key classes 16, 22, 23, compound type of `viharitukāmo`, `sotukāmo`, `kattukāmo` | changed: `tuṃpaccaya tappurisa > bahubbīhi`; not `tuṃpaccaya tappurisa` | DPD; audit row 16-17 |
 
 ## Class 1
 
@@ -333,6 +334,15 @@ Last maintenance: 2026-12-27
 | 2026-12-02 | ipc_key class 16, `sambhavesīnaṃ` | kept: `masc.gen.pl`, gloss "of those seeking birth"; not `masc.dat.pl` | not recorded; ipc-key-audit, commit 5f18c375 |
 | 2026-12-26 | ipc class 16, `11_vowel_9.md`, closing line | changed: `sara-sandhi-niṭṭhito`; not `-niṭṭhitaṃ` or `sara-sandhi-vidhānaṃ niṭṭhitaṃ`. No recap added. Owner: "sara-sandhi-niṭṭhito better" | word play on the line that ends sections in the Nikāyas; `sandhi` is masculine and `niṭṭhita` agrees with its noun; owner, check of decisions.md |
 | 2026-12-26 | ipc class 16, `12_vowel_ref_table.md`, `yena midhekacco` | kept: two words; not `yenamidhekacco`. Owner: "keep 2 words for emphases" | students see it so in the Pāli readers; CST mūla has two words 112 times, joined 2; owner, check of decisions.md |
+| 2026-12-29 | ipc class 16, `1_sandhi.md`, English examples, `Mayday` | refused: no `Mayday` (French *m'aidez*) example; the list stays as it is | enough examples on the page; owner's note of 2025-07-26, rejected by the owner |
+| 2026-12-29 | ipc_key + ipc_ex class 16, sandhi table, `migīva` | changed: `migī + iva`; not `miga + iva` | `a + i` gives no `ī` in the lesson; pattern `kikī + iva`; DPD `migī`; audit row 16-06 |
+| 2026-12-29 | ipc_key class 16, translation of `āvi c'eva raho ca` | refused: "both openly and privately"; "openly and even privately" stands | DPD `āvi ceva raho ca` "openly and even in private"; audit row 16-08, refused |
+| 2026-12-29 | ipc_key class 16, compound type of `tāl'āvatthukato` | changed: `kammadhāraya`; not `kammadhāraya > bahubbīhi` | DPD `tālāvatthukata`; audit row 16-12 |
+| 2026-12-29 | ipc_key class 16, part `taṃ-` of `ta'y'idaṃ` | changed: `taṃ-` `pron`, `nt.nom.sg`; not `ta-` `nt`; footnote `ta + [y] + idaṃ` stays | a sandhi part keeps its declined form (decision of 2026-12-27); audit row 16-13 |
+| 2026-12-29 | ipc_key class 16, `jīviten'ūpapannaṃ` and its translation | changed: "having a way of life", "by way of life", "[because of] having a [certain] way of life"; not "having lifestyle", "by lifestyle" | "having lifestyle" is not English; DPD `jīvita` "way of life"; audit row 16-14 |
+| 2026-12-29 | ipc_key class 16, `-api` glossed "even if" | changed: `emph`; not `conj`, not blank | it stresses the word it follows; general row on small words (2026-12-27); audit row 16-43 |
+| 2026-12-29 | ipc_key class 16, `maraṇadhammo'mhi` | changed: a row `maraṇadhammo-` `adj` "of the nature to die" (`kammadhāraya > bahubbīhi`), parts `maraṇa--`, `--dhammo`, then `-amhi`; not parts level with `-amhi` | DPD `maraṇadhamma`; audit row 16-19 |
+| 2026-12-29 | ipc_key class 16, parts of `aṅgam'aṅgāni` | changed: `aṅga- [ca]` `nt` "limb [and]", `-aṅgāni [ca]`; not without `[ca]`. Owner: "DPD use ca there" | DPD `aṅgamaṅgāni`: `dvanda`, `aṅga ca aṅga ca`; audit row 16-32 |
 
 ## Class 17
 

@@ -561,7 +561,7 @@
 | idaṃ | pron | nt.acc.sg | this (whichever) | |
 | kāyena | noun | masc.instr.sg | with the body, by body | |
 | kammaṃ | noun | nt.acc.sg | action, deed | |
-| kattukāmo | adj | masc.nom.sg | wanting to do | tuṃpaccaya tappurisa |
+| kattukāmo | adj | masc.nom.sg | wanting to do | tuṃpaccaya tappurisa > bahubbīhi |
 | kattuṃ- | verb | inf | to do | |
 | -kāmo | adj | masc.nom.sg | wanting; wishing | |
 | idaṃ | pron | nt.nom.sg | this | |

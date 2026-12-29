@@ -38,6 +38,8 @@ Edits come in large numbers. Never read past edits; read only the files named in
 
 Exception: the columns. Each pali-class page keeps the columns it has.
 
+**Sync in the same run (owner rule).** In both skills (edit, and the apply modes of audit), once a change is approved and written to the files, its database and other synced rows are written in the same run. Never hold them back for a later sync, and never wait until the other open audit rows are applied: auditing goes on, so there is no such end.
+
 **SBS sync.** Every sentence of the text is also stored in the SBS table of dpd-db (the SBS group of the text), which feeds Anki and the other exports, so the SBS table must correspond to the text. When an edit changes a sentence's translation, its Pāli text, or the POS/headword of a word (e.g. noun → adj/pp, a separate DPD row), find and update the SBS rows with `uv run python kamma/edits/scripts/sbs_sync.py` (`find`, `show`; `replace`, `set`, `move`, `clear` change the DB and are a dry run until `--apply`). Get the owner's approval before writing to the DB. `find`, `show`, `move` and `clear` take `--group`; without it they act on the courses' `class` group, so outside the courses always pass the group named in `guide.md`. `set` and `replace` take no `--group`: `set <id> <field>=<value>` and `replace <old> <new> --field <field>` use the group's own field names.
 
 **SBS write safety.** Back up the touched rows first. After writing to the SBS table, re-check every row of the same group and source for the old value (spelling variants and `<b>`-split rows are not grouped together).
