@@ -2,6 +2,7 @@ import tempfile
 import unittest
 import unittest.mock
 import os
+from tests.workspace import workspace
 from scripts.generate_pdfs import (
     get_markdown_files,
     build_html_document,
@@ -14,7 +15,8 @@ from scripts.generate_pdfs import (
 class TestGeneratePDFs(unittest.TestCase):
     def test_get_markdown_files(self):
         # We expect a dictionary mapping folder names to a list of their md files
-        files_by_dir = get_markdown_files("docs")
+        with workspace():
+            files_by_dir = get_markdown_files("docs")
 
         expected_dirs = ["bpc", "bpc_ex", "bpc_key", "ipc", "ipc_ex", "ipc_key"]
         for d in expected_dirs:
@@ -47,19 +49,16 @@ class TestGeneratePDFs(unittest.TestCase):
         self.assertIn("Test Course", html)
 
     def test_generate_pdf_from_html(self):
-        from unittest.mock import patch
+        """generate_pdf writes a PDF that holds the text of the page."""
+        from pdfminer.high_level import extract_text
+        from scripts.generate_pdfs import generate_pdf
 
-        with patch("scripts.generate_pdfs.generate_pdf") as mock_generate:
-            from scripts.generate_pdfs import generate_pdf
-
-            html_content = "<html><body><h1>Hello World</h1></body></html>"
-            output_pdf = "test_output.pdf"
-
+        html_content = "<html><body><h1>Hello World</h1></body></html>"
+        with tempfile.TemporaryDirectory() as tmp:
+            output_pdf = os.path.join(tmp, "test_output.pdf")
             generate_pdf(html_content, output_pdf, css_paths=[])
-
-            mock_generate.assert_called_once_with(
-                html_content, output_pdf, css_paths=[]
-            )
+            self.assertTrue(os.path.exists(output_pdf), "no PDF was written")
+            self.assertIn("Hello World", extract_text(output_pdf))
 
     def test_remove_empty_thead(self):
         # Empty thead should be removed
@@ -136,6 +135,7 @@ class TestGeneratePDFs(unittest.TestCase):
         from unittest.mock import patch
 
         with (
+            workspace(),
             patch("sys.argv", ["generate_pdfs.py", "bpc"]),
             patch("scripts.generate_pdfs.generate_pdf") as mock_gen,
             patch("subprocess.run"),
@@ -143,16 +143,15 @@ class TestGeneratePDFs(unittest.TestCase):
             from scripts.generate_pdfs import main
 
             main()
-        self.assertTrue(mock_gen.called)
-        for call_args in mock_gen.call_args_list:
-            self.assertIn("bpc", call_args[0][1])
+        outputs = [call_args[0][1] for call_args in mock_gen.call_args_list]
+        self.assertEqual(outputs, [os.path.join("pdf_exports", "bpc.pdf")])
 
     def test_main_html_only(self):
         """main() with --html-only writes debug HTML and does not call generate_pdf."""
         from unittest.mock import patch
-        import os
 
         with (
+            workspace(),
             patch("sys.argv", ["generate_pdfs.py", "bpc", "--html-only"]),
             patch("scripts.generate_pdfs.generate_pdf") as mock_gen,
             patch("subprocess.run"),
@@ -160,13 +159,11 @@ class TestGeneratePDFs(unittest.TestCase):
             from scripts.generate_pdfs import main
 
             main()
+            debug_path = os.path.join("pdf_exports", "bpc_debug.html")
+            self.assertTrue(
+                os.path.exists(debug_path), f"Expected {debug_path} to be written"
+            )
         mock_gen.assert_not_called()
-        debug_path = os.path.join("pdf_exports", "bpc_debug.html")
-        self.assertTrue(
-            os.path.exists(debug_path), f"Expected {debug_path} to be written"
-        )
-        if os.path.exists(debug_path):
-            os.remove(debug_path)
 
     def test_topic_heading_shift(self):
         """Non-index file headings are shifted down 1 level; index file headings unchanged."""

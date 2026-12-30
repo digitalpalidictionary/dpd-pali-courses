@@ -27,6 +27,12 @@ def defs(text: str) -> list[str]:
     return [m.group(1) for m in re.finditer(r"\[\^(\d+)\]", text) if _is_def(text, m)]
 
 
+def assert_none_lost(source: str, result: str) -> None:
+    """Renumbering must keep every reference and every definition of the source."""
+    assert len(refs(result)) == len(refs(source)), "a reference was lost or added"
+    assert len(defs(result)) == len(defs(source)), "a definition was lost or added"
+
+
 @pytest.fixture
 def fixture_copy(tmp_path: Path) -> Path:
     dest = tmp_path / "test.md"
@@ -41,6 +47,7 @@ class TestPerFileRenumbering:
         """[^5], [^2], [^8] in text → should become [^1], [^2], [^3] in appearance order."""
         renumber_footnotes_in_files([str(fixture_copy)], [])
         result = fixture_copy.read_text()
+        assert_none_lost(FIXTURE.read_text(), result)
         result_refs = refs(result)
         assert result_refs == [str(i) for i in range(1, len(result_refs) + 1)], (
             f"References not sequential: {result_refs}"
@@ -50,6 +57,7 @@ class TestPerFileRenumbering:
         """Each definition number must appear as a reference number."""
         renumber_footnotes_in_files([str(fixture_copy)], [])
         result = fixture_copy.read_text()
+        assert_none_lost(FIXTURE.read_text(), result)
         result_refs = set(refs(result))
         result_defs = set(defs(result))
         assert result_defs == result_refs, (
@@ -60,6 +68,7 @@ class TestPerFileRenumbering:
         """Two [^41] references must become two distinct sequential numbers."""
         renumber_footnotes_in_files([str(fixture_copy)], [])
         result = fixture_copy.read_text()
+        assert_none_lost(FIXTURE.read_text(), result)
         result_refs = refs(result)
         assert len(result_refs) == len(set(result_refs)), (
             f"Duplicate ref numbers remain: {result_refs}"
@@ -94,6 +103,7 @@ class TestPerFileRenumbering:
         """Footnotes inside table cells (e.g. group[^41]) must be renumbered."""
         renumber_footnotes_in_files([str(fixture_copy)], [])
         result = fixture_copy.read_text()
+        assert_none_lost(FIXTURE.read_text(), result)
         all_refs = refs(result)
         assert len(all_refs) == len(set(all_refs)), (
             "Duplicate ref numbers remain after renumbering"
@@ -119,6 +129,7 @@ class TestPerFileRenumbering:
         f.write_text(content)
         renumber_footnotes_in_files([str(f)], [])
         result = f.read_text()
+        assert_none_lost(content, result)
         result_refs = refs(result)
         result_defs = defs(result)
         assert len(set(result_refs)) == len(result_refs), (

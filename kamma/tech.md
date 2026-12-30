@@ -48,6 +48,7 @@ The six English course folders hold plain Markdown only: no raw `<br>` and no kr
 - **Part rows in the checker:** `verify_key.py:is_part_cell` drops a row from word-coverage when its first cell starts with `\#`, or — IPC only — when its word (bold, footnote refs and annotations removed, replacement notation cut at ` > `) starts or ends with `-`. BPC hyphen rows stay checked: there a trailing hyphen can belong to a real word row (`sammā-`, `eka-`, `na-`) and compounds are listed only by their parts.
 - **Exercise tables left-aligned:** table text is centered everywhere except `bpc_ex` and `ipc_ex`. One rule in `identity/extra.css` (`body.bpc_ex` / `body.ipc_ex`) covers web and PDF; the body class is written by `tools/markup_hook.py:on_post_page` (web) and `generate_pdfs.build_html_document` (PDF).
 - **Word exercise tables:** all borders and fixed column widths for `bpc_ex` and `ipc_ex` are set in `generate_docx.py:format_exercise_table`, because Google Docs does not widen cells by itself (GitHub #14).
+- **Links between pages in PDF and Word files:** `tools/md_links.py` gives each source file its own anchor (folder and file name) and finds the target by full path; a link to a page outside the document goes to the published site. Used by `generate_pdfs.py` and `generate_docx.py`.
 - **Heading ids:** never written in the source. The `toc` extension generates the slug; a link fragment must match `markdown.extensions.toc.slugify(heading text, "-")`.
 
 ## How the outputs are built (added December 2026)
@@ -97,7 +98,7 @@ The six English course folders hold plain Markdown only: no raw `<br>` and no kr
   `echo "<body style='margin:0;background:transparent'><img src='../identity/assets/courses-logo.svg' width=96 height=96 style='display:block'>" > temp/fav.html`
   `"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu --hide-scrollbars --default-background-color=00000000 --window-size=96,96 --screenshot=identity/assets/courses-favicon.png "file://"(pwd)"/temp/fav.html"`
 - Palette: three entries in `generate_mkdocs_yaml.py`, automatic first (`material/brightness-auto`, "A"). The toggle cycles auto → light → dark; Material remembers the choice in `localStorage` (`__palette`).
-- Dark-mode images: any `-b.png`/`-d.png` pair, in any folder, is swapped by `identity/theme-images.js`; every other content image is dimmed (`brightness(.85)`) by a rule in `identity/extra.css`, except pacman/arrow. To give a new image a real dark version, add it as a `-b.png`/`-d.png` pair and link the `-b.png`.
+- Dark-mode images: any `-b.png`/`-d.png` pair, in any folder, is swapped by `identity/theme-images.js`; every other content image is dimmed (`brightness(.85)`) by a rule in `identity/extra.css`, except files whose name contains `pacman` or `sandhi-`. To give a new image a real dark version, add it as a `-b.png`/`-d.png` pair and link the `-b.png`.
 - Project scripts for maintenance and generation in `scripts/`.
 - Static Inter 4.0 TTFs and their license in `identity/fonts/`; `generate_pdfs.py` stops when a file is missing.
 

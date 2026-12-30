@@ -232,9 +232,9 @@ Both build scripts leave dpd-db and `docs/generated/` alone. With `--refresh-voc
 
 ## Automated Deployment & Generation
 
-The website, PDF volumes, and DOCX volumes are automatically updated when a push to the `main` branch changes one of the paths below. Both workflows stop on an answer key error, when pre-processing would change a file in `docs/`, or on a broken link.
+The website, PDF volumes, and DOCX volumes are automatically updated when a push to the `main` branch changes one of the paths below. Both workflows run the same light tests and stop on a failing one, on an answer key error, when pre-processing would change a file in `docs/`, or on a broken link.
 
-- **Website Deployment**: `.github/workflows/deploy_site.yaml`. It also runs the light tests. Triggers: `docs/`, `identity/`, `scripts/`, `tools/`, `pyproject.toml`, `uv.lock`, `.python-version` and the workflow file.
+- **Website Deployment**: `.github/workflows/deploy_site.yaml`. Triggers: `docs/`, `identity/`, `scripts/`, `tools/`, `pyproject.toml`, `uv.lock`, `.python-version` and the workflow file.
 - **Document Generation**: `.github/workflows/release_class.yaml` generates the PDF and DOCX files and publishes them as the latest GitHub Release. Triggers: `docs/`, `identity/`, `tools/`, `scripts/generate_pdfs.py`, `scripts/generate_docx.py`, `scripts/generate_mkdocs_yaml.py`, `scripts/pdf_preprocessing.sh`, `uv.lock` and the workflow file.
 
 ---

@@ -4,6 +4,7 @@ import unittest
 import unittest.mock
 import os
 
+from tests.workspace import workspace
 from tools import license_notice
 from scripts.generate_docx import (
     get_markdown_files,
@@ -44,6 +45,11 @@ class TestGenerateDocx(unittest.TestCase):
         )
         self.assertEqual(escape_part_hyphens(text), want)
 
+    def test_escape_part_hyphens_leaves_aligned_separator_rows(self):
+        """A separator row with colons must stay, or pandoc loses the whole table."""
+        text = "\n".join(["| :--- | ---: |", "|:---|:---:|", "| :-- | --: |"])
+        self.assertEqual(escape_part_hyphens(text), text)
+
     def test_escaped_hyphens_survive_pandoc(self):
         """Pandoc smart would turn -- and --- into dashes; the escape keeps them literal."""
         import pypandoc
@@ -55,11 +61,8 @@ class TestGenerateDocx(unittest.TestCase):
 
     def test_get_markdown_files(self):
         """Test that get_markdown_files returns a dictionary with the expected folders."""
-        docs_dir = "docs"
-        if not os.path.exists(docs_dir):
-            self.skipTest("docs directory not found")
-
-        f_by_dir = get_markdown_files(docs_dir)
+        with workspace():
+            f_by_dir = get_markdown_files("docs")
         expected_folders = ["bpc", "bpc_ex", "bpc_key", "ipc", "ipc_ex", "ipc_key"]
         for folder in expected_folders:
             self.assertIn(folder, f_by_dir)
@@ -84,25 +87,45 @@ Some text.
     def test_generate_docx(self):
         """Test generating a simple .docx file."""
         md_text = "# Test Title\nThis is a test paragraph."
-        output_file = "test_output.docx"
-        if os.path.exists(output_file):
-            os.remove(output_file)
-
-        try:
+        with tempfile.TemporaryDirectory() as tmp:
+            output_file = os.path.join(tmp, "test_output.docx")
             generate_docx(md_text, output_file)
             self.assertTrue(os.path.exists(output_file))
-        finally:
-            if os.path.exists(output_file):
-                os.remove(output_file)
 
-    def test_fix_internal_links(self):
-        """Test that fix_internal_links converts .md links to internal bookmarks."""
-        from scripts.generate_docx import fix_internal_links
+    def test_links_between_files_with_the_same_name(self):
+        """Each class has its own 1_review.md: a link goes to the file it names by path."""
+        from scripts.generate_docx import aggregate_markdown
 
-        content = "[Link](class_1/topic.md#anchor) and [External](http://google.com)"
-        fixed = fix_internal_links(content)
-        self.assertIn("#topic_md", fixed)
-        self.assertIn("http://google.com", fixed)
+        files_data = [
+            ("docs/bpc/class_1/1_review.md", "# Review 1\n[own](1_review.md)"),
+            (
+                "docs/bpc/class_2/1_review.md",
+                "# Review 2\n[own](1_review.md) [other](../class_1/1_review.md#top)",
+            ),
+        ]
+        aggregated = aggregate_markdown("Course", files_data)
+        first, second = aggregated.split("# Review 2")
+        self.assertIn("[]{#class_1_1_review_md}", first)
+        self.assertIn("[own](#class_1_1_review_md)", first)
+        self.assertIn("[]{#class_2_1_review_md}", first)
+        self.assertIn("[own](#class_2_1_review_md)", second)
+        self.assertIn("[other](#class_1_1_review_md)", second)
+
+    def test_link_to_a_page_outside_the_document(self):
+        """A page that is not in the document is linked on the published site."""
+        from scripts.generate_docx import aggregate_markdown
+
+        content = (
+            "[key](../../bpc_key/2_class.md#x) [index](../../ipc/index.md) "
+            "[web](http://google.com/a.md)"
+        )
+        aggregated = aggregate_markdown(
+            "Course", [("docs/bpc/class_2/1_review.md", content)]
+        )
+        site = "https://digitalpalidictionary.github.io/dpd-pali-courses/"
+        self.assertIn(f"[key]({site}bpc_key/2_class/#x)", aggregated)
+        self.assertIn(f"[index]({site}ipc/)", aggregated)
+        self.assertIn("[web](http://google.com/a.md)", aggregated)
 
     def test_main_with_data(self):
         """Test the main function with mock data."""
@@ -112,27 +135,29 @@ Some text.
             "bpc": ["docs/bpc/class_1/index.md", "docs/bpc/class_1/1_intro.md"]
         }
 
-        with unittest.mock.patch(
-            "scripts.generate_docx.argparse.ArgumentParser"
-        ) as mock_ap:
+        with (
+            workspace(),
+            unittest.mock.patch(
+                "scripts.generate_docx.argparse.ArgumentParser"
+            ) as mock_ap,
+            unittest.mock.patch(
+                "scripts.generate_docx.get_markdown_files", return_value=mock_files
+            ),
+            unittest.mock.patch("scripts.generate_docx.generate_docx") as mock_gen,
+            unittest.mock.patch("scripts.generate_docx.post_process_docx"),
+            unittest.mock.patch("subprocess.run"),
+        ):
             mock_ap.return_value.parse_args.return_value = argparse.Namespace(
                 folder=None
             )
-            with unittest.mock.patch(
-                "scripts.generate_docx.get_markdown_files", return_value=mock_files
-            ):
-                with unittest.mock.patch(
+            with (
+                unittest.mock.patch(
                     "builtins.open", unittest.mock.mock_open(read_data="# Content")
-                ):
-                    with unittest.mock.patch("os.path.exists", return_value=True):
-                        with unittest.mock.patch(
-                            "scripts.generate_docx.generate_docx"
-                        ) as mock_gen:
-                            with unittest.mock.patch(
-                                "scripts.generate_docx.post_process_docx"
-                            ):
-                                main()
-                                mock_gen.assert_called()
+                ),
+                unittest.mock.patch("os.path.exists", return_value=True),
+            ):
+                main()
+            mock_gen.assert_called()
 
     def test_aggregate_markdown(self):
         """Test the aggregation logic."""
@@ -150,7 +175,8 @@ Some text.
         self.assertIn("Literature", aggregated)
         self.assertIn("# Topic 1", aggregated)
         self.assertIn("# Topic 2", aggregated)
-        self.assertIn("[]{#topic_md}", aggregated)
+        self.assertIn("[]{#class_1_topic_md}", aggregated)
+        self.assertIn("[]{#class_2_topic_md}", aggregated)
 
     def test_empty_aggregation(self):
         """Test aggregation with no files."""
@@ -198,8 +224,8 @@ Some text.
 
         md = "\n\n".join(f"Table {n}\n\n{table(n)}" for n in (5, 4, 2, 3))
         want = {
-            5: [1909, 917, 1303, 3916, 1183],
-            4: [1909, 917, 1303, 5099],
+            5: [2600, 917, 1303, 3225, 1183],
+            4: [2600, 917, 1303, 4408],
             2: [4614, 4614],
             3: [3076, 3076, 3076],
         }

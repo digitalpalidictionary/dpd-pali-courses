@@ -5,7 +5,7 @@ import re
 import sys
 from pathlib import Path
 
-from markdown.extensions.toc import slugify
+from markdown.extensions.toc import slugify  # pyrefly: ignore [untyped-import]
 
 from tools.printer import printer as pr
 

@@ -172,13 +172,13 @@ def load_ignored(path: str) -> Dict[str, Set[str]]:
             with open(path, "r", encoding="utf-8") as f:
                 data = json.load(f)
                 if isinstance(data, list):
-                    return {"Global": set(data)}
+                    return {"global": set(data)}
                 elif isinstance(data, dict):
                     if any(k.endswith(".docx") for k in data.keys()):
                         all_phrases = set()
                         for phrases in data.values():
                             all_phrases.update(phrases)
-                        return {"Global": all_phrases}
+                        return {"global": all_phrases}
                     result = {}
                     for heading, phrases in data.items():
                         result[normalize_text(heading)] = set(phrases)
@@ -271,7 +271,7 @@ def verify_source(
         page = item["page"]
 
         # Check if already ignored
-        global_ignores = new_ignored.get("Global", set())
+        global_ignores = new_ignored.get("global", set())
         heading_ignores = new_ignored.get(normalize_text(heading), set())
         if (
             norm in global_ignores

@@ -4,6 +4,7 @@ Allows removal of hardcoded navigation HTML from Markdown source files.
 """
 
 import re
+from pathlib import Path
 from mkdocs.utils import get_relative_url
 
 
@@ -74,16 +75,17 @@ def on_post_page(output, page, config):
     entry_course = "entry.957833742"
     entry_page = "entry.390426412"
 
-    course_name = (
-        "Beginner Pāḷi Course (BPC)"
-        if "bpc" in page.file.src_path
-        else "Intermediate Pāḷi Course (IPC)"
-    )
     page_path = page.file.src_path.replace(".md", "")
 
     import urllib.parse
 
-    params = {entry_course: course_name, entry_page: page_path}
+    params = {}
+    folder = Path(page.file.src_path).parts[0]
+    if folder.startswith("bpc"):
+        params[entry_course] = "Beginner Pāḷi Course (BPC)"
+    elif folder.startswith("ipc"):
+        params[entry_course] = "Intermediate Pāḷi Course (IPC)"
+    params[entry_page] = page_path
     feedback_url = f"{form_base}?{urllib.parse.urlencode(params)}"
 
     nav_html += f'  <div class="feedback"><a href="{feedback_url}" target="_blank">Provide feedback on this page</a></div>\n'

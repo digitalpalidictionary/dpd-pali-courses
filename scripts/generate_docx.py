@@ -18,6 +18,7 @@ from docx.table import Table
 import argparse
 from tools import license_notice
 from tools.clean_markup import mark_underlines, stack_table_cells
+from tools.md_links import file_anchor_id, resolve_md_links
 from tools.printer import printer as pr
 
 # Ensure pandoc is available
@@ -45,8 +46,8 @@ OPENXML_BR = "`<w:r><w:br/></w:r>`{=openxml}"
 # Exercise table column widths in twips, keyed by column count (GitHub #14).
 EXERCISE_TABLE_WIDTH = 9228
 EXERCISE_COLUMN_WIDTHS = {
-    5: (1909, 917, 1303, 3916, 1183),
-    4: (1909, 917, 1303, 5099),
+    5: (2600, 917, 1303, 3225, 1183),
+    4: (2600, 917, 1303, 4408),
     2: (4614, 4614),
 }
 TABLE_BORDER_SIDES = ("top", "left", "bottom", "right", "insideH", "insideV")
@@ -82,7 +83,9 @@ def clean_markdown_content(content: str) -> str:
     return content
 
 
-HYPHEN_RUN_RE = re.compile(r"(?<=[^\s|-])-{2,}|-{2,}(?=[^\s|-])")
+# ":" counts as a neighbour that is not a word: `| :--- |` is a separator row, and
+# escaping its hyphens would make pandoc lose the table.
+HYPHEN_RUN_RE = re.compile(r"(?<=[^\s|:-])-{2,}|-{2,}(?=[^\s|:-])")
 
 
 def escape_part_hyphens(content: str) -> str:
@@ -93,22 +96,6 @@ def escape_part_hyphens(content: str) -> str:
         else line
         for line in content.split("\n")
     )
-
-
-def fix_internal_links(content: str) -> str:
-    """Converts relative links to internal PDF/DOCX anchors."""
-
-    def replacer(match):
-        text = match.group(1)
-        href = match.group(2)
-        if (".md" in href) and not href.startswith("http"):
-            file_part = href.split("#")[0] if "#" in href else href
-            anchor_id = os.path.basename(file_part).replace(".", "_")
-            return f"[{text}](#{anchor_id})"
-        return match.group(0)
-
-    pattern = r"\[([^\]]+)\]\(([^\)]+)\)"
-    return re.sub(pattern, replacer, content)
 
 
 def preprocess_inline_images(content: str) -> str:
@@ -184,12 +171,17 @@ def aggregate_markdown(
     needs_file_pagebreaks = folder in ("bpc", "ipc") or folder.endswith(("_ex", "_key"))
     is_ex = folder.endswith("_ex")
 
+    known_ids = {
+        os.path.normpath(os.path.abspath(fp)): file_anchor_id(fp)
+        for fp, _ in files_data
+    }
+
     for i, (file_path, content) in enumerate(files_data):
         c = clean_markdown_content(content)
         c = stack_table_cells(c, OPENXML_BR)
         c = mark_underlines(c, "[", "]{.underline}")
         c = escape_part_hyphens(c)
-        c = fix_internal_links(c)
+        c = resolve_md_links(c, file_path, known_ids)
         c = preprocess_inline_images(c)
 
         if i > 0 and needs_file_pagebreaks:
@@ -198,8 +190,7 @@ def aggregate_markdown(
         if is_ex:
             c = insert_h2_page_breaks(c)
 
-        anchor_id = os.path.basename(file_path).replace(".", "_")
-        aggregated += f"[]{{#{anchor_id}}}\n\n"
+        aggregated += f"[]{{#{file_anchor_id(file_path)}}}\n\n"
         aggregated += f"{c}\n\n"
 
     return aggregated
