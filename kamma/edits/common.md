@@ -4,7 +4,7 @@ Shared by the `edit-all` skill in two repos: dpd-pali-courses (courses) and stud
 
 **Sibling-skill note.** The skill exists in two repos. When you improve either skill (its local `guide.md` too, not only this file), consider whether the sibling needs the same change, and log it in `kamma/edits/improvements.md`.
 
-One edit = one owner request. It may touch several sentences. Never write DPD headwords: a needed DPD change is only a suggestion listed for the owner. In dpd-db an edit writes only the SBS table and, from dpd-pali-courses, the grammar TSVs.
+One edit = one owner request. It may touch several sentences. From these two repos, never write DPD headwords: a needed DPD change is only a suggestion listed for the owner; the skill `/edit-db` of dpd-db writes it. In dpd-db an edit writes only the SBS table and, from dpd-pali-courses, the grammar TSVs.
 
 ## Start of session
 
@@ -119,6 +119,59 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 - **A change of notation in many places** (a tag, a root sign, a label) that no rule or decision settles yet is first compared with DPD and with the lesson pages (courses) or the IPC keys (study-tools), and shown to the owner as its own question, never as one row in a list. A wrong passive sign got into 15 root cells through one row in an approved list.
 - Never invent a reason, a date or the owner's words.
 
+## Canon search
+
+Written 2026-12-30. The searches belong to the vicaya repo (`~/Documents/dps/vicaya`): local, read-only, nothing of it is copied here. "CST" is the Chaṭṭha Saṅgāyana text in its database; the "per pages" are the chanting book, `~/Documents/sasanarakkha/study-tools/docs/6-pali-class/sbs-per-analysis/`.
+
+**When to search (owner rule).** DPD stays the first check. Search by yourself only when the answer depends on the text of the canon:
+- Reading: an edit would change the Pāḷi wording of a quoted sentence, or the wording looks wrong.
+- Reference: a sutta reference is added or changed, or does not seem to match its quotation.
+- Meaning: DPD does not settle the sense, or gives several that fit. Look at the commentary and at other places with the word.
+- Claims: before you write "this form does not occur" or "the usual form is …".
+
+Only when the owner asks: Āgama, Chinese and Sanskrit parallels; a check of all quotations of a class. Never for English wording, formatting, notation, or grammar that DPD settles.
+
+**Never silent.** In an edit, the proposal has one line with the result before the owner approves, also when nothing was found; in an audit, the evidence stands in the row. A search only gives evidence: the Pāḷi text changes only when the owner decides.
+
+**Which spelling wins (owner rule).** Before you propose a spelling or report one as wrong, look the sentence up in the SBS table (`sbs_sync.py find "<piece>" --group sbs_1`, then `--group sbs_2`) and in the per pages (`grep`). Both often have `ṭ` where CST has `t` (`pāṭimokkhe`), and the per pages keep the sandhi apostrophes (`n'ātimaññetha`; `find` ignores them), so search a short piece without such a place (`katthaci`, `ca saṃvaro`). Not needed when you only confirm a quotation or read a commentary.
+- A sentence in `sbs_example_1` or `sbs_example_2` follows the chanting book (the per pages), not CST. A difference from CST there is not a finding. If the per page itself looks wrong, tell the owner; do not change it to CST.
+- A course sentence (`class_example`) may have the chanting-book spelling when the same sentence is in `sbs_example_1/2`: it is not an error, and an edit keeps it. The CST spelling is not an error there either.
+- All other sentences: CST and its variants are the evidence, and the owner decides.
+
+**Commands**, from any folder: `env VICAYA_SCRATCH=/dev/null/none uv run --project ~/Documents/dps/vicaya python ~/Documents/dps/vicaya/tools/research_sources.py <command> …`. The variable keeps the search out of the log of a running `/vicaya` research.
+
+| Need | Command |
+| --- | --- |
+| phrase in the suttas (default) | `search-canon "<pāli>" --brief` |
+| phrase in other layers | add `--books '*_mul'` (all mūla), `'*_att'` (commentary), `'*_tik'` (subcommentary) or `'*'` (all) |
+| how often and where a word occurs, or "it does not occur" | `sweep-canon <word> --quiet` |
+| full paragraph; commentary on a verse | `get-paragraph <table> <number>`, e.g. `s0502m_mul 251`, `s0502a_att 251` |
+| does a sutta reference exist (not Vinaya: step 9) | `verify-citation "SN 46.42"` |
+| DPD and SuttaCentral number of a sutta | `sutta-numbers AN3.65` |
+| parallels of a sutta | `sc-parallels <ref> --no-text`, `get-agama <ref> --quiet` |
+| Chinese or Sanskrit text | `search-chinese "<text>" --brief`, `search-sanskrit "<text>" --brief` |
+
+**How to search (loose; the agent does it, not the script).**
+1. Remove apostrophes, brackets, bold and a final `'ti`; write `ṅkh`, not `ṃkh`.
+2. Search a distinctive piece of 2–4 words that does not cross a comma, not the whole sentence.
+3. No hit: another piece, then one rare word, then its stem without the ending, then other spellings (`balībadd-`/`balibadd-`, `t`/`ṭ` as in `pātimokkh-`/`pāṭimokkh-`, single or double consonant, joined or split words: `n'atthi` is `natthi` in CST).
+4. Use `--books '*_mul'` for Vinaya and Abhidhamma; the default is the suttas only.
+5. Open the hit with `get-paragraph`, check that it is the right sutta (`sutta-numbers <ref>` gives its table, `canon_table`, and first paragraph, `cst_paranum`; a later verse has the number that `search-canon` shows), and compare the whole sentence. A short piece can match another text. Some tables repeat paragraph numbers, so several paragraphs may come back: take the one with your phrase.
+6. CST has its variants inline after the main reading, with sigla: `(sī.)`, `(syā.)`, `(pī.)`, `(kaṃ.)`, `(ka.)`. They break a phrase that runs across them. `search-canon` shows them in the text; `get-paragraph` takes them out of `pali` and lists them under `variants`. A text that agrees with a variant is not an error: look in `kamma/audit/decisions.md`, then report it to the owner as a variant.
+7. A list that says "stopped at --limit" is not complete: raise it (`--limit 300`).
+8. Say "not found" only after steps 1–4 and `sweep-canon`, and list what was searched. `sweep-canon` also tries the stem (`stem_probes` in its output).
+9. The number of a Vinaya rule: `verify-citation` cannot check it (`unverifiable-form`).
+   - Find the rule text with `--books vin01m_mul vin02m1_mul`, then the first closing line after it (an earlier wording of the same rule may come up too; the last one before the closing line is the final rule): `search-canon "sikkhāpadaṃ niṭṭhitaṃ" --books <table> --brief --limit 300`. A pārājika closes with `pārājikaṃ samattaṃ`, an aniyata with `aniyato niṭṭhito`.
+   - The ordinal in a saṅghādisesa or pāṭidesanīya is the rule number. In a nissaggiya, pācittiya or sekhiya it counts inside the vagga: find the vagga with `search-canon "vaggo" --books <table> --brief --limit 300` (the first vagga closing line after the rule, `Bhojanavaggo catuttho`) and add the rules of all earlier vaggas of that class; the ordinal of a vagga's last rule is its size. Not every vagga has ten: the eighth of the Pācittiyas has twelve.
+   - Example: `Paṭhamapavāraṇāsikkhāpadaṃ niṭṭhitaṃ pañcamaṃ`, in the fourth vagga (`Bhojanavaggo`), is Pācittiya 35.
+   - In `vin02m1_mul` the rules of the bhikkhunīs follow those of the bhikkhus, and their numbers start again.
+
+**Limits.**
+- Only the commands above. Never `cross-check` (it sends text to an outside model) or a `scratch-*` command (they manage vicaya's own research files).
+- The English in the canon database helps with reading; it is not evidence, its source was not checked.
+- If vicaya is missing or fails, say so and continue with DPD; do not guess.
+- The commands are described as they were on the date above; vicaya is developed separately. If one fails or behaves differently, check its `--help`, finish the search, and add one line to `kamma/edits/improvements.md`. The same for a missing or unclear search step.
+
 ## Owner gate
 
 One approval per edit: the proposal table (Step 3) covers both the file changes and the SBS commands. Wait for explicit approval before touching the files or the DB. Exception: audit rows that need no approval (`kamma/audit/audit-guide.md` → English fixes; Sure E, F and G rows); their approval covers the database too, after a backup.
@@ -169,10 +222,10 @@ One local file for all repos, `kamma/edits/feedback.tsv` in dpd-pali-courses (li
 - Never repeat a sender's name or email (also when it stands in the text) in a proposal, note, history file or commit, and never show the addresses of the sheets in `.env` or write them elsewhere.
 
 **Marking**, in Step 8: `… feedback.py mark <id> yes|no|open [--repo <repo>] [--note "…"]`
-- `yes`: the change is applied and verified, or was there already. It means that the source is right, not that the deck is released. After an SBS write remind the owner to run `db/backup_tsv/backup_dps.py` in dpd-db before the next rebuild of the database.
+- `yes`: the change is applied and verified, or was there already. It means that the source is right, not that the deck is released. After an SBS write no reminder of a backup is needed: `scripts/bash/rebuild_db.sh` of dpd-db offers it before each rebuild.
 - `no`: the owner refuses it; the note gives the reason in a few words. Record the refusal as well when Record of decisions asks for it.
 - A postponed row stays open.
-- **A DPD headword must change** (meaning, grammar, root, construction): do your own part first, if there is one, then `mark <id> open --repo dpd --note "…"` with what is done and the proposed text. Until dpd-db has its own edit skill, the owner enters it in `gui2`.
+- **A DPD headword must change** (meaning, grammar, root, construction): do your own part first, if there is one, then `mark <id> open --repo dpd --note "…"` with what is done and the proposed text. The skill `/edit-db` of dpd-db takes it from there.
 - **A row of the other repo:** `mark <id> open --repo <that repo>`.
 - **A row outside the scope of every skill** (website, generated lists, abbreviation cards, SBS notes): tell the owner, who decides on the mark.
 

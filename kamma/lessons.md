@@ -67,3 +67,5 @@
 - 2026-12-29 [POSITIVE] an independent reviewer who tried to break the script on a copy found a silent loss (two notes with the same short text) that 73 tests and the writer had missed
 - 2026-12-30 [BEHAVIOR] A thread that reformatted key sentences left 25 quotes in open audit rows stale until review, although `kamma/edits/guide.md` says to correct them; a plan that changes course text needs a task for the open rows, checked with `verify_rows.py` before and after.
 - 2026-12-30 [WORKFLOW] the hook against bare test runs also blocks a search command that only contains the runner's name; search for the step name ("Run tests") instead
+- 2026-12-30 [POSITIVE] a fresh fast-model agent that got only the new guide section and real cases found what its writer could not see (a command that drops variants, a check that rejects correct Vinaya numbers)
+- 2026-12-30 [BEHAVIOR] vicaya code was changed while the reviewer was reading a guide that describes it, so the review reported a moving target; finish such fixes before the review starts
