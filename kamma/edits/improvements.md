@@ -8,3 +8,4 @@ Shared by the `edit-all` and `audit` skills in dpd-pali-courses and study-tools.
 - 2026-12-29 · study-tools · the apply modes of the `audit` skill were not tried there; at the first apply, check that they work with the unit files, then delete this line · `kamma/audit/guide.md`
 - 2026-12-29 · both · when the re-audit of study-tools has converted `\#` everywhere, remove the `\#` support · `kamma/edits/scripts/sbs_sync.py`, both `verify_key.py`
 - 2026-12-29 · both · `sbs_sync.py check` misses or misreports translations: it reads only the first bold line of a key translation, and lists class 1 cards as orphans although class 1 is left out of the sync (`kamma/edits/guide.md`) · `kamma/edits/scripts/sbs_sync.py`
+- 2026-12-30 · both · `verify_rows.py` reads the TSV as raw text, where quotation marks are doubled, so a correct `Current` with a mark in it can fail; and no script checks that two rows do not change the same cell · `kamma/audit/scripts/verify_rows.py`

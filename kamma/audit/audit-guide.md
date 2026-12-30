@@ -35,7 +35,7 @@ This guide, `kamma/audit/scripts/`, `kamma/audit/decisions.md` and the agents `a
 2. **Line-by-line read, one slice at a time.** A slice is one or two files, about 500–1 000 lines. Print the files with line numbers and blank lines dropped (`grep -n "" file | grep -v "^[0-9]*:$"`).
    - **Check every suspicious Pāli form, grammar tag, root, compound type or gloss in DPD before writing it down.** Do not rely on memory. Run `uv run python kamma/edits/scripts/dpd_lookup.py <lemma> …` (read-only; needs a local `dpd.db`, path from `$DPD_DB`, default `~/Documents/dpd-db/dpd.db`). It prints pos, grammar, root, compound type, construction and meaning per headword. Drop the finding if DPD agrees with the text; lower the confidence or put `DPD lookup` in `Suggested` if DPD is silent or ambiguous. **DPD example (owner rule):** see `kamma/edits/common.md` → Rules. Check with `uv run python kamma/edits/scripts/dpd_lookup.py <word> --sentence "<text sentence>"`: matching headwords are prefixed `EXAMPLE`. Root meanings (`root_meaning`) come from `dpd_lookup.py --root <root>`; a root gloss in the text must equal it (`kamma/edits/common.md` → Rules, Root meanings). The inflected forms of each entry are in the table `dpd_headwords`, column `inflections` and `inflections_html`. When the answer depends on the text of the canon (reading, reference, a sense DPD leaves open, "does not occur"): `kamma/edits/common.md` → Canon search.
 3. **Check against the rules**, for each slice before it is saved (step 4); a script check runs once for the whole unit. Go through every rule in `kamma/edits/common.md` → Rules and every general decision that holds for this repo (`common.md` → Record of decisions, What holds where); where a pattern finds the places, use a script. Each place that does not follow them is a finding, also when the whole page has the old notation. Its category is F, or the one that fits better (a wrong tag A, a gloss C). The same change in many lines is one row in the table "One change in many lines". A change of notation that no rule or decision settles yet is a question for the owner, not a row (`common.md` → Record of decisions).
-4. **Save after every slice.** Write that slice's findings to its own file in `kamma/audit/scratch/` before reading the next slice.
+4. **Save after every slice.** Write that slice's findings to its own file in `kamma/audit/scratch/` before reading the next slice. The same holds for everything else that is only in the chat: verdicts on old rows, judged results of a script or a DPD lookup. Write them to a file before the next step.
 5. **Verify the excerpts by script** once all slices are in: `uv run python kamma/audit/scripts/verify_rows.py <source root> kamma/audit/scratch/<slice files>`. Every backtick excerpt in `Current` must be found in the cited file within 2 lines of the cited line. Fix the rows that fail.
 6. **Merge by script** into the final file: `uv run python kamma/audit/scripts/merge_audit.py kamma/audit/scratch/merge.toml`. It groups by category, keeps slice order and computes the summary table. Do not merge by hand. Then run step 5 once more on the final file.
    - One file per unit: `merge_audit.py` does not build this layout. If a unit has no file yet, keep one slice file per unit and merge with a small script in `scratch/`; if it has one, edit it directly (→ Modes). Merge only once: after the owner has applied rows, a new merge would bring them back and change the numbers.
@@ -88,6 +88,7 @@ A **clear decision** is one that is recorded in the decisions file.
 4. Update the unit file: confirm, correct or delete old rows. An older D row with a number is decided again: yes (`—`) or deleted (→ English rows). Numbers never change; new rows continue from `Next free number` (without it, from the highest number in the file).
 5. A clearly refused point returns only with new evidence, and the row names the old decision.
 6. Write the date, model and commit of the audit in the index.
+7. Go through → End of a run.
 
 ### Audit all
 
@@ -99,6 +100,7 @@ A **clear decision** is one that is recorded in the decisions file.
 4. After the first unit, stop. Tell the owner how many subagents ran, with model and effort, and ask them to look at their usage. Go on only after a yes.
 5. The index line shows that a unit is done; `STATE.md` in `scratch/` shows which are under way. The next session goes on with the next oldest, and first uses any finished scratch file. A scratch file older than the last audit of its unit in the index is out of date: ignore it, also in "Audit one unit".
 6. At the end, list in the index the new questions that concern many units.
+7. Go through → End of a run.
 
 ### Apply one unit
 
@@ -110,6 +112,7 @@ A **clear decision** is one that is recorded in the decisions file.
 6. Write each answer to the decisions file at once, if it is of a kind that is recorded. "Later" leaves the row open. The one answer to the list of step 4 is not recorded (→ Apply bulk, step 6).
 7. Apply: read the local edit guide and `kamma/edits/common.md`, do the Start of session, then Steps 1 to 8, with one history file for the unit, database and other synced files included. The answers of steps 4 and 5 are the approval of Step 3. The owner's approval of a change covers the database write of the same text (`kamma/edits/common.md` → Owner gate): do not ask again; back up first and show what was written.
 8. Delete applied and refused rows. Check the other open rows on the same sentences: correct a row whose current text has changed. Take the note "(open audit row until applied)" out of the decisions that are now applied; `uv run python kamma/edits/scripts/decisions.py check` must exit 0. Write the date in the index; draft the commit message.
+9. Go through → End of a run.
 
 ### Apply bulk
 
@@ -121,6 +124,29 @@ For all units, or those the owner names.
 4. The owner answers once: "all", or "all except …".
 5. Apply unit by unit, then finish each as in steps 7 and 8 of "Apply one unit".
 6. **Nothing from the list goes to the decisions file (owner rule).** One answer for a whole list is trust, not a decision: the owner has not read the rows one by one, and looks for mistakes in the git diff. So a later audit may question any of these places again. Recorded are only a row that the owner names in the answer (refused, or with other wording) and a general principle discussed with the owner, which is one point even if it changes many places.
+7. Go through → End of a run.
+
+### End of a run
+
+Every run ends here, in all modes, also when it stops early. The owner must not have to ask for any of it (owner rule).
+
+Before the final report:
+
+1. Save what is only in the chat: verdicts, answers of the owner, leftovers. What is needed later goes into a tracked file (unit file, index, decisions file, improvements); `STATE.md` is in `scratch/`, which git ignores, and holds only the state of the run.
+2. Write each open question in the index, or in its H row if it concerns one unit, with a recommendation and when it must be answered: now, or before which step.
+3. If a file was moved or renamed, search the repo and its sibling for the old path and correct the living documents (guides, `AGENTS.md`, `kamma/tech.md`, open threads), not archives and histories.
+4. Correct the lines of the guides and the index that this run made out of date.
+5. Add the improvements of this run to `kamma/edits/improvements.md` (→ Improvements).
+
+The final report ends with these lines. All of them always stand there, with "none" where there is nothing:
+
+- **Questions:** each with its recommendation, and answer now or later.
+- **Not checked:** what the run did not look at.
+- **Not in git:** the files that stay only on this computer, and whether they matter.
+- **To commit:** the files and a draft message, for each repo.
+- **Improvements:** the new ones in one line each, and the number of open points.
+- **Safe to close:** yes, or no and what is missing.
+- **Next step:** the exact words that start the next session.
 
 ### Sure row
 
@@ -130,7 +156,7 @@ A D row (English) has no confidence: it is sure, or it is deleted (→ English r
 
 ## Improvements
 
-`kamma/edits/improvements.md` lists improvements to this skill that are not for now: one line each with date, repo, what, where. Before "Audit all", name the open points one by one (→ Audit all, Reminder first); in the other modes give only their number. Add new ones at the end of a run. A point is worked on only when the owner says so, and its line is removed when it is done or dropped. The file also holds the points of the edit skill. A run is never stopped to do an improvement.
+`kamma/edits/improvements.md` lists improvements to this skill that are not for now: one line each with date, repo, what, where. Before "Audit all", name the open points one by one (→ Audit all, Reminder first); in the other modes give only their number. Add new ones at the end of a run (→ End of a run). A point is worked on only when the owner says so, and its line is removed when it is done or dropped. The file also holds the points of the edit skill. A run is never stopped to do an improvement.
 
 ## Row format
 
