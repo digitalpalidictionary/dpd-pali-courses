@@ -7,7 +7,10 @@ import os
 import re
 import argparse
 import unicodedata
-from pdfminer.high_level import extract_text
+from collections.abc import Iterator
+
+from pdfminer.high_level import extract_pages, extract_text
+from pdfminer.layout import LTChar, LTContainer
 from tools.printer import printer as pr
 
 
@@ -81,6 +84,39 @@ def verify_content(pdf_path, md_files, fuzzy=True):
     return missing_report
 
 
+def iter_chars(item: object) -> Iterator[LTChar]:
+    """Yield every character of a PDF layout item."""
+    if isinstance(item, LTChar):
+        yield item
+    elif isinstance(item, LTContainer):
+        for child in item:
+            yield from iter_chars(child)
+
+
+def find_clipped_text(pdf_path: str) -> list[str]:
+    """Return one entry per page that has text beyond the page edge.
+
+    A reader never sees such text, but text extraction still finds it.
+    """
+    report = []
+    for number, page in enumerate(extract_pages(pdf_path), start=1):
+        left, bottom, right, top = page.bbox
+        outside = "".join(
+            char.get_text()
+            for char in iter_chars(page)
+            if not char.get_text().isspace()
+            and (
+                char.x0 < left - 1
+                or char.x1 > right + 1
+                or char.y0 < bottom - 1
+                or char.y1 > top + 1
+            )
+        )
+        if outside:
+            report.append(f"page {number}: {outside[:40]}")
+    return report
+
+
 def collect_md(path):
     """Return the file itself, or every .md file under a folder, sorted."""
     if not os.path.isdir(path):
@@ -106,11 +142,12 @@ def main():
     if args.pdf and args.md:
         pr.green_tmr(f"Verifying {os.path.basename(args.pdf)}")
         missing = verify_content(args.pdf, collect_md(args.md), fuzzy=False)
-        if not missing:
+        clipped = find_clipped_text(args.pdf)
+        if not missing and not clipped:
             pr.yes("ok")
         else:
-            pr.no(f"{len(missing)} missing")
-            for m in missing:
+            pr.no(f"{len(missing)} missing, {len(clipped)} pages cut off")
+            for m in missing + clipped:
                 pr.amber(m)
             exit(1)
         return
@@ -149,6 +186,11 @@ def main():
         if missing:
             warnings.append(f"{pdf_name}: {len(missing)} words missing")
             warnings.extend(f"  {m}" for m in missing[:10])
+
+        clipped = find_clipped_text(pdf_path)
+        if clipped:
+            warnings.append(f"{pdf_name}: text cut off on {len(clipped)} pages")
+            warnings.extend(f"  {m}" for m in clipped[:10])
 
     if warnings:
         pr.no("failures found")

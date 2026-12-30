@@ -12,6 +12,7 @@ PDF_TEXT = "paragraph sentence vocabulary"
 
 def run_main(md: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr(verify_pdf_content, "extract_text", lambda _path: PDF_TEXT)
+    monkeypatch.setattr(verify_pdf_content, "find_clipped_text", lambda _path: [])
     monkeypatch.setattr(sys, "argv", ["verify", "--pdf", "x.pdf", "--md", str(md)])
     verify_pdf_content.main()
 
@@ -51,3 +52,33 @@ def test_words_in_link_urls_are_not_required(
 ) -> None:
     link = "[sentence](https://example.org/zzqqxxkk) vocabulary\n"
     run_main(write_folder(tmp_path, link), monkeypatch)
+
+
+def write_pdf(path: Path, x: int) -> Path:
+    """Write a one-page PDF, 200 points wide, with one word starting at `x`."""
+    stream = f"BT /F1 12 Tf {x} 100 Td (vocabulary) Tj ET"
+    path.write_bytes(
+        (
+            "%PDF-1.4\n"
+            "1 0 obj<</Type/Catalog/Pages 2 0 R>>endobj\n"
+            "2 0 obj<</Type/Pages/Kids[3 0 R]/Count 1>>endobj\n"
+            "3 0 obj<</Type/Page/Parent 2 0 R/MediaBox[0 0 200 200]"
+            "/Resources<</Font<</F1 5 0 R>>>>/Contents 4 0 R>>endobj\n"
+            f"4 0 obj<</Length {len(stream)}>>stream\n{stream}\nendstream endobj\n"
+            "5 0 obj<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>endobj\n"
+            "trailer<</Root 1 0 R>>\n%%EOF\n"
+        ).encode("latin-1")
+    )
+    return path
+
+
+def test_text_inside_the_page_is_not_reported(tmp_path: Path) -> None:
+    pdf = write_pdf(tmp_path / "inside.pdf", 10)
+    assert verify_pdf_content.find_clipped_text(str(pdf)) == []
+
+
+def test_text_beyond_the_page_edge_is_reported(tmp_path: Path) -> None:
+    pdf = write_pdf(tmp_path / "over.pdf", 180)
+    report = verify_pdf_content.find_clipped_text(str(pdf))
+    assert len(report) == 1
+    assert report[0].startswith("page 1: ")
