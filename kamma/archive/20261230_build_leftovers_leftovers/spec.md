@@ -1,4 +1,4 @@
-> **Not approved:** confirm with the user before you start.
+> Approved by the owner on 2026-12-30: "fix those".
 
 # Spec: what is left of the build leftovers
 

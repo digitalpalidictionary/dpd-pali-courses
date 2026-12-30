@@ -49,18 +49,6 @@ def clean_markdown_content(content):
     return content
 
 
-def fix_internal_links(html_content):
-    """Converts relative links to internal PDF anchors."""
-    soup = BeautifulSoup(html_content, "html.parser")
-    for a in soup.find_all("a", href=True):
-        href = str(a["href"])
-        if (".md" in href) and not href.startswith("http"):
-            file_part = href.split("#")[0] if "#" in href else href
-            anchor_id = os.path.basename(file_part).replace(".", "_")
-            a["href"] = f"#{anchor_id}"
-    return str(soup)
-
-
 def fix_list_numbering(html_content):
     """Uses .manual-list-start markers to fix ordered list numbering in HTML."""
     soup = BeautifulSoup(html_content, "html.parser")
