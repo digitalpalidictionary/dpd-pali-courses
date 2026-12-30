@@ -12,3 +12,14 @@
   → verify: the owner's answer is recorded; if yes, the script shows them.
 - [ ] Go through the Russian points with the owner.
   → verify: each point has a decision; `git diff` shows only the approved cells.
+
+## Leftovers
+
+Closed by the owner on 2026-12-30; no task above was run.
+
+- Backup before a rebuild: dropped, the owner runs it anyway.
+- First weekly run of the notes task: dropped, the agent is already set up for it.
+- Grammar TSV route: dropped, the open rows stay in the feedback file with their notes for a later `edit-all` run.
+- Card id in the feedback link: dropped.
+- Open rows in `update_decks.sh`: dropped.
+- Russian of the grammar TSVs: moved to `../dpd-db/kamma/drafts/10_20261230_russian_grammar_tsv/spec.md`.
