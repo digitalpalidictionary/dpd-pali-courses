@@ -1,5 +1,7 @@
 """Normalize heading hierarchy: convert bold first lines to headings, fix skipped levels."""
 
+# Shared with study-tools. Edit it in dpd-pali-courses; study-tools gets the new version at its next commit.
+
 import re
 import glob
 from tools.printer import printer as pr

@@ -63,11 +63,11 @@ All files placed in `scripts/cl/` MUST be made executable with `chmod +x` immedi
 ## Sibling scripts in study-tools
 The sibling repo `../sasanarakkha/study-tools` has its own versions of some scripts. After a serious change (bug fix, new check, changed behaviour) to a script listed here, tell the owner and suggest the matching change there; don't edit study-tools without approval.
 
-- **Same name in `scripts/`:** `check_sutta_links.py`, `fix_heading_hierarchy.py`, `generate_docx.py`, `generate_indexes.py`, `generate_mkdocs_yaml.py`, `generate_pdfs.py`, `web_preprocessing.sh`
+- **Same name in `scripts/`:** `check_sutta_links.py`, `generate_docx.py`, `generate_indexes.py`, `generate_mkdocs_yaml.py`, `generate_pdfs.py`, `web_preprocessing.sh`
 - **Different name (courses ↔ study-tools):** `scripts/fixing_tables.py` ↔ `scripts/fix_pali_tables.py`; `scripts/compare_md_sources.py` ↔ `scripts/compare_pali_sources.py`; `kamma/edits/scripts/verify_key.py` ↔ `scripts/verify_key.py`
 - **Same hook, different folder scope:** `tools/markup_hook.py`
-- **Shared by symlink, real file here:** `tools/clean_markup.py`, `scripts/verify_pdf_content.py`, `kamma/edits/scripts/`, `kamma/audit/scripts/`. A change to `clean_markup.py` also reaches the study-tools site at its next build.
-- **Shared by symlink, real file in study-tools:** `scripts/grammar_check.py`, `scripts/rewrite_english.py`
+- **Real file in both repos, home here:** `tools/clean_markup.py`, `tools/printer.py`, `scripts/fix_heading_hierarchy.py`, `scripts/verify_pdf_content.py`, `scripts/grammar_check.py`, `scripts/rewrite_english.py`. Edit them here; study-tools takes the committed version at its next commit, through its `scripts/sync_shared_files.py`.
+- **Shared by symlink, real file here:** `kamma/edits/scripts/`, `kamma/audit/scripts/`
 
 ## Useful Links
 - [GitHub Project](https://github.com/orgs/digitalpalidictionary/projects/2)

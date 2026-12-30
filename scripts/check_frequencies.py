@@ -386,7 +386,10 @@ def _in_set(name: str, filename: str) -> bool:
 
 
 def _db_path() -> str:
-    return os.environ.get("DPD_DB", DEFAULT_DB)
+    db = os.environ.get("DPD_DB", DEFAULT_DB)
+    if not Path(db).exists():
+        sys.exit(f"DPD database not found: {db} (set $DPD_DB)")
+    return db
 
 
 def _unique(conn: sqlite3.Connection, where: str) -> set[str]:

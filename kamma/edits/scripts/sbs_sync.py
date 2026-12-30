@@ -105,6 +105,9 @@ def bold_word(example: str) -> str:
 
 
 def connect(write: bool) -> sqlite3.Connection:
+    # sqlite would create an empty database on a write
+    if not Path(DB).exists():
+        sys.exit(f"DPD database not found: {DB} (set $DPD_DB)")
     if write:
         return sqlite3.connect(DB)
     return sqlite3.connect(f"file:{DB}?mode=ro", uri=True)

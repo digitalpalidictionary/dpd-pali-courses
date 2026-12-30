@@ -34,7 +34,8 @@ SRC = ROOT / "sources" / "npc3"
 PDF = ROOT / "sources" / "New Pali Course Part 3 - Ven. A.P. Buddhadatta.pdf"
 PAGES_TSV = SRC / "pages.tsv"
 NPC3_MD = SRC / "npc3.md"
-DPD_DB = Path(os.environ.get("DPD_DB", "/Users/deva/Documents/dpd-db/dpd.db"))
+DEFAULT_DB = ROOT.parent / "dpd-db" / "dpd.db"
+DPD_DB = Path(os.environ.get("DPD_DB", DEFAULT_DB))
 DICT_PATH = Path("/usr/share/dict/words")
 
 IA_ITEM = "the-new-pali-course-a.-p.-buddhadatta"
@@ -491,6 +492,9 @@ def dpd_keys(words: set[str]) -> set[str]:
     """Return the subset of words that are DPD lookup keys."""
     if not words:
         return set()
+    if not DPD_DB.exists():
+        pr.red(f"DPD database not found: {DPD_DB} (set $DPD_DB)")
+        sys.exit(1)
     connection = sqlite3.connect(f"file:{DPD_DB}?mode=ro", uri=True)
     try:
         found: set[str] = set()

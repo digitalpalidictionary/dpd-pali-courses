@@ -3,6 +3,8 @@ Verification script for PDF content integrity.
 Extracts text from generated PDFs and compares it with source Markdown to ensure no data loss.
 """
 
+# Shared with study-tools. Edit it in dpd-pali-courses; study-tools gets the new version at its next commit.
+
 import os
 import re
 import argparse
@@ -138,6 +140,8 @@ def main():
     parser.add_argument("--pdf_dir", default="pdf_exports")
     parser.add_argument("--docs_dir", default="docs")
     args = parser.parse_args()
+    if bool(args.pdf) != bool(args.md):
+        parser.error("--pdf and --md are used together")
 
     if args.pdf and args.md:
         pr.green_tmr(f"Verifying {os.path.basename(args.pdf)}")
@@ -153,12 +157,12 @@ def main():
         return
 
     volumes = {
-        "bpc.pdf": ["docs/bpc", "docs/about.md", "docs/literature.md"],
-        "bpc_ex.pdf": ["docs/bpc_ex"],
-        "bpc_key.pdf": ["docs/bpc_key"],
-        "ipc.pdf": ["docs/ipc", "docs/about.md", "docs/literature.md"],
-        "ipc_ex.pdf": ["docs/ipc_ex"],
-        "ipc_key.pdf": ["docs/ipc_key"],
+        "bpc.pdf": ["bpc", "about.md", "literature.md"],
+        "bpc_ex.pdf": ["bpc_ex"],
+        "bpc_key.pdf": ["bpc_key"],
+        "ipc.pdf": ["ipc", "about.md", "literature.md"],
+        "ipc_ex.pdf": ["ipc_ex"],
+        "ipc_key.pdf": ["ipc_key"],
     }
 
     pr.green_tmr("Verifying PDF content")
@@ -169,7 +173,8 @@ def main():
             continue
 
         md_files = []
-        for s_dir in source_dirs:
+        for source in source_dirs:
+            s_dir = os.path.join(args.docs_dir, source)
             if os.path.isfile(s_dir):
                 md_files.append(s_dir)
             else:

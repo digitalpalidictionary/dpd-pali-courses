@@ -153,11 +153,11 @@ Pre-processing scripts run a series of checks and corrections before building th
 
 ### Content Improvement & Writing
 
-- **`rewrite_english.py`**: Interactive AI-assisted English rewriting for markdown files using OpenRouter, with Pāḷi awareness. *(symlinked from study-tools; needs that repo at `../sasanarakkha/study-tools`)*
+- **`rewrite_english.py`**: Interactive AI-assisted English rewriting for markdown files using OpenRouter, with Pāḷi awareness.
   - Usage: `uv run scripts/rewrite_english.py [--test] <file_or_folder>`
   - Add `--test` or `-t` to use free models during development.
 
-- **`grammar_check.py`**: Grammar and spelling check for markdown files using LanguageTool (offline, no API key needed). *(symlinked from study-tools; needs that repo at `../sasanarakkha/study-tools`)*
+- **`grammar_check.py`**: Grammar and spelling check for markdown files using LanguageTool (offline, no API key needed).
   - Usage: `uv run scripts/grammar_check.py <file_or_folder>`
   - Pāḷi terms with diacritics are automatically ignored.
 

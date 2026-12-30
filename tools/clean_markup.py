@@ -1,5 +1,7 @@
 """Pure Markdown transforms shared by the web hook, PDF and DOCX pipelines."""
 
+# Shared with study-tools. Edit it in dpd-pali-courses; study-tools gets the new version at its next commit.
+
 import re
 
 ATTRIBUTION_MARKER = "{: .align-right }"

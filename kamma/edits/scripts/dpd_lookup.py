@@ -4,6 +4,7 @@ import argparse
 import os
 import re
 import sqlite3
+import sys
 from pathlib import Path
 
 from sbs_sync import example_matches
@@ -25,6 +26,8 @@ ap.add_argument(
 )
 args = ap.parse_args()
 
+if not Path(DB).exists():
+    sys.exit(f"DPD database not found: {DB} (set $DPD_DB)")
 con = sqlite3.connect(f"file:{DB}?mode=ro", uri=True)
 if args.root:
     for w in args.words:
