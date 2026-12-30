@@ -6,13 +6,13 @@
 
 **ta + [d] + hita**
 
-**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
+Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^^predicate^^ of the sentences
 
 1. [SNP48](https://s.dhamma.gift/kn/snp/index.html#snp4.10)
-   patilīno akuhako,
-   **apihālu** **amaccharī**,
-   appagabbho **ajeguccho**,
-   **pesuṇeyye** ca no yuto.
+   **patilīno akuhako**,
+   **apihālu amaccharī**,
+   **appagabbho ajeguccho**,
+   pesuṇeyye ca no **yuto**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -30,12 +30,12 @@
 **Withdrawn, not deceitful, not envious, not selfish, courteous, honourable, and he is not engaged in slander.**
 
 2. [AN5.37](https://s.dhamma.gift/an/an5/index.html#an5.37)
-   sukhassa dātā **medhāvī**,
-   sukhaṃ so adhigacchati.
-   āyuṃ datvā balaṃ vaṇṇaṃ,
-   sukhañ'ca **paṭibhānakaṃ**,
-   dīgh'āyu **yasavā** hoti,
-   **yattha** yatth'ūpapajjatī'ti.
+   sukhassa **dātā medhāvī**,
+   *sukhaṃ* **so** ^^adhigacchati^^.
+   *āyuṃ* ^^datvā^^ *balaṃ vaṇṇaṃ*,
+   *sukhañ*'ca *paṭibhānakaṃ*,
+   dīgh'āyu yasavā ^^hoti^^,
+   yattha yatth'^^ūpapajjatī^^'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -67,7 +67,7 @@
 **"The intelligent man, [who is a] bestower of happiness, obtains happiness; having given long life, strength, beauty, happiness and understanding, he has long life and is renowned wherever he is reborn."**
 
 3. [AN3.36](https://s.dhamma.gift/an/an3/index.html#an3.36)
-   (addasa) **āsītikaṃ** vā **nāvutikaṃ** vā **vassasatikaṃ** vā jātiyā jiṇṇaṃ gopānasivaṅkaṃ bhoggaṃ daṇḍaparāyaṇaṃ pavedhamānaṃ gacchantaṃ
+   (^^addasa^^) *āsītikaṃ* vā *nāvutikaṃ* vā *vassasatikaṃ* vā jātiyā *jiṇṇaṃ gopānasivaṅkaṃ bhoggaṃ daṇḍaparāyaṇaṃ pavedhamānaṃ gacchantaṃ*
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -92,7 +92,7 @@
 **[Didn't you ever see among human beings a man or woman] eighty or ninety or one hundred years old (lit. from birth), worn out, crooked as a rafter, bent, walking along trembling, supported by a staff…?**
 
 4. [SN56.11](https://s.dhamma.gift/sn/sn56/index.html#sn56.11)
-   yo c'āyaṃ atta**kilamath**'ānuyogo dukkho anariyo anatthasañhito.
+   **yo** c'**āyaṃ attakilamath'ānuyogo dukkho anariyo anatthasañhito**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -114,7 +114,7 @@
 **…and this practice of self-mortification, which is painful, ignoble, [and] unbeneficial.**
 
 5. [VIN PAT PC 54](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
-   **anādariye**, pācittiyaṃ.
+   anādariye, **pācittiyaṃ**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -124,7 +124,7 @@
 **In disrespect, [there is an] offence requiring confession.**
 
 6. [VIN PAT NP 5](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm6)
-   yo pana bhikkhu **aññātikāya** **bhikkhuniyā** **hatthato** cīvaraṃ paṭiggaṇheyya, **aññatra** pārivattakā, nissaggiyaṃ pācittiyaṃ.
+   **yo** pana **bhikkhu** aññātikāya bhikkhuniyā hatthato *cīvaraṃ* ^^paṭiggaṇheyya^^, aññatra pārivattakā, **nissaggiyaṃ pācittiyaṃ**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -144,7 +144,7 @@
 **If any monk should accept a robe from the hand of a nun, not related by blood, except in an exchange, [it is] an offence requiring confession with forfeiture.**
 
 7. [SN12.63](https://s.dhamma.gift/sn/sn12/index.html#sn12.63)
-   te puttamaṃsāni c'eva khādeyyuṃ, ure ca paṭipiseyyuṃ, **kahaṃ**, eka**puttaka**, kahaṃ, ekaputtakā'ti
+   **te** *puttamaṃsāni* c'eva ^^khādeyyuṃ^^, ure ca ^^paṭipiseyyuṃ^^, kahaṃ, ekaputtaka, kahaṃ, ekaputtakā'ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -162,7 +162,7 @@
 | **kahaṃ** | ind | adv | where | ka + haṃ |
 | ekaputtaka | noun | masc.voc.sg | only young son | digu |
 | eka- | adj | masc. | only | |
-| -puttaka | noun | masc.voc.sg | young son | putta + ka |
+| **-puttaka** | noun | masc.voc.sg | young son | putta + ka |
 | kahaṃ | ind | adv | where | |
 | ekaputtakā'ti | sandhi | | "...only young son" | |
 | eka- | adj | masc. | only; one | |
@@ -172,10 +172,10 @@
 **And just as they would eat (or, were eating) the flesh of [their] son, they would beat their breasts, [saying] "Where [are you] [our] only young son, where [are you] [our] only young son?"**
 
 8. [DHP5](https://s.dhamma.gift/kn/dhp/index.html#dhp1)
-   na hi verena verāni,
-   sammant'īdha **kudācanaṃ**,
-   averena ca sammanti,
-   esa dhammo **sanantano**.
+   na hi verena **verāni**,
+   ^^sammant^^'īdha kudācanaṃ,
+   averena ca ^^sammanti^^,
+   **esa dhammo** sanantano.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -197,10 +197,10 @@
 **Indeed, in this world, hatred is never appeased by hatred; it is appeased by non-hatred. This is an eternal truth.**
 
 9. [AN7.6](https://s.dhamma.gift/an/an7/index.html#an7.6)
-   saddhādhanaṃ sīladhanaṃ,
-   hirī ottappiyaṃ dhanaṃ,
-   sutadhanañ'ca cāgo ca,
-   paññā ve **sattamaṃ** dhanaṃ.
+   **saddhādhanaṃ sīladhanaṃ**,
+   **hirī ottappiyaṃ dhanaṃ**,
+   **sutadhanañ**'ca **cāgo** ca,
+   **paññā** ve **sattamaṃ dhanaṃ**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -228,7 +228,7 @@
 **Wealth of faith, wealth of ethical conduct, [the wealth of] conscience [and] shame in wrongdoing, wealth of learning [and] generosity, and wisdom, indeed, the seventh [kind of] wealth.**
 
 10. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
-    ahaṃ kho pubbe ābādhiko ahosiṃ dukkhito bāḷhagilāno, bhattañ'ca me nacchādesi, na ca me āsi kāye balamattā
+    **ahaṃ** kho pubbe ābādhiko ^^ahosiṃ^^ dukkhito bāḷhagilāno, **bhattañ**'ca *me* ^^nacchādesi^^, na ca me ^^āsi^^ kāye **balamattā**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -260,7 +260,7 @@
 **Previously I was truly sick, suffering, extremely ill. Food did not please me and there was no strength in my body.**
 
 11. [SN25.1](https://s.dhamma.gift/sn/sn25/index.html#sn25.1)
-    yo, bhikkhave, ime dhamme evaṃ saddahati adhimuccati, ayaṃ vuccati saddhānusārī, okkanto sammattaniyāmaṃ, sappurisabhūmiṃ okkanto, vītivatto puthujjanabhūmiṃ.
+    **yo**, bhikkhave, *ime dhamme* evaṃ ^^saddahati adhimuccati^^, **ayaṃ** ^^vuccati^^ **saddhānusārī**, okkanto sammattaniyāmaṃ, sappurisabhūmiṃ okkanto, vītivatto puthujjanabhūmiṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -298,12 +298,12 @@
 **Whoever has such faith in these teachings and is settled on them, this person is called a faith follower who has entered an unalterable fixed course, entered the level of the superior man, transcended the level of the common man.**
 
 12. [DHP227](https://s.dhamma.gift/kn/dhp/index.html#dhp221)
-    porāṇam'etaṃ atula,
-    n'etaṃ ajjatanām'iva,
-    nindanti tuṇhim'āsīnaṃ,
-    nindanti bahubhāṇinaṃ,
-    mitabhāṇim'pi nindanti,
-    n'atthi loke anindito.
+    **porāṇam'etaṃ** atula,
+    n'**etaṃ ajjatanām**'iva,
+    ^^nindanti^^ *tuṇhim'āsīnaṃ*,
+    ^^nindanti^^ *bahubhāṇinaṃ*,
+    *mitabhāṇim*'pi ^^nindanti^^,
+    n'^^atthi^^ loke **anindito**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -344,7 +344,7 @@
 **This is an ancient thing, Atula, not only related to the present. They blame one sitting silently, they blame one talking a lot, they blame one measured in speech. There is not [anyone] in the world not blamed.**
 
 13. [AN4.100](https://s.dhamma.gift/an/an4/index.html#an4.100)
-    imesaṃ kho, potaliya, catunnaṃ puggalānaṃ katamo te puggalo khamati abhikkantataro ca paṇītataro cā'ti?
+    imesaṃ kho, potaliya, catunnaṃ puggalānaṃ katamo *te* **puggalo** ^^khamati^^ abhikkantataro ca paṇītataro cā'ti?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -373,7 +373,7 @@
 **Among these four types of persons, Potaliya, which person seems good to you, more excellent and more sublime?**
 
 14. [SN47.10](https://s.dhamma.gift/sn/sn47/index.html#sn47.10)
-    avitakko'mhi avicāro ajjhattaṃ satimā sukham'asmī'ti pajānāti
+    **avitakko**'^^mhi^^ **avicāro** ajjhattaṃ satimā sukham'^^asmī^^'ti ^^pajānāti^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -394,10 +394,10 @@
 **He knows, "I am free from discursive thought, internally mindful and comfortable."**
 
 15. [SNP7](https://s.dhamma.gift/kn/snp/index.html#snp1.7)
-    kodhano upanāhī ca,
-    pāpamakkhī ca yo naro,
-    vipannadiṭṭhi māyāvī,
-    taṃ jaññā vasalo iti.
+    **kodhano upanāhī** ca,
+    **pāpamakkhī** ca **yo naro**,
+    **vipannadiṭṭhi māyāvī**,
+    *taṃ* ^^jaññā^^ **vasalo** iti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -426,7 +426,7 @@
 **Whoever is angry, resentful, slanders badly of others, who has a distorted view, who is deceitful – one should know him as "an outcast".**
 
 16. [SN22.1](https://s.dhamma.gift/sn/sn22/index.html#sn22.1)
-    yo hi, gahapati, imaṃ kāyaṃ pariharanto muhuttam'pi ārogyaṃ paṭijāneyya, kim'aññatra bālyā?
+    **yo** hi, gahapati, imaṃ kāyaṃ pariharanto muhuttam'pi *ārogyaṃ* ^^paṭijāneyya^^, kim'aññatra bālyā?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -459,7 +459,7 @@
 **O householder, whoever, taking care of this body, would claim health, even for a moment, what is that other than foolishness?**
 
 17. [AN8.13](https://s.dhamma.gift/an/an8/index.html#an8.13)
-    yāni kho pan'assa honti sāṭheyyāni kūṭeyyāni jimheyyāni vaṅkeyyāni, tāni yathābhūtaṃ āvikattā hoti satthari vā viññūsu vā sabrahmacārīsu.
+    **yāni** kho pan'assa ^^honti^^ **sāṭheyyāni kūṭeyyāni jimheyyāni vaṅkeyyāni**, *tāni* yathābhūtaṃ **āvikattā** ^^hoti^^ satthari vā viññūsu vā sabrahmacārīsu.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -496,7 +496,7 @@
 ## Class 26 Extra Examples
 
 1. [SN47.8](https://s.dhamma.gift/sn/sn47/index.html#sn47.8)
-   **ambil**'aggehi'pi, **tittak**'aggehi'pi, **kaṭuk**'aggehi'pi, **madhur**'aggehi'pi, **khārikehi**'pi, akhārikehi'pi, **loṇikehi**'pi, aloṇikehi'pi.
+   ambil'aggehi'pi, tittak'aggehi'pi, kaṭuk'aggehi'pi, madhur'aggehi'pi, khārikehi'pi, akhārikehi'pi, loṇikehi'pi, aloṇikehi'pi.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -536,7 +536,7 @@
 **[Bhikkhus, suppose a foolish, incompetent, unskilful cook were to present a king or royal minister with various kinds of curries:] [ones] predominantly sour, predominantly bitter, predominantly pungent, predominantly sweet, alkaline, not alkaline, salty, not salty.**
 
 2. [SN20.3](https://s.dhamma.gift/sn/sn20/index.html#sn20.3)
-   seyyathā'pi, bhikkhave, yāni kānici kulāni bahutthikāni appapurisāni tāni suppadhaṃsiyāni honti corehi kumbhatthenakehi.
+   seyyathā'pi, bhikkhave, **yāni kānici kulāni bahutthikāni appapurisāni tāni suppadhaṃsiyāni** ^^honti^^ corehi kumbhatthenakehi.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -566,12 +566,12 @@
 **Just like, monks, whichever families with many women and few men are easily overcome by robbers and burglars ...**
 
 3. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1)
-   kiñ'c'āpi so kamma karoti pāpakaṃ,
+   kiñ'c'āpi **so** *kamma* ^^karoti^^ pāpakaṃ,
    kāyena vācā uda cetasā vā,
-   abhabba so tassa paṭicchadāya,
-   abhabbatā diṭṭhapadassa vuttā,
-   idam'pi saṅghe ratanaṃ paṇītaṃ,
-   etena saccena suvatthi hotu.
+   abhabba **so** tassa paṭicchadāya,
+   **abhabbatā** diṭṭhapadassa vuttā,
+   **idam**'pi saṅghe **ratanaṃ paṇītaṃ**,
+   etena saccena **suvatthi** ^^hotu^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

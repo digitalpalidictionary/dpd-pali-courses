@@ -17,7 +17,7 @@ from docx.shared import Twips
 from docx.table import Table
 import argparse
 from tools import license_notice
-from tools.clean_markup import stack_table_cells
+from tools.clean_markup import mark_underlines, stack_table_cells
 from tools.printer import printer as pr
 
 # Ensure pandoc is available
@@ -187,6 +187,7 @@ def aggregate_markdown(
     for i, (file_path, content) in enumerate(files_data):
         c = clean_markdown_content(content)
         c = stack_table_cells(c, OPENXML_BR)
+        c = mark_underlines(c, "[", "]{.underline}")
         c = escape_part_hyphens(c)
         c = fix_internal_links(c)
         c = preprocess_inline_images(c)

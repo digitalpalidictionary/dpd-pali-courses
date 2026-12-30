@@ -203,9 +203,8 @@ def is_part_cell(cell: str, course: str) -> bool:
 
 def sentence_of(item_line: str) -> str:
     text = ITEM_RE.sub("", item_line, count=1)
-    text = (
-        LINK_RE.sub("", text).replace("<br>", " ").replace(" / ", " ").replace("**", "")
-    )
+    text = LINK_RE.sub("", text).replace("<br>", " ").replace(" / ", " ")
+    text = text.replace("^^", "").replace("*", "")
     return re.sub(r"\s+", " ", text).strip()
 
 

@@ -1,6 +1,14 @@
 """Pure Markdown transforms shared by the web hook, PDF and DOCX pipelines."""
 
+import re
+
 ATTRIBUTION_MARKER = "{: .align-right }"
+UNDERLINE_RE = re.compile(r"\^\^(.+?)\^\^")
+
+
+def mark_underlines(md: str, opening: str, closing: str) -> str:
+    """Replace each same-line `^^text^^` pair with the format's underline markup."""
+    return UNDERLINE_RE.sub(lambda m: f"{opening}{m.group(1)}{closing}", md)
 
 
 def stack_table_cells(md: str, br: str) -> str:

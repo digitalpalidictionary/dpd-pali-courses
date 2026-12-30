@@ -1,7 +1,7 @@
 # Draft — A build-time underline convention for the syntax task in `ipc_key/`
 
 - **Origin:** owner request, 2026-12-01: the keys cannot underline, although the original course asks the student to underline the subject, object(s) and predicate. Add a reserved plain-text marker, like the spaced ` / ` rule for `<br>`, and apply it in `ipc_key/` wherever the sentence "**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**" appears.
-- **Status:** draft. Nothing implemented. No `docs/` file, hook, CSS or generator has been changed.
+- **Status:** done 2026-12-30 by thread `20261222_key_syntax_underline`; its `spec.md` replaces this draft where they differ.
 - **Scope:** the seven key files that carry the instruction (`docs/ipc_key/23_class.md` … `29_class.md`) and the build layer that has to render the marker in web, PDF and DOCX. The exercise files and lesson pages that carry the same instruction keep their current wording; changing them back to "underline" is a separate decision (see below).
 
 ## Requirement

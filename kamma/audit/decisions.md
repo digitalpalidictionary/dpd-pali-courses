@@ -86,6 +86,9 @@ Last maintenance: 2026-12-27
 | 2026-12-28 | Pātimokkha TSV, part rows and Anki | changed: the TSV gets the hyphens; `pat_for_anki.py` (dpd-db) turns them back into `- word`, so the Anki notes and their review history stay the same; this change comes before the conversion. `- paripucchāmi`, `- paṭidesemi` become `paripucchāmi-`, `paṭidesemi-` | the `pali` cell is the key of the Anki note; the two words are the first part of a sandhi with `iti`, which has no row; owner, thread 20261228_shared_audit_skill (study-tools); index question 7 |
 | 2026-12-28 | pali-class pages, header of the word tables, Pāli / Pāḷi | changed: `Pāḷi`; not `Pāli`. By script with the other notation, no audit rows for single places | "Pāḷi everywhere" (2026-11-13, above) also holds for the table headers; owner, thread 20261228_shared_audit_skill (study-tools); index question 8 |
 | 2026-12-29 | ipc_key classes 16, 22, 23, compound type of `viharitukāmo`, `sotukāmo`, `kattukāmo` | changed: `tuṃpaccaya tappurisa > bahubbīhi`; not `tuṃpaccaya tappurisa` | DPD; audit row 16-17 |
+| 2026-12-30 | ipc_key classes 23 to 29, syntax marking of the sentences | changed: the marking follows the colours of the source `sources/IPC_Key_to_Exercises.docx`, except where a row of 2026-12-30 (syntax marking) in this table or in classes 23 to 29 says otherwise; absolutives and participles of necessity are predicate; the line-by-line copies in class 29 stay unmarked | the source key showed the answer with colours, lost in the move to Markdown; the source does not colour the copies; owner, thread 20261222_key_syntax_underline |
+| 2026-12-30 | ipc_key classes 23 to 29, syntax marking, what counts as object | changed: accusatives, datives with their verb (`gilānassa dānaṃ deti`, `na tassa hoti`) and cases the verb governs (`ramāma vane`, `ottappati kāyaduccaritena`); not possessive genitives, not the genitive absolute, not place or time | the lesson page of class 24, `3_caus.md`, teaches indirect objects; owner, thread 20261222_key_syntax_underline |
+| 2026-12-30 | ipc_key classes 23 to 29, syntax marking, particles | changed: particles (`ca`, `vā`, `na`, `pana`, `nu`, `ve`, `mā`, `nāma`, `eva`, `'pi`, `'ti`) are never marked, also where the source colours them inside a phrase; `n'atthi` marks only `atthi`. A negative written as one word (`nappaṭikkosiṃsu`, `nacchādesi`) is marked whole. Owner: "do not keep particles" | not recorded; owner, thread 20261222_key_syntax_underline |
 
 ## Class 1
 
@@ -511,6 +514,10 @@ Last maintenance: 2026-12-27
 | 2026-12-03 | ipc class 23, `22_dur_su_nir.md`, `nibbana` under `√van` | changed: marked `nibbana (adj)` "without craving", with a footnote, so that it is not read as `nibbāna` | DPD `nibbana` adj; ipc-audit, commit fd66a023 |
 | 2026-12-03 | ipc class 23, `21_nipata.md`, `sat-` | changed: stays on the page under the subheading "Participle Used as a Prefix"; not moved to class 19 or 20 | not recorded; ipc-audit, commit fd66a023 |
 | 2026-12-03 | ipc class 23, `4_adhi.md` `ajjhattaṃ` and `15_pati.md` `patirūpaka` | refused: moving them below the tables as extra examples; kept: in the tables | not recorded; ipc-audit, commit 40f75299 |
+| 2026-12-30 | ipc_key class 23, marking of the vocatives `āyasmā` (item 2) and `idh'āvuso` (item 10) | changed: not marked; not subject as in the source | vocative; owner, thread 20261222_key_syntax_underline |
+| 2026-12-30 | ipc_key class 23, marking of `kulesu` (item 6) | changed: not marked; not subject as in the source | locative of place; owner, thread 20261222_key_syntax_underline |
+| 2026-12-30 | ipc_key class 23, marking of the second `jhāyī bhikkhū` (item 10) | changed: object; not subject as in the source | `masc.acc.pl`, object of `apasādenti`; owner, thread 20261222_key_syntax_underline |
+| 2026-12-30 | ipc_key class 23, marking of words the source leaves without colour | changed: subject `yamakasālā` (item 12), `pāpakā akusalā` (item 13 and Extra 10), `idaṃ me kāyakammaṃ` without `me` (item 15); object `anekavihitaṃ` (item 14), `idaṃ kāyena kammaṃ` without `kāyena` (item 15); predicate `paccanubhaveyyaṃ` and the second `hutvā` (item 14); not unmarked | gaps in the source, by the grammar rows; owner, thread 20261222_key_syntax_underline |
 
 ## Class 24
 
@@ -523,6 +530,8 @@ Last maintenance: 2026-12-27
 | 2026-11-25 | ipc_key class 24, `me pariciṇṇo`, translation | changed: "the teacher will have been served by me"; not "my teacher will (have) be(en) served" | not recorded; ipc-key-audit, commit b4df24ea |
 | 2026-12-03 | ipc class 24, `dhāriyati` and `√dis` `dassiya` (`sandassiyamāna`) | changed: in `5_caus_pass.md`; not in the passive pages | not recorded; ipc-audit, commit fd66a023 |
 | 2026-12-03 | ipc class 24, `6_app.md`, declension of app. | changed: one sentence and a link to the `-ī` adjective table in `bpc/class_11/3_adj.md`; no own table | not recorded; ipc-audit, commit fd66a023 |
+| 2026-12-30 | ipc_key class 24, marking of `vacanīyaṃ` (Extra 5, twice) | changed: predicate; not subject as in the source | the source marks other participles of necessity as predicate (`karaṇīyā`, `paccavekkhitabbaṃ`); owner, thread 20261222_key_syntax_underline |
+| 2026-12-30 | ipc_key class 24, marking of `paṭisaṅkhā` (item 15) | changed: predicate; not unmarked as in the source | other absolutives are predicate; owner, thread 20261222_key_syntax_underline |
 
 ## Class 25
 
@@ -534,6 +543,7 @@ Last maintenance: 2026-12-27
 | 2026-11-25 | ipc_key class 25, `tassa` in `tassa me kāḷī nāma bhaginī` (Dūsī Māra passage) | changed: "of that [me]"; not "to him; to that one" | not recorded; ipc-key-audit, commit b4df24ea |
 | 2026-12-03 | ipc class 25, `2_nouns.md`, agent-noun table | changed: the row `māra` "death" removed; do not add it back as an agent noun | "let's find some other example which is better fit agent-noun"; ipc-audit, commit fd66a023 |
 | 2026-12-26 | ipc class 25, `5_taddh_2.md`, `*ika` table | kept: the row `vinaya + *ika > venayika` "vinaya student" stays removed (fd66a023). Owner: "is just not fit there anymore" | owner, in the Phase 4 run |
+| 2026-12-30 | ipc_key class 25, marking of `aho vata re amhākaṃ paṇḍitaka` (Extra 5) | kept: not marked, as in the source | exclamation with vocatives, no subject or predicate; owner, thread 20261222_key_syntax_underline |
 
 ## Class 26
 
@@ -547,6 +557,9 @@ Last maintenance: 2026-12-27
 | 2026-12-03 | ipc class 26, `3_state.md`, `brahmañña` | changed: "brahmin state, holy life"; not "brahman state, celibacy" | DPD; ipc-audit, commit fd66a023 |
 | 2026-12-03 | ipc class 26, `3_state.md`, `*a (state of)` table | changed: `tāpasa` (austere state, ascetic) and `sorata` (mild state, politeness) removed; `āneñja` stands as an example | ipc-audit, commit fd66a023 |
 | 2026-12-27 | ipc_key class 26, MN39 sentence, `nacchādesi` | kept: one `verb` row; not `sandhi` with sub-rows. Confirms the decision of 2026-12-25 | DPD lists it as one word; word with `na` (`kamma/edits/common.md`); ipc-key-audit, commit 7ab03b9a; owner, thread 20261227_skill_maintenance |
+| 2026-12-30 | ipc_key class 26, marking of `bhattañ'ca` (item 10) | changed: `bhattañ` subject; not object as in the source | `nt.nom.sg`, subject of `nacchādesi`; owner, thread 20261222_key_syntax_underline |
+| 2026-12-30 | ipc_key class 26, marking of the second `me` (item 10) | changed: not marked; not object as in the source | `1st.gen.sg`, belongs to `kāye`; owner, thread 20261222_key_syntax_underline |
+| 2026-12-30 | ipc_key class 26, marking of `ambil'aggehi'pi` and the rest of Extra 1 | kept: not marked, as in the source | only instrumentals; the main clause is not quoted; owner, thread 20261222_key_syntax_underline |
 
 ## Class 27
 
@@ -562,6 +575,9 @@ Last maintenance: 2026-12-27
 | 2026-12-03 | ipc_key class 27, `sat-` in the `sappurisa` sentence | kept: `ind`; not `adj` | DPD: `sat` is ind (in comps, abbrev of `santa`); row removed, text unchanged; ipc-key-audit, commit fd66a023; agrees with the general row in Many classes |
 | 2026-12-03 | ipc class 27, `2_kicca.md`, `gahetabba` | changed: `gahe` has a footnote as an irregular base of `√gah`; not left unmarked | ipc-audit, commit fd66a023 |
 | 2026-12-03 | ipc class 27, `3_kita.md`, `dadamāna` and `jānamāna` | changed: bases `dada`, `jāna` with a footnote on the irregular base; not `dadā`, `jānā` with a bolded vowel | ipc-audit, commit fd66a023 |
+| 2026-12-30 | ipc_key class 27, marking of `vadāmi` (item 1) | changed: predicate; not subject as in the source | finite verb; owner, thread 20261222_key_syntax_underline |
+| 2026-12-30 | ipc_key class 27, marking of `yathāpaṭipannānaṃ vo` (item 5) | changed: not marked; not object as in the source | `vo` is `2nd.gen.pl` (2026-11-25, above); owner, thread 20261222_key_syntax_underline |
+| 2026-12-30 | ipc_key class 27, marking of `abbheyya` (item 11) | changed: predicate; not object as in the source | finite verb; owner, thread 20261222_key_syntax_underline |
 
 ## Class 28
 
@@ -573,6 +589,12 @@ Last maintenance: 2026-12-27
 | 2026-11-25 | ipc_key class 28, `pāragavesino` | changed: `masc.dat.sg`; not `masc.nom.pl` | not recorded; ipc-key-audit, commit b4df24ea |
 | 2026-12-02 | ipc class 28, `1_kita_1.md`, causative examples (`dassetar`, `ghātetar`, `nhāpaka`, `dūsī`) | changed: the causative base added in a footnote; the root stays in column 1; not the base in column 1 (`dasse \| + tar`) | not recorded; ipc-audit, commit 495ca771 |
 | 2026-12-03 | ipc class 28, `2_kita_less.md`, suffix `as` | changed: "masculine & neuter nouns of the mano group"; not "masculine nouns" only | owner's decision on a review point; `kamma/edits/history/20261203_04` |
+| 2026-12-30 | ipc_key class 28, marking of `dubbhikkhe` (item 5) | changed: not marked; not object as in the source | locative of time, not a receiver; owner, thread 20261222_key_syntax_underline |
+| 2026-12-30 | ipc_key class 28, marking of `tassa mayhaṃ` (item 6) | changed: not marked; not object as in the source | genitive of the owner; owner, thread 20261222_key_syntax_underline |
+| 2026-12-30 | ipc_key class 28, marking of `dānaṃ` (item 6) | changed: subject; not object as in the source | subject of the passive `dīyittha`; owner, thread 20261222_key_syntax_underline |
+| 2026-12-30 | ipc_key class 28, marking of `eso hi, bhikkhu, brahmā` (item 7) | changed: all nominatives subject; not unmarked as in the source | as the source does in other sentences without a verb; owner, thread 20261222_key_syntax_underline |
+| 2026-12-30 | ipc_key class 28, marking of `dakkhiṇā` (item 8) | changed: subject; not unmarked as in the source | `fem.nom.sg`; owner, thread 20261222_key_syntax_underline |
+| 2026-12-30 | ipc_key class 28, marking of `te evaṃ viharato` (item 13) | changed: not marked; not object as in the source | genitive absolute; the other absolutes have no colour; owner, thread 20261222_key_syntax_underline |
 
 ## Class 29
 
@@ -582,3 +604,4 @@ Last maintenance: 2026-12-27
 | 2026-11-25 | ipc_key class 29, `niccheyya` | changed: `nī + √ci + *ya`; not `nis + √ci` | DPD; ipc-key-audit, commit b4df24ea |
 | 2026-11-25 | ipc_key class 29, `maññatī` | changed: the verse form `maññatī` in the row, marked m.c. for `maññati`; not `maññati` | not recorded; ipc-key-audit, commit b4df24ea |
 | 2026-12-25 | ipc_key class 29, `vedaṃ` | kept: `nt.acc.sg`; not `masc.acc.sg` | DPD `veda 3` is nt, "knowledge; understanding"; row removed, text unchanged; ipc-key-audit, commit 7ab03b9a |
+| 2026-12-30 | ipc_key class 29, marking of `suddhim'āha` (stanza 5) | changed: `suddhim` object; not subject as in the source | accusative; the source has it as object in stanza 6; owner, thread 20261222_key_syntax_underline |

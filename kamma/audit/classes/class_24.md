@@ -6,7 +6,7 @@ Approve by number, e.g. "apply 24-01 to 24-10, not 24-04". Below confidence 8: c
 
 Rows that end with `(audit of 2026-11-13: …)` come from the earlier key audit. `Suggested` is unchanged, with your decisions in it; line numbers inside `Problem` are those of that day.
 
-Next free number: 24-55
+Next free number: 24-56
 
 ## Lesson pages
 
@@ -30,7 +30,7 @@ Next free number: 24-55
 | 24-07 B | ipc_key/24_class.md:113 | `\| anaññātaññassāmī't'indriyaṃ \| sandhi \| \| the faculty that senses "I will know the unknown" \| kammadhāraya \|` | Sandhi row carrying grammar and a compound type (old B106) (audit of 2026-11-13: B10) | tag as noun | 7 |
 | 24-08 B | ipc_key/24_class.md:115 | `\| anaññāta-- \| pp \| nt. \| the unknown \| \|` | In a sandhi every part keeps its declined form with the full tag | `\| anaññātaṃ-- \| pp \| nt.acc.sg \| the unknown \| \|` | 8 |
 | 24-09 B | ipc_key/24_class.md:120 | `\| aññā- \| noun \| fem. \| spiritual insight; enlightenment; final knowledge \| \|` | First part of a chaṭṭhī tappurisa not in the genitive | `\| aññāya- \| noun \| fem.gen.sg \| of spiritual insight; of enlightenment; of final knowledge \| \|` | 8 |
-| 24-10 B | ipc_key/24_class.md:123 | `\| aññātāvī- \| adj (app) \| \| who is enlightened; who has understood \| \|` | First part of a chaṭṭhī tappurisa without grammar and not in the genitive (DPD `aññātāvino + indriya`) | `\| aññātāvino- \| adj (app) \| masc.gen.sg \| of one who is enlightened; of one who has understood \| \|` | 9 |
+| 24-10 B | ipc_key/24_class.md:123 | `\| **aññātāvī-** \| adj (app) \| \| who is enlightened; who has understood \| \|` | First part of a chaṭṭhī tappurisa without grammar and not in the genitive (DPD `aññātāvino + indriya`) | `\| aññātāvino- \| adj (app) \| masc.gen.sg \| of one who is enlightened; of one who has understood \| \|` | 9 |
 | 24-50 F | ipc_key/24_class.md:166 | `\| pana \| ind \| \| moreover \| \|` | `pana` without the label `conj` | `\| pana \| ind \| conj \| moreover \| \|` | 9 |
 | 24-11 B | ipc_key/24_class.md:171,173 | `\| khādanīyaṃ \| ptp \| nt.acc.sg \|` / `\| bhojanīyaṃ \| noun \| nt.acc.sg \| cooked food (lit. to be savoured) \|` | Parallel words, `ptp` and `noun` (old B108) (audit of 2026-11-13: B11) | One tag noun | 8 |
 | 24-12 A | ipc_key/24_class.md:195 | `\| addasā- \| verb \| imperf.2nd.sg \| you saw \| √dis + a > disa > dasa (irreg) \|` | DPD knows `addasā` only as imperf 3rd sg (flagged IMPOSSIBLE); the address `samaṇa` makes the sense second person (old A68) (audit of 2026-11-13: A2) | change to `addasa` aor 2 sg - this is only one which fit the context | 6 |
@@ -50,6 +50,7 @@ Next free number: 24-55
 | 24-23 B | ipc_key/24_class.md:504 | `\| paṭihaṅkhāmi \| verb \| fut.1st.sg \| I will destroy \| \|` | A prefixed verb without construction in an exercise about constructions | `pati + √han > haṅkha + mi (irreg)` | 8 |
 | 24-24 C | ipc_key/24_class.md:518 | `no \| pron \| 1st.dat.pl \| for us` | Plural "for us" / "we will have" (455) inside a first person singular reflection ("I will destroy … I will not cause"); the usual text of the formula has `me`. Key and exercise read `no` (old C64) (audit of 2026-11-13: C4) | verify the reading. CST: MN107 reads yātrā ca me bhavissati (me, not no) | 6 |
 | 24-25 B | ipc_key/24_class.md:522, 523 | `\| phāsuvihāro \| noun \| masc.nom.sg \| comfortable existence; easy living; living in comfort \| \|` / `\| phāsu- \| adj \| masc.nom.sg \| comfortable \| \|` | Parts are given but no type (DPD: kammadhāraya); then the adj first part has no grammar | `kammadhāraya`; `\| phāsu- \| adj \| \| comfortable \| \|` | 9 |
+| 24-55 A | ipc_key/24_class.md:549, ipc_ex/24_class.md:397 | `\| tatonidānaṃ \| sandhi \| \| because of that; for that reason (lit. from that reason) \| \|` | The sentence has `so tatonidānaṃ`, but the table has no row for `so`, in the key and in the exercise | Add above it, key: `\| so \| pron \| masc.nom.sg \| he \| \|`; exercise: `\| so \| \| \| \| \|` | 9 |
 | 24-47 F | ipc_key/24_class.md:553 | `\| anaya- [ca] \| noun \| masc. \| trouble; tragedy; misfortune; calamity \| \|` | Dvanda: first member's gloss without `[and]` | `\| anaya- [ca] \| noun \| masc. \| trouble; tragedy; misfortune; calamity [and] \| \|` | 9 |
 | 24-26 B | ipc_key/24_class.md:580, 581, 582 | `\| cattāro- \| card \| \| four \| \|` / `\| -mahāpathā \| noun \| masc. \| main roads \| kammadhāraya \|` / `\| mahanta-- \| adj \| \| great; grand \| \|` | Grammar missing on `-mahāpathā` of the digu (a card or adj first part of a compound has no gender) | `-mahāpathā`: `masc.nom.pl` | 8 |
 | 24-27 F | ipc_key/24_class.md:602 | `\| y- \| consonant \| \| insertion of consonant between two vowels \| \|` | Footnote 66 `[y] + eva` already explains it (owner decision: inserted letters in a footnote) | Drop the row; the footnote stays | 7 |

@@ -188,6 +188,11 @@ def test_parse_doc_two_line_header() -> None:
     assert new.sentence == old.sentence == "so gacchati"
 
 
+def test_sentence_of_ignores_syntax_marking() -> None:
+    marked = "1\\. **jhāyino**'^^mhā^^ *dhammaṃ* ^^**hoti**^^"
+    assert vk.sentence_of(marked) == vk.sentence_of("1\\. jhāyino'mhā dhammaṃ hoti")
+
+
 def test_parse_doc_multi_line_sentence_continuation() -> None:
     """Every indented line before the next blank line stays part of the sentence."""
     two_line = KEY.replace(

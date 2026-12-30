@@ -8,13 +8,13 @@
 
 **kita + ka**
 
-**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
+Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^^predicate^^ of the sentences
 
 1. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1)
-   yath'indakhīlo pathaviṃ **sito** siyā,
-   catubbhi vātehi **asampakampiyo**.
-   tath'ūpamaṃ sappurisaṃ vadāmi,
-   yo ariyasaccāni avecca passati.
+   yath'**indakhīlo** pathaviṃ sito ^^siyā^^,
+   catubbhi vātehi asampakampiyo.
+   *tath'ūpamaṃ sappurisaṃ* ^^vadāmi^^,
+   **yo** *ariyasaccāni* avecca ^^passati^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@
 **Like Inda's column [that] would be planted [firmly] in the earth, unshakeable by the four winds, similar to that, I say [is] a virtuous man who perfectly understands the noble truths.**
 
 2. [VIN PAT NID](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm1)
-   yassa siyā āpatti, so āvikareyya, **asantiyā** āpattiyā tuṇhī **bhavitabbaṃ**, tuṇhībhāvena kho pan'āyasmante **parisuddhā**'ti vedissāmi.
+   *yassa* ^^siyā^^ **āpatti**, **so** ^^āvikareyya^^, asantiyā āpattiyā tuṇhī ^^bhavitabbaṃ^^, tuṇhībhāvena kho pan'*āyasmante* parisuddhā'ti ^^vedissāmi^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -74,7 +74,7 @@
 **For whoever there may be an offence, he should disclose [it]. When there is not an offence (lit. when an offence is not existing), one should be silent. By being silent, then, indeed, I shall know "the Venerables [are] pure."**
 
 3. [MN31](https://s.dhamma.gift/mn/mn31/index.html)
-   idha, bhante, amhākaṃ yo paṭhamaṃ gāmato piṇḍāya paṭikkamati so āsanāni paññapeti, **pānīyaṃ** **paribhojanīyaṃ** upaṭṭhāpeti, avakkārapātiṃ upaṭṭhāpeti
+   idha, bhante, amhākaṃ **yo** paṭhamaṃ gāmato piṇḍāya ^^paṭikkamati^^ **so** *āsanāni* ^^paññapeti^^, *pānīyaṃ paribhojanīyaṃ* ^^upaṭṭhāpeti^^, *avakkārapātiṃ* ^^upaṭṭhāpeti^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -100,7 +100,7 @@
 **In this regard, Venerable Sir, whichever of us returns first from the village for the purpose of collecting alms food prepares the seats, sets out the drinking water, and water for rinsing, [and] sets out the bowl for leftovers.**
 
 4. [SN46.53](https://s.dhamma.gift/sn/sn46/index.html#sn46.53)
-   **sammodanīyaṃ** kathaṃ **sāraṇīyaṃ** vītisāretvā ekam'antaṃ[^76] nisīdiṃsu
+   *sammodanīyaṃ kathaṃ sāraṇīyaṃ* ^^vītisāretvā^^ ekam'antaṃ[^76] ^^nisīdiṃsu^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -116,7 +116,7 @@
 **Having conducted a polite, friendly conversation, they sat down to one side.**
 
 5. [DN9.7](https://s.dhamma.gift/dn/dn9/index.html)
-   oḷārikassa'pi kho ahaṃ, poṭṭhapāda, attapaṭilābhassa pahānāya dhammaṃ desemi, yathā**paṭipannānaṃ** vo saṃkilesikā dhammā pahīyissanti, **vodāniyā** dhammā abhivaḍḍhissanti
+   oḷārikassa'pi kho **ahaṃ**, poṭṭhapāda, attapaṭilābhassa pahānāya *dhammaṃ* ^^desemi^^, yathāpaṭipannānaṃ vo **saṃkilesikā dhammā** ^^pahīyissanti^^, **vodāniyā dhammā** ^^abhivaḍḍhissanti^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -146,8 +146,8 @@
 **But I teach, Poṭṭhapāda, the doctrine for the giving up of the acquisition of the gross self, for you who practise accordingly, the defiling mental states will be abandoned and purifying mental states will increase more and more.**
 
 6. [MN131](https://s.dhamma.gift/mn/mn131/index.html)
-   ajj'eva **kiccam'ātappaṃ**,
-   ko jaññā maraṇaṃ suve,
+   ajj'eva ^^kiccam^^'**ātappaṃ**,
+   **ko** ^^jaññā^^ **maraṇaṃ** suve,
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -165,10 +165,10 @@
 **Effort should be made this very day; who could know [if] death [is] tomorrow?**
 
 7. [DHP316](https://s.dhamma.gift/kn/dhp/index.html#dhp306)
-   **alajjitāye** lajjanti,
-   **lajjitāye** na lajjare,
-   micchādiṭṭhisamādānā,
-   sattā gacchanti duggatiṃ.
+   alajjitāye ^^lajjanti^^,
+   lajjitāye na ^^lajjare^^,
+   **micchādiṭṭhisamādānā**,
+   **sattā** ^^gacchanti^^ *duggatiṃ*.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -189,7 +189,7 @@
 **They [who] are ashamed of [what] they should not be ashamed, [and] do not embarrass themselves about what they should – undertaking wrong views – living beings go to a bad destination.**
 
 8. [MN35](https://s.dhamma.gift/mn/mn35/index.html)
-   taṃ kiṃ maññasi, aggivessana, vatteyya rañño khattiyassa muddh'**āvasittassa** sakasmiṃ **vijite** vaso, **ghātetāyaṃ** vā ghātetuṃ, **jāpetāyaṃ** vā jāpetuṃ, **pabbājetāyaṃ** vā pabbājetuṃ?
+   *taṃ* kiṃ ^^maññasi^^, aggivessana, ^^vatteyya^^ rañño khattiyassa muddh'āvasittassa sakasmiṃ vijite **vaso**, *ghātetāyaṃ* vā ^^ghātetuṃ^^, *jāpetāyaṃ* vā ^^jāpetuṃ^^, *pabbājetāyaṃ* vā ^^pabbājetuṃ^^?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -219,7 +219,7 @@
 **What do you think, Aggivessana, would a noble, head-anointed king[^77] wield power in his own realm, to execute one worthy to be executed, or fine one worthy to be fined, or banish one worthy to be banished?**
 
 9. [VIN PAT AN 1](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm5)
-   nisajjaṃ bhikkhu **paṭijānamāno** tiṇṇaṃ dhammānaṃ aññatarena **kāretabbo** pārājikena vā saṅghādisesena vā pācittiyena vā
+   nisajjaṃ **bhikkhu paṭijānamāno** tiṇṇaṃ dhammānaṃ aññatarena ^^kāretabbo^^ pārājikena vā saṅghādisesena vā pācittiyena vā
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -240,10 +240,10 @@
 **The monk admitting the sitting down should be made to do by one of three rules[^79]: [what is] according to [a case] involving disqualification or [what is] according to [a case] involving the community from start to finish or [what is] according to a case involving confession.**
 
 10. [SN22.3](https://s.dhamma.gift/sn/sn22/index.html#sn22.3)
-    okaṃ pahāya aniketasārī,
-    gāme **akubbaṃ** muni santhavāni,
+    *okaṃ* ^^pahāya^^ **aniketasārī**,
+    gāme **akubbaṃ muni** *santhavāni*,
     kāmehi ritto **apurekkharāno**,
-    kathaṃ na viggayha janena kayirā'ti.
+    *kathaṃ* na ^^viggayha^^ janena ^^kayirā^^'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -270,7 +270,7 @@
 **"Leaving behind home, the sage is wandering homeless, not making close associations in the village, free from sense pleasures, not preferring, he would not make talk quarrelling with people (lit. he would not, having quarrelled with people, make talk)."**
 
 11. [VIN PAT SA](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm4)
-    ekena'pi ce ūno vīsatigaṇo bhikkhusaṅgho taṃ bhikkhuṃ abbheyya, so ca bhikkhu **anabbhito**, te ca bhikkhū **gārayhā**
+    ekena'pi ce ūno vīsatigaṇo **bhikkhusaṅgho** *taṃ bhikkhuṃ* ^^abbheyya^^, **so** ca **bhikkhu** anabbhito, **te** ca **bhikkhū** gārayhā
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -300,12 +300,12 @@
 **If a community of monks, [which is] a quorum of twenty, [is] deficient even by one [monk], and should reinstate that monk, [then] that monk is not reinstated and those monks are blameworthy.**
 
 12. [VIN PAT NP 1](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm6)
-    **niṭṭhita**cīvarasmiṃ bhikkhunā **ubbhatasmiṃ** kathine das'āhaparamaṃ atirekacīvaraṃ **dhāretabbaṃ**, taṃ **atikkāmayato** **nissaggiyaṃ** pācittiyaṃ.
+    niṭṭhitacīvarasmiṃ bhikkhunā ubbhatasmiṃ kathine das'āhaparamaṃ **atirekacīvaraṃ** ^^dhāretabbaṃ^^, taṃ atikkāmayato **nissaggiyaṃ pācittiyaṃ**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | **niṭṭhita**cīvarasmiṃ | noun | nt.loc.sg (loc abs) | when the robe cloth is complete | kammadhāraya |
-| niṭṭhita- | pp | nt. | is completed; is finished (lit. stood down) | ni + √ṭhā + ita |
+| **niṭṭhita-** | pp | nt. | is completed; is finished (lit. stood down) | ni + √ṭhā + ita |
 | -cīvarasmiṃ | noun | nt.loc.sg (loc abs) | when the robe cloth | |
 | bhikkhunā | noun | masc.instr.sg | by a monk | |
 | **ubbhatasmiṃ** | pp | nt.loc.sg (loc abs) | when has been withdrawn; lifted up | ud + √bhar + ta |
@@ -336,7 +336,7 @@
 ## Class 27 Extra Examples
 
 1. [SN35.95](https://s.dhamma.gift/sn/sn35/index.html#sn35.95)
-   ye te kāya**viññeyyā** **phoṭṭhabbā** **asamphuṭṭhā** asamphuṭṭhapubbā, na ca phusasi, na ca te hoti **phuseyyan**'ti?
+   **ye te kāyaviññeyyā phoṭṭhabbā asamphuṭṭhā asamphuṭṭhapubbā**, na ca ^^phusasi^^, na ca *te* ^^hoti phuseyyan^^'ti?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -364,7 +364,7 @@
 **"[Do you have any lust, desire, or affection] for those tangible objects known by the body, that [you have] not felt, never felt before, that you do not feel and could not be felt by you?**
 
 2. [MN43](https://s.dhamma.gift/mn/mn43/index.html)
-   te ca h'āvuso, āyusaṅkhārā abhaviṃsu te **vedaniyā** dhammā, na'y'idaṃ saññā**vedayita**nirodhaṃ **samāpannassa** bhikkhuno vuṭṭhānaṃ paññāyetha.
+   **te** ca h'āvuso, **āyusaṅkhārā** ^^abhaviṃsu^^ **te vedaniyā dhammā**, na'y'idaṃ saññāvedayitanirodhaṃ samāpannassa bhikkhuno **vuṭṭhānaṃ** ^^paññāyetha^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -386,7 +386,7 @@
 | saññā**vedayita**nirodhaṃ | noun | masc.acc.sg | cessation of perception and feeling | chaṭṭhī tappurisa |
 | saññāvedayitassa- | noun | nt.gen.sg | of perception and feeling | dvanda |
 | saññā-- | noun | fem. | perception | |
-| --vedayita | noun | nt. | feeling; felt experience | √vid + \*aya + ita |
+| **--vedayita** | noun | nt. | feeling; felt experience | √vid + \*aya + ita |
 | -nirodhaṃ | noun | masc.acc.sg (+gen) | cessation (of) | |
 | **samāpannassa** | pp | masc.dat.sg | entered | saṃ + ā + √pad + na |
 | bhikkhuno | noun | masc.dat.sg | for a monk | |
@@ -396,7 +396,7 @@
 **And if, friend, life forces were things that could be felt, [then] for a monk [who had] entered into the cessation of perception and feeling, emerging [from it] would not be evident.**
 
 3. [VIN PAT PC 18](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
-   yo pana bhikkhu **saṅghike** vihāre uparivehāsakuṭiyā **āhaccapādakaṃ** mañcaṃ vā pīṭhaṃ vā abhinisīdeyya vā abhinipajjeyya vā, pācittiyaṃ.
+   **yo** pana **bhikkhu** saṅghike vihāre uparivehāsakuṭiyā *āhaccapādakaṃ mañcaṃ* vā *pīṭhaṃ* vā ^^abhinisīdeyya^^ vā ^^abhinipajjeyya^^ vā, **pācittiyaṃ**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -426,10 +426,10 @@
 **If any monk should sit down or lie down hard on a bench or on a bed with detachable legs in an upper-floor room in a dwelling belonging to the community, this is an offence requiring confession.**
 
 4. [SNP4](https://s.dhamma.gift/kn/snp/index.html#snp1.4)
-   gāth'**ābhigītaṃ** me **abhojaneyyaṃ**,
-   **sampassataṃ** brāhmaṇa n'esa dhammo,
-   gāth'ābhigītaṃ panudanti buddhā,
-   dhamme satī brāhmaṇa vutti'r'esā.
+   **gāth'ābhigītaṃ** me **abhojaneyyaṃ**,
+   sampassataṃ brāhmaṇa n'**esa dhammo**,
+   *gāth'ābhigītaṃ* ^^panudanti^^ **buddhā**,
+   dhamme satī brāhmaṇa **vutti'r'esā**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -457,10 +457,10 @@
 **[Food] chanted over with verses is not fit for me to eat; this is not the principle of those[^85] who are seeing, Brahmin. The Awakened Ones reject [things] chanted over with verses; [that] being [their] principle[^86], Brahmin, this is [their] way of life.**
 
 5. [SNP42](https://s.dhamma.gift/kn/snp/index.html#snp4.4)
-   **diṭṭhena** ce suddhi narassa hoti,
-   ñāṇena vā so pajahāti dukkhaṃ,
-   aññena so sujjhati sopadhīko,
-   diṭṭhī hi naṃ pāva tathā **vadānaṃ**.
+   diṭṭhena ce **suddhi** narassa ^^hoti^^,
+   ñāṇena vā **so** ^^pajahāti^^ *dukkhaṃ*,
+   aññena **so** ^^sujjhati^^ **sopadhīko**,
+   **diṭṭhī** hi *naṃ* ^^pāva^^ tathā vadānaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

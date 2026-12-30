@@ -86,6 +86,10 @@ For every change in `../dpd-db/shared_data/pali_class/grammar/`, whether it star
 
 **Left as they are on purpose** (do not report as errors): plurals for feminine only (`великие (вещи)`), and shared parts for several genders in `a_adj` and `a_ptp`.
 
+### Syntax marking in the IPC keys
+
+In the sentences of `docs/ipc_key/` classes 23–29: subject is `**bold**`, object is `*italic*`, predicate is underlined (the reserved marker below). Bold that means "break this word up" goes only in the tables of these classes.
+
 ### Rules in AGENTS.md
 
 AGENTS.md is always loaded; these rules apply to every edit. Read them there:
@@ -94,6 +98,7 @@ AGENTS.md is always loaded; these rules apply to every edit. Read them there:
 - **Clean Markdown**: AGENTS.md → Project Principles → Clean Markdown Sources
 - **Reserved ` / `**: AGENTS.md → Project Principles
 - **Reserved `— `**: AGENTS.md → Project Principles
+- **Reserved `^^`**: AGENTS.md → Project Principles
 - **No line numbers in lasting documents**: AGENTS.md → Project Principles
 - **Key verification**: AGENTS.md → Key Verification
 

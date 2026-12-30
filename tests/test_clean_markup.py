@@ -2,7 +2,7 @@
 
 import unittest
 
-from tools.clean_markup import mark_attributions, stack_table_cells
+from tools.clean_markup import mark_attributions, mark_underlines, stack_table_cells
 
 
 class TestStackTableCells(unittest.TestCase):
@@ -22,6 +22,32 @@ class TestStackTableCells(unittest.TestCase):
         """Only lines that start with a pipe are table rows."""
         md = "This / that is prose.\n- a / b\n"
         self.assertEqual(stack_table_cells(md, "<br>"), md)
+
+
+class TestMarkUnderlines(unittest.TestCase):
+    def test_pairs_become_the_supplied_strings(self):
+        """Two pairs on one line convert separately, also inside a word."""
+        self.assertEqual(
+            mark_underlines("**jhāyino**'^^mhā^^ ^^hoti^^", "<u>", "</u>"),
+            "**jhāyino**'<u>mhā</u> <u>hoti</u>",
+        )
+
+    def test_nested_bold_and_footnote_ref(self):
+        """Bold and a footnote ref survive inside an underline span."""
+        self.assertEqual(
+            mark_underlines("^^**hoti**[^5]^^", "[", "]{.underline}"),
+            "[**hoti**[^5]]{.underline}",
+        )
+
+    def test_unpaired_marker_stays_literal(self):
+        """A marker is never paired across lines."""
+        md = "^^hoti\ngacchati^^\n"
+        self.assertEqual(mark_underlines(md, "<u>", "</u>"), md)
+
+    def test_single_carets_are_untouched(self):
+        """Exponents and footnote refs use one caret."""
+        md = "10^12 and 10^14[^1][^2]"
+        self.assertEqual(mark_underlines(md, "<u>", "</u>"), md)
 
 
 class TestMarkAttributions(unittest.TestCase):

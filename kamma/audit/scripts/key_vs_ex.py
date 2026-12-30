@@ -54,14 +54,18 @@ def flat(d: dict[tuple[str, int, int], tuple[int, str]]) -> list[tuple[int, int,
 BREAK = r"\s+/\s+|\n"
 
 
+def unmark(t: str) -> str:
+    return t.replace("^^", "").replace("*", "")
+
+
 def norm(t: str) -> str:
-    t = re.sub(rf"\s*{BREAK}", " ", t).replace("**", "").replace("ṁ", "ṃ")
+    t = unmark(re.sub(rf"\s*{BREAK}", " ", t)).replace("ṁ", "ṃ")
     t = re.sub(r"['’‘\"“”]", "", t)
     return re.sub(r"\s+", " ", t).strip()
 
 
 def label(t: str) -> str:
-    return re.split(BREAK, t)[0].strip()
+    return unmark(re.split(BREAK, t)[0]).strip()
 
 
 def has_break(t: str) -> bool:
@@ -89,7 +93,7 @@ for f in files:
 print(
     "items compared",
     tot,
-    "different after normalising quotes, bold, line-break spacing, ṁ:",
+    "different after normalising quotes, marking, line-break spacing, ṁ:",
     diff,
 )
 print("label / line-break differences:", len(fmt), " ".join(fmt))

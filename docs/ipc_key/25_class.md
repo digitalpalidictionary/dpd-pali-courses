@@ -6,14 +6,14 @@
 
 **ta + [d] + hita**
 
-**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
+Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^^predicate^^ of the sentences
 
 1. [SN56.11](https://s.dhamma.gift/sn/sn56/index.html#sn56.11)
-   **cātummahārājikānaṃ** devānaṃ saddaṃ sutvā **tāvatiṃsā** devā saddam'anussāvesuṃ
+   cātummahārājikānaṃ devānaṃ *saddaṃ* ^^sutvā^^ **tāvatiṃsā devā** *saddam*'^^anussāvesuṃ^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| cātummahārājikānaṃ | adj | masc.gen.pl | of the Four Great Kings | *catumahārāja + \*ika* |
+| **cātummahārājikānaṃ** | adj | masc.gen.pl | of the Four Great Kings | *catumahārāja + \*ika* |
 | catu- | card | | four | |
 | -mahārāja | noun | | Great Kings | kammadhāraya |
 | mahanta-- | adj | | great; powerful | |
@@ -21,7 +21,7 @@
 | devānaṃ | noun | masc.gen.pl | of deities | |
 | saddaṃ | noun | masc.acc.sg | sound, noise | |
 | sutvā | verb | abs | having heard | |
-| tāvatiṃsā | adj | masc.nom.pl | belonging to the (Heaven of the) Thirty Three | *tayo > tāva + tiṃsa + \*a* |
+| **tāvatiṃsā** | adj | masc.nom.pl | belonging to the (Heaven of the) Thirty Three | *tayo > tāva + tiṃsa + \*a* |
 | devā | noun | masc.nom.pl | deities | |
 | saddam'anussāvesuṃ | sandhi | | proclaimed aloud | |
 | saddaṃ- | noun | masc.acc.sg | sound, noise | |
@@ -30,21 +30,21 @@
 **Having heard the sound of the deities belonging to the Four Great Kings the deities belonging to the [Heaven of the] Thirty Three proclaimed aloud.**
 
 2. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
-   tato **pāsādikaṃ** āsi,
-   gataṃ bhuttaṃ nisevitaṃ.
-   siniddhā **tela**dhārā'va,
-   ahosi iriyāpatho.
+   tato **pāsādikaṃ** ^^āsi^^,
+   **gataṃ bhuttaṃ nisevitaṃ**.
+   **siniddhā teladhārā**'va,
+   ^^ahosi^^ **iriyāpatho**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | tato | ind | | therefore (com: tasmā) | |
-| pāsādikaṃ | adj | nt.nom.sg | pleasing; inspiring confidence | pa + √sad + \*e + a + ika |
+| **pāsādikaṃ** | adj | nt.nom.sg | pleasing; inspiring confidence | pa + √sad + \*e + a + ika |
 | āsi | verb | aor.3rd.sg | was | √as 1 a (be) |
 | gataṃ | pp (as noun) | nt.nom.sg | going; walking | |
 | bhuttaṃ | pp (as noun) | nt.nom.sg | eating | |
 | nisevitaṃ | pp (as noun) | nt.nom.sg | resorting to; practice | |
 | siniddhā | adj | fem.nom.sg | smooth, soft | |
-| teladhārā'va | sandhi | | like the stream of oil | |
+| **tela**dhārā'va | sandhi | | like the stream of oil | |
 | teladhārā- | noun | fem.nom.sg | stream of oil | chaṭṭhī tappurisa |
 | telassa-- | noun | nt.gen.sg | of oil | *tila* + \*a |
 | --dhārā | noun | fem.nom.sg | stream; flow | |
@@ -57,7 +57,7 @@
 **Therefore [their] walking, eating and practice was inspiring confidence, [their] deportment was as smooth as a stream of oil.**
 
 3. [MN51](https://s.dhamma.gift/mn/mn51/index.html)
-   yā sā vācā nelā kaṇṇasukhā **pemanīyā** **hadayaṅ**'gamā **porī** bahujanakantā bahujanamanāpā tathārūpiṃ vācaṃ bhāsitā hoti
+   **yā sā vācā nelā kaṇṇasukhā pemanīyā hadayaṅ'gamā porī bahujanakantā bahujanamanāpā** *tathārūpiṃ vācaṃ* **bhāsitā** ^^hoti^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -68,11 +68,11 @@
 | kaṇṇasukhā | adj | fem.nom.sg | easy on the ear; pleasant to hear | catutthī (dat) tappurisa |
 | kaṇṇānaṃ- | noun | masc.dat.pl | for/to the ears | |
 | -sukhā | adj | fem.nom.sg | pleasant, easy | |
-| pemanīyā | adj | fem.nom.sg | endearing; friendly | √pī + \*ma + anīya |
+| **pemanīyā** | adj | fem.nom.sg | endearing; friendly | √pī + \*ma + anīya |
 | hadayaṅgamā | adj | fem.nom.sg | heart warming; from the heart; touching the heart | alutta dutiyā tappurisa |
-| hadayaṃ- | noun | nt.acc.sg | to the heart | hada + ya |
+| **hadayaṃ-** | noun | nt.acc.sg | to the heart | hada + ya |
 | -gamā | adj | fem.nom.sg | going; able to go | √gam + a |
-| porī | adj | fem.nom.sg | urbane; polite | |
+| **porī** | adj | fem.nom.sg | urbane; polite | |
 | bahujanakantā | adj | fem.nom.sg | pleasing to many people | catutthī (dat) tappurisa |
 | bahujanassa- | noun | masc.dat.sg | to/for many people | kammadhāraya |
 | bahu-- | adj | masc. | many | |
@@ -97,12 +97,12 @@
 **He is a speaker of such words that are gentle, pleasing to the ear, and lovable, that go to the heart, are courteous, desired by many and agreeable to many.**
 
 4. [AN10.48](https://s.dhamma.gift/an/an10/index.html#an10.48)
-   **vevaṇṇiy**'amhi ajjhupagato'ti, pabbajitena abhiṇhaṃ paccavekkhitabbaṃ[^71].
+   *vevaṇṇiy*'^^amhi ajjhupagato^^'ti, pabbajitena abhiṇhaṃ ^^paccavekkhitabbaṃ^^[^71].
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | vevaṇṇiy'amhi | sandhi | | I am/have … change of appearance | |
-| vevaṇṇiyaṃ- | noun | nt.acc.sg | change of appearance; change of social order | *vivaṇṇa + \*iya* |
+| **vevaṇṇiyaṃ-** | noun | nt.acc.sg | change of appearance; change of social order | *vivaṇṇa + \*iya* |
 | -amhi | verb | pr.1st.sg | I am | |
 | ajjhupagato'ti | sandhi | | "I am come to; I have arrived at" | |
 | ajjhupagato- | pp | masc.nom.sg | arrived (at); reached; come to | |
@@ -114,7 +114,7 @@
 **"I have come to a change of social order", should be frequently reflected on by a renunciant.**
 
 5. [SN46.3](https://s.dhamma.gift/sn/sn46/index.html#sn46.3)
-   tathārūpānaṃ, bhikkhave, bhikkhūnaṃ dhammaṃ sutvā **dvayena** vūpakāsena vūpakaṭṭho viharati, kāyavūpakāsena ca cittavūpakāsena ca.
+   tathārūpānaṃ, bhikkhave, bhikkhūnaṃ *dhammaṃ* ^^sutvā^^ dvayena vūpakāsena vūpakaṭṭho ^^viharati^^, kāyavūpakāsena ca cittavūpakāsena ca.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -144,7 +144,7 @@
 [^72]: The DPD understands an adj. rūpa, which has not been seen elsewhere. PED and MW take rūpa here ifc. Cf. PED and MW s.v. The adjectival function of the compound is due to the bahubbīhi. MW: "rūpa n. (perhaps connected with varpa, varpas; ifc. f.(ā), rarely (ī)) any outward appearance or phenomenon or colour (often pl.), form, shape, figure, RV. \&c. \&c. (rūpeṇa ifc. in the form of ; rūpam-√kṛ or √bhū, to assume a form; often ifc. = 'having the form or appearance or colour of', 'formed or composed of', 'consisting of', 'like to'; sometimes used after an adj. or p.p. to emphasise its meaning or almost redundantly cf. ghora-r°; or connected with a verb, e.g. pacati-rūpam, he cooks very well cf. Pāṇ. viii, 1, 57)".
 
 6. [DN17](https://s.dhamma.gift/dn/dn17/index.html)
-   kusāvatiyā, ānanda, rājadhāniyā catunnaṃ vaṇṇānaṃ dvārāni ahesuṃ. ekaṃ dvāraṃ sovaṇṇamayaṃ, ekaṃ rūpiyamayaṃ, ekaṃ veḷuriyamayaṃ, ekaṃ phalikamayaṃ.
+   kusāvatiyā, ānanda, rājadhāniyā catunnaṃ vaṇṇānaṃ **dvārāni** ^^ahesuṃ^^. **ekaṃ dvāraṃ sovaṇṇamayaṃ**, **ekaṃ rūpiyamayaṃ**, **ekaṃ veḷuriyamayaṃ**, **ekaṃ phalikamayaṃ**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -180,7 +180,7 @@
 **Ānanda, in Kusāvatī the royal capital, there were gates of four colours, one made of gold, another of silver, another of cat's eye and another of crystal.**
 
 7. [DN16.11](https://s.dhamma.gift/dn/dn16/index.html)
-   dhamme aveccappasādena samannāgato hoti, svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opanayiko paccattaṃ veditabbo viññūhī'ti
+   dhamme aveccappasādena **samannāgato** ^^hoti^^, **svākkhāto** bhagavatā **dhammo sandiṭṭhiko akāliko ehipassiko opanayiko** paccattaṃ **veditabbo** viññūhī'ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -214,7 +214,7 @@
 **He has absolute faith in the teaching, "The teaching is well taught by the Blessed One, it is visible, timeless, inviting one to come and see, applicable, to be personally experienced by the wise."**
 
 8. [MN39](https://s.dhamma.gift/mn/mn39/index.html)
-   samit'āssa honti pāpakā akusalā dhammā saṃkilesikā ponobbhavikā sadarā dukkhavipākā āyatiṃ jātijarāmaraṇiyā
+   **samit**'āssa ^^honti^^ **pāpakā akusalā dhammā saṃkilesikā ponobbhavikā sadarā dukkhavipākā** āyatiṃ jātijarāmaraṇiyā
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -250,7 +250,7 @@
 **His evil unwholesome mental states are settled, [mental states which are] defiling, leading to rebirth, troublesome, having painful consequences and leading to birth, old age and death in the future.**
 
 9. [AN10.44](https://s.dhamma.gift/an/an10/index.html#an10.44)
-   tassa bhavanti vattāro, iṅgha tāva āyasmā vācasikaṃ sikkhassū'ti, iti'ssa bhavanti vattāro.
+   tassa ^^bhavanti^^ **vattāro**, iṅgha tāva āyasmā vācasikaṃ ^^sikkhassū^^'ti, iti'ssa ^^bhavanti^^ **vattāro**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -275,7 +275,7 @@
 **There will be those who say to him: "Please, Venerable, you should train yourself in verbal conduct," there will be those who say thus to him.**
 
 10. [AN7.61](https://s.dhamma.gift/an/an7/index.html#an7.61)
-    viggāhikāya moggallāna kathāya sati kathābāhullaṃ pāṭikaṅkhaṃ
+    viggāhikāya moggallāna kathāya sati **kathābāhullaṃ** ^^pāṭikaṅkhaṃ^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -293,7 +293,7 @@
 **When there is argumentative talk, Moggallāna, then an excess of talk is to be expected.**
 
 11. [SN16.10](https://s.dhamma.gift/sn/sn16/index.html#sn16.10)
-    atha kho āyasmā mahākassapo āyasmantaṃ ānandaṃ etad'avoca, kiṃ nu kho, āvuso ānanda, ahaṃ sūcivāṇijako, tvaṃ sūcikāro, udāhu ahaṃ sūcikāro, tvaṃ sūcivāṇijako'ti?
+    atha kho **āyasmā mahākassapo** *āyasmantaṃ ānandaṃ etad*'^^avoca^^, kiṃ nu kho, āvuso ānanda, **ahaṃ sūcivāṇijako**, **tvaṃ sūcikāro**, udāhu **ahaṃ sūcikāro**, **tvaṃ sūcivāṇijako**'ti?
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -329,7 +329,7 @@
 **Then the venerable Mahākassapa said this to venerable Ānanda, "Am I the needle peddler and you are the needle maker? Or am I the needle maker and you are the needle peddler?"**
 
 12. [ITI100](https://s.dhamma.gift/kn/iti/index.html)
-    tassa me tumhe puttā orasā mukhato jātā dhammajā dhammanimmitā dhammadāyādā, no āmisadāyādā.
+    tassa me **tumhe puttā orasā** mukhato **jātā dhammajā dhammanimmitā dhammadāyādā**, no **āmisadāyādā**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -361,7 +361,7 @@
 **You all are my legitimate sons, born from my mouth, born from the Dhamma, created by the Dhamma, inheritors of the Dhamma, not inheritors of worldly things.**
 
 13. [SN35.241](https://s.dhamma.gift/sn/sn35/index.html#sn35.241)
-    evam'eva kho, bhikkhave, sace tumhe'pi na orimaṃ tīraṃ upagacchatha, na pārimaṃ tīraṃ upagacchatha, na majjhe saṃsīdissatha, na thale ussīdissatha
+    evam'eva kho, bhikkhave, sace **tumhe**'pi na *orimaṃ tīraṃ* ^^upagacchatha^^, na *pārimaṃ tīraṃ* ^^upagacchatha^^, na majjhe ^^saṃsīdissatha^^, na thale ^^ussīdissatha^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -397,7 +397,7 @@
 ## Class 25 Extra Examples
 
 1. [VIN PAT PC 59](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
-   yo pana bhikkhu bhikkhussa vā bhikkhuniyā vā sikkhamānāya vā **sāmaṇerassa** vā **sāmaṇeriyā** vā sāmaṃ cīvaraṃ vikappetvā appaccuddhāraṇaṃ paribhuñjeyya, pācittiyaṃ.
+   **yo** pana **bhikkhu** bhikkhussa vā bhikkhuniyā vā sikkhamānāya vā sāmaṇerassa vā sāmaṇeriyā vā sāmaṃ *cīvaraṃ* ^^vikappetvā^^ appaccuddhāraṇaṃ ^^paribhuñjeyya^^, **pācittiyaṃ**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -410,9 +410,9 @@
 | vā | ind | | or | |
 | sikkhamānāya | noun (from prp) | fem.dat.sg | to a nun-in-training, female probationer | |
 | vā | ind | | or | |
-| sāmaṇerassa | noun | masc.dat.sg | to a novice, to an apprentice monk | *samaṇa + \*era* |
+| **sāmaṇerassa** | noun | masc.dat.sg | to a novice, to an apprentice monk | *samaṇa + \*era* |
 | vā | ind | | or | |
-| sāmaṇeriyā | noun | fem.dat.sg | to a female novice | samaṇera + ī |
+| **sāmaṇeriyā** | noun | fem.dat.sg | to a female novice | samaṇera + ī |
 | vā | ind | | or | |
 | sāmaṃ | ind | adv (masc./nt.acc.sg) | himself; by himself | |
 | cīvaraṃ | noun | nt.acc.sg | robe; cloth, robe-cloth | |
@@ -424,11 +424,11 @@
 **Whatever monk, having himself assigned a robe to a monk, a nun, a female probationer, a male novice or a female novice, should use [it] without withdrawing [the assignment], there is an offence requiring confession.**
 
 2. [AN6.17](https://s.dhamma.gift/an/an6/index.html#an6.17)
-   **indriyesu** guttadvārā bhavissāma, bhojane mattaññuno, jāgariyaṃ anuyuttā, vipassakā kusalānaṃ dhammānaṃ, pubbaratt'āpararattaṃ **bodhipakkhiyānaṃ** dhammānaṃ, bhāvanā'nuyogam'anuyuttā viharissāmā'ti.
+   indriyesu **guttadvārā** ^^bhavissāma^^, bhojane **mattaññuno**, jāgariyaṃ **anuyuttā**, **vipassakā** kusalānaṃ dhammānaṃ, pubbaratt'āpararattaṃ bodhipakkhiyānaṃ dhammānaṃ, *bhāvanā'nuyogam*'**anuyuttā** ^^viharissāmā^^'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| indriyesu | noun | nt.loc.pl | regarding the senses | *indra + iya* |
+| **indriyesu** | noun | nt.loc.pl | regarding the senses | *indra + iya* |
 | guttadvārā | adj | masc.nom.pl | with the doors guarded, protected | kammadhāraya > bahubbīhi |
 | gutta- | pp | nt. | guarded; protected | |
 | -dvārāni | noun | nt.nom.pl | doors; entrances; gates | |
@@ -449,7 +449,7 @@
 | -apararattaṃ | ind | adv | later part of the night; last third of the night; 2am to 6am | kammadhāraya |
 | aparaṃ-- | adj | nt.acc.sg | further; next | |
 | --rattaṃ | noun | nt.acc.sg | night | |
-| bodhipakkhiyānaṃ | adj | masc.gen.pl | related to awakening; leading to enlightenment | bodhi + pakkha + iya |
+| **bodhipakkhiyānaṃ** | adj | masc.gen.pl | related to awakening; leading to enlightenment | bodhi + pakkha + iya |
 | bodhi- | noun | fem. | awakening, enlightenment | |
 | -pakkhiyānaṃ | adj | masc. | associated with; connected to | |
 | dhammānaṃ | noun | masc.gen.pl | qualities | |
@@ -467,7 +467,7 @@
 **"We will be guarded regarding the sense faculties, knowing the correct measure in regard to food, devoted to wakefulness, [and] having clear insight of wholesome qualities, we will live devoted to the practice of developing the qualities pertaining to enlightenment, during the early and late parts of the night."**
 
 3. [MN50](https://s.dhamma.gift/mn/mn50/index.html)
-   bhūtapubb'āhaṃ, pāpima, dūsī nāma māro ahosiṃ, tassa me **kāḷī** nāma **bhaginī**. tassā tvaṃ putto. so me tvaṃ **bhāgineyyo** ahosi.
+   bhūtapubb'**āhaṃ**, pāpima, **dūsī** nāma **māro** ^^ahosiṃ^^, tassa me **kāḷī** nāma **bhaginī**. tassā **tvaṃ putto**. **so** me **tvaṃ** bhāgineyyo ^^ahosi^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -496,7 +496,7 @@
 **Formerly, evil one, I was Māra (Death), by the name of Dūsī (corrupter), [and] I had a sister by the name of Kāḷī. You [were] her son, you were my nephew.**
 
 4. [MN51](https://s.dhamma.gift/mn/mn51/index.html)
-   atha kho pesso ca **hatth**'ārohaputto **kandarako** ca paribbājako yena bhagavā ten'upasaṅkamiṃsu
+   atha kho **pesso** ca **hatth'ārohaputto kandarako** ca **paribbājako** yena bhagavā ten'^^upasaṅkamiṃsu^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -552,10 +552,10 @@
 **(Sarcastically) Oh, our wise man! Oh, our great scholar! Oh, our master of the three vedas!**
 
 6. [DHP295](https://s.dhamma.gift/kn/dhp/index.html#dhp290)
-   mātaraṃ pitaraṃ hantvā,
-   rājāno dve ca sotthiye,
-   veyagghapañcamaṃ hantvā,
-   anīgho yāti brāhmaṇo.
+   *mātaraṃ pitaraṃ* ^^hantvā^^,
+   *rājāno dve* ca *sotthiye*,
+   *veyagghapañcamaṃ* ^^hantvā^^,
+   **anīgho** ^^yāti^^ **brāhmaṇo**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |

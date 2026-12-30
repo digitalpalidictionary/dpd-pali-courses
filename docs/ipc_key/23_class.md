@@ -44,10 +44,10 @@
 
 **vi + √ñā 5 nā (know) + aṇa + aṃ**
 
-**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
+Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^^predicate^^ of the sentences
 
 1. [AN4.198](https://s.dhamma.gift/an/an4/index.html#an4.198)
-   so navaṃ santh'āgāraṃ **pavisati**, saddhiṃ mahesiyā brāhmaṇena ca **purohitena**.
+   **so** *navaṃ santh'āgāraṃ* ^^pavisati^^, saddhiṃ mahesiyā brāhmaṇena ca purohitena.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -56,7 +56,7 @@
 | santh'āgāraṃ | noun | nt.acc.sg | meeting hall | catutthī tappurisa |
 | santhāya- | noun | fem.dat.sg | for meeting together; for assembly | saṃ + √ṭhā + ā |
 | -agāraṃ | noun | nt.acc.sg | dwelling; building | |
-| pavisati | verb | pr.3rd.sg | he enters; goes into | pa + √vis + a + ti |
+| **pavisati** | verb | pr.3rd.sg | he enters; goes into | pa + √vis + a + ti |
 | saddhiṃ | ind | prep | together (with) | |
 | mahesiyā | noun | fem.instr.sg | with the royal consort | |
 | brāhmaṇena | noun (as adj) | masc.instr.sg | with a brahmin | |
@@ -68,7 +68,7 @@
 **He enters the new meeting hall together with the royal consort and the chief brahmin priest.**
 
 2. [VIN PAT PC 68](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
-   mā, āyasmā, evaṃ **avaca**. mā bhagavantaṃ **abbhācikkhi**, na hi sādhu[^60] bhagavato **abbhakkhānaṃ**, na hi bhagavā evaṃ vadeyya.
+   mā, āyasmā, evaṃ ^^avaca^^. mā *bhagavantaṃ* ^^abbhācikkhi^^, na hi sādhu[^60] bhagavato **abbhakkhānaṃ**, na hi **bhagavā** evaṃ ^^vadeyya^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -95,7 +95,7 @@
 [^60]: The copula (hoti) is unexpressed, but syntactically this is predicative.
 
 3. [AN4.61](https://s.dhamma.gift/an/an4/index.html#an4.61)
-   idha, gahapati, ariyasāvako **vigata**malamaccherena cetasā agāraṃ **ajjhāvasati** muttacāgo **payata**pāṇi **vossagga**rato yācayogo dāna**saṃvibhāga**rato. ayaṃ vuccati, gahapati, cāgasampadā.
+   idha, gahapati, **ariyasāvako** vigatamalamaccherena cetasā *agāraṃ* ^^ajjhāvasati^^ **muttacāgo payatapāṇi vossaggarato yācayogo dānasaṃvibhāgarato**. **ayaṃ** ^^vuccati^^, gahapati, **cāgasampadā**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -141,9 +141,9 @@
 **Here, householder, a noble disciple lives the household life with a mind free from the stain of stinginess, giving freely, open-handed, delighting in generosity, ready to give to beggars, and who delights in giving and sharing. This, householder, is called the attainment of generosity.**
 
 4. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1)
-   khayaṃ **virāgaṃ** **amataṃ** **paṇītaṃ**,
-   yad'**ajjhagā** sakyamunī **samāhito**.
-   na tena dhammena sam'atthi kiñci
+   *khayaṃ virāgaṃ amataṃ paṇītaṃ*,
+   *yad*'^^ajjhagā^^ **sakyamunī** samāhito.
+   na tena dhammena sam'^^atthi^^ **kiñci**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -169,10 +169,10 @@
 **Wearing away, dispassion, the superior deathless state – whatever the Sakyan sage, concentrated, obtained; there is not anything equal to that doctrine.**
 
 5. [DHP191](https://s.dhamma.gift/kn/dhp/index.html#dhp179)
-   (passati) dukkhaṃ dukkha**samuppādaṃ**,
-   dukkhassa ca **atikkamaṃ**,
-   ariyañ'c'aṭṭh'aṅgikaṃ maggaṃ,
-   dukkh'**ūpasama**gāminaṃ.
+   (^^passati^^) *dukkhaṃ dukkhasamuppādaṃ*,
+   *dukkhassa* ca *atikkamaṃ*,
+   *ariyañ*'c'*aṭṭh'aṅgikaṃ maggaṃ*,
+   *dukkh'ūpasamagāminaṃ*.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -200,8 +200,8 @@
 
 6. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
    **santussako**[^61] ca **subharo** ca,
-   appakicco ca **sallahuka**vutti,
-   sant'indriyo ca nipako ca,
+   **appakicco** ca **sallahukavutti**,
+   **sant'indriyo** ca **nipako** ca,
    **appagabbho** kulesu **ananugiddho**.
 
 | | | | | |
@@ -234,8 +234,8 @@
 7. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
    araññe rukkhamūlesu,
    kandarāsu guhāsu ca.
-   vivekam'**anubrūhantā**,
-   **vihaṃsu** tap**parāyaṇā**
+   *vivekam*'**anubrūhantā**,
+   ^^vihaṃsu^^ tapparāyaṇā
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -257,7 +257,7 @@
 **In the forest, at the bases of trees, in grottoes and in caves, fostering seclusion, they lived with that as [their] final goal.**
 
 8. [SN12.22](https://s.dhamma.gift/sn/sn12/index.html#sn12.22)
-   dukkhaṃ, bhikkhave, **kusīto** viharati **vokiṇṇo** pāpakehi akusalehi dhammehi, mahantañ'ca **sadatthaṃ** **parihāpeti**.
+   dukkhaṃ, bhikkhave, **kusīto** ^^viharati^^ **vokiṇṇo** pāpakehi akusalehi dhammehi, *mahantañ*'ca *sadatthaṃ* ^^parihāpeti^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -280,7 +280,7 @@
 [^62]: sa + [d] + attha.
 
 9. [VIN5.4.7](https://s.dhamma.gift/vin/tv/pli-tv-kd14/index.html) tiṇavatthārakaṃ
-   yadi saṅghassa pattakallaṃ, saṅgho imaṃ adhikaraṇaṃ tiṇavatthārakena vūpasameyya, ṭhapetvā thullavajjaṃ, ṭhapetvā gihippaṭisaṃyuttan'ti.
+   yadi saṅghassa **pattakallaṃ**, **saṅgho** *imaṃ adhikaraṇaṃ* tiṇavatthārakena ^^vūpasameyya^^, ^^ṭhapetvā^^ *thullavajjaṃ*, ^^ṭhapetvā^^ *gihippaṭisaṃyuttan*'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -322,7 +322,7 @@
 **If it is a suitable time for the community, the community may settle this dispute by covering it with grass, apart from serious offences and those connected with lay people.**
 
 10. [AN6.46](https://s.dhamma.gift/an/an6/index.html#an6.46)
-    idh'āvuso, dhammayogā bhikkhū jhāyī bhikkhū apasādenti, ime pana jhāyino'mhā, jhāyino'mhā'ti jhāyanti pajjhāyanti nijjhāyanti avajjhāyanti.
+    idh'āvuso, **dhammayogā bhikkhū** *jhāyī bhikkhū* ^^apasādenti^^, **ime** pana **jhāyino**'^^mhā^^, **jhāyino**'^^mhā^^'ti ^^jhāyanti pajjhāyanti nijjhāyanti avajjhāyanti^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -362,10 +362,10 @@
 **Here friends, the monks devoted to the teaching belittle the meditator monks [saying], "These [monks say] 'We are meditators, we are meditators!' but they meditate, brood, overthink, mis-meditate."**
 
 11. [SNP53](https://s.dhamma.gift/kn/snp/index.html#snp4.15)
-    yo'dha kāme accatari,
-    saṅgaṃ loke duraccayaṃ,
-    na so socati n'ājjheti,
-    chinnasoto abandhano.
+    yo'dha *kāme* ^^accatari^^,
+    *saṅgaṃ* loke duraccayaṃ,
+    na **so** ^^socati^^ n'^^ājjheti^^,
+    **chinnasoto abandhano**.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -404,7 +404,7 @@
 **[He has] cut the stream, [he is] free.**
 
 12. [DN16.27](https://s.dhamma.gift/dn/dn16/index.html)
-    sabbaphāliphullā kho, ānanda, yamakasālā akālapupphehi. te tathāgatassa sarīraṃ okiranti ajjhokiranti abhippakiranti tathāgatassa pūjāya.
+    **sabbaphāliphullā** kho, ānanda, **yamakasālā** akālapupphehi. **te** tathāgatassa *sarīraṃ* ^^okiranti ajjhokiranti abhippakiranti^^ tathāgatassa pūjāya.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -441,7 +441,7 @@
 **Ānanda, this pair of Sal trees is in full blossom with out of season flowers. They rain down, scatter down, completely cover the body of the Realised One, in worship of the Realised One.**
 
 13. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
-    cakkhunā rūpaṃ disvā mā nimittaggāhino ahuvattha, mā anubyañjanaggāhino. yatv'ādhikaraṇam'enaṃ cakkhundriyaṃ asaṃvutaṃ viharantaṃ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṃ.
+    cakkhunā *rūpaṃ* ^^disvā^^ mā **nimittaggāhino** ^^ahuvattha^^, mā **anubyañjanaggāhino**. yatv'ādhikaraṇam'enaṃ cakkhundriyaṃ *asaṃvutaṃ viharantaṃ* **abhijjhādomanassā pāpakā akusalā dhammā** ^^anvāssaveyyuṃ^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -495,7 +495,7 @@
 **Having seen a form with the eye, do not grasp at [its] signs and features. Since, if you were to leave the eye-faculty unguarded, evil unwholesome states of covetousness and displeasure might invade you.**
 
 14. [AN5.23](https://s.dhamma.gift/an/an5/index.html#an5.23)
-    so sace ākaṅkhati, anekavihitaṃ iddhividhaṃ paccanubhaveyyaṃ, eko'pi hutvā bahudhā assaṃ, bahudhā'pi hutvā eko assaṃ, āvibhāvaṃ tirobhāvaṃ
+    **so** sace ^^ākaṅkhati^^, *anekavihitaṃ iddhividhaṃ* ^^paccanubhaveyyaṃ^^, eko'pi ^^hutvā^^ bahudhā ^^assaṃ^^, bahudhā'pi ^^hutvā^^ eko ^^assaṃ^^, āvibhāvaṃ tirobhāvaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -545,7 +545,7 @@
 **If he wishes, "I could manifest various kinds of psychic power. Having been one I could become many, having been many I could become one. [I could] appear and disappear."**
 
 15. [MN61](https://s.dhamma.gift/mn/mn61/index.html)
-    sace tvaṃ, rāhula, paccavekkhamāno evaṃ jāneyyāsi, yaṃ kho ahaṃ idaṃ kāyena kammaṃ kattukāmo idaṃ me kāyakammaṃ attabyābādhāya'pi saṃvatteyya
+    sace **tvaṃ**, rāhula, **paccavekkhamāno** evaṃ ^^jāneyyāsi^^, yaṃ kho **ahaṃ** *idaṃ* kāyena *kammaṃ* **kattukāmo** **idaṃ** me **kāyakammaṃ** *attabyābādhāya*'pi ^^saṃvatteyya^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -589,7 +589,7 @@
 ## Class 23 Extra Examples
 
 1. [MN20](https://s.dhamma.gift/mn/mn20/index.html)
-   seyyathā'pi, bhikkhave, balavā puriso **dubbalataraṃ** purisaṃ sīse vā gale vā khandhe vā gahetvā **abhiniggaṇheyya** **abhinippīḷeyya** **abhisantāpeyya**
+   seyyathā'pi, bhikkhave, **balavā puriso** *dubbalataraṃ purisaṃ* sīse vā gale vā khandhe vā ^^gahetvā abhiniggaṇheyya abhinippīḷeyya abhisantāpeyya^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -616,10 +616,10 @@
 **Just as a powerful man, having seized a weaker man on the head or neck or shoulder, might firmly grab hold of [him] [and] completely crush [him] down, [and] torture [him]....**
 
 2. [TH251](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
-   passāmi loke **sadhane** manusse,
-   laddhāna vittaṃ na dadanti mohā.
-   luddhā dhanaṃ **sannicayaṃ** karonti,
-   bhiyyo'va kāme **abhipatthayanti**.
+   ^^passāmi^^ loke *sadhane manusse*,
+   ^^laddhāna^^ *vittaṃ* na ^^dadanti^^ mohā.
+   **luddhā** *dhanaṃ sannicayaṃ* ^^karonti^^,
+   bhiyyo'va *kāme* ^^abhipatthayanti^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -645,7 +645,7 @@
 **I see wealthy persons in the world; having obtained wealth, they do not donate [it], because of delusion. The greedy make a stockpile of wealth; they crave even more sensual pleasures**
 
 3. [SN46.3](https://s.dhamma.gift/sn/sn46/index.html#sn46.3)
-   savanam'p'āhaṃ, bhikkhave, tesaṃ bhikkhūnaṃ[^63] bahukāraṃ vadāmi; upasaṅkamanam'p'āhaṃ … payirupāsanam'p'āhaṃ … anussatim'p'āhaṃ … anupabbajjam'p'āhaṃ
+   *savanam*'p'**āhaṃ**, bhikkhave, tesaṃ bhikkhūnaṃ[^63] *bahukāraṃ* ^^vadāmi^^; *upasaṅkamanam*'p'**āhaṃ** … *payirupāsanam*'p'**āhaṃ** … *anussatim*'p'**āhaṃ** … *anupabbajjam*'p'**āhaṃ**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -682,7 +682,7 @@
 [^63]: Formally, this belongs to the object as it qualifies it.
 
 4. [AN7.67](https://s.dhamma.gift/an/an7/index.html#an7.67)
-   seyyathā'pi rañño **paccantime** nagare **anupariyāya**patho hoti **ucco** c'eva **vitthato** ca, evam'evaṃ kho, ariyasāvako **ottappī** hoti, **ottappati** kāya**duccaritena** vacīduccaritena manoduccaritena[^64]
+   seyyathā'pi rañño paccantime nagare **anupariyāyapatho** ^^hoti^^ **ucco** c'eva **vitthato** ca, evam'evaṃ kho, **ariyasāvako** ^^ottappī hoti^^, ^^ottappati^^ *kāyaduccaritena vacīduccaritena manoduccaritena*[^64]
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -694,7 +694,7 @@
 | **paccantime** | adj | nt.loc.sg | border; frontier | pati + anta + ima |
 | nagare | noun | nt.loc.sg | town; fortress | |
 | **anupariyāya**patho | noun | masc.nom.sg | encircling path; road | kammadhāraya |
-| anupariyāya- | adj | masc. | going around; encircling | anu + pari + √yā + a |
+| **anupariyāya-** | adj | masc. | going around; encircling | anu + pari + √yā + a |
 | -patho | noun | masc.nom.sg | path; road | |
 | hoti | verb | pr.3rd.sg | there is | |
 | **ucco** | adj | masc.nom.sg | high; tall | ud + ya |
@@ -728,7 +728,7 @@
 [^64]: This can be regarded as an instrumental object, cf. Cone s.v.: "feels ashamed or bashful; is afraid (of doing wrong); is scrupulous (to avoid, with instr., gen., and, rarely, acc.)".
 
 5. [SN1.28](https://s.dhamma.gift/sn/sn1/index.html#sn1.28)
-   aññam'aññ'**ābhigijjhanti**,
+   *aññam'aññ*'^^ābhigijjhanti^^,
    kāmesu **analaṅ'katā**.
 
 | | | | | |
@@ -747,10 +747,10 @@
 **They are jealous of each other; they are insatiable in regard to sensual pleasures.**
 
 6. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1)
-   yān'īdha bhūtāni **samāgatāni**,
-   bhummāni vā yāni va **antalikkhe**.
-   sabb'eva bhūtā **sumanā** bhavantu,
-   atho'pi **sakkacca** suṇantu bhāsitaṃ.
+   **yān**'īdha **bhūtāni** ^^samāgatāni^^,
+   **bhummāni** vā **yāni** va antalikkhe.
+   **sabb**'eva **bhūtā** ^^sumanā bhavantu^^,
+   atho'pi sakkacca ^^suṇantu^^ *bhāsitaṃ*.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -780,7 +780,7 @@
 **Whichever living beings gathered here, earthly or in the sky: may all living beings be happy and then let them respectfully listen to what is said ([this] utterance).**
 
 7. [VIN PAT SE 26](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm9)
-   na **pallatthikāya** **antaraghare** **nisīdissāmī**'ti sikkhā karaṇīyā.
+   na pallatthikāya antaraghare ^^nisīdissāmī^^'ti **sikkhā** ^^karaṇīyā^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -796,10 +796,10 @@
 **"I will not sit with the knees clasped around in an inhabited area." The training is to be done.**
 
 8. [SN22.22](https://s.dhamma.gift/sn/sn22/index.html#sn22.22)
-   **nikkhipitvā** garuṃ bhāraṃ,
-   aññaṃ bhāraṃ **anādiya**.
-   **samūlaṃ** taṇham'**abbuyha**,
-   **nicchāto** **parinibbuto**'ti.
+   ^^nikkhipitvā^^ *garuṃ bhāraṃ*,
+   *aññaṃ bhāraṃ* ^^anādiya^^.
+   *samūlaṃ taṇham*'^^abbuyha^^,
+   **nicchāto parinibbuto**'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -821,7 +821,7 @@
 **"Having placed down the onerous burden [and] not taking up another burden, pulling out craving with the root, he is desireless (without being hungry), entirely liberated."**
 
 9. [SN20.10](https://s.dhamma.gift/sn/sn20/index.html#sn20.10)
-   atha kho so, bhikkhave, mudumūsi gocarāya pakkāmi. tam'enaṃ biḷāro gahetvā sahasā asaṅkhāditvā ajjhohari. tassa so mudumūsi antam'pi khādi, antaguṇam'pi khādi.
+   atha kho **so**, bhikkhave, **mudumūsi** gocarāya ^^pakkāmi^^. *tam'enaṃ* **biḷāro** ^^gahetvā^^ sahasā ^^asaṅkhāditvā ajjhohari^^. tassa **so mudumūsi** *antam*'pi ^^khādi^^, *antaguṇam*'pi ^^khādi^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -870,7 +870,7 @@
 **Then, monks, that soft mouse set out for food. A cat grabbed it, and quickly swallowed it without chewing. That soft mouse ate the cat's intestines and its mesentery.**
 
 10. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
-    cakkhunā rūpaṃ disvā mā nimittaggāhino ahuvattha, mā anubyañjanaggāhino. yatv'ādhikaraṇam'enaṃ cakkhundriyaṃ asaṃvutaṃ viharantaṃ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṃ.
+    cakkhunā *rūpaṃ* ^^disvā^^ mā **nimittaggāhino** ^^ahuvattha^^, mā **anubyañjanaggāhino**. yatv'ādhikaraṇam'enaṃ cakkhundriyaṃ *asaṃvutaṃ viharantaṃ* **abhijjhādomanassā pāpakā akusalā dhammā** ^^anvāssaveyyuṃ^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -924,7 +924,7 @@
 **Having seen a form with the eye, do not grasp at [its] signs and features. Since, if you were to leave the eye-faculty unguarded, evil unwholesome states of covetousness and displeasure might invade you.**
 
 11. [SN22.26](https://s.dhamma.gift/sn/sn22/index.html#sn22.26)
-    yāvakīvañ'c'āhaṃ, bhikkhave, imesaṃ pañcannaṃ upādānakkhandhānaṃ evaṃ assādañ'ca assādato ādīnavañ'ca ādīnavato nissaraṇañ'ca nissaraṇato yathābhūtaṃ n'ābbhaññāsiṃ, n'eva tāv'āhaṃ, bhikkhave ... anuttaraṃ sammāsambodhiṃ abhisambuddho'ti paccaññāsiṃ
+    yāvakīvañ'c'**āhaṃ**, bhikkhave, imesaṃ pañcannaṃ upādānakkhandhānaṃ evaṃ *assādañ*'ca assādato *ādīnavañ*'ca ādīnavato *nissaraṇañ*'ca nissaraṇato yathābhūtaṃ n'^^ābbhaññāsiṃ^^, n'eva tāv'**āhaṃ**, bhikkhave ... anuttaraṃ *sammāsambodhiṃ* abhisambuddho'ti ^^paccaññāsiṃ^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |

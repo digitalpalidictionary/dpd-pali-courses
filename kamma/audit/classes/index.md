@@ -19,7 +19,6 @@ The open rows of the earlier key audit (now in `kamma/archive/audit/ipc-key-audi
 
 No question is open. A new question that concerns many classes gets the next free number, 20, in a table `No. | Question | Where | My proposal`. Answered questions are in `kamma/audit/decisions.md` → Many classes.
 
-Subject and object marking waits for `kamma/drafts/key-syntax-underline.md`.
 
 ## Classes
 

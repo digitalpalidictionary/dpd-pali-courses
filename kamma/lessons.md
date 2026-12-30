@@ -65,3 +65,4 @@
 - 2026-12-29 [POSITIVE] uploading the built DOCX to Google Docs from the agent's browser showed real borders, widths and word wrap that XML checks cannot
 - 2026-12-29 [CONFUSION] the feedback plan grew to several files, a skill and a weekly job before the owner cut it to one script and one local file; offer the smallest form that meets the request first
 - 2026-12-29 [POSITIVE] an independent reviewer who tried to break the script on a copy found a silent loss (two notes with the same short text) that 73 tests and the writer had missed
+- 2026-12-30 [BEHAVIOR] A thread that reformatted key sentences left 25 quotes in open audit rows stale until review, although `kamma/edits/guide.md` says to correct them; a plan that changes course text needs a task for the open rows, checked with `verify_rows.py` before and after.

@@ -13,7 +13,7 @@ The keys `docs/ipc_key/23_class.md` … `29_class.md` ask the student to identif
 ## What it should do
 
 1. Render `^^text^^` (opened and closed on one line) as an underline: `<u>text</u>` for web and PDF, `[text]{.underline}` for DOCX.
-2. Take the marking from `sources/IPC_Key_to_Exercises.docx`. The source decides, including absolutives as predicates and their objects as objects. Exceptions are only those the owner decides in phase 3.
+2. Take the marking from `sources/IPC_Key_to_Exercises.docx`. The source decides, including absolutives as predicates and their objects as objects. Exceptions are only those the owner decides in phase 3 (decided 2026-12-30: `decisions.md`; among them, particles are never marked).
 3. Remove the present bold from the key sentences. It means "break this word up" and stays in the tables. A piece that is bold only in the sentence first becomes bold in its table row.
 4. Split sandhi words as the source does: `**jhāyino**'^^mhā^^`.
 5. Turn the instruction line into the legend: only "subject", "object(s)" and "predicate" are styled, each in its own style; the rest of the line loses its bold. The wording ("identify") stays.
@@ -36,7 +36,7 @@ The keys `docs/ipc_key/23_class.md` … `29_class.md` ask the student to identif
 - **Rendering:** bold, italic and `<u>` side by side inside a word render in Python-Markdown; the same with `[text]{.underline}` in DOCX. `[text]{.underline}` prints literally in Python-Markdown, and `<u>` is dropped by Pandoc.
 - `^^` does not occur in `docs/`. Single `^` occurs in `10^12`-type exponents and footnote refs.
 - `sbs_sync.norm` already ignores `^^`.
-- `verify_key.py` baseline: exit 0, warnings bpc 464, ipc 47.
+- `verify_key.py` baseline: exit 0, warnings bpc 464, ipc 47 (on 2026-12-30, before any edit of this thread: bpc 468, ipc 50).
 
 ## Assumptions and uncertainties
 
@@ -50,13 +50,14 @@ The keys `docs/ipc_key/23_class.md` … `29_class.md` ask the student to identif
 - No raw HTML or attr_list in `docs/`. Never edit `identity/dpd.css`.
 - No syntax marking goes into the SBS table.
 - Owner approval of `marking.md` before any key is edited (`kamma/edits/common.md` → Owner gate).
+- Added by the owner 2026-12-30: the thread follows the `edit-all` skill. Every decision made here that concerns the course goes into `kamma/audit/decisions.md` (`kamma/edits/common.md` → Record of decisions). Where a decision here goes against a recorded one, show it to the owner first; both rows then name each other or the old one is replaced.
 
 ## How we'll know it's done
 
 - All three styles show on the website and in PDF and DOCX; no literal `^^` in any output.
 - The seven keys equal their old versions once `*` and `^^` are ignored.
 - Every word that was bold in a sentence is bold in its table.
-- `verify_key.py` exits 0 with ipc warnings still at 47.
+- `verify_key.py` exits 0 with ipc warnings still at 50.
 
 ## What's not included
 

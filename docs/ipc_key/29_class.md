@@ -2,7 +2,7 @@
 
 **Translation assignment**
 
-**Please pay attention to the syntax: identify the subject, object(s), and predicate of the sentences**
+Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^^predicate^^ of the sentences
 
 **Translate line by line, resolve every sandhi and compound (naming the compound type), and give the construction of verbs and participles in the last column.**
 
@@ -14,10 +14,10 @@
 
 **[SNP47](https://s.dhamma.gift/kn/snp/index.html#snp4.9)**
 
-disvāna taṇhaṃ aratiṃ ragañ'ca,
-n'āhosi chando api methunasmiṃ.
-kim'ev'idaṃ muttakarīsapuṇṇaṃ,
-pādā'pi naṃ samphusituṃ na icche.
+^^disvāna^^ *taṇhaṃ aratiṃ ragañ*'ca,
+n'^^āhosi^^ **chando** api methunasmiṃ.
+kim'ev'**idaṃ** muttakarīsapuṇṇaṃ,
+pādā'pi *naṃ* ^^samphusituṃ^^ na ^^icche^^.
 
 ---
 
@@ -77,10 +77,10 @@ pādā'pi naṃ samphusituṃ na icche.
 
 **I would not wish even to touch it with [my] foot.**
 
-etādisaṃ ce ratanaṃ na icchasi,
-nāriṃ nar'indehi bahūhi patthitaṃ.
-diṭṭhigataṃ sīlavataṃ nu jīvitaṃ,
-bhav'ūpapattiñ'ca vadesi kīdisaṃ.
+*etādisaṃ* ce *ratanaṃ* na ^^icchasi^^,
+*nāriṃ* nar'indehi bahūhi patthitaṃ.
+*diṭṭhigataṃ sīlavataṃ* nu *jīvitaṃ*,
+*bhav'ūpapattiñ*'ca ^^vadesi^^ kīdisaṃ.
 
 ---
 
@@ -145,10 +145,10 @@ bhav'ūpapattiñ'ca vadesi kīdisaṃ.
 [^91]: This is etad + disa (S. dṛśa), corresponding to S. etādṛśa, tādṛśa. An adjective \*ādisa (S. \*ādṛśa) is listed neither in PED, CPD nor Cone and is also unknown to MW, Apte and Böthlingk, so it seems this is a ghost word in DPD.
 [^92]: See kīdṛśa.
 
-idaṃ vadāmī'ti na tassa hoti, (māgaṇḍiyā'ti bhagavā)
-dhammesu niccheyya samuggahītaṃ.
-passañ'ca diṭṭhīsu anuggahāya,
-ajjhattasantiṃ pacinaṃ adassaṃ.
+*idaṃ* ^^vadāmī^^'ti na *tassa* ^^hoti^^, (māgaṇḍiyā'ti **bhagavā**)
+dhammesu ^^niccheyya^^ *samuggahītaṃ*.
+passañ'ca diṭṭhīsu ^^anuggahāya^^,
+*ajjhattasantiṃ* pacinaṃ ^^adassaṃ^^.
 
 ---
 
@@ -204,10 +204,10 @@ ajjhattasantiṃ pacinaṃ adassaṃ.
 
 **Discerning, I saw inner peace.**
 
-vinicchayā yāni pakappitāni, (iti māgaṇḍiyo)
-te ve munī brūsi anuggahāya.
-ajjhattasantī'ti yam'etam'atthaṃ,
-kathaṃ nu dhīrehi paveditaṃ taṃ.
+**vinicchayā yāni pakappitāni**, (iti māgaṇḍiyo)
+*te* ve munī ^^brūsi anuggahāya^^.
+**ajjhattasantī**'ti **yam'etam'atthaṃ**,
+kathaṃ nu dhīrehi paveditaṃ **taṃ**.
 
 ---
 
@@ -265,12 +265,12 @@ kathaṃ nu dhīrehi paveditaṃ taṃ.
 
 **How [is] it made known by the wise?"**
 
-na diṭṭhiyā na sutiyā na ñāṇena, (māgaṇḍiyā'ti bhagavā)
-sīlabbaten'āpi na suddhim'āha.
+na diṭṭhiyā na sutiyā na ñāṇena, (māgaṇḍiyā'ti **bhagavā**)
+sīlabbaten'āpi na *suddhim*'^^āha^^.
 adiṭṭhiyā assutiyā añāṇā,
 asīlatā abbatā no'pi tena.
-ete ca nissajja anuggahāya,
-santo anissāya bhavaṃ na jappe.
+*ete* ca ^^nissajja anuggahāya^^,
+santo ^^anissāya^^ *bhavaṃ* na ^^jappe^^.
 
 ---
 
@@ -354,11 +354,11 @@ santo anissāya bhavaṃ na jappe.
 **At peace [and] not depending, one should not yearn for existence.**
 
 no ce kira diṭṭhiyā na sutiyā na ñāṇena, (iti māgaṇḍiyo)
-sīlabbaten'āpi na suddhim'āha.
+sīlabbaten'āpi na *suddhim*'^^āha^^.
 adiṭṭhiyā assutiyā añāṇā,
 asīlatā abbatā no'pi tena.
-maññām'ahaṃ momuham'eva dhammaṃ,
-diṭṭhiyā eke paccenti suddhiṃ.
+^^maññām^^'**ahaṃ** *momuham*'eva *dhammaṃ*,
+diṭṭhiyā **eke** ^^paccenti^^ *suddhiṃ*.
 
 ---
 
@@ -443,10 +443,10 @@ diṭṭhiyā eke paccenti suddhiṃ.
 
 **Some assume purity by means of view."**
 
-diṭṭhañ'ca nissāya anupucchamāno, (māgaṇḍiyā'ti bhagavā)
-samuggahītesu pamoham'āgā
-ito ca n'āddakkhi aṇum'pi saññaṃ,
-tasmā tuvaṃ momuhato dahāsi.
+*diṭṭhañ*'ca ^^nissāya^^ anupucchamāno, (māgaṇḍiyā'ti **bhagavā**)
+samuggahītesu *pamoham*'^^āgā^^
+ito ca n'^^āddakkhi^^ *aṇum*'pi *saññaṃ*,
+tasmā **tuvaṃ** momuhato ^^dahāsi^^.
 
 ---
 
@@ -505,9 +505,9 @@ tasmā tuvaṃ momuhato dahāsi.
 **Therefore, you consider [it] as completely confused.**
 
 samo visesī uda vā nihīno,
-yo maññatī so vivadetha tena.
+**yo** ^^maññatī^^ **so** ^^vivadetha^^ tena.
 tīsu vidhāsu avikampamāno,
-samo visesī'ti na tassa hoti.
+samo visesī'ti na *tassa* ^^hoti^^.
 
 ---
 
@@ -559,10 +559,10 @@ samo visesī'ti na tassa hoti.
 
 **"Equal [and] superior" do not occur to him (lit. there is not for him).**
 
-saccan'ti so brāhmaṇo kiṃ vadeyya,
-musā'ti vā so vivadetha kena.
-yasmiṃ samaṃ visamaṃ vā'pi n'atthi,
-sa kena vādaṃ paṭisaṃyujeyya.
+*saccan*'ti **so brāhmaṇo** kiṃ ^^vadeyya^^,
+*musā*'ti vā **so** ^^vivadetha^^ kena.
+yasmiṃ **samaṃ visamaṃ** vā'pi n'^^atthi^^,
+**sa** kena *vādaṃ* ^^paṭisaṃyujeyya^^.
 
 ---
 
@@ -621,10 +621,10 @@ sa kena vādaṃ paṭisaṃyujeyya.
 
 **With whom would he engage in debate?**
 
-okaṃ pahāya aniketasārī,
-gāme akubbaṃ muni santhavāni.
+*okaṃ* ^^pahāya^^ **aniketasārī**,
+gāme **akubbaṃ muni** *santhavāni*.
 kāmehi ritto apurekkharāno,
-kathaṃ na viggayha janena kayirā.
+*kathaṃ* na ^^viggayha^^ janena ^^kayirā^^.
 
 ---
 
@@ -673,11 +673,11 @@ kathaṃ na viggayha janena kayirā.
 
 **Quarrelling he should not make argument(s) with people.**
 
-yehi vivitto vicareyya loke,
-na tāni uggayha vadeyya nāgo.
+yehi **vivitto** ^^vicareyya^^ loke,
+na *tāni* ^^uggayha vadeyya^^ **nāgo**.
 jalambujaṃ kaṇḍakaṃ vārijaṃ yathā,
 jalena paṅkena c'anūpalittaṃ.
-evaṃ munī santivādo agiddho,
+evaṃ **munī santivādo agiddho**,
 kāme ca loke ca anūpalitto.
 
 ---
@@ -757,10 +757,10 @@ kāme ca loke ca anūpalitto.
 
 **Is not sullied by sensual pleasures and the world.**
 
-na vedagū diṭṭhiyā na mutiyā,
-sa mānam'eti na hi tammayo so.
+na **vedagū** diṭṭhiyā na mutiyā,
+**sa** *mānam*'^^eti^^ na hi tammayo **so**.
 na kammunā no'pi sutena neyyo,
-anūpanīto sa nivesanesu.
+anūpanīto **sa** nivesanesu.
 
 ---
 
@@ -819,10 +819,10 @@ anūpanīto sa nivesanesu.
 
 **He is not led into any adhering [of views] (lit. abode)**
 
-saññāvirattassa na santi ganthā,
-paññāvimuttassa na santi mohā.
-saññañ'ca diṭṭhiñ'ca ye aggahesuṃ,
-te ghaṭṭayantā vicaranti loke'ti.
+*saññāvirattassa* na ^^santi^^ **ganthā**,
+*paññāvimuttassa* na ^^santi^^ **mohā**.
+*saññañ*'ca *diṭṭhiñ*'ca **ye** ^^aggahesuṃ^^,
+**te** ghaṭṭayantā ^^vicaranti^^ loke'ti.
 
 ---
 

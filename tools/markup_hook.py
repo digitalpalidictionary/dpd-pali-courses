@@ -4,7 +4,7 @@
 
 import re
 
-from tools.clean_markup import mark_attributions, stack_table_cells
+from tools.clean_markup import mark_attributions, mark_underlines, stack_table_cells
 
 # Spaced slashes only mean "stacked" in the hand-written course sources;
 # docs/generated/ comes from the dpd-db exporter and uses ` / ` as plain text.
@@ -16,9 +16,10 @@ BODY_CLASS_FOLDERS = ("bpc_ex", "ipc_ex")
 
 
 def on_page_markdown(markdown, page, config, files):
-    """Stack spaced cell slashes as <br> and right-align em-dash attributions."""
+    """Stack cell slashes, underline `^^` pairs and right-align attributions."""
     if page.file.src_path.replace("\\", "/").startswith(COURSE_FOLDERS):
         markdown = stack_table_cells(markdown, "<br>")
+    markdown = mark_underlines(markdown, "<u>", "</u>")
     return mark_attributions(markdown)
 
 

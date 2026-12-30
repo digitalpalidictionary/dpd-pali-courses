@@ -81,6 +81,7 @@ def verify_docx(docx_path, original_md_paths):
                 clean_cand = (
                     clean_cand.replace("**", "")
                     .replace("*", "")
+                    .replace("^^", "")
                     .replace("__", "")
                     .replace("_", "")
                 )

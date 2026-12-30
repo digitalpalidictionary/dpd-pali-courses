@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 from bs4 import BeautifulSoup
 from tools import license_notice
-from tools.clean_markup import mark_attributions, stack_table_cells
+from tools.clean_markup import mark_attributions, mark_underlines, stack_table_cells
 from tools.printer import printer as pr
 
 # Ensure Homebrew libraries are found on macOS
@@ -85,6 +85,7 @@ def pre_process_content(text, stack_cells=True):
 
     if stack_cells:
         text = stack_table_cells(text, "<br>")
+    text = mark_underlines(text, "<u>", "</u>")
     text = mark_attributions(text)
 
     # Collapse 3+ blank lines FIRST, before repl_def/repl_list inject extra newlines.
