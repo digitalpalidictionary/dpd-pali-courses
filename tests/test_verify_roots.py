@@ -28,6 +28,7 @@ def con() -> sqlite3.Connection:
             ("√har 2", 1, "a", "take, seize"),
             ("√har 3", 1, "a", "live"),
             ("√kar", 7, "o", "do, make"),
+            ("√ikkh", 1, "a", "see, mark"),
             ("√su 1", 5, "ṇā", "hear"),
             ("√su 2", 1, "a", "flow"),
             ("√dus 1", 4, "*a", "be angry"),
@@ -291,3 +292,14 @@ def test_part_of_speech_without_a_match_leaves_all_headwords(
 ) -> None:
     text = "| mahantaṃ | prp | masc.acc.sg | x | √mah 1 a (be great) |\n"
     assert run(con, tmp_path, text, folder="ipc_key") == []
+
+
+def test_meaning_see_is_compared(con: sqlite3.Connection, tmp_path: Path) -> None:
+    rows = run(con, tmp_path, "| apekkho | apa + √ikkh (see) + a |\n")
+    assert [(r[8], r[9]) for r in rows] == [("see", "see, mark")]
+
+
+def test_cross_reference_see_is_skipped(
+    con: sqlite3.Connection, tmp_path: Path
+) -> None:
+    assert run(con, tmp_path, "The root √ikkh (see class 5) is rare.\n") == []

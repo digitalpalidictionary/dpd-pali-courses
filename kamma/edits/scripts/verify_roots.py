@@ -53,7 +53,8 @@ INLINE = re.compile(
     r"(√[^\s|,;()\[\]･]+)(?:[ ･](\d))?(?: (\\?\*?[^\s()]+))? ?\(([^()]*)\)"
 )
 CELL_ROOT = re.compile(r"(?:[^\W\d_]+(?: \+ | ))*(√[^\s|+]+?)(?:\[\^\d+\])?")
-EXCLUDED = re.compile(r"(Sanskrit|e\.g|lit|see|from)")
+# "see class 5" is a cross-reference, "see" and "see, mark" are meanings.
+EXCLUDED = re.compile(r"(Sanskrit|e\.g|lit|see\s+\S|from)")
 HEADER = [
     "category",
     "status",

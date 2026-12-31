@@ -615,6 +615,13 @@ Last maintenance: 2026-12-27
 | --- | --- | --- | --- |
 | 2026-12-31 | Pātimokkha TSV, part `theyya` | changed: `theyya- 2` for "theft" (nt); `theyya-` stays for "thief" (masc); not merged into one | two different words. Exception to the decision of 2026-12-28 (Pātimokkha TSV, part rows and Anki): the Anki card for "theft" gets a new key and loses its review history; owner, thread 20261229_notation_conversion (study-tools) |
 | 2026-12-31 | Pātimokkha TSV, two readings of one part (`kacci-`, `-ettha`, `-attha`) | changed: both readings get the hyphen on the same side; not `-ettha-`, `-attha` | they are alternatives, not parts that follow each other; owner, thread 20261229_notation_conversion (study-tools) |
+| 2026-12-31 | Pātimokkha TSV `samudācareyya` (PA 4), `-cāriṃ` (SA 4), `-cariyā` (SA 8), root | changed: `√car (act, behave)`; (move, walk) refused | the checker did not settle the root; owner, thread 20261231_root_meanings (study-tools) |
+| 2026-12-31 | Pātimokkha TSV `cara-` (PC 70), `-nicchārakaṃ` (SE 49), `cārittaṃ` (PC 46), root | changed: `√car (move, walk)`; (act, behave) refused | the checker did not settle the root; owner, thread 20261231_root_meanings (study-tools) |
+| 2026-12-31 | Pātimokkha TSV `obhāseyya` (SA 3), `bhāseyya` (SA 4), `bhāsati` (SA 11), root | changed: `√bhās (speak)`; (shine) refused | the checker did not settle the root; owner, thread 20261231_root_meanings (study-tools) |
+| 2026-12-31 | Pātimokkha TSV `-dharaṃ` (PC 71), root | changed: `√dhar (hold, carry, endure)`; (wear, hold, carry) refused | the checker did not settle the root; owner, thread 20261231_root_meanings (study-tools) |
+| 2026-12-31 | Pātimokkha TSV `doso` (SA 8, SA 9), root | changed: `√dus (be angry, be corrupt)`; (hate, dislike) refused | the checker did not settle the root; owner, thread 20261231_root_meanings (study-tools) |
+| 2026-12-31 | Pātimokkha TSV `kappiyaṃ-` (NP 10), root | kept: `√kapp (be fit, be suitable)`; the checker's (think) refused | the checker's (think) is a false alarm; owner, thread 20261231_root_meanings (study-tools) |
+| 2026-12-31 | Pātimokkha TSV `aṅgassa` (SA 2), root and construction | changed: `√añj (distinguish)`, `√añj > aṅg + a`; not `√añc` | DPD `aṅga`; owner, thread 20261231_root_meanings (study-tools) |
 
 ## pubbakicca-analysis
 
