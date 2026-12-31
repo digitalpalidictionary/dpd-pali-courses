@@ -539,7 +539,7 @@ def parse_key(text: str) -> list[Sentence]:
                     and cells[0] not in ("Pāli", "Pāḷi")
                 ):
                     gram = cells[2] if len(cells) > 2 else ""
-                    word = cells[0].replace("\\#", "").lstrip("#").strip("-")
+                    word = cells[0].strip("-")
                     cur.table.append((word, f"{cells[1]} {gram}"))
                 i += 1
             continue

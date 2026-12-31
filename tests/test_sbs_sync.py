@@ -204,9 +204,9 @@ def test_indented_pali_line_in_bold_is_part_of_the_sentence() -> None:
 
 
 def test_table_word_strips_part_hyphens() -> None:
-    text = "1. [X1](u)\n   nāhaṃ\n\n| | |\n| --- | --- |\n| nāhaṃ | sandhi |\n| na- | ind |\n| -ahaṃ | pn |\n| brahma-- | n |\n| \\#old | n |\n\n**x.**\n"
+    text = "1. [X1](u)\n   nāhaṃ\n\n| | |\n| --- | --- |\n| nāhaṃ | sandhi |\n| na- | ind |\n| -ahaṃ | pn |\n| brahma-- | n |\n\n**x.**\n"
     (s,) = m.parse_key(text)
-    assert [c for c, _ in s.table] == ["nāhaṃ", "na", "ahaṃ", "brahma", "old"]
+    assert [c for c, _ in s.table] == ["nāhaṃ", "na", "ahaṃ", "brahma"]
 
 
 def test_parse_key_skips_both_header_spellings() -> None:

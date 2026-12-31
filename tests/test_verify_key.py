@@ -215,7 +215,6 @@ PARTS_KEY = """# Class 5 Key to Exercises
 | -ahaṃ | pn | 1.n.s | I | |
 | **-ahaṃ** (ca) | pn | 1.n.s | I | |
 | na- > n | ind | neg | not | |
-| \\#ahaṃ | pn | 1.n.s | I | |
 | gacchāmi | verb | pr.1st.sg | go | √gam･1 a (go) |
 
 **I do not go.**
@@ -223,7 +222,7 @@ PARTS_KEY = """# Class 5 Key to Exercises
 
 
 def test_check_words_ignores_part_rows() -> None:
-    """Hyphen- and `\\#`-marked part rows are not matched against the sentence."""
+    """Hyphen-marked part rows are not matched against the sentence."""
     doc = parse_doc(PARTS_KEY, "ipc", "5_class.md")
     assert check_words(doc.rows) == []
 

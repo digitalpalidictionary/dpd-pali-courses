@@ -36,7 +36,7 @@ Report columns (TSV):
 - Course ranges: bpc classes 1-15, ipc classes 16-29.
 
 Key table format (what edits touch): row `| word | pos | grammar | gloss | root |`. Gotchas:
-- Word cell may be `**word**`, or a sandhi/compound part row `na-` / `-ahaṃ` / `brahma--` (older: `\\#word`); compare after stripping hyphens, `\\#` and `*`.
+- Word cell may be `**word**`, or a sandhi/compound part row `na-` / `-ahaṃ` / `brahma--`; compare after stripping hyphens and `*`.
 - Split cells on `|` (not ` | `): rows with an empty root cell end `| |`.
 - Root cells use DPD style `√kar 7 \\*e (do, make)` (the `･`/`×` mark is removed in BPC and IPC), not bare `√kar`.
 - Passive and causative: POS `verb`, voice after the tense in the grammar cell (`pr.pass.3rd.sg`, `opt.caus.3rd.sg`).
@@ -180,19 +180,17 @@ LINK_RE = re.compile(r"\[[^\]]*\]\([^)]*\)")
 
 def clean_word(cell: str) -> str:
     w = FOOTNOTE_RE.sub("", cell)
-    w = w.replace("**", "").replace("\\#", "")
+    w = w.replace("**", "")
     w = w.replace("ṁ", "ṃ")
     return w.strip().strip('.,;:!?"“”').strip()
 
 
 def is_part_cell(cell: str, course: str) -> bool:
-    """A first cell marking a sandhi or compound part: `\\#` prefix, or (ipc only) a hyphen at either end.
+    """A first cell marking a sandhi or compound part: (ipc only) a hyphen at either end.
 
     bpc lists a compound only by its parts (`sammā-` / `-sambuddhassa`, no whole-word row), so its part rows
     stay checked against the sentence; only ipc reads a hyphen as a part marker.
     """
-    if cell.startswith("\\#"):
-        return True
     if course != "ipc":
         return False
     w = FOOTNOTE_RE.sub("", cell).replace("**", "")
