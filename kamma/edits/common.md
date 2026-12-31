@@ -144,7 +144,7 @@ Only when the owner asks: Āgama, Chinese and Sanskrit parallels; a check of all
 | Need | Command |
 | --- | --- |
 | phrase in the suttas (default) | `search-canon "<pāli>" --brief` |
-| phrase in other layers | add `--books '*_mul'` (all mūla), `'*_att'` (commentary), `'*_tik'` (subcommentary) or `'*'` (all) |
+| phrase in other layers | add `--books '*_mul'` (all mūla), `'*_att'` (commentary), `'*_tik'` (subcommentary), `'*_nrf'` (grammars and other later texts) or `'*'` (all) |
 | how often and where a word occurs, or "it does not occur" | `sweep-canon <word> --quiet` |
 | full paragraph; commentary on a verse | `get-paragraph <table> <number>`, e.g. `s0502m_mul 251`, `s0502a_att 251` |
 | does a sutta reference exist (not Vinaya: step 9) | `verify-citation "SN 46.42"` |
