@@ -69,3 +69,6 @@
 - 2026-12-30 [WORKFLOW] the hook against bare test runs also blocks a search command that only contains the runner's name; search for the step name ("Run tests") instead
 - 2026-12-30 [POSITIVE] a fresh fast-model agent that got only the new guide section and real cases found what its writer could not see (a command that drops variants, a check that rejects correct Vinaya numbers)
 - 2026-12-30 [BEHAVIOR] vicaya code was changed while the reviewer was reading a guide that describes it, so the review reported a moving target; finish such fixes before the review starts
+- 2026-12-31 [WORKFLOW] corrects the note of 2026-12-22: git tracks `tests/` now, only `mkdocs.yaml` is ignored. In a clone, copy or worktree Python still imports `kamma.*` and `tools.*` from the real repo; set `PYTHONPATH` to the root of the copy to test the scripts there. `test_npc3_database_is_looked_for_beside_the_repo` fails in a copy also without a change
+- 2026-12-31 [POSITIVE] planting a fault in a copy showed that a new test could not fail (it cited a line the code never reached); do this for every test that is written after the code
+- 2026-12-31 [POSITIVE] comparing each new guide sentence with a small trial found two statements that the finished, tested patches had wrong

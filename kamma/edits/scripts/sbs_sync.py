@@ -10,6 +10,7 @@ import subprocess
 import sys
 import unicodedata
 from dataclasses import dataclass, field
+from itertools import chain, islice
 from pathlib import Path
 
 from kamma.edits.scripts.dpd_check import headword_key_pos
@@ -497,12 +498,11 @@ class Sentence:
 
 
 def parse_key(text: str) -> list[Sentence]:
-    """One Sentence per analysis table: the Pāli is the text block just above it, the translation the first bold line below it."""
+    """One Sentence per analysis table: the Pāli is the text block just above it, the translation the bold paragraph below it (see _translation)."""
     lines = text.splitlines()
     out: list[Sentence] = []
     source = ""
     cur: Sentence | None = None
-    more = False
     i = 0
     while i < len(lines):
         raw = lines[i]
@@ -521,15 +521,11 @@ def parse_key(text: str) -> list[Sentence]:
             bare = re.match(r"^\d+\\?\.\s+([^\[].*)$", lines[j]) if j >= 0 else None
             if bare:
                 block.insert(0, bare.group(1).strip())
-            follows_tr = j >= 0 and re.match(r"^\*\*[^*].*\*\*\s*$", lines[j])
-            if not block and cur is not None and cur.translation and follows_tr:
-                more = (
-                    True  # a split sentence: this table and its bold line continue cur
-                )
-            else:
+            follows_tr = j >= 0 and BOLD_LINE.match(lines[j])
+            if block or cur is None or not (cur.translation and follows_tr):
                 cur = Sentence(i + 1, source, "\n".join(block))
                 out.append(cur)
-                more = False
+            # otherwise a split sentence: this table and its translation continue cur
             while i < len(lines) and lines[i].startswith("|"):
                 cells = [c.strip() for c in lines[i].strip().strip("|").split("|")]
                 if (
@@ -542,19 +538,34 @@ def parse_key(text: str) -> list[Sentence]:
                     word = cells[0].strip("-")
                     cur.table.append((word, f"{cells[1]} {gram}"))
                 i += 1
+            halves = (cur.translation, _translation(lines, i))
+            cur.translation = "\n".join(h for h in halves if h)
             continue
-        if (
-            cur is not None
-            and (not cur.translation or more)
-            and re.match(r"^\*\*[^*].*\*\*\s*$", raw)
-            and not ref
-        ):
-            cur.translation = (
-                f"{cur.translation} {raw.strip()}".strip() if more else raw.strip()
-            )
-            more = False
         i += 1
     return [s for s in out if s.pali]
+
+
+# The end of what belongs to a table: the next table, heading, rule, numbered item or reference line.
+NEXT_PART = re.compile(r"^(?:\||#|---|\d+\\?\.\s|\**\[[^\]]+\]\()")
+BOLD_LINE = re.compile(r"^\*\*.*\*\*\s*$")
+WORD_ANALYSIS = re.compile(r"√|\s[+<>]\s")
+
+
+def _translation(lines: list[str], start: int) -> str:
+    """The first paragraph after a table that is bold from start to end and no word analysis; the line breaks stay. An indented line is Pāli."""
+    para: list[str] = []
+    for line in chain(islice(lines, start, None), ["#"]):
+        if line.strip() and not NEXT_PART.match(line):
+            para.append(line.rstrip())
+            continue
+        if para and all(
+            BOLD_LINE.match(p) and not WORD_ANALYSIS.search(p) for p in para
+        ):
+            return "\n".join(para)
+        if line.strip():
+            return ""
+        para = []
+    return ""
 
 
 def _is_boundary(line: str) -> bool:
@@ -563,7 +574,7 @@ def _is_boundary(line: str) -> bool:
     return (
         s.startswith(("|", "#", "---"))
         or bool(re.match(r"^\d+\\?\.\s", s))
-        or bool(re.match(r"^\*\*.*\*\*\s*$", line))
+        or bool(BOLD_LINE.match(line))
     )
 
 
@@ -627,6 +638,7 @@ def compare(
         wide = [s for k, s in keyed if k and k in ex] if not (exact or part) else []
         near = [] if (exact or part or wide) else _near(ex, keyed)
         chunks = exact or part or wide or near
+        run = _run(ex, keyed) if wide else []
         ids = ",".join(str(h[0]) for h in hits)
         if near:
             msg = (
@@ -646,11 +658,12 @@ def compare(
         used.update(c.line for c in chunks)
         loc = f"{label}:{s.line} {s.source}"
         db_trs = {norm_tr(h[5]) for h in hits}
-        if exact and s.translation and db_trs != {norm_tr(s.translation)}:
-            msg = f"{loc} ids {ids}\n   key: {norm_tr(s.translation)}"
+        trs = [c.translation for c in exact[:1] or run]
+        if trs and all(trs) and not all(same_translation(trs, t) for t in db_trs):
+            msg = f"{loc} ids {ids}\n   key: {norm_tr(' '.join(trs))}"
             msg += "".join(f"\n   db : {t}" for t in sorted(db_trs))
             issues.append(Issue("TRANS", ids, msg, norm(s.pali)))
-        if part or wide:
+        if (part or wide) and not run:
             partial += 1
         cells: dict[str, str] = {}
         for chunk in chunks:
@@ -689,8 +702,37 @@ def _near(ex: str, keyed: list[tuple[str, "Sentence"]]) -> list["Sentence"]:
     return [best] if best else []
 
 
+def _run(ex: str, keyed: list[tuple[str, "Sentence"]]) -> list["Sentence"]:
+    """The key sentences, one after the other, that together make up ex, if any."""
+    for i in range(len(keyed)):
+        text = ""
+        for j in range(i, len(keyed)):
+            text = f"{text} {keyed[j][0]}".strip()
+            if text == ex:
+                return [s for _, s in keyed[i : j + 1]]
+            if not ex.startswith(text):
+                break
+    return []
+
+
+def same_translation(key: list[str], card: str) -> bool:
+    """True if the card (norm_tr) has the text of the key; the first letter of a key line may be in either case."""
+    lines = []
+    for line in "\n".join(key).splitlines():
+        text = norm_tr(line)
+        first = re.search(r"[^\W\d_]", text)
+        i = first.start() if first else 0
+        lines.append(
+            f"{re.escape(text[:i])}(?i:{re.escape(text[i : i + 1])}){re.escape(text[i + 1 :])}"
+        )
+    return re.fullmatch(" ".join(lines), card) is not None
+
+
 def _ikey(i: Issue) -> tuple[str, str]:
-    return (i.kind, i.pali if i.kind == "NO-SBS" else i.ids)
+    """What makes two issues the same. A sentence that differs in another way than before is a new issue."""
+    if i.kind in ("TRANS", "PALI"):
+        return i.kind, re.sub(r":\d+ ", " ", i.msg, count=1)  # the line number moves
+    return i.kind, i.pali if i.kind == "NO-SBS" else i.ids
 
 
 def text_at(path: Path, rev: str) -> str:
@@ -706,7 +748,7 @@ def text_at(path: Path, rev: str) -> str:
 
 
 def new_since(issues_now: list[Issue], issues_then: list[Issue]) -> list[Issue]:
-    """The issues of issues_now that issues_then did not already have (same kind and target)."""
+    """The issues of issues_now that issues_then did not already have (see _ikey)."""
     before = {_ikey(i) for i in issues_then}
     return [i for i in issues_now if _ikey(i) not in before]
 
@@ -719,6 +761,9 @@ def cmd_check(a: argparse.Namespace) -> int:
         print(f"!! {path.name}: no class number in the file name, pass --class")
         return 1
     cls = a.cls if a.cls is not None else int(num.group()) if num else 0
+    if cls == 1:
+        print("-- class 1 is left out of the SBS sync (kamma/edits/guide.md)")
+        return 0
     text = path.read_text(encoding="utf-8")
     issues, summary = check_key(con, text, cls, str(path))
     if a.since:

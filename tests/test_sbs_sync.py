@@ -191,8 +191,92 @@ def test_check_reports_translation_pos_orphan_and_missing(
 def test_split_sentence_tables_join_translation() -> None:
     text = "1. [X1](u)\n   a b\n\n| | |\n| --- | --- |\n| a | ind |\n\n**First half,**\n\n| | |\n| --- | --- |\n| b | ind |\n\n**second half.**\n"
     (s,) = m.parse_key(text)
-    assert s.translation == "**First half,** **second half.**"
+    assert s.translation == "**First half,**\n**second half.**"
     assert [c for c, _ in s.table] == ["a", "b"]
+
+
+def key_item(pali: str, below: str) -> str:
+    """A key sentence with a table of its first word, and what stands below the table."""
+    word = pali.split()[0]
+    return f"1. [X1](u)\n   {pali}\n\n| | |\n| --- | --- |\n| {word} | ind |\n\n{below}\n\n"
+
+
+@pytest.mark.parametrize(
+    ("below", "translation"),
+    [
+        ("**Who is unhurt,**\n**By one and all.**",) * 2,
+        ("**pema + anīya**\n***√raj > rajjanīya***\n\n**Unhurt.**", "**Unhurt.**"),
+        ("**Unhurt.**\n\n**passive verbs:**", "**Unhurt.**"),
+        ("   **yo ahiṃsito**\n\n**Unhurt.**", "**Unhurt.**"),
+    ],
+    ids=["several lines", "word analysis first", "heading after it", "indented Pāli"],
+)
+def test_translation_is_the_first_bold_paragraph_that_is_no_word_analysis(
+    below: str, translation: str
+) -> None:
+    (s,) = m.parse_key(key_item("yo ahiṃsito", below))
+    assert s.translation == translation
+
+
+def test_a_sentence_without_a_translation_does_not_take_the_next_one() -> None:
+    text = key_item("yo ahiṃsito", "") + key_item("so ahiṃsito", "**Unhurt.**")
+    assert [s.translation for s in m.parse_key(text)] == ["", "**Unhurt.**"]
+
+
+def set_card(db: Path, example: str, translation: str) -> None:
+    """Leave one card in class 5, with this example and translation."""
+    con = sqlite3.connect(db)
+    con.execute("delete from sbs where id != 1")
+    con.execute(
+        "update sbs set class_example = ?, class_example_translation = ?",
+        (example, translation),
+    )
+    con.commit()
+    con.close()
+
+
+def check_translations(text: str) -> tuple[list[str], str]:
+    """The TRANS findings and the last line of a check of class 5."""
+    issues, summary = m.check_key(m.connect(False), text, 5, "5_class.md")
+    return [i.msg for i in issues if i.kind == "TRANS"], summary
+
+
+@pytest.mark.parametrize(
+    ("card", "found"),
+    [
+        ("Who is unhurt, by one and all, venerable sir.", 0),
+        ("who is unhurt, By one and all, venerable sir.", 0),
+        ("Who is unhurt, by one and all, Venerable sir.", 1),
+        ("Who is unhurt by one and all, venerable sir.", 1),
+    ],
+)
+def test_check_allows_either_case_only_at_the_start_of_a_key_line(
+    db: Path, card: str, found: int
+) -> None:
+    set_card(db, "yo <b>ahiṃsito</b>", card)
+    below = "**Who is unhurt,**\n**By one and all, venerable sir.**"
+    assert len(check_translations(key_item("yo ahiṃsito", below))[0]) == found
+
+
+@pytest.mark.parametrize(
+    ("example", "translation", "found", "fragments"),
+    [
+        ("yo ahiṃsito, so <b>brāhmaṇo</b>", "Who is unhurt, he is a brahmin.", 0, 0),
+        ("yo ahiṃsito, so <b>brāhmaṇo</b>", "Who is unhurt, he is a priest.", 1, 0),
+        ("<b>ahiṃsito</b>", "not compared", 0, 1),
+    ],
+    ids=["same", "differs", "part of a sentence"],
+)
+def test_check_compares_a_card_of_several_key_sentences(
+    db: Path, example: str, translation: str, found: int, fragments: int
+) -> None:
+    set_card(db, example, translation)
+    text = key_item("yo ahiṃsito", "**Who is unhurt,**")
+    text += key_item("so brāhmaṇo", "**He is a brahmin.**")
+    msgs, summary = check_translations(text)
+    assert len(msgs) == found
+    assert all("key: Who is unhurt, He is a brahmin." in msg for msg in msgs)
+    assert f"({fragments} fragment matches" in summary
 
 
 def test_indented_pali_line_in_bold_is_part_of_the_sentence() -> None:
@@ -302,6 +386,44 @@ def test_replace_refuses_int_field_and_bold_in_new(db: Path) -> None:
 def test_norm_strips_footnote_markers() -> None:
     assert m.norm("ekam'antaṃ[^41] nisīdi") == m.norm("ekamantaṃ nisīdi")
     assert m.norm_tr("**Sat down.[^3]**") == "Sat down."
+
+
+@pytest.mark.parametrize(
+    ("old", "new", "finding"),
+    [
+        ("must give it up!", "must let it go!", ("TRANS", "1,2")),
+        ("   viññāṇaṃ na", "   viññāṇam na", ("PALI", "4")),
+        ("# Class 5", "One more line.\n\n# Class 5", None),
+    ],
+    ids=["translation", "Pāli", "only the line number"],
+)
+def test_since_reports_a_sentence_that_differs_in_another_way_than_before(
+    db: Path, old: str, new: str, finding: tuple[str, str] | None
+) -> None:
+    con = sqlite3.connect(db)
+    con.execute(
+        "update sbs set class_example = 'viññāṇaṃ na tumhākaṃ, tam pajahatha.' where id = 4"
+    )
+    con.commit()
+    con.close()
+    then, _ = m.check_key(m.connect(False), KEY, 5, "5_class.md")
+    assert {("TRANS", "1,2"), ("PALI", "4")} <= {(i.kind, i.ids) for i in then}
+    now, _ = m.check_key(m.connect(False), KEY.replace(old, new), 5, "5_class.md")
+    found = [(i.kind, i.ids) for i in m.new_since(now, then)]
+    assert finding in found if finding else not found
+
+
+def test_check_leaves_out_class_1(
+    db: Path, tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    con = sqlite3.connect(db)
+    con.execute("update sbs set class_anki = 1")
+    con.commit()
+    con.close()
+    key = tmp_path / "1_class.md"
+    key.write_text(KEY, encoding="utf-8")
+    assert m.main(["check", str(key)]) == 0
+    assert capsys.readouterr().out.startswith("-- class 1 is left out")
 
 
 def test_check_since_unknown_rev_reports_instead_of_crashing(

@@ -79,6 +79,7 @@ jobs:
           tests/test_update_dpd_lists.py
           tests/test_verify_key.py
           tests/test_verify_roots.py
+          tests/test_verify_rows.py
           tests/test_verify_sources.py
 
       - name: Check answer keys

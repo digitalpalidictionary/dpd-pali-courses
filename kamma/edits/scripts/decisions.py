@@ -13,10 +13,9 @@ Usage (from the root of the repo whose audit files are meant):
   A word of up to 3 letters must stand alone. If nothing is found, the ending is cut off letter by
   letter (`ottappaṃ` finds `ottappa`), and the output names the stem that was used.
 - check: a wrong maintenance date, broken rows, two decisions on one word that do not name each other
-  (in one section by date, otherwise by date or section), and notes
-  "(open audit row until applied)" whose row is gone. Notes of a unit without a file in this repo are
-  skipped, and so are those of `Many classes` where the decisions file is a link: they belong to the
-  repo that holds it. Exit 1 if there is a finding.
+  (in one section by date, otherwise by date or section), and notes on open audit rows,
+  "(open audit rows 17-03, 18-05 until applied)", that name no row or a row that is gone. A row whose
+  class or unit has no audit file in this repo is skipped. Exit 1 if there is a finding.
 - status: one line when a limit is reached (see LIMITS), otherwise nothing.
 """
 
@@ -44,9 +43,10 @@ VERDICTS = ("kept", "changed", "refused")
 CELL = re.compile(r"(?<!\\)\|")
 CODE = re.compile(r"`([^`]+)`")
 # A row of an audit file starts with its unit and a number: `17-03`, `per-03-01`, `sn22.59-01`.
-AUDIT_ROW = re.compile(r"\| (?:[\w.]+-)+\d+ ")
+AUDIT_ROW = re.compile(r"^\| ((?:[\w.]+-)+\d+) ", re.M)
 MAINTENANCE = re.compile(r"^Last maintenance: (\d{4}-\d{2}-\d{2})\b", re.M)
-OPEN_NOTE = re.compile(r"open audit rows? until applied")
+OPEN_NOTE = re.compile(r"open audit rows?\b(.*?)\buntil applied")
+ROW_NUMBER = re.compile(r"(?:[\w.]+-)+\d+")
 
 
 @dataclass
@@ -162,42 +162,40 @@ def double_decisions(rows: list[Decision]) -> list[str]:
     return out
 
 
-def audit_files(repo: Path, section: str) -> list[Path]:
-    """The audit files of one section, or all of them for a decision on many."""
-    folder = repo / (CLASSES if (repo / CLASSES).is_dir() else UNITS)
-    if section == MANY:
-        return sorted(p for p in folder.glob("*.md") if p.name != "index.md")
-    number = re.fullmatch(r"Class (\d+)", section)
-    path = folder / (f"class_{int(number[1]):02d}.md" if number else f"{section}.md")
-    return [path] if path.is_file() else []
-
-
-def audit_rows(files: list[Path]) -> str:
-    """The normalised audit rows of these files."""
-    lines = (
-        line
-        for path in files
-        for line in path.read_text(encoding="utf-8").splitlines()
-        if AUDIT_ROW.match(line)
-    )
-    return normalise("\n".join(lines))
+def open_rows(repo: Path, number: str) -> set[str] | None:
+    """The open rows of the class or unit of an audit row; None if it has no audit file in this repo."""
+    unit = number.rpartition("-")[0]
+    path = repo / UNITS / f"{unit}.md"
+    if (repo / CLASSES).is_dir():
+        path = repo / CLASSES / f"class_{unit}.md"
+    if not path.is_file():
+        return None
+    return set(AUDIT_ROW.findall(path.read_text(encoding="utf-8")))
 
 
 def stale_notes(rows: list[Decision], repo: Path) -> list[str]:
-    linked = (repo / DECISIONS).is_symlink()
     out = []
     for r in rows:
-        if not OPEN_NOTE.search(r.text) or (linked and r.section == MANY):
-            continue
-        files = audit_files(repo, r.section)
-        if not files:
-            continue
-        spans = r.words or {normalise(s) for s in CODE.findall(r.decision)}
-        audit = audit_rows(files)
-        if not any(w in audit for w in spans):
-            out.append(
-                f"line {r.line}: note on an open audit row, but no open row has {', '.join(sorted(spans)) or 'its word (put the word in backticks in the Place)'}"
-            )
+        for note in OPEN_NOTE.findall(r.text):
+            numbers = [n.strip() for n in note.split(",") if n.strip()]
+            if not numbers:
+                out.append(f"line {r.line}: the note on open audit rows names no row")
+            unread = [n for n in numbers if not ROW_NUMBER.fullmatch(n)]
+            if unread:
+                out.append(
+                    f"line {r.line}: cannot read {', '.join(map(repr, unread))} in the note on open audit rows: write full row numbers with commas between them"
+                )
+            gone = [
+                n
+                for n in numbers
+                if n not in unread
+                and (rows_here := open_rows(repo, n)) is not None
+                and n not in rows_here
+            ]
+            if gone:
+                out.append(
+                    f"line {r.line}: no open audit row {', '.join(gone)}: take it out of the note, or the whole note if no other is left"
+                )
     return out
 
 

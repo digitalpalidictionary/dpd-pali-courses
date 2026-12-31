@@ -116,18 +116,31 @@ def test_check_accepts_two_decisions_that_name_each_other(repo: Path, why: str) 
     assert check(repo) == []
 
 
-@pytest.mark.parametrize(("word", "stale"), [("tamenaṃ", False), ("taṃ", True)])
-def test_check_reports_a_note_whose_audit_row_is_gone(
-    repo: Path, word: str, stale: bool
+def open_note(rows: str) -> str:
+    return (
+        f"| 2026-12-02 | `tamenaṃ` | kept: a (open audit row{rows} until applied) | b |"
+    )
+
+
+@pytest.mark.parametrize(
+    ("rows", "finding"),
+    [
+        (" 04-01", ""),
+        (" 04-02", "no open audit row 04-02:"),
+        ("s 04-01, 04-02", "no open audit row 04-02:"),
+        ("", "names no row"),
+        (" 04-01 until applied) y (open audit row 04-02", "no open audit row 04-02:"),
+        ("s 04-01, 02", "cannot read '02'"),
+        ("s 04-01, 04–02", "cannot read '04–02'"),
+    ],
+)
+def test_check_compares_the_row_numbers_of_a_note(
+    repo: Path, rows: str, finding: str
 ) -> None:
-    row = f"| 2026-12-02 | `{word}` | kept: a (open audit row until applied) | b |"
-    write(repo / DECISIONS, table(CLEAN, [row]))
+    write(repo / DECISIONS, table(CLEAN, [open_note(rows)]))
     findings = check(repo)
-    assert len(findings) == int(stale)
-    assert all("no open row has" in f for f in findings)
-
-
-OPEN = "kept: a (open audit row until applied)"
+    assert len(findings) == int(bool(finding))
+    assert all(finding in f for f in findings)
 
 
 def section(name: str, row: str) -> str:
@@ -139,22 +152,20 @@ def unit_repo(tmp_path: Path, extra: str) -> Path:
     return tmp_path
 
 
-@pytest.mark.parametrize(
-    ("unit", "number"), [("per-03", "per-03-01 F"), ("sn22.59", "sn22.59-01 F")]
-)
-@pytest.mark.parametrize(("word", "stale"), [("tamenaṃ", False), ("bhikkhu", True)])
+@pytest.mark.parametrize("unit", ["per-03", "sn22.59"])
+@pytest.mark.parametrize(("number", "gone"), [("01", False), ("02", True)])
 def test_check_reads_the_rows_of_a_unit(
-    tmp_path: Path, unit: str, number: str, word: str, stale: bool
+    tmp_path: Path, unit: str, number: str, gone: bool
 ) -> None:
-    repo = unit_repo(tmp_path, section(unit, f"| 2026-12-02 | `{word}` | {OPEN} | b |"))
-    write(repo / UNITS / f"{unit}.md", f"| {number} | x.md | `tamenaṃ` | a | b | 9 |\n")
-    assert len(check(repo)) == int(stale)
+    repo = unit_repo(tmp_path, section(unit, open_note(f" {unit}-{number}")))
+    write(
+        repo / UNITS / f"{unit}.md", f"| {unit}-01 F | x.md | `tamenaṃ` | a | b | 9 |\n"
+    )
+    assert len(check(repo)) == int(gone)
 
 
 def test_check_does_not_take_per_30_for_per_03(tmp_path: Path) -> None:
-    repo = unit_repo(
-        tmp_path, section("per-03", f"| 2026-12-02 | `tamenaṃ` | {OPEN} | b |")
-    )
+    repo = unit_repo(tmp_path, section("per-03", open_note(" per-03-01")))
     write(repo / UNITS / "per-03.md", "no rows\n")
     write(
         repo / UNITS / "per-30.md", "| per-30-01 F | x.md | `tamenaṃ` | a | b | 9 |\n"
@@ -162,32 +173,21 @@ def test_check_does_not_take_per_30_for_per_03(tmp_path: Path) -> None:
     assert len(check(repo)) == 1
 
 
-@pytest.mark.parametrize(("name", "stale"), [("per-03", True), ("index", False)])
-def test_check_reads_all_units_but_not_the_index_for_many(
-    tmp_path: Path, name: str, stale: bool
-) -> None:
-    many = [*CLEAN, f"| 2026-12-02 | `tamenaṃ` | {OPEN} | b |"]
+def test_a_note_on_many_units_names_rows_of_each(tmp_path: Path) -> None:
+    many = [*CLEAN, open_note("s per-03-01, per-04-07")]
     write(tmp_path / DECISIONS, table(many))
+    write(tmp_path / UNITS / "per-03.md", "| per-03-01 F | x.md | a | b | c | 9 |\n")
     write(tmp_path / UNITS / "per-04.md", "no rows\n")
-    write(tmp_path / UNITS / f"{name}.md", "| per-03-01 F | `tamenaṃ` |\n")
-    assert len(check(tmp_path)) == int(not stale)
+    write(tmp_path / UNITS / "index.md", "| per-04-07 F | the index is no unit |\n")
+    (finding,) = check(tmp_path)
+    assert "no open audit row per-04-07:" in finding
 
 
-def test_check_skips_a_note_of_a_unit_that_this_repo_does_not_have(repo: Path) -> None:
-    row = f"| 2026-12-02 | `bhikkhu` | {OPEN} | b |"
-    write(repo / DECISIONS, table(CLEAN) + section("Class 9", row))
-    assert check(repo) == []
-
-
-def test_check_skips_the_many_notes_when_the_decisions_are_a_link(
-    tmp_path: Path,
+@pytest.mark.parametrize("rows", [" 09-01", "s 04-01, 09-01", " per-03-01"])
+def test_check_skips_a_row_whose_audit_file_is_not_in_this_repo(
+    repo: Path, rows: str
 ) -> None:
-    other = tmp_path / "courses" / "decisions.md"
-    write(other, table([*CLEAN, f"| 2026-12-02 | `bhikkhu` | {OPEN} | b |"]))
-    repo = tmp_path / "study"
-    write(repo / UNITS / "per-03.md", "no rows\n")
-    (repo / DECISIONS).parent.mkdir(parents=True, exist_ok=True)
-    (repo / DECISIONS).symlink_to(other)
+    write(repo / DECISIONS, table([*CLEAN, open_note(rows)]))
     assert check(repo) == []
 
 
