@@ -24,19 +24,21 @@ Edits come in large numbers. Never read past edits; read only the files named in
 **Rules win over the pages (owner rule).** The rules in this file and the general decisions (→ Record of decisions, What holds where) hold for every page, also an old one.
 - An edit writes the shared notation, also on a page that still has the old one.
 - An audit checks its unit against all these rules. Each place that does not follow them is a finding, and applying it brings the page in line.
-- Old notation in a page is never a reason for an exception.
+- Old notation in a page is never a reason for an exception, unless a decision says that old text stays.
 
 **Which key style (owner rule).** The pali-class pages of study-tools follow the IPC keys where the BPC and IPC keys differ:
 
 | Topic | BPC keys | IPC keys and pali-class pages |
 | --- | --- | --- |
-| `n'atthi`, `n'eva` | one row (`verb`; `ind`, `neg+emph`) | `sandhi`, then the parts `na-` and `-atthi`, `-eva` |
-| `seyyathāpi`, `yāvadeva` | one word | `seyyathā'pi`, `yāva'd'eva`: `sandhi` with part rows |
+| `n'atthi`, `n'eva` | one row (`verb`; `ind`, `neg+emph`, not `ind+neg`: `na` comes first, then `eva`) | `sandhi`, then the parts `na-` and `-atthi`, `-eva` |
+| `seyyathāpi`, `yāvadeva` | one word | `seyyathā'pi`, `yāva'd'eva`: `sandhi` with part rows (DPD `seyyathāpi`: `se + yathā + api`) |
 | word + `'ti` | one row with the tag of the word | `sandhi`, then the parts; the closing `-iti` is `quotation mark` |
 | split compound | only the parts | the whole word first, then its parts |
 | dvanda | no `[ca]` | `[ca]` on every member |
 
 Exception: the columns. Each pali-class page keeps the columns it has.
+
+Exception: the Pātimokkha TSV keeps its own cells and grammar style (`kamma/audit/decisions.md` → `## patimokkha`, the row on its `pali` cells and part rows and the row on `masc nom sg of x` and the compound names).
 
 **Sync in the same run (owner rule).** In both skills (edit, and the apply modes of audit), once a change is approved and written to the files, its database and other synced rows are written in the same run. Never hold them back for a later sync, and never wait until the other open audit rows are applied: auditing goes on, so there is no such end.
 
@@ -59,9 +61,9 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 
 **Quotative `ti` (owner rule).** `ti` is always the sandhi `iti > ti`, written `X'ti` (`paramatāyā'ti`), never `X ti` or `X' ti`. A table never has a separate `| ti |` row: `'ti` joins the cell of the word before it (`| paramatāyā'ti |`, as `| phāsuvihāro cā'ti |`). In the IPC keys and the pali-class pages the part rows of that word follow, the last one `-iti` (→ Which key style). Merging deletes the `ti` row, so a fix is an owner-approved edit. SBS examples follow the same rule.
 
-**Straight apostrophes and quotation marks (owner rule).** In Pāḷi and in English, all apostrophes and quotation marks are straight, never curly: `"…"`, and `'…'` only inside another quotation. The sandhi apostrophe of a Pāḷi sentence is the straight `'` (`attā'ti`, `ekam'antaṃ`, `n'eva`); the same form in a table row or an SBS example follows the sentence.
+**Straight apostrophes and quotation marks (owner rule).** In Pāḷi and in English, all apostrophes and quotation marks are straight, never curly: `"…"`, and `'…'` only inside another quotation. The sandhi apostrophe of a Pāḷi sentence is the straight `'` (`attā'ti`, `ekam'antaṃ`, `n'eva`); the same form in a table row or an SBS example follows the sentence. Curly marks left on a page are converted by script in each repo, with no audit rows for single places (owner: "i prefer course and here have the same style - no curly marks"). Exception: on the pali-class pages a single opening mark before a Pāḷi quotation (`'idaṃ dukkhan'ti`) stays.
 
-**Parts of sandhi and compounds (owner rule).** In the first cell of a row, a part of a sandhi or compound is marked with hyphens on the joining side, never `\#` (ipc lists the whole word in the row above its parts; bpc lists only the parts: `sammā-` / `-sambuddhassa`): the hyphen count is the depth (`na-`, `-ahaṃ`; parts of a part `brahma--`, `--cariyassa`; third level `x---`, `---y`). The first part is `x-`, the last `-x`, a middle part `-x-`; siblings are the consecutive rows of the same depth under one parent (deeper rows may sit between them). The hyphen sits next to the Pāḷi word: inside bold (`**-phuseyyaṃ**`), before an annotation or footnote ref (`**samaṇa-** [ca]`, `sutā-[^14]`); no bold is added. The one-off conversion is `kamma/archive/20261202_sandhi-comp-parts-marking/convert_parts.py`.
+**Parts of sandhi and compounds (owner rule).** In the first cell of a row, a part of a sandhi or compound is marked with hyphens on the joining side, never `\#` (ipc lists the whole word in the row above its parts; bpc lists only the parts: `sammā-` / `-sambuddhassa`): the hyphen count is the depth (`na-`, `-ahaṃ`; parts of a part `brahma--`, `--cariyassa`; third level `x---`, `---y`). The first part is `x-`, the last `-x`, a middle part `-x-`; siblings are the consecutive rows of the same depth under one parent (deeper rows may sit between them). The hyphen sits next to the Pāḷi word: inside bold (`**-phuseyyaṃ**`), before an annotation or footnote ref (`**samaṇa-** [ca]`, `sutā-[^14]`); no bold is added. The pali-class pages have no footnote that explains the notation. The one-off conversion is `kamma/archive/20261202_sandhi-comp-parts-marking/convert_parts.py`.
 
 **Form of the parts (owner rule).** In a kammadhāraya (also `kammadhāraya > bahubbīhi`) and in a dvanda the first part is given in its dictionary form, with no case or number; a noun or pronoun also has its gender (`masc`, `fem`, `nt`, no full stop), a participle or adjective has none; every other part keeps its declined form, tagged in full. In all other compounds and in sandhi, every part keeps its declined form, the first one too. Indeclinables and prefixes stay as they are. Where the gender of the last part does not match the gender of the whole word, give that part in its dictionary form with no grammar tag (`pahitattā` fem: `| -atta | noun | | self |`, `atta` being masc). Examples (`docs/ipc_key/20_class.md`):
 - kammadhāraya: `vītarāgesu` → `vīta-` (no gender: it is a `pp`) / `-rāgesu` (`masc.loc.pl`), not `vītesu-`.
@@ -119,6 +121,7 @@ A changed translation then goes to SBS too (see SBS sync). Past case that led to
 - **When asking the owner** to decide about the texts, show the proposed rows in the same message and say what will not be recorded, so that one answer covers both.
 - **Before a row is recorded,** run `uv run python kamma/edits/scripts/decisions.py find <word>`. If a general row already decides the same, record nothing. Otherwise the new row replaces the old one, or both rows name the exception. A row that holds for many units goes to the section for many units, whatever unit it came from. Put the word that is decided in backticks in the Place: `check` compares these words. Afterwards `decisions.py check` must exit 0.
 - **Places that wait in open audit rows.** A decision that is not applied everywhere yet can say so with the numbers of the rows: `(open audit rows 23-72, 24-45 until applied)`. When a row is deleted, take its number out, and the whole note with the last number. `decisions.py check` reports a note without a number, and a number that is no open row. It skips a number whose class or unit has no audit file in the repo where it runs.
+- **A new or changed decision** also reaches the open audit rows: search their suggested text for the old style and correct it, or the row brings it back when applied.
 - **A change of notation in many places** (a tag, a root sign, a label) that no rule or decision settles yet is first compared with DPD and with the lesson pages (courses) or the IPC keys (study-tools), and shown to the owner as its own question, never as one row in a list. A wrong passive sign got into 15 root cells through one row in an approved list.
 - Never invent a reason, a date or the owner's words.
 

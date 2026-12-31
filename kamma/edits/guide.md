@@ -45,8 +45,6 @@ Check every place for every edit.
 
 **Two sandhi symbols side by side (owner rule).** In the IPC lesson pages, where two sandhi images stand together between two letters, the first acts on the left letter and the second on the right (`a`, Pac-Man backward, blast, `a` > `ā`: the left `a` is eaten, the right one lengthened). If both changes affect the same letter, use one symbol: `taṃ`, turn, `eva` > `taññeva`, not turn + ×2.
 
-**Prefix + root cells (owner rule).** See `common.md` → Rules, Prefix + root cells.
-
 **`verify_roots.py` known false report.** `ipc_key/18_class.md` `-soto` (`√su` hear is right; the lookup key `soto` gives only `sota 1`).
 
 **Moving an item between main and Extra.** When an approved edit moves an exercise item from the main list to `## Class N Extra` or back (e.g. it turns out to be an irregular case):
@@ -89,6 +87,15 @@ For every change in `../dpd-db/shared_data/pali_class/grammar/`, whether it star
 ### Syntax marking in the IPC keys
 
 In the sentences of `docs/ipc_key/` classes 23–29: subject is `**bold**`, object is `*italic*`, predicate is underlined (the reserved marker below). Bold that means "break this word up" goes only in the tables of these classes.
+
+The marking follows the colours of the source `sources/IPC_Key_to_Exercises.docx` (the source showed the answer with colours, lost in the move to Markdown). Where the source's colour goes against the grammar row, the grammar row wins; a word that the source leaves without colour is marked by its grammar row too.
+
+- **Predicate:** finite verbs, also where the source has them as subject or object; absolutives and participles of necessity.
+- **Subject:** nominatives, also all of them in a sentence without a verb (`eso hi, bhikkhu, brahmā`), and the subject of a passive.
+- **Object:** accusatives, datives with their verb (`gilānassa dānaṃ deti`, `na tassa hoti`; the lesson `docs/ipc/class_24/3_caus.md` teaches indirect objects) and cases the verb governs (`ramāma vane`, `ottappati kāyaduccaritena`).
+- **Not marked:** vocatives; the genitive of the owner; the genitive absolute; place and time; a genitive or instrumental that only belongs to a noun (`idaṃ me kāyakammaṃ`, `idaṃ kāyena kammaṃ`).
+- **Particles** (`ca`, `vā`, `na`, `pana`, `nu`, `ve`, `mā`, `nāma`, `eva`, `'pi`, `'ti`) are never marked, also where the source colours them inside a phrase (owner: "do not keep particles"). `n'atthi` marks only `atthi`. A negative written as one word (`nappaṭikkosiṃsu`, `nacchādesi`) is marked whole.
+- The line-by-line copies in class 29 stay unmarked; the source does not colour them.
 
 ### Rules in AGENTS.md
 

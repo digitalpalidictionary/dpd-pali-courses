@@ -72,3 +72,4 @@
 - 2026-12-31 [WORKFLOW] corrects the note of 2026-12-22: git tracks `tests/` now, only `mkdocs.yaml` is ignored. In a clone, copy or worktree Python still imports `kamma.*` and `tools.*` from the real repo; set `PYTHONPATH` to the root of the copy to test the scripts there. `test_npc3_database_is_looked_for_beside_the_repo` fails in a copy also without a change
 - 2026-12-31 [POSITIVE] planting a fault in a copy showed that a new test could not fail (it cited a line the code never reached); do this for every test that is written after the code
 - 2026-12-31 [POSITIVE] comparing each new guide sentence with a small trial found two statements that the finished, tested patches had wrong
+- 2027-01-01 [BEHAVIOR] a new decision reversed a style, but two open audit rows still suggested the old one; rows were searched only by the question number and the old citation, so search their suggested text too (found by review)
