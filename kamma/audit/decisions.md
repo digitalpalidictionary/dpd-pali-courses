@@ -91,6 +91,7 @@ Last maintenance: 2026-12-27
 | 2026-12-30 | ipc_key classes 23 to 29, syntax marking, particles | changed: particles (`ca`, `vā`, `na`, `pana`, `nu`, `ve`, `mā`, `nāma`, `eva`, `'pi`, `'ti`) are never marked, also where the source colours them inside a phrase; `n'atthi` marks only `atthi`. A negative written as one word (`nappaṭikkosiṃsu`, `nacchādesi`) is marked whole. Owner: "do not keep particles" | not recorded; owner, thread 20261222_key_syntax_underline |
 | 2026-12-31 | pali-class pages, a word with only some of its parts listed (`mahāsobbhe`, `musāvādā`, `adinnādānā`) | changed: the hyphen shows the place of the part in the whole word: `-sobbhe`, `musā-`, `-dinna-`. Kept: lists of first parts only (`cakkhu-`, `rūpa-`) | a missing part is not an error, and the side of the hyphen is not a mistake; owner, thread 20261229_notation_conversion (study-tools) |
 | 2026-12-31 | pali-class pages, `evaṃ me` | changed: `evaṃ`, `me` without hyphens; not `evaṃ-`, `me` | the text has two separate words, not a sandhi; owner, thread 20261229_notation_conversion (study-tools) |
+| 2026-12-31 | pali-class pages, single opening mark before a Pāḷi quotation (`'idaṃ dukkhan'ti`) | kept: `'`; not `"`. English text: the outer marks are `"…"`. Owner: "agree with 1" | old text stays (2026-12-27, opening quotation mark), and `"idaṃ dukkhan'ti` would have marks that do not match; owner, thread 20261231_old_page_leftovers (study-tools) |
 
 ## Class 1
 
@@ -614,3 +615,9 @@ Last maintenance: 2026-12-27
 | --- | --- | --- | --- |
 | 2026-12-31 | Pātimokkha TSV, part `theyya` | changed: `theyya- 2` for "theft" (nt); `theyya-` stays for "thief" (masc); not merged into one | two different words. Exception to the decision of 2026-12-28 (Pātimokkha TSV, part rows and Anki): the Anki card for "theft" gets a new key and loses its review history; owner, thread 20261229_notation_conversion (study-tools) |
 | 2026-12-31 | Pātimokkha TSV, two readings of one part (`kacci-`, `-ettha`, `-attha`) | changed: both readings get the hyphen on the same side; not `-ettha-`, `-attha` | they are alternatives, not parts that follow each other; owner, thread 20261229_notation_conversion (study-tools) |
+
+## pubbakicca-analysis
+
+| Date | Place | Decision | Why / source |
+| --- | --- | --- | --- |
+| 2026-12-31 | parts of `chand'āharaṇañ'ca` | changed: `chanda-` "consent", `-āharaṇaṃ-` "bringing", `-ca`; not `chand'ārahānaṃ-` with the gloss "and [bringing] the consent of the monks entitled to vote by proxy" | `chand'ārahānaṃ` is another word of the sentence; DPD `chandāharaṇa` = chanda + āharaṇa; owner, thread 20261231_old_page_leftovers (study-tools) |
