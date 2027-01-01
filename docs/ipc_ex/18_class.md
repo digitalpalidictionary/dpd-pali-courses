@@ -108,7 +108,7 @@
 | appamāṇacetaso | | | | |
 | |
 
-4. [DN16.32](https://s.dhamma.gift/dn/dn16/index.html)
+4. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
    cattārome, bhikkhave, acchariyā abbhutā dhammā raññe cakkavattimhi. katame cattāro?
 
 | | | | | |
@@ -181,7 +181,7 @@
 | suppaṭividdhā | | | | |
 | |
 
-8.  [DN22.6](https://s.dhamma.gift/dn/dn22/index.html)
+8.  [DN22](https://s.dhamma.gift/dn/dn22/index.html)
    puna caparaṃ, bhikkhave, bhikkhu imameva kāyaṃ yathāṭhitaṃ yathāpaṇihitaṃ dhātuso paccavekkhati, atthi imasmiṃ kāye pathavīdhātu **āpodhātu** **tejodhātu** **vāyodhātū**ti.
 
 | | | | | |

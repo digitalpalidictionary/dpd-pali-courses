@@ -140,14 +140,14 @@ yena bhagavā tena-upasaṅkami
 | |
 
 9.  [VIN PAT PC 22](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
-   sammato api ce bhikkhu **atthaṅgate** **suriye** bhikkhuniyo ovadeyya, pācittiyaṃ.
+   sammato api ce bhikkhu **atthaṅ'gate** **suriye** bhikkhuniyo ovadeyya, pācittiyaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | sammato | pp | | | |
 | api ce | ind | | | |
 | bhikkhu | | | | |
-| atthaṅgate | pp | | | |
+| atthaṅ'gate | pp | | | |
 | suriye | | | | |
 | bhikkhuniyo | | | | |
 | ovadeyya | | | | |
@@ -333,9 +333,9 @@ yena bhagavā tena-upasaṅkami
 | | | | | |
 | --- | --- | --- | --- | --- |
 | na | | | | |
-| pacchato | ind | adv | | |
+| pacchato | ind | prep | | |
 | gacchanto | | | | |
-| purato | ind | adv | | |
+| purato | ind | prep | | |
 | gacchantassa | | | | |
 | agilānassa | | | | |
 | dhammaṃ | | | | |
@@ -528,7 +528,7 @@ yena bhagavā tena-upasaṅkami
 | |
 
 32.  [MN19](https://s.dhamma.gift/mn/mn19/index.html)
-    etāni, bhikkhave, rukkhamūlāni, etāni suññāgārāni.
+    etāni, bhikkhave, rukkhamūlāni, etāni suññ'āgārāni.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -536,7 +536,7 @@ yena bhagavā tena-upasaṅkami
 | bhikkhave | | | | |
 | rukkhamūlāni | | | | |
 | etāni | | | | |
-| suññāgārāni | | | | |
+| suññ'āgārāni | | | | |
 | |
 
 33.  [SN22.85](https://s.dhamma.gift/sn/sn22/index.html#sn22.85)

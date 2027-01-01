@@ -66,7 +66,7 @@
    āraddhaṃ hoti vīriyaṃ asallīnaṃ,
    upaṭṭhitā sati asammuṭṭhā,
    passaddho kāyo asāraddho,
-   samāhitaṃ cittaṃ ekaggaṃ
+   samāhitaṃ cittaṃ ek'aggaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -97,7 +97,7 @@
 | --- | --- | --- | --- | --- |
 | samāhitaṃ | pp | nt.nom.sg | composed; settled | √dhā 1 a (place, support) |
 | cittaṃ | noun | nt.nom.sg | the mind | √cit 8 \*e (think, intend) |
-| ekaggaṃ | adj | nt.nom.sg | unified | |
+| ek'aggaṃ | adj | nt.nom.sg | unified | |
 
 **The mind is composed and unified.**
 
@@ -163,7 +163,7 @@
 | imaṃ | pron | masc.acc.sg | this | |
 | dhammavinayaṃ | noun | masc.acc.sg | teaching and discipline | |
 
-**Ānanda, those monks who [are] new, recently ordained, [who have] recently come to this teaching and discipline.**
+**Ānanda, those monks who are new, recently ordained, [who have] recently come to this teaching and discipline.**
 
 10. [MN152](https://s.dhamma.gift/mn/mn152/index.html)
     upekkhako tattha viharati sato sampajāno
@@ -346,7 +346,7 @@
 | sabbaṃ | pron | nt.nom.sg | all | |
 | rūpaṃ | noun | nt.nom.sg | materiality | √rūp 8 \*e (form, produce) |
 
-**Materiality in the past, future and present, internally or externally, coarse or fine, low or superior, [that] which [is] far or near – all materiality…**
+**Materiality in the past, future and present, internally or externally, coarse or fine, low or superior, [that] which is far or near – all materiality…**
 
 18. [MN64](https://s.dhamma.gift/mn/mn64/index.html)
     yad eva tattha hoti rūpagataṃ vedanāgataṃ saññāgataṃ saṅkhāragataṃ viññāṇagataṃ, te dhamme aniccato dukkhato rogato gaṇḍato sallato aghato ābādhato parato palokato suññato anattato samanupassati.
@@ -480,7 +480,7 @@
 | samāhite | pp | nt.loc.sg (loc abs) | composed; collected | √dhā 1 a (place, support) |
 | citte | noun | nt.loc.sg (loc abs) | when the mind | √cit 8 \*e (think, intend) |
 | parisuddhe | pp | nt.loc.sg (loc abs) | when become pure; cleansed | √sudh 3 ya (be pure) |
-| pariyodāte | adj (pp) | nt.loc.sg (loc abs) | when bright | √dā 3 ya (be pure, be clean) |
+| pariyodāte | pp (as adj) | nt.loc.sg (loc abs) | when bright | √dā 3 ya (be pure, be clean) |
 | anaṅgaṇe | adj | nt.loc.sg (loc abs) | when spotless | √añj 1 a (smear, anoint) |
 | vigat'ūpakkilese | adj | nt.loc.sg (loc abs) | when without defilement | |
 | mudubhūte | adj | nt.loc.sg (loc abs) | when pliable; supple | |
@@ -634,7 +634,7 @@
 | tath'eva | ind | adv+ind | in the same way | |
 | ṭhassāmī'ti | verb | fut.1st.sg | I will remain | √ṭhā 1 a (stand) |
 
-**[Then] the ground for views, [namely,] 'that [which is] the world, that [is] the self; after death I will be permanent, enduring, eternal; with an unchanging nature I will remain in the same way for ever and ever' –**
+**[Then] the ground for views, [namely,] 'that is the world, that is the self; after death I will be permanent, enduring, eternal; with an unchanging nature I will remain in the same way for ever and ever' –**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -657,7 +657,7 @@
 | --- | --- | --- | --- | --- |
 | ye | pron | masc.nom.pl | who | |
 | ca | ind | conj | and | |
-| atītā | adj (pp) | masc.nom.pl | past | |
+| atītā | pp (as adj) | masc.nom.pl | past | |
 | sambuddhā | noun | masc.nom.pl | Buddhas; Awakened Ones | √budh 3 ya (know, wake up) |
 | ye | pron | masc.nom.pl | who | |
 | ca | ind | conj | and | |
@@ -670,7 +670,7 @@
 | bahunnaṃ | adj | masc.dat.pl | for many | √bah 1 a (increase) |
 | sokanāsano | adj | masc.nom.sg | dispeller of sorrow | |
 
-**The Awakened Ones who are past, and the Buddhas not yet come and the present Awakened One [are] dispeller[s] of sorrow for many.**
+**The Awakened Ones who are past, and the Buddhas not yet come and the present Awakened One are dispeller[s] of sorrow for many.**
 
 5. [DHP86](https://s.dhamma.gift/kn/dhp/index.html#dhp76) (simpl)
    ye ca kho sammā-akkhāte
@@ -719,7 +719,7 @@
 | maṅgalaṃ | noun | nt.nom.sg | blessing | √maṅg 1 a (be auspicious) |
 | uttamaṃ | adj | nt.nom.sg | ultimate; supreme | |
 
-**A mind of [a person] who, touched by worldly matters, is not disturbed, [but rather] free from sadness, untainted, at peace – this [is] the ultimate blessing.**
+**A mind of [a person] who, touched by worldly matters, is not disturbed, [but rather] free from sadness, untainted, at peace – this is the ultimate blessing.**
 
 7. [SNP8](https://s.dhamma.gift/kn/snp/index.html#snp1.8)
     sakko ujū ca suhujū ca

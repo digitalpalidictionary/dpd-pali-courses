@@ -31,27 +31,27 @@ Open rows per class: `grep -c '^| [0-9][0-9]-' kamma/audit/classes/class_*.md`.
 | Class | Last audit (date, model, commit) | Last applied |
 | --- | --- | --- |
 | [1](class_01.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [2](class_02.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
+| [2](class_02.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
 | [3](class_03.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [4](class_04.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [5](class_05.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [6](class_06.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [7](class_07.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [8](class_08.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [9](class_09.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [10](class_10.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [11](class_11.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [12](class_12.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [13](class_13.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [14](class_14.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [15](class_15.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
+| [4](class_04.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [5](class_05.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [6](class_06.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [7](class_07.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [8](class_08.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [9](class_09.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [10](class_10.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [11](class_11.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [12](class_12.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [13](class_13.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [14](class_14.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [15](class_15.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
 | [16](class_16.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-29 |
 | [17](class_17.md) | 2026-12-26, Opus 5.6, ad468eec | 2026-12-27 |
-| [18](class_18.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [19](class_19.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [20](class_20.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [21](class_21.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [22](class_22.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
+| [18](class_18.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [19](class_19.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [20](class_20.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [21](class_21.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [22](class_22.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
 | [23](class_23.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
 | [24](class_24.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
 | [25](class_25.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |

@@ -344,8 +344,7 @@
 | tatreko | | | | |
 | bhikkhu | | | | |
 | accasarā | | | | |
-| atha | | | | |
-| kho | | | | |
+| atha kho | | | | |
 | so | | | | |
 | bhikkhu | | | | |
 | tassa | | | | |

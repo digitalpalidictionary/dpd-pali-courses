@@ -114,23 +114,23 @@
 | |
 
 8. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
-   dhammesu dhammānupassī viharati ātāpī sampajāno satimā **vineyya** loke abhijjhādomanassaṃ
+   dhammesu dhamm'ānupassī viharati ātāpī sampajāno satimā **vineyya** loke abhijjhādomanassaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | dhammesu | noun | masc.loc.pl | in the D | |
-| dhammānupassī | adj | masc.nom.sg | one who sees the D | |
+| dhamm'ānupassī | adj | masc.nom.sg | one who sees the D | |
 | viharati | verb | pr.3rd.sg | he dwells | |
 | ātāpī | adj | masc.nom.sg | ardent | |
 | sampajāno | adj | masc.nom.sg | fully comprehending | |
 | satimā | adj | masc.nom.sg | m | |
-| vineyya | verb | ger | removing / having removed | nii |
+| vineyya | verb | ger | removing / having removed | √nī 1 a (lead, carry) |
 | loke | noun | masc.loc.sg | in the world | |
 | abhijjhādomanassaṃ | noun | masc.acc.sg | **craving and displeasure** | |
 | |
 
 9. [UD45](https://s.dhamma.gift/kn/ud/index.html#ud5.5)
-   āyasmā ānando **uṭṭhāya** āsanā ekaṃsaṃ uttarāsaṅgaṃ **karitvā** yena bhagavā ten'añjaliṃ **paṇāmetvā** bhagavantaṃ etad'avoca.
+   āyasmā ānando **uṭṭhāya** āsanā ek'aṃsaṃ uttar'āsaṅgaṃ **karitvā** yena bhagavā ten'añjaliṃ **paṇāmetvā** bhagavantaṃ etad'avoca.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -138,8 +138,8 @@
 | ānando | | | | (name) |
 | uṭṭhāya | | | | |
 | āsanā | | | | |
-| ekaṃsaṃ | ind | adv | | |
-| uttarāsaṅgaṃ | | | | |
+| ek'aṃsaṃ | ind | adv | | |
+| uttar'āsaṅgaṃ | | | | |
 | karitvā | | | | |
 | yena | ind | adv | | |
 | bhagavā | | | | |
@@ -337,7 +337,7 @@
 | |
 
 20. [VIN PAT PC 42](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
-    “ekakassa me kathā vā nisajjā vā phāsu hotī”ti, etaṃ eva paccayaṃ karitvā anaññaṃ, pācittiyaṃ.
+    “ekakassa me kathā vā nisajjā vā phāsu hotī'ti, etaṃ eva paccayaṃ karitvā anaññaṃ, pācittiyaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -348,7 +348,7 @@
 | nisajjā | | | | |
 | vā | | | | |
 | phāsu | | | | |
-| hotī”ti | | | | |
+| hotī'ti | | | | |
 | etaṃ | pron | masc.acc.sg | this | |
 | eva | ind | emph | | |
 | paccayaṃ | | | | |
@@ -386,7 +386,7 @@
 | atha kho | | | | |
 | pajjunnassa | | | | (name) |
 | dhītā | | | | |
-| abhikkantāya | adj | | | |
+| abhikkantāya | pp (as adj) | | | |
 | rattiyā | | | | |
 | abhikkantavaṇṇā | adj | | | |
 | kevalakappaṃ | adj | | | |
@@ -429,7 +429,7 @@
 | ayaṃ | pron | fem.nom.sg | | |
 | mātā | | | | |
 | iti | ind | | | |
-| apariyādinnā | adj | | | |
+| apariyādinnā | pp (as adj) | | | |
 | eva | | | | |
 | bhikkhave | | | | |
 | tassa | pron | | | |
@@ -622,7 +622,7 @@
 | na | | | | |
 | chijjati | | | | |
 | aṇumatto | adj | | | |
-| api | ind | ind | even | |
+| api | ind | emph | even | |
 | narassa | | | | |
 | nārisu | | | | |
 | paṭibaddhamano | adj | | | |

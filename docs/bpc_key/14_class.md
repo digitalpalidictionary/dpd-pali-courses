@@ -11,9 +11,9 @@
 | kāyaṃ | noun | masc.acc.sg | body | √ci 5 nā (gather, accumulate) |
 | vivekajena | adj | nt.instr.sg | produced by solitude | |
 | pītisukhena | noun | nt.instr.sg | with joy and ease | |
-| abhisandeti | verb.caus | pr.3rd.sg | he makes [it] flow to the top; he causes [it] to overflow | √sand 1 \*e (flow) |
-| parisandeti | verb.caus | pr.3rd.sg | he soaks; he makes flow around | √sand 1 \*e (flow) |
-| paripūreti | verb.caus | pr.3rd.sg | he fills up all around | √pūr 1 \*e (fill, fulfil) |
+| abhisandeti | verb | pr.caus.3rd.sg | he makes [it] flow to the top; he causes [it] to overflow | √sand 1 \*e (flow) |
+| parisandeti | verb | pr.caus.3rd.sg | he soaks; he makes flow around | √sand 1 \*e (flow) |
+| paripūreti | verb | pr.caus.3rd.sg | he fills up all around | √pūr 1 \*e (fill, fulfil) |
 | parippharati | verb | pr.3rd.sg | he suffuses | √phar 1 a (suffuse, pervade) |
 
 **He drenches, steeps, fills and suffuses this very body with the joy and ease born of solitude.**
@@ -28,7 +28,7 @@
 | rājañño | noun | masc.nom.sg | courtier; young nobleman | √rāj 1 a (rule, shine) |
 | uttaraṃ | noun | masc.acc.sg | Uttara (lit. higher) | |
 | māṇavaṃ | noun | masc.acc.sg | young brahmin | |
-| āmantāpetvā | verb.caus | abs | having caused to call | √mant 8 \*āpe (counsel, invite) |
+| āmantāpetvā | verb | abs (caus) | having caused to call | √mant 8 \*āpe (counsel, invite) |
 | etad'avoca | verb | aor.3rd.sg | he said this | |
 
 **And then Pāyāsi the young nobleman, having had the young brahmin Uttara summoned, said this.**
@@ -40,16 +40,16 @@
 | --- | --- | --- | --- | --- |
 | kusalaṃ | noun | nt.acc.sg | goodness; wholesome | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
-| bhāvetha | verb.caus | imp.2nd.pl | you all should develop | √bhū 1 \*e (be, become) |
+| bhāvetha | verb | imp.caus.2nd.pl | you all should develop | √bhū 1 \*e (be, become) |
 
 **Monks, you should develop wholesome qualities.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| sakkā | ind | | it is possible | √sak 4 ṇo (be able, be powerful) |
+| sakkā | ind | adv (+inf) | it is possible | √sak 4 ṇo (be able, be powerful) |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | kusalaṃ | noun | nt.acc.sg | goodness; wholesome | |
-| bhāvetuṃ | verb.caus | inf | to develop | √bhū 1 \*e (be, become) |
+| bhāvetuṃ | verb | inf (caus) | to develop | √bhū 1 \*e (be, become) |
 
 **It is possible, monks, to develop wholesome qualities.**
 
@@ -65,7 +65,7 @@
 | kumārassa | noun | masc.dat.sg | for the prince | |
 | tayo | card | masc.acc.pl | three | |
 | pāsāde | noun | masc.acc.pl | palaces | √sad 1 a (sink, sit, settle) |
-| kārāpesi | verb.caus | aor.3rd.sg | he caused to build; had built | √kar 7 \*āpe (do, make) |
+| kārāpesi | verb | aor.caus.3rd.sg | he caused to build; had built | √kar 7 \*āpe (do, make) |
 
 **And then, monks, King Bandhumā had three palaces built for prince Vipassī.**
 
@@ -83,7 +83,7 @@
 | tīṇi | card | nt.acc.pl | three | |
 | vā | ind | conj | or | |
 | udakaphusitāni | noun | nt.acc.pl | drops of water | |
-| nipāteyya | verb.caus | opt.3rd.sg | he should cause to fall, drop | √pat 1 \*e (fall) |
+| nipāteyya | verb | opt.caus.3rd.sg | he should cause to fall, drop | √pat 1 \*e (fall) |
 
 **He would drop two or three drops of water into an iron pot, [which] was heated during the day.**
 
@@ -100,7 +100,7 @@
 | vitakketi | verb | pr.3rd.sg | he thinks | √takk 8 \*e (think) |
 | na | ind | neg | not | |
 | ca | ind | conj | and | |
-| vicāreti | verb.caus | pr.3rd.sg | investigates; examines (lit. causes to go here and there) | √car 1 \*e (move, walk) |
+| vicāreti | verb | pr.caus.3rd.sg | investigates; examines (lit. causes to go here and there) | √car 1 \*e (move, walk) |
 
 **He both withdraws [the mind] and does not think or examine.**
 
@@ -113,7 +113,7 @@
 | sukaraṃ | adj | nt.nom.sg | easy to do | √kar 7 o (do, make) |
 | uñchena | noun | masc.instr.sg | by means of gleaning | √uñch 1 a (glean) |
 | paggahena | noun | masc.instr.sg | by handouts | √gah 6 ṇhā (grasp) |
-| yāpetuṃ | verb.caus | inf | to cause to go on; to sustain oneself; survive | √yā 1 \*āpe (go) |
+| yāpetuṃ | verb | inf (caus) | to cause to go on; to sustain oneself; survive | √yā 1 \*āpe (go) |
 
 **It is not easy to sustain oneself by means of gleaning and by handouts.**
 
@@ -191,14 +191,14 @@
 **And how, monks, should edible food be seen?**
 
 12. [AN4.42](https://s.dhamma.gift/an/an4/index.html#an4.42)
-    atthi bhikkhave pañho ekaṃsabyākaraṇīyo, atthi bhikkhave pañho vibhajjabyākaraṇīyo … atthi bhikkhave pañho ṭhapanīyo
+    atthi bhikkhave pañho ek'aṃsabyākaraṇīyo, atthi bhikkhave pañho vibhajjabyākaraṇīyo … atthi bhikkhave pañho ṭhapanīyo
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | atthi | verb | pr.3rd.sg | it is; there is | √as 1 a (be) |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | pañho | noun | masc.nom.sg | question | √pañh 1 a (ask, question) |
-| ekaṃsa- | adj | | direct; straight | |
+| ek'aṃsa- | adj | | direct; straight | |
 | -byākaraṇīyo | ptp | masc.nom.sg | should be answered | √kar 7 o (do, make) |
 
 **There is, monks, a question which should be answered directly.**
@@ -279,9 +279,9 @@
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | kālā | noun | masc.nom.pl | times | √kal 8 \*e (spend time) |
 | sammā | ind | adv | correctly | |
-| bhāviyamānā | prp.caus.pass | masc.nom.pl | being developed | √bhū 1 \*e + ya (be, become) |
+| bhāviyamānā | prp caus pass | masc.nom.pl | being developed | √bhū 1 \*e + iya (be, become) |
 | sammā | ind | adv | correctly; rightly | |
-| anuparivattiyamānā | prp.pass | masc.nom.pl | being rotated | √vatt 1 ya (be, proceed) |
+| anuparivattiyamānā | prp pass | masc.nom.pl | being rotated | √vatt 1 iya (be, proceed) |
 
 **These four times, monks, being correctly developed and done routinely**
 
@@ -290,7 +290,7 @@
 | anupubbena | ind | adv | gradually; step-by-step | |
 | āsavānaṃ | noun | masc.gen.pl | of effluents | √su 1 a (flow) |
 | khayaṃ | noun | masc.acc.sg | the wearing away | √khī 1 a (exhaust, destroy) |
-| pāpenti | verb.caus | pr.3rd.pl | they lead to | √ap 4 \*e (reach, attain) |
+| pāpenti | verb | pr.caus.3rd.pl | they lead to | √ap 4 \*e (reach, attain) |
 
 **They lead gradually to the destruction of the effluents.**
 
@@ -311,7 +311,7 @@
 | vā | ind | conj | or | |
 | siñceyya | verb | opt.3rd.sg | should pour (out) | √sic 2 ṃa (sprinkle, pour) |
 | vā | ind | conj | or | |
-| siñcāpeyya | verb.caus | opt.3rd.sg | should cause to pour (out) | √sic 2 ṃa + \*āpe (sprinkle, pour) |
+| siñcāpeyya | verb | opt.caus.3rd.sg | should cause to pour (out) | √sic 2 ṃa + \*āpe (sprinkle, pour) |
 | vā | ind | conj | or | |
 | pācittiyaṃ | noun | nt.nom.sg | a case requiring confession | |
 
@@ -326,7 +326,7 @@
 | pana | ind | conj | but; and so | |
 | bhikkhu | noun | masc.nom.sg | a monk | √bhikkh 1 a (beg) |
 | yāvatatiyaṃ | ind | adv | as many as three times; up to three times | |
-| anusāviyamāne | prp.caus.pass | masc.loc.sg (loc abs) | being announced; being declared (lit. being caused to be heard along) | |
+| anusāviyamāne | prp caus pass | masc.loc.sg (loc abs) | being announced; being declared (lit. being caused to be heard along) | |
 | saramāno | prp | masc.nom.sg | remembering | √sar 1 a (remember) |
 | santiṃ | prp | fem.acc.sg | existing; being present | √as 1 a (be) |
 | āpattiṃ | noun | fem.acc.sg | offence | √pad 3 ya (go, step) |
@@ -348,14 +348,14 @@
 | vassānaṃ | noun | nt.gen.pl | of years | √vass 1 a (rain) |
 | taṃ | pron | nt.acc.sg | that | |
 | santhataṃ | noun | nt.acc.sg | bedspread; coverlet | √thar 1 a (spread, expand) |
-| vissajjetvā | verb.caus | abs | having given up; having released | √sajj 1 \*e (relinquish, let loose) |
+| vissajjetvā | verb | abs (caus) | having given up; having released | √sajj 1 \*e (relinquish, let loose) |
 | vā | ind | conj | or | |
-| avissajjetvā | verb.caus | abs (+acc) | having not gotten rid of; having not given up | √sajj 1 \*e (relinquish, let loose) |
+| avissajjetvā | verb | abs (caus) (+acc) | having not gotten rid of; having not given up | √sajj 1 \*e (relinquish, let loose) |
 | vā | ind | conj | or | |
 | aññaṃ | pron | nt.acc.sg | another | |
 | navaṃ | adj | nt.acc.sg | new | |
 | santhataṃ | noun | nt.acc.sg | bedspread; coverlet | √thar 1 a (spread, expand) |
-| kārāpeyya | verb.caus | opt.3rd.sg | should cause to make | √kar 7 \*āpe (do, make) |
+| kārāpeyya | verb | opt.caus.3rd.sg | should cause to make | √kar 7 \*āpe (do, make) |
 
 **If sooner than [after] six years, having given up or not having given up that coverlet, he should cause to make another new coverlet…**
 
@@ -374,10 +374,10 @@
 | cakkhuviññāṇe | noun | nt.loc.sg (loc abs) | when eye-consciousness | |
 | sati | prp | nt.loc.sg (loc abs) | when existing | √as 1 a (be) |
 | phassapaññattiṃ | noun | fem.acc.sg | what is known as sense impingement; concept of contact | |
-| paññāpessatī'ti | verb.caus | fut.3rd.sg | will assert; will declare (lit. will cause to know) | √ñā 5 \*āpe (know) |
+| paññāpessatī'ti | verb | fut.caus.3rd.sg | will assert; will declare (lit. will cause to know) | √ñā 5 \*āpe (know) |
 | ṭhānaṃ | noun | nt.nom.sg | reason; grounds; basis; cause | √ṭhā 1 a (stand) |
 | etaṃ | pron | nt.nom.sg | this (not translated) | |
-| vijjati | verb.pass | pr.3rd.sg | is found; is present; exists | √vid 3 ya (be found, exist) |
+| vijjati | verb | pr.pass.3rd.sg | is found; is present; exists | √vid 3 ya (be found, exist) |
 
 **Certainly, friends, when eye, form, and eye-consciousness are existing, it is possible to declare the concept of contact.**
 
@@ -389,15 +389,15 @@
 | tāni | pron | nt.nom.pl | they | |
 | ce | ind | cond | if | |
 | sutte | noun | nt.loc.sg | in the discourse(s) | √siv 3 ya (sew) |
-| otāriyamānāni | prp.caus.pass | nt.nom.pl | being checked; being caused to cross down | √tar 1 \*e + ya (cross) |
+| otāriyamānāni | prp caus pass | nt.nom.pl | being checked; being caused to cross down | √tar 1 \*e + iya (cross) |
 | vinaye | noun | masc.loc.sg | in reference to the discipline | √nī 1 a (lead, carry) |
-| sandassiyamānāni | prp.caus.pass | nt.nom.pl | being verified; being compared; being caused to see together | √dis 1 \*e + ya (see) |
+| sandassiyamānāni | prp caus pass | nt.nom.pl | being verified; being compared; being caused to see together | √dis 1 \*e + iya (see) |
 | sutte | noun | nt.loc.sg | in the discourse(s) | √siv 3 ya (sew) |
 | c'eva | ind | ind+emph | both | |
 | otaranti | verb | pr.3rd.pl (+loc) | are found in; fit with | √tar 1 a (cross) |
 | vinaye | noun | masc.loc.sg | in the discipline | √nī 1 a (lead, carry) |
 | ca | ind | conj | and | |
-| sandissanti | verb.pass | pr.3rd.pl (+loc) | they are seen in (lit. are seen together with) | √dis 1 ya (see) |
+| sandissanti | verb | pr.pass.3rd.pl (+loc) | they are seen in (lit. are seen together with) | √dis 1 ya (see) |
 
 **If when they are being checked in the discourse(s), [and] being verified in reference to the discipline, they both are found in the discourse(s) and are seen in the discipline…**
 
@@ -458,7 +458,7 @@
 | bhikkhū | noun | masc.nom.pl | monks | √bhikkh 1 a (beg) |
 | apaññattaṃ | pp | nt.acc.sg | what is not declared | √ñā 5 \*āpe (know) |
 | na | ind | neg | not | |
-| paññāpessanti | verb.caus | fut.3rd.pl | will make known; will declare | √ñā 5 \*āpe (know) |
+| paññāpessanti | verb | fut.caus.3rd.pl | will make known; will declare | √ñā 5 \*āpe (know) |
 | paññattaṃ | pp | nt.acc.sg | what is declared | √ñā 5 \*āpe (know) |
 | na | ind | neg | not | |
 | samucchindissanti | verb | fut.3rd.pl | will cut off completely; eradicate | √chid 2 ṃa (cut, divide) |
@@ -499,7 +499,7 @@
 | patikuṭati | verb | pr.3rd.sg | shrinks from; bends back from | √kuṭ 1 a (be crooked, be bent) |
 | pativattati | verb | pr.3rd.sg | rolls back from | √vatt 1 a (be, proceed) |
 | na | ind | neg | not | |
-| sampasāriyati | verb.caus.pass | pr.3rd.sg | is inclined towards (lit. caused to be stretched forward) | √sar 1 \*e + ya (go, flow) |
+| sampasāriyati | verb | pr.caus.pass.3rd.sg | is inclined towards (lit. caused to be stretched forward) | √sar 1 \*e + iya (go, flow) |
 
 **[His] mind withdraws from, bends back from, rolls back from craving for tastes, [and] is not drawn out towards it,**
 
@@ -521,11 +521,11 @@
 | taṃ | pron | nt.nom.sg | that | |
 | kho | ind | emph | indeed | |
 | pan'idaṃ | ind | ind+pron | moreover, this | |
-| dukkhasamudayaṃ | adj | nt.nom.sg | origin of suffering | |
+| dukkhasamudayaṃ[^14] | noun | nt.nom.sg | origin of suffering | |
 | ariyasaccaṃ | noun | nt.nom.sg | noble truth | |
 | pahātabban'ti | ptp | nt.nom.sg | should be abandoned | √hā 1 a (abandon) |
 
-**"Moreover, indeed, this noble truth [of] the origin of suffering should be abandoned."**
+**"Moreover, indeed, this noble truth, the origin of suffering, should be abandoned."**
 
 27. [VIN PAT PA 3](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm3)
     yo pana bhikkhu sañcicca manussaviggahaṃ jīvitā voropeyya satthahārakaṃ vāssa (vā + assa) pariyeseyya maraṇavaṇṇaṃ vā saṃvaṇṇeyya maraṇāya vā samādapeyya
@@ -538,7 +538,7 @@
 | sañcicca | ind | adv | intentionally (lit. together with mind) | √cit 8 \*e (think, intend) |
 | manussaviggahaṃ | noun | masc.acc.sg | a human being (lit. taken human form) | |
 | jīvitā | noun | nt.abl.sg | of life (lit. from life) | √jīv 1 a (live) |
-| voropeyya | verb.caus | opt.3rd.sg (+abl) | should deprive | √ruh 1 \*e (ascend, grow) |
+| voropeyya | verb | opt.caus.3rd.sg (+abl) | should deprive | √ruh 1 \*e (ascend, grow) |
 | satthahārakaṃ | noun | masc.acc.sg | an assassin | |
 | vā | ind | conj | or | |
 | assa | pron | masc.dat.sg | for him | |
@@ -548,7 +548,7 @@
 | saṃvaṇṇeyya | verb | opt.3rd.sg | should commend; extol | √vaṇṇ 8 \*e (praise) |
 | maraṇāya | noun | nt.dat.sg | for/to death | √mar 1 a (die) |
 | vā | ind | conj | or | |
-| samādapeyya | verb.caus | opt.3rd.sg (+acc) | should arouse; encourage; incite | √ādā 3 \*āpe (take, seize) |
+| samādapeyya | verb | opt.caus.3rd.sg (+acc) | should arouse; encourage; incite | √ādā 3 \*āpe (take, seize) |
 
 **If any monk should intentionally deprive a human being of life or should seek out an assassin for him or should commend the advantage of death or should incite [him] to death…**
 
@@ -560,10 +560,10 @@
 | tādisikāya | adj | fem.instr.sg | with that kind of | |
 | āpattiyā | noun | fem.instr.sg | with an offence | √pad 3 ya (go, step) |
 | ekaccaṃ | pron | masc.acc.sg | a certain one | |
-| pabbājenti | verb.caus | pr.3rd.pl | they banish (lit. cause to leave) | √vaj 1 \*e (go on) |
+| pabbājenti | verb | pr.caus.3rd.pl | they banish (lit. cause to leave) | √vaj 1 \*e (go on) |
 | ekaccaṃ | pron | masc.acc.sg | another one; a certain one | |
 | na | ind | neg | not | |
-| pabbājentī'ti | verb.caus | pr.3rd.pl | they banish | √vaj 1 \*e (go on) |
+| pabbājentī'ti | verb | pr.caus.3rd.pl | they banish | √vaj 1 \*e (go on) |
 | so | pron | masc.nom.sg | that | |
 | bhikkhu | noun | masc.nom.sg | monk | √bhikkh 1 a (beg) |
 | bhikkhūhi | noun | masc.instr.pl | by the monks | √bhikkh 1 a (beg) |
@@ -587,8 +587,8 @@
 | tato | pron | nt.abl.sg | than that; more than that | |
 | ce | ind | cond | if | |
 | uttari | ind | adv (+abl) | more [than]; beyond | |
-| sādiyeyya | verb | opt.3rd.sg (+acc) | should accept; agree to | √sād 8 \*e + ya (taste, relish) |
-| nissaggiyaṃ | adj (<ptp) | nt.nom.sg | involving relinquishment (lit. involving something to be forfeited) | √sajj 1 a (relinquish, let loose) |
+| sādiyeyya | verb | opt.3rd.sg (+acc) | should accept; agree to | √sād 8 \*e + iya (taste, relish) |
+| nissaggiyaṃ | ptp (as adj) | nt.nom.sg | involving relinquishment (lit. involving something to be forfeited) | √sajj 1 a (relinquish, let loose) |
 | pācittiyaṃ | noun | nt.nom.sg | offence requiring confession | |
 
 **That robe cloth [for] an inner [robe] and an upper [robe] at the most could be accepted from him by that monk; if he should accept [robe cloth] more than that, [it is] an offence involving relinquishment and confession.**
@@ -649,7 +649,7 @@
 | uppannā | pp | masc.nom.pl | have arisen | √pad 3 ya (go, step) |
 | ca | ind | conj | and | |
 | āsavā | noun | masc.nom.pl | effluents | √su 1 a (flow) |
-| pahīyanti | verb.pass | pr.3rd.pl | are abandoned | √hā 1 ya (abandon) |
+| pahīyanti | verb | pr.pass.3rd.pl | are abandoned | √hā 1 īya (abandon) |
 
 **Both unarisen effluents do not arise and arisen effluents are abandoned.**
 
@@ -703,9 +703,9 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | sutte | noun | nt.loc.sg | in the discourse(s) | √siv 3 ya (sew) |
-| otāretabbāni | ptp.caus | nt.nom.pl | should be checked; should be gone into | √tar 1 \*e (cross) |
+| otāretabbāni | ptp caus | nt.nom.pl | should be checked; should be gone into | √tar 1 \*e (cross) |
 | vinaye | noun | masc.loc.sg | in the discipline | √nī 1 a (lead, carry) |
-| sandassetabbāni | ptp.caus | nt.nom.pl | should be verified (lit. should be seen together with) | √dis 1 \*e (see) |
+| sandassetabbāni | ptp caus | nt.nom.pl | should be verified (lit. should be seen together with) | √dis 1 \*e (see) |
 
 **They should be checked in the discourse[s] and should be verified in the discipline.**
 
@@ -718,7 +718,7 @@
 | bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | bhikkhū | noun | masc.acc.pl | the monks | √bhikkh 1 a (beg) |
 | āmantesi | verb | aor.3rd.sg | addressed | √mant 8 \*e (counsel, invite) |
-| ārādhayiṃsu | verb.caus | aor.3rd.pl | satisfied; pleased | √rādh 3 \*aya (succeed, please) |
+| ārādhayiṃsu | verb | aor.caus.3rd.pl | satisfied; pleased | √rādh 3 \*aya (succeed, please) |
 | vata | ind | emph | surely | |
 | me | pron | 1st.gen.sg | my | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
@@ -755,11 +755,11 @@
 | pana | ind | conj | but again (not translated) | |
 | bhikkhunā | noun | masc.instr.sg | by a monk | √bhikkh 1 a (beg) |
 | kuṭiṃ | noun | fem.acc.sg | a hut | √kuṭ 1 a (be crooked, be bent) |
-| kārayamānena | prp.caus | masc.instr.sg | by [one] having [it] built (lit. causing to build) | √kar 7 \*aya (do, make) |
+| kārayamānena | prp caus | masc.instr.sg | by [one] having [it] built (lit. causing to build) | √kar 7 \*aya (do, make) |
 | assāmikaṃ | adj | fem.acc.sg | with no patron or owner | |
 | att'uddesaṃ | adj | fem.acc.sg | intended for himself | |
 | pamāṇikā | adj | fem.nom.sg | according to the correct measurement | √mā 5 nā (measure) |
-| kāretabbā | ptp.caus | fem.nom.sg | should be built; is to be built | √kar 7 \*e (do, make) |
+| kāretabbā | ptp caus | fem.nom.sg | should be built; is to be built | √kar 7 \*e (do, make) |
 
 **Through one's own begging, by a monk who is having a hut built, without an owner, designated for himself, [it] is to be built according to the measurement.**
 
@@ -822,7 +822,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | ayaṃ | pron | masc.nom.sg | this one | |
-| vuccati | verb.pass | pr.3rd.sg | is said to be; is called | √vac 1 ya (say, speak) |
+| vuccati | verb | pr.pass.3rd.sg | is said to be; is called | √vac 1 ya (say, speak) |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | bhikkhu | noun | masc.nom.sg | monk | √bhikkh 1 a (beg) |
 | sabb'āsavasaṃvarasaṃvuto | adj | masc.nom.sg | who is restrained with regard to all the effluents | |
@@ -832,9 +832,9 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| acchejji | verb.caus.pass | aor.3rd.sg | completely cut out; destroyed (lit. caused to be cut) | √chid 2 \*e + ya (cut, divide) |
+| acchejji | verb | aor.caus.pass.3rd.sg | completely cut out; destroyed (lit. caused to be cut) | √chid 2 \*e + ya (cut, divide) |
 | taṇhaṃ | noun | fem.acc.sg | craving | √tas 6 ṇhā (thirst) |
-| vivattayi | verb.caus | aor.3rd.sg | untied | √vatt 1 \*aya (be, proceed) |
+| vivattayi | verb | aor.caus.3rd.sg | untied | √vatt 1 \*aya (be, proceed) |
 | saṃyojanaṃ | noun | nt.acc.sg | fetter; bond | √yuj 2 \*e (yoke, join) |
 | sammā | ind | adv | completely; thoroughly | |
 | mān'ābhisamayā | noun | masc.abl.sg | through the full penetration of conceit | |
@@ -866,10 +866,12 @@
 | palipannaṃ | pp | masc.acc.sg (+loc) | immersed (in) | √pad 3 ya (go, step) |
 | semānaṃ | prp | masc.acc.sg | lying down | √sī 1 a (lie, sleep) |
 | aññehi | pron | masc.instr.pl | by others | |
-| vuṭṭhāpiyamānaṃ | prp.caus.pass | masc.acc.sg (+instr) | being lifted up (lit. being caused to stand up) | √ṭhā 1 \*āpe + ya (stand) |
+| vuṭṭhāpiyamānaṃ | prp caus pass | masc.acc.sg (+instr) | being lifted up (lit. being caused to stand up) | √ṭhā 1 \*āpe + iya (stand) |
 | aññehi | pron | masc.instr.pl | by others | |
-| saṃvesiyamānaṃ | prp.caus.pass | masc.acc.sg (+instr) | being laid down (lit. being caused to enter) | √vis 1 \*e + ya (enter) |
+| saṃvesiyamānaṃ | prp caus pass | masc.acc.sg (+instr) | being laid down (lit. being caused to enter) | √vis 1 \*e + iya (enter) |
 
 **"Look here, man! Did you not see a woman or man among human beings ill, afflicted, extremely ill, lying down immersed in his own urine and excrement, being lifted up by others, being laid down by others?"**
 
 [^13]: Originally āhāre paṭikūlasaññāparicitena.
+
+[^14]: samudaya is masculine; beside ariyasaccaṃ it takes the neuter ending.

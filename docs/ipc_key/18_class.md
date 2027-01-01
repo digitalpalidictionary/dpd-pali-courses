@@ -77,7 +77,7 @@
 | -ādi- | noun | masc | beginning | |
 | -seso | noun | masc.nom.sg | remains; remainder | √sis 8 \*e (remain, distinguish) |
 
-**If, being admonished up to the third time, he should relinquish that, thus this [is] good; [but] if he should not relinquish [it], [it is] an offence requiring communal rehabilitation.**
+**If, being admonished up to the third time, he should relinquish that, thus this is good; [but] if he should not relinquish [it], [it is] an offence requiring communal rehabilitation.**
 
 2. [SNP58](https://s.dhamma.gift/kn/snp/index.html#snp5.4)
    ye kec'ime isayo manujā, (icc'āyasmā puṇṇako)
@@ -116,9 +116,7 @@
 | na- | ind | neg | not | |
 | -adhimuccati | verb | pr.3rd.sg (+loc) | is intent (on); is drawn (to) | √muc 2 ya (release, free) |
 | appiyarūpe | adj | nt.loc.sg | unpleasant; disagreeable | kammadhāraya |
-| appiya- | adj | | unloved; disliked | kammadhāraya |
-| na-- | prefix | neg | not | |
-| --piya | adj | nt | loved; liked; dear | √pī 5 nā (love, please) |
+| appiya- | adj | | unloved; disliked | √pī 5 nā (love, please) |
 | -rūpe | noun | nt.loc.sg | form [object of the eye] | √rūp 8 \*e (form, produce) |
 | rūpe | noun | nt.loc.sg | form [object of the eye] | √rūp 8 \*e (form, produce) |
 | na | ind | neg | not | |
@@ -131,14 +129,12 @@
 | ca | ind | conj | and | |
 | viharati | verb | pr.3rd.sg | he dwells | √har 1 a (live) |
 | appamāṇacetaso | adj | masc.nom.sg | with an immeasurable mind; with an unrestricted mind | kammadhāraya |
-| appamāṇa- | adj | | immeasurable | kammadhāraya |
-| na-- | prefix | neg | not | |
-| --pamāṇa | adj | masc | measuring | √mā 5 nā (measure) |
+| appamāṇa- | adj | | immeasurable | √mā 5 nā (measure) |
 | -cetaso | adj | masc.nom.sg | having an immeasurable mind | √cit 8 \*e (think, intend) |
 
 **Here, monks, having seen a form with the eye, a monk is not drawn to a pleasing form, and he is not repelled by an unpleasant form; with mindfulness of the body present, he dwells with an immeasurable mind.**
 
-4. [DN16.32](https://s.dhamma.gift/dn/dn16/index.html)
+4. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
    cattāro'me, bhikkhave, acchariyā abbhutā dhammā raññe cakkavattimhi. katame cattāro?
 
 | | | | | |
@@ -194,8 +190,8 @@
 | mettāya | noun | fem.instr.sg | with kindness | √mitt 1 a (be friendly) |
 | phasse | verb | opt.3rd.sg | he should touch, contact | √phus 1 a (touch) |
 | tasathāvarāni | noun | nt.acc.pl | the moving and unmoving, lit. trembling and steady | dvanda |
-| tasa- | adj | | (what is) moving, trembling | √tas 1 a (tremble, fear) |
-| -thāvarāni | adj | nt.acc.pl | (what is) stable, firm | √ṭhā 1 a (stand) |
+| tasa- [ca] | adj | | (what is) moving, trembling [and] | √tas 1 a (tremble, fear) |
+| -thāvarāni [ca] | adj | nt.acc.pl | (what is) stable, firm | √ṭhā 1 a (stand) |
 | yad'āvilattaṃ | sandhi | | whatever state of agitation, disturbance | |
 | yaṃ- | pron | nt.acc.sg | whatever, whichever | |
 | -āvilattaṃ | noun | nt.acc.sg | state of agitation, disturbance | √bil 1 a (break, chop) |
@@ -213,7 +209,7 @@
 **One should know any disturbance of mind and dispel it as "a flank of the Dark One."**
 
 7. [AN8.2](https://s.dhamma.gift/an/an8/index.html#an8.2)
-   tathārūpā'ssa dhammā bahussutā honti dhātā vacasā paricitā manasānupekkhitā diṭṭhiyā suppaṭividdhā.
+   tathārūpā'ssa dhammā bahussutā honti dhātā vacasā paricitā manas'ānupekkhitā diṭṭhiyā suppaṭividdhā.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -230,7 +226,7 @@
 | dhātā | pp | masc.nom.pl | remembered, retained | √dhar 8 \*e (wear, hold, carry) |
 | vacasā | noun | masc.instr.sg | by voice | √vac 1 a (say, speak) |
 | paricitā | pp | masc.nom.pl | practised, lit. gathered | √ci 5 nā (gather, accumulate) |
-| manasānupekkhitā | adj | masc.nom.pl | mentally reflected upon | |
+| manas'ānupekkhitā | adj | masc.nom.pl | mentally reflected upon | |
 | manasā- | noun | masc.instr.sg | by mind | √man 3 ya (think) |
 | -anupekkhitā | pp | masc.nom.pl | carefully considered | √ikkh 1 a (see, mark) |
 | diṭṭhiyā | noun | fem.instr.sg | by view | √dis 1 a (see) |
@@ -241,7 +237,7 @@
 [^16]: The reading tathārūpassa also exists.
 [^17]: In compounds the root √su 4 ṇā (hear) appears as ssu; sutā is formed with +ta+ā.
 
-8. [DN22.6](https://s.dhamma.gift/dn/dn22/index.html)
+8. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
    puna caparaṃ, bhikkhave, bhikkhu imam'eva kāyaṃ yathāṭhitaṃ yathāpaṇihitaṃ dhātuso paccavekkhati, atthi imasmiṃ kāye pathavīdhātu āpodhātu tejodhātu vāyodhātū'ti.
 
 | | | | | |
@@ -254,7 +250,7 @@
 | bhikkhu | noun | masc.nom.sg | a monk | √bhikkh 1 a (beg) |
 | imam'eva | sandhi | | this very | |
 | imaṃ- | pron | masc.acc.sg | this | |
-| -eva | ind | | just, only | |
+| -eva | ind | emph | just, only | |
 | kāyaṃ | noun | masc.acc.sg | body | |
 | yathāṭhitaṃ | adj | masc.acc.sg | however it is standing | kammadhāraya |
 | yathā- | ind | | like, as | |
@@ -293,16 +289,16 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | attā | noun | masc.nom.sg | oneself | |
-| hi | ind | | indeed, truly | |
+| hi | ind | emph | indeed, truly | |
 | attano | noun | masc.gen.sg | one's own | |
 | nātho | noun | masc.nom.sg | protector; lord; refuge | |
 | ko | pron | masc.nom.sg | who? | |
-| hi | ind | | indeed, truly | |
+| hi | ind | emph | indeed, truly | |
 | nātho | noun | masc.nom.sg | protector; lord; refuge | |
 | paro | pron | masc.nom.sg | other, another | |
 | siyā | verb | opt.3rd.sg | he could be | √as 1 a (be) |
 | attanā | noun | masc.instr.sg | by oneself | |
-| hi | ind | | indeed, truly | |
+| hi | ind | emph | indeed, truly | |
 | sudantena | pp | masc.instr.sg | by well tamed, well-controlled | √dam 3 ya (be tame) |
 | nāthaṃ | noun | masc.acc.sg | protector; lord; refuge | |
 | labhati | verb | pr.3rd.sg | he gets | √labh 1 a (get) |
@@ -324,15 +320,15 @@
 | samanupassati | verb | pr.3rd.sg | he perceives | √dis 1 a (see) |
 | na | ind | neg | not | |
 | rūpavantaṃ | adj | masc.acc.sg | having physical form | |
-| vā | ind | | or | |
+| vā | ind | conj | or | |
 | attānaṃ | noun | masc.acc.sg | self | |
 | na | ind | neg | not | |
 | attani | noun | masc.loc.sg | in self | |
-| vā | ind | | or | |
+| vā | ind | conj | or | |
 | rūpaṃ | noun | nt.acc.sg | physical form, matter, body | √rūp 8 \*e (form, produce) |
 | na | ind | neg | not | |
 | rūpasmiṃ | noun | nt.loc.sg | in physical form, matter, body | √rūp 8 \*e (form, produce) |
-| vā | ind | | or | |
+| vā | ind | conj | or | |
 | attānaṃ | noun | masc.acc.sg | self | |
 | ahaṃ | pron | 1st.nom.sg | I | |
 | rūpaṃ | noun | nt.nom.sg | physical form, matter, body | √rūp 8 \*e (form, produce) |
@@ -543,7 +539,7 @@
 | iti | ind | adv | thus; like this | |
 | paṭisañcikkhati | verb | pr.3rd.sg | reflects; considers | √cikkh 1 a (show, tell) |
 | ajja | ind | adv | today | |
-| kho | ind | | indeed | |
+| kho | ind | emph | indeed | |
 | gāvo | noun | masc.nom.pl | the cattle | |
 | amukasmiñ'ca | sandhi | | in this [place] | |
 | amukasmiṃ- | adj | masc.loc.sg | in this [place] | |
@@ -576,7 +572,7 @@
 | mosa- | adj | | untrue | √mus 3 ya (lie, forget) |
 | -vajjaṃ | adj (as noun) | nt.nom.sg | speaking; saying | √vad 1 a (say, speak) |
 
-**Conceit, O brahmin, is indeed the burden carried across your shoulders; anger the smoke, false speech [is] in the ashes.**
+**Conceit, O brahmin, is indeed the burden carried across your shoulders; anger the smoke, false speech is in the ashes.**
 
 5. [AN3.51](https://s.dhamma.gift/an/an3/index.html#an3.50)
    idha, bhikkhave, mahācoro rājānaṃ vā rājamahāmattānaṃ vā nissito hoti.
@@ -619,7 +615,7 @@
 | -iti | ind | quotation mark | "" | |
 | aññen'eva | sandhi | | still with the other | |
 | aññena- | pron | masc.instr.sg | with the other | |
-| -eva | ind | | just | |
+| -eva | ind | emph | just | |
 | pādaṃ | noun | masc.acc.sg | a foot | √pad 3 ya (go, step) |
 | karomī'ti | sandhi | | "…I make"; "…I perform" | |
 | karomi- | verb | pr.1st.sg | I make; I perform | √kar 7 o (do, make) |

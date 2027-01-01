@@ -62,7 +62,7 @@
    **āraddhaṃ** hoti vīriyaṃ **asallīnaṃ**,
    **upaṭṭhitā** sati **asammuṭṭhā**,
    **passaddho** kāyo **asāraddho**,
-   **samāhitaṃ** cittaṃ **ekaggaṃ**
+   **samāhitaṃ** cittaṃ **ek'aggaṃ**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -78,7 +78,7 @@
 | asāraddho | | | | |
 | samāhitaṃ | | | | |
 | cittaṃ | | | | |
-| ekaggaṃ | | | | |
+| ek'aggaṃ | | | | |
 | |
 
 6. [MN107](https://s.dhamma.gift/mn/mn107/index.html)

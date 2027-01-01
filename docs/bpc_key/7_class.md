@@ -40,7 +40,7 @@
 **The Mallans heard, "The Blessed One had final Nibbāna in Kusinārā."**
 
 4. [AN8.53](https://s.dhamma.gift/an/an8/index.html#an8.53)
-   ekaṃ samayaṃ bhagavā vesāliyaṃ viharati mahāvane kūṭāgāra-sālāyaṃ
+   ekaṃ samayaṃ bhagavā vesāliyaṃ viharati mahāvane kūṭ'āgāra-sālāyaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@
 | vesāliyaṃ | noun | fem.loc.sg | in Vesālī | |
 | viharati | verb | pr.3rd.sg | he lives; dwells | √har 1 a (live) |
 | mahāvane | noun | nt.loc.sg | in the great wood | |
-| kūṭāgāra- | noun | nt | building with peaked roof | |
+| kūṭ'āgāra- | noun | nt | building with peaked roof | |
 | -sālāyaṃ | noun | fem.loc.sg | in the hall | |
 
 **At one time the Blessed One was living in Vesālī, in the great wood, in the hall of the building with the peaked roof.**

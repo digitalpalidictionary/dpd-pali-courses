@@ -81,11 +81,11 @@
 | --- | --- | --- | --- | --- |
 | ime | pron | masc.nom.pl | these | |
 | sattā | noun | masc.nom.pl | beings | √as 1 a (be) |
-| haññantu | verb.pass | imp.3rd.pl | may they be killed | √han 1 ya (strike, kill) |
+| haññantu | verb | imp.pass.3rd.pl | may they be killed | √han 1 ya (strike, kill) |
 | vā | ind | conj | or | |
-| bajjhantu | verb.pass | imp.3rd.pl | may they be tied up | √badh 1 ya (bind, tie) |
+| bajjhantu | verb | imp.pass.3rd.pl | may they be tied up | √badh 1 ya (bind, tie) |
 | vā | ind | conj | or | |
-| ucchijjantu | verb.pass | imp.3rd.pl | may they be chopped up | √chid 2 ya (cut, divide) |
+| ucchijjantu | verb | imp.pass.3rd.pl | may they be chopped up | √chid 2 ya (cut, divide) |
 | vā | ind | conj | or | |
 | vinassantu | verb | imp.3rd.pl | may they perish | √nas 3 ya (be lost, disappear) |
 | vā | ind | conj | or | |
@@ -104,19 +104,19 @@
 | kho | ind | emph | truly | |
 | eta'r'ahi | ind | adv | now | |
 | rūpena | noun | nt.instr.sg | by matter | √rūp 8 \*e (form, produce) |
-| khajjāmi | verb.pass | pr.1st.sg | I am being eaten | √khād 1 ya (chew) |
+| khajjāmi | verb | pr.pass.1st.sg | I am being eaten | √khād 1 ya (chew) |
 
 **Right now, I am truly being eaten by matter.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | atītaṃ | adj | masc.acc.sg | past | |
-| api | ind | ind | also | |
+| api | ind | emph | also | |
 | ahaṃ | pron | 1st.nom.sg | I | |
 | addhānaṃ | noun | masc.acc.sg | time | |
 | evam'eva | idiom | adv+ind | in the same way | |
 | rūpena | noun | nt.instr.sg | by matter | √rūp 8 \*e (form, produce) |
-| khajjiṃ | verb.pass | aor.1st.sg | I was eaten | √khād 1 ya (chew) |
+| khajjiṃ | verb | aor.pass.1st.sg | I was eaten | √khād 1 ya (chew) |
 
 **In the past, I was also eaten by matter in the same way.**
 
@@ -129,7 +129,7 @@
 | nu kho | ind | interr | does?; is?; would? | |
 | bhante | noun | masc.voc.sg | Venerable Sir | √bhū 1 a (be, become) |
 | loko | noun | masc.nom.sg | the world | √lok 8 \*e (look) |
-| nīyati | verb.pass | pr.3rd.sg | is led | √nī 1 ya (lead, carry) |
+| nīyati | verb | pr.pass.3rd.sg | is led | √nī 1 ya (lead, carry) |
 
 **Venerable Sir, by what is the world led?**
 
@@ -137,7 +137,7 @@
 | --- | --- | --- | --- | --- |
 | kena | pron | masc.instr.sg | by what? | |
 | loko | noun | masc.nom.sg | the world | √lok 8 \*e (look) |
-| parikassati | verb.pass | pr.3rd.sg | is dragged around | √kas 1 ya (drag, draw) |
+| parikassati | verb | pr.pass.3rd.sg | is dragged around | √kas 1 ya (drag, draw) |
 
 **By what is the world dragged around?**
 
@@ -149,7 +149,7 @@
 | assutavā | adj | masc.nom.sg | unlearned, uneducated | √su 4 ṇā (hear) |
 | puthujjano | noun | masc.nom.sg | common person | |
 | na | ind | neg | not | |
-| parimuccati | verb.pass | pr.3rd.sg | he is completely freed | √muc 2 ya (release, free) |
+| parimuccati | verb | pr.pass.3rd.sg | he is completely freed | √muc 2 ya (release, free) |
 | jātiyā | noun | fem.abl.sg | from birth | √jan 3 ya (be born, produce) |
 
 **I say: "An unlearned common person is not completely freed from birth.**
@@ -157,7 +157,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | na | ind | neg | not | |
-| parimuccati | verb.pass | pr.3rd.sg | he is completely freed | √muc 2 ya (release, free) |
+| parimuccati | verb | pr.pass.3rd.sg | he is completely freed | √muc 2 ya (release, free) |
 | dukkhasmā'ti | noun | nt.abl.sg | from suffering | √dukkh 1 a (be painful) |
 | vadāmi | verb | pr.1st.sg | I say | √vad 1 a (say, speak) |
 
@@ -185,7 +185,7 @@
 | passaddhakāyassa | adj | masc.dat.sg | for one with a relaxed body | |
 | sukhino | adj | masc.dat.sg | at ease; comfortable | √sukh 1 a (please, be comfortable) |
 | cittaṃ | noun | nt.nom.sg | mind | √cit 8 \*e (think, intend) |
-| samādhiyati | verb.pass | pr.3rd.sg | becomes composed | √dhā 1 ya (place, support) |
+| samādhiyati | verb | pr.pass.3rd.sg | becomes composed | √dhā 1 iya (place, support) |
 
 **For one [whose] body [is] relaxed [and] who [is] at ease, the mind becomes composed.**
 
@@ -205,7 +205,7 @@
 | bhikkhunā | noun | masc.instr.sg | by monk | √bhikkh 1 a (beg) |
 | dvattikkhattuṃ | ind | adv | two or three times | |
 | pātimokkhe | noun | masc.loc.sg (loc abs) | while the disciplinary code | |
-| uddissamāne | prp.pass | masc.loc.sg (loc abs) | while being recited | √dis 1 ya (point out, explain) |
+| uddissamāne | prp pass | masc.loc.sg (loc abs) | while being recited | √dis 1 ya (point out, explain) |
 
 **If other monks should know [about] that monk: "this monk has sat in two or three times before, while the disciplinary code was being recited,**
 
@@ -247,13 +247,13 @@
 | ca | ind | conj | and | |
 | pana | ind | conj | so | |
 | veyyākaraṇasmiṃ | noun | nt.loc.sg (loc abs) | when answer; detailed exposition | |
-| bhaññamāne | prp.pass | nt.loc.sg (loc abs) | when being spoken | √bhaṇ 1 ya (talk, speak) |
+| bhaññamāne | prp pass | nt.loc.sg (loc abs) | when being spoken | √bhaṇ 1 ya (talk, speak) |
 | pañcavaggiyānaṃ | adj | masc.gen.pl | of those belonging to a group of five | |
 | bhikkhūnaṃ | noun | masc.gen.pl | of monks | √bhikkh 1 a (beg) |
 | anupādāya | verb | ger | not grasping onto; detaching from | √ādā 3 ya (take, seize) |
 | āsavehi | noun | masc.abl.pl | from effluents | √su 1 a (flow) |
 | cittāni | noun | nt.nom.pl | minds | √cit 8 \*e (think, intend) |
-| vimucciṃsū'ti | verb.pass | aor.3rd.pl | freed | √muc 2 ya (release, free) |
+| vimucciṃsū'ti | verb | aor.pass.3rd.pl | freed | √muc 2 ya (release, free) |
 
 **"And so, while this detailed exposition was being spoken, the minds of the group of five monks, by not grasping, were freed from effluents."**
 
@@ -268,9 +268,9 @@
 | kāmesu | noun | masc.loc.pl | with regard to sensual pleasures | √kam 8 \*e (desire) |
 | avītarāge | adj | masc.acc.pl (+loc) | not free from desire | |
 | kāmataṇhāhi | noun | fem.instr.pl | by cravings for sensual pleasures | |
-| khajjamāne | prp.pass | masc.acc.pl | being devoured by | √khād 1 ya (chew) |
+| khajjamāne | prp pass | masc.acc.pl | being devoured by | √khād 1 ya (chew) |
 | kāmapariḷāhena | noun | masc.instr.sg | by a burning passion for sensual objects | |
-| pariḍayhamāne | prp.pass | masc.acc.pl | being tormented by | √ḍah 1 ya (burn) |
+| pariḍayhamāne | prp pass | masc.acc.pl | being tormented by | √ḍah 1 ya (burn) |
 | kāme | noun | masc.acc.pl | sensual pleasures | √kam 8 \*e (desire) |
 | paṭisevante | prp | masc.acc.pl (+acc) | indulging in | √sev 1 a (serve, associate) |
 
@@ -288,11 +288,11 @@
 | ettha | ind | adv | here; in this place | |
 | esā | pron | fem.nom.sg | this | |
 | taṇhā | noun | fem.nom.sg | craving | √tas 6 ṇhā (thirst) |
-| pahīyamānā | prp.pass | fem.nom.sg | being abandoned | √hā 1 ya (abandon) |
-| pahīyati | verb.pass | pr.3rd.sg | is abandoned | √hā 1 ya (abandon) |
+| pahīyamānā | prp pass | fem.nom.sg | being abandoned | √hā 1 īya (abandon) |
+| pahīyati | verb | pr.pass.3rd.sg | is abandoned | √hā 1 īya (abandon) |
 | ettha | ind | adv | here; in this place | |
-| nirujjhamānā | prp.pass | fem.nom.sg | ceasing | √rudh 2 ya (obstruct) |
-| nirujjhati | verb.pass | pr.3rd.sg | ceases; finishes; stops | √rudh 2 ya (obstruct) |
+| nirujjhamānā | prp pass | fem.nom.sg | ceasing | √rudh 2 ya (obstruct) |
+| nirujjhati | verb | pr.pass.3rd.sg | ceases; finishes; stops | √rudh 2 ya (obstruct) |
 
 **Whatever in the world is enticing and pleasant: here this craving, being abandoned, is abandoned; here, ceasing, it ceases.**
 
@@ -306,9 +306,9 @@
 | bhikkhu | noun | masc.nom.sg | a monk | √bhikkh 1 a (beg) |
 | tehi | pron | masc.instr.pl | by those | |
 | bhikkhūhi | noun | masc.instr.pl | by monks | √bhikkh 1 a (beg) |
-| samanuyuñjiyamāno | prp.pass | masc.nom.sg | being cross-questioned by | √yuj 2 ṃa + ya (yoke, join) |
-| samanugāhiyamāno | prp.pass | masc.nom.sg | being interrogated by | √gāh 1 ya (dive, plunge) |
-| samanubhāsiyamāno | prp.pass | masc.nom.sg | being admonished by | √bhās 1 ya (speak) |
+| samanuyuñjiyamāno | prp pass | masc.nom.sg | being cross-questioned by | √yuj 2 ṃa + iya (yoke, join) |
+| samanugāhiyamāno | prp pass | masc.nom.sg | being interrogated by | √gāh 1 iya (dive, plunge) |
+| samanubhāsiyamāno | prp pass | masc.nom.sg | being admonished by | √bhās 1 iya (speak) |
 | taṃ | pron | nt.acc.sg | that | |
 | eva | ind | emph | just; only | |
 | pāpakaṃ | adj | nt.acc.sg | evil; wrong | |
@@ -354,17 +354,17 @@
 | kho | ind | emph | indeed (not translated) | |
 | pāpakā | adj | masc.nom.pl | bad; wicked | |
 | samācārā | noun | masc.nom.pl | conduct(s); behaviour(s); activities | √car 1 a (act, behave) |
-| dissanti | verb.pass | pr.3rd.pl | are seen | √dis 1 ya (see) |
+| dissanti | verb | pr.pass.3rd.pl | are seen | √dis 1 ya (see) |
 | c'eva | ind | ind+emph | as well as | |
-| suyyanti | verb.pass | pr.3rd.pl | are heard [about] | √su 4 ya (hear) |
+| suyyanti | verb | pr.pass.3rd.pl | are heard [about] | √su 4 ya (hear) |
 | ca | ind | conj | and | |
 | kulāni | noun | nt.nom.pl | householders; supporters | √kul 1 a (be close) |
 | ca | ind | conj | and | |
 | tena | pron | masc.instr.sg | by him | |
 | duṭṭhāni | adj (pp) | nt.nom.pl | corrupted; spoiled | √dus 3 ya (be angry, be corrupt) |
-| dissanti | verb.pass | pr.3rd.pl | are seen | √dis 1 ya (see) |
+| dissanti | verb | pr.pass.3rd.pl | are seen | √dis 1 ya (see) |
 | c'eva | ind | ind+emph | as well as | |
-| suyyanti | verb.pass | pr.3rd.pl | they are heard | √su 4 ya (hear) |
+| suyyanti | verb | pr.pass.3rd.pl | they are heard | √su 4 ya (hear) |
 
 **His bad activities (lit. behaviours) are seen as well as heard [about] and the householders corrupted by him are seen as well as heard [about].**
 
@@ -395,7 +395,7 @@
 | purimaṃ | adj | nt.acc.sg | former; previous; old | |
 | nāmaṃ | noun | nt.acc.sg | name | |
 | buddhaputtā'ti | noun | masc.nom.pl | sons of the Buddha | |
-| ñāyanti | verb.pass | pr.3rd.pl | they are known as | √ñā 5 ya (know) |
+| ñāyanti | verb | pr.pass.3rd.pl | they are known as | √ñā 5 ya (know) |
 
 **They give up their former names and are known as "Buddha's sons."**
 
@@ -418,8 +418,8 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| uddhaṃ | ind | adv | above | |
-| adho | ind | adv | below | |
+| uddhaṃ | ind | prep | above | |
+| adho | ind | prep | below | |
 | ca | ind | conj | and | |
 | tiriyaṃ | ind | adv | across | √tir 1 a (cross) |
 | ca | ind | conj | and | |
@@ -491,7 +491,7 @@
 | pañcakkhattuṃ | ind | adv | five times | |
 | chakkhattuṃ | ind | adv | six times | |
 | paramaṃ | ind | adv | at the very most | |
-| tuṇhībhūto | adj (pp) | masc.nom.sg | silent (here: silently [adv]) | |
+| tuṇhībhūto | pp (as adj) | masc.nom.sg | silent (here: silently [adv]) | |
 | uddissa | ind | adv | for the sake of | √dis 1 ya (point out, explain) |
 | tiṭṭhamāno | prp | masc.nom.sg | standing | √ṭhā 1 a (stand) |
 | taṃ | pron | nt.acc.sg | that | |
@@ -524,7 +524,7 @@
 | bhikkhūnaṃ | noun | masc.gen.pl | of the monks | √bhikkh 1 a (beg) |
 | aññathā | ind | adv | differently; otherwise | |
 | dāni | ind | adv | now | |
-| dissati | verb.pass | pr.3rd.sg | is seen; is observed | √dis 1 ya (see) |
+| dissati | verb | pr.pass.3rd.sg | is seen; is observed | √dis 1 ya (see) |
 
 **The conduct of the monks was different; now [it] is seen [to be] otherwise.**
 
@@ -547,7 +547,7 @@
 | hi | ind | emph | indeed; truly | |
 | pāpānaṃ | noun | nt.gen.pl | of evil deeds | |
 | samaṇo'ti | noun | masc.nom.sg | "an ascetic"; "a renunciant" | √sam 3 ya (exert, strive) |
-| pavuccati | verb.pass | pr.3rd.sg | is called; is said to be | √vac 1 ya (say, speak) |
+| pavuccati | verb | pr.pass.3rd.sg | is called; is said to be | √vac 1 ya (say, speak) |
 
 **And he who completely calms evil deeds, [both] minute and large, is indeed called "an ascetic" because of calming evil deeds.**
 
@@ -651,7 +651,7 @@
 | na | ind | neg | not | |
 | tattha | ind | adv | there | |
 
-**Because you [are] not with that, therefore, you, Bāhiya, [will] not [be] there.**
+**Because you, Bāhiya, are not with that, therefore you, Bāhiya, will not be there;**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -661,14 +661,14 @@
 | na | ind | neg | not | |
 | tattha | ind | adv | there | |
 
-**Since, you, Bāhiya, [are] not there,**
+**Since you, Bāhiya, are not there,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | tato | ind | adv | therefore | |
 | tvaṃ | pron | 2nd.nom.sg | you | |
 | bāhiya | noun | masc.voc.sg | Bāhiya | |
-| n'eva | ind | ind+neg | not just; not only; neither | |
+| n'eva | ind | neg+emph | not just; not only; neither | |
 | idha | ind | adv | here | |
 | na | ind | neg | not; but also not | |
 | huraṃ | ind | adv | there; in another world | |
@@ -677,7 +677,7 @@
 | es'ev'anto | sandhi | pron+ind+masc (+gen) | just this is the end | |
 | dukkhassā'ti | noun | nt.gen.sg | of suffering | √dukkh 1 a (be painful) |
 
-**Therefore, you, Bāhiya, [are] neither here, nor in another world, nor in-between the two; just this is the end of suffering."**
+**Therefore, you, Bāhiya, are neither here, nor in another world, nor in-between the two; just this is the end of suffering."**
 
 [^11]: The final i is lengthened for the metre.
 

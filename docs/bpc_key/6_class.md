@@ -43,7 +43,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| atha kho | ind | adv | then | |
+| atha kho | ind | adv | and then | |
 | āyasmato | noun | masc.dat.sg | for/to venerable | √i 1 a (come, go) |
 | ānandassa | noun | masc.dat.sg | to Ānanda | √nand 1 a (delight, enjoy) |
 | etad'ahosi | pron+verb | nt.nom.sg+aor.3rd.sg | this was; this [thought] occurred | |
@@ -369,7 +369,7 @@
 | bhikkhū | noun | masc.nom.pl | monks | √bhikkh 1 a (beg) |
 | hirimanto | adj | masc.nom.pl | having a sense of shame; having a conscience | √hir 3 ya (be ashamed) |
 | bhavissanti | verb | fut.3rd.pl | will be; should be | √bhū 1 a (be, become) |
-| ottappino | adj | masc.nom.pl | afraid of wrong; conscientious | √tapp 1 a (regret) |
+| ottappino | adj | masc.nom.pl | having shame in wrongdoing; conscientious | √tapp 1 a (regret) |
 | bhavissanti | verb | fut.3rd.pl | will be; should be | √bhū 1 a (be, become) |
 | satimanto | adj | masc.nom.pl | mindful; attentive | √sar 1 a (remember) |
 | bhavissanti | verb | fut.3rd.pl | will be; should be | √bhū 1 a (be, become) |
@@ -453,12 +453,12 @@
 **I will not sit in an inhabited area swinging [my] arms.**
 
 31. [SN21.10](https://s.dhamma.gift/sn/sn21/index.html#sn21.10) (simpl)
-    sabbābhibhuṃ sabbaviduṃ sumedhaṃ,
+    sabb'ābhibhuṃ sabbaviduṃ sumedhaṃ,
     taṃ naraṃ ekavihārī'ti ahaṃ brūmi
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| sabbābhibhuṃ | adj | masc.acc.sg | all-conquering | |
+| sabb'ābhibhuṃ | adj | masc.acc.sg | all-conquering | |
 | sabbaviduṃ | adj | masc.acc.sg | all-knowing; omniscient | |
 | sumedhaṃ | adj | masc.acc.sg | wise | |
 | taṃ | pron | masc.acc.sg | that | |
@@ -501,7 +501,7 @@
 | maraṇaṃ | noun | nt.acc.sg | death | √mar 1 a (die) |
 | suve | ind | adv | tomorrow | |
 
-**Make an effort this very day; who knows [if] death [is] tomorrow?**
+**Make an effort this very day; who knows [if] death is tomorrow?**
 
 3. [AN4.171](https://s.dhamma.gift/an/an4/index.html#an4.171)
    sattā tamhā kāyā cutā āgāmino honti āgantāro itthattaṃ

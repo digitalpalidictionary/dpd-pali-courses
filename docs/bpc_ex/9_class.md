@@ -395,21 +395,21 @@
 | |
 
 23. [SN12.63](https://s.dhamma.gift/sn/sn12/index.html#sn12.63)
-    atha puriso āgaccheyya jīvitukāmo amaritukāmo sukhakāmo dukkhappaṭikūlo
+    atha puriso āgaccheyya jīvitu'kāmo amaritu'kāmo sukhakāmo dukkhappaṭikūlo
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | atha | | | | |
 | puriso | | | | |
 | āgaccheyya | | | | |
-| jīvitukāmo | | | | |
-| amaritukāmo | | | | |
+| jīvitu'kāmo | | | | |
+| amaritu'kāmo | | | | |
 | sukhakāmo | | | | |
 | dukkhappaṭikūlo | adj | | | |
 | |
 
 24. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
-    taṃ kiṃ maññasi, brāhmaṇa, idha puriso āgaccheyya rājagahaṃ gantukāmo. so taṃ upasaṅkamitvā evaṃ vadeyya, "icchāmi ahaṃ, bhante, rājagahaṃ gantuṃ, tassa me rājagahassa maggaṃ upadisā'ti.
+    taṃ kiṃ maññasi, brāhmaṇa, idha puriso āgaccheyya rājagahaṃ gantu'kāmo. so taṃ upasaṅkamitvā evaṃ vadeyya, "icchāmi ahaṃ, bhante, rājagahaṃ gantuṃ, tassa me rājagahassa maggaṃ upadisā'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -421,7 +421,7 @@
 | puriso | | | | |
 | āgaccheyya | | | | |
 | rājagahaṃ | | | | (name) |
-| gantukāmo | | | | |
+| gantu'kāmo | | | | |
 | so | pron | masc.nom.sg | | |
 | taṃ | | | | |
 | upasaṅkamitvā | | | | |
@@ -517,7 +517,7 @@
 | idha | | | | |
 | adhigacchati | | | | |
 | abyositattā | | | | |
-| hi | ind | emph | | |
+| hi | ind | conj | | |
 | bhav'ābhavesu | | | | |
 | pāpāni | adj | | | |
 | kammāni | | | | |

@@ -44,7 +44,7 @@
 
 **Break up all the sandhis and compounds in the following sentences. Underneath the translation, demonstrate how each compound is formed and name the type of compound.**
 
-1. [DN2.19](https://s.dhamma.gift/dn/dn2/index.html)
+1. [DN2](https://s.dhamma.gift/dn/dn2/index.html)
    seyyathāpi, mahārāja, puriso iṇaṃ ādāya kammante payojeyya. tassa te kammantā samijjheyyuṃ.
 
 | Pāḷi | POS | Grammar | English | Root |
@@ -144,7 +144,7 @@
 | sukhassāhāro | | | | |
 | |
 
-7. [MN10.3](https://s.dhamma.gift/mn/mn10/index.html)
+7. [MN10](https://s.dhamma.gift/mn/mn10/index.html)
    samudayadhammānupassī vā kāyasmiṃ viharati, vayadhammānupassī vā kāyasmiṃ viharati, samudayavayadhammānupassī vā kāyasmiṃ viharati.
 
 | | | | | |
@@ -356,7 +356,7 @@
 | vipācenti | | | | |
 | |
 
-5. [DN22.18](https://s.dhamma.gift/dn/dn22/index.html)
+5. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
    vitakkavicārānaṃ vūpasamā ajjhattaṃ sampasādanaṃ cetaso ekodibhāvaṃ avitakkaṃ avicāraṃ samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ upasampajja viharati.
 
 | | | | | |

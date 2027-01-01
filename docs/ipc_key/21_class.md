@@ -101,7 +101,7 @@
 | yo | pron | masc.nom.sg | whoever | |
 | attano | noun | masc.gen.sg | one's own | |
 | sīlavatāni | noun | nt.acc.pl | precepts and practices | dvanda |
-| sīla- [ca] | noun | nt | precepts; virtues | √sīl 1 a (conduct oneself) |
+| sīla- [ca] | noun | nt | precepts; virtues [and] | √sīl 1 a (conduct oneself) |
 | -vatāni [ca] | noun | nt.acc.pl | religious practices | √vat 1 a (be, proceed) |
 | jantu | agent noun | masc.nom.sg | a man; a person (lit. one who is born) | √jan 3 ya (be born, produce) |
 | anānupuṭṭho'va | sandhi | | just unasked | |
@@ -211,7 +211,7 @@
 | --- | --- | --- | --- | --- |
 | sabbhi'r'eva[^48] | sandhi | | just the virtuous | |
 | sabbhi- | noun | masc.instr.pl | with virtuous people | √as 1 a (be) |
-| -eva | ind | | just; only | |
+| -eva | ind | emph | just; only | |
 | samāsetha | verb | opt.reflx.3rd.sg | one should associate oneself | √ās 1 a (sit) |
 | sabbhi | noun | masc.instr.pl | with virtuous people | √as 1 a (be) |
 | kubbetha | verb | opt.reflx.3rd.sg | one should make oneself | √kar 7 o (do, make) |
@@ -235,8 +235,8 @@
     ṭhitena kāyena ṭhitena cetasā,
     tiṭṭhaṃ nisinno uda vā sayāno,
     etaṃ satiṃ bhikkhu adhiṭṭhahāno,
-    **labhetha** pubbāpariyaṃ visesaṃ,
-    laddhāna pubbāpariyaṃ visesaṃ,
+    **labhetha** pubb'āpariyaṃ visesaṃ,
+    laddhāna pubb'āpariyaṃ visesaṃ,
     adassanaṃ maccurājassa gacche'ti.
 
 | | | | | |
@@ -254,12 +254,12 @@
 | bhikkhu | noun | masc.nom.sg | monk | √bhikkh 1 a (beg) |
 | adhiṭṭhahāno | prp | masc.nom.sg | concentrating (on); focusing (on) | √ṭhā 1 a (stand) |
 | labhetha | verb | opt.reflx.3rd.sg | he could get (for himself) | √labh 1 a (get) |
-| pubbāpariyaṃ | adj | masc.acc.sg | successive, lit. before and after | dvanda |
-| pubba- | adj | | before | |
+| pubb'āpariyaṃ | adj | masc.acc.sg | successive, lit. before and after | dvanda |
+| pubba- [ca] | adj | | before [and] | |
 | -apariyaṃ | adj | | after | |
 | visesaṃ | noun | masc.acc.sg | distinction(s), attainment(s) | √sis 8 \*e (remain, distinguish) |
 | laddhāna | verb | abs | having got; having obtained | √labh 1 a (get) |
-| pubbāpariyaṃ | adj | masc.acc.sg | successive, lit. before and after | |
+| pubb'āpariyaṃ | adj | masc.acc.sg | successive, lit. before and after | |
 | visesaṃ | noun | masc.acc.sg | distinction(s), attainment(s) | √sis 8 \*e (remain, distinguish) |
 | adassanaṃ | noun | nt.acc.sg | out of sight | √dis 1 a (see) |
 | maccurājassa | noun | masc.gen.sg | of the king of death | chaṭṭhī tappurisa |
@@ -319,23 +319,23 @@
 | kusalaṃ | noun | nt.acc.sg | the good, merit | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | bhāvetha | verb | imp.2nd.pl | you all must cultivate | √bhū 1 \*e (be, become) |
-| sakkā | ind | | it is possible | √sak 4 ṇo (be able, be powerful) |
+| sakkā | ind | adv (+inf) | it is possible | √sak 4 ṇo (be able, be powerful) |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | kusalaṃ | noun | nt.acc.sg | the good, merit | |
 | bhāvetuṃ | verb | inf | to cultivate; to develop | √bhū 1 \*e (be, become) |
 | no | ind | neg | not | |
 | c'edaṃ | sandhi | | if this thing | |
-| ce- | ind | | if | |
+| ce- | ind | cond | if | |
 | -idaṃ | pron | nt.nom.sg | this | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
-| sakkā | ind | | possible | √sak 4 ṇo (be able, be powerful) |
+| sakkā | ind | adv (+inf) | possible | √sak 4 ṇo (be able, be powerful) |
 | abhavissa | verb | cond.3rd.sg | would be | √bhū 1 a (be, become) |
 | kusalaṃ | noun | nt.acc.sg | the good, merit | |
 | bhāvetuṃ | verb | inf | to cultivate | √bhū 1 \*e (be, become) |
 | n'āhaṃ | sandhi | | I not | |
 | na- | ind | neg | not | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
-| evaṃ | ind | | thus | |
+| evaṃ | ind | adv | thus | |
 | vadeyyaṃ | verb | opt.reflx.1st.sg | I would say myself | √vad 1 a (say, speak) |
 | kusalaṃ | noun | nt.acc.sg | the good, merit | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
@@ -352,18 +352,16 @@
 | --- | --- | --- | --- | --- |
 | ahañ'c'eva | sandhi | | if I just | |
 | ahaṃ- | pron | 1st.nom.sg | I | |
-| -ce- | ind | | if | |
-| -eva | ind | | just, even | |
-| kho | ind | | truly | |
-| pana | ind | | moreover | |
+| -ce- | ind | cond | if | |
+| -eva | ind | emph | just, even | |
+| kho | ind | emph | truly | |
+| pana | ind | conj | moreover | |
 | jarādhammo | adj | masc.nom.sg | liable to grow old | kammadhāraya > bahubbīhi |
 | jarā- | noun | fem | old age | √jar 1 a (age) |
 | -dhammo | noun | masc.nom.sg | quality; characteristic | √dhar 1 a (hold, carry, endure) |
 | samāno | prp | masc.nom.sg | being | √as 1 a (be) |
 | jaraṃ | noun | fem.acc.sg | old age | √jar 1 a (age) |
 | anatīto | pp | masc.nom.sg | not passed; not exempt from | √i 1 a (come, go) |
-| na- | prefix | neg | not | |
-| -atīto | pp | masc.nom.sg | passed; gone beyond | √i 1 a (come, go) |
 | paraṃ | pron | masc.acc.sg | another | |
 | jiṇṇaṃ | noun | masc.acc.sg | old man | √jīr 1 a (grow old, decay) |
 | disvā | verb | abs | having seen | √dis 1 a (see) |
@@ -387,7 +385,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | addasā | verb | imperf.3rd.sg | he saw | √dis 1 a (see) |
-| kho | ind | | indeed | |
+| kho | ind | emph | indeed | |
 | bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
 | āyasmantaṃ | noun | masc.acc.sg | venerable | |
 | cūḷapanthakaṃ | noun | masc.acc.sg | Smaller Traveller | |
@@ -411,7 +409,7 @@
     tayo pana akusale **nirākare**,
     sa ve vitakkāni vicāritāni,
     sameti vuṭṭhī'va rajaṃ samūhataṃ,
-    sa ve vitakkūpasamena cetasā,
+    sa ve vitakk'ūpasamena cetasā,
     idh'eva so santipadaṃ **samajjhagā**'ti.
 
 | | | | | |
@@ -421,7 +419,7 @@
 | kusale | adj | masc.acc.pl | healthy; beneficial; useful | |
 | vitakkaye | verb | opt.3rd.sg | one should think | √takk 8 \*e (think) |
 | tayo | card | masc.acc.pl | three | |
-| pana | ind | | and | |
+| pana | ind | conj | and | |
 | akusale | adj | masc.acc.pl | unskilful | |
 | nirākare | verb | opt.3rd.sg | one should reject | √kar 7 o (do, make) |
 | sa | pron | masc.nom.sg | he | |
@@ -436,7 +434,7 @@
 | samūhataṃ | pp | masc.acc.sg | stirred up; raised | √han 1 a (strike, kill) |
 | sa | pron | masc.nom.sg | he | |
 | ve | ind | | indeed, truly | |
-| vitakkūpasamena | noun | masc.instr.sg | with calming of thoughts; settling the mind | chaṭṭhī tappurisa |
+| vitakk'ūpasamena | noun | masc.instr.sg | with calming of thoughts; settling the mind | chaṭṭhī tappurisa |
 | vitakkassa- | noun | masc.gen.sg | of thoughts | √takk 8 \*e (think) |
 | -upasamena | noun | masc.instr.sg | with calmness (of); stillness (of) | √sam 3 ya (be calm, be tired) |
 | cetasā | noun | masc.instr.sg | with mind | √cit 8 \*e (think, intend) |
@@ -462,8 +460,8 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | tena samayena | ind | | at that time | |
-| kho | ind | | truly | |
-| pana | ind | | and | |
+| kho | ind | emph | truly | |
+| pana | ind | conj | and | |
 | dve | card | x.nom.pl | two | |
 | bhikkhū | noun | masc.nom.pl | monks | √bhikkh 1 a (beg) |
 | sampayojesuṃ | verb | aor.3rd.pl | they quarrelled | √yuj 2 \*e (yoke, join) |
@@ -472,7 +470,7 @@
 | -eko | adj | masc.nom.sg | one | |
 | bhikkhu | noun | masc.nom.sg | monk | √bhikkh 1 a (beg) |
 | accasarā | verb | imperf.3rd.sg | he transgressed, overstepped | √sar 1 a (go, flow) |
-| atha kho | ind | | then | |
+| atha kho | ind | adv | and then | |
 | so | pron | masc.nom.sg | that | |
 | bhikkhu | noun | masc.nom.sg | monk | √bhikkh 1 a (beg) |
 | tassa | pron | masc.gen.sg | of that (other) | |
@@ -539,7 +537,7 @@
 | na | ind | neg | not | |
 | c'āpi | sandhi | | and even | |
 | ca- | ind | conj | and | |
-| -api | ind | | even | |
+| -api | ind | emph | even | |
 | vittena | noun | nt.instr.sg | by means of property; possessions | √vid 2 ṃa (get, find) |
 | jaraṃ | noun | fem.acc.sg | old age | √jar 1 a (age) |
 | vihanti | verb | pr.3rd.sg | wards off; banishes | √han 1 a (strike, kill) |
@@ -585,14 +583,14 @@
    visenikatvā pana ye caranti,
    diṭṭhīhi diṭṭhiṃ avirujjhamānā,
    tesu tvaṃ kiṃ **labhetho** pasūra,
-   yes'īdha n'atthī paramuggahītaṃ.
+   yes'īdha n'atthī param'uggahītaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | visenikatvā | verb | abs | having disarmed; not opposing; at peace | |
 | viseni- | noun | fem | disarming; not opposing | |
 | -katvā | verb | abs | having made | √kar 7 o (do, make) |
-| pana | ind | | but | |
+| pana | ind | conj | but | |
 | ye | pron | masc.nom.pl | those who | |
 | caranti | verb | pr.3rd.pl | they wander | √car 1 a (move, walk) |
 | diṭṭhīhi | noun | fem.instr.pl | with views | √dis 1 a (see) |
@@ -609,7 +607,7 @@
 | n'atthī | sandhi | | there is not | |
 | na- | ind | neg | not | |
 | -atthī | verb | pr.3rd.sg (i > ī) | is; exists | √as 1 a (be) |
-| paramuggahītaṃ | adj | nt.nom.sg | grasped as supreme | pañcamī tappurisa |
+| param'uggahītaṃ | adj | nt.nom.sg | grasped as supreme | pañcamī tappurisa |
 | parama- | adj | | highest | |
 | -uggahītaṃ | pp | nt.nom.sg | grasped | √gah 6 ṇhā (grasp) |
 

@@ -8,13 +8,13 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | byāpādapadosaṃ | noun | masc.acc.sg | ill-will and hatred | dvanda |
-| byāpāda- [ca] | noun | masc | ill-will | √pad 3 ya (go, step) |
+| byāpāda- [ca] | noun | masc | ill-will [and] | √pad 3 ya (go, step) |
 | -padosaṃ [ca] | noun | masc.acc.sg | hatred; aversion | √dus 3 ya (hate, dislike) |
 | pahāya | verb | ger | leaving behind; abandoning | √hā 1 a (abandon) |
 | abyāpannacitto | adj | masc.nom.sg | with a mind without ill-will (lit. with a mind not gone wrong) | kammadhāraya > bahubbīhi |
 | abyāpanna- | adj | | without ill-will | kammadhāraya |
 | na-- | prefix | neg | not; without | |
-| --byāpanna (or vyāpanna) | adj (pp) | masc | malevolent | √pad 3 ya (go, step) |
+| --byāpanna (or vyāpanna) | pp (as adj) | masc | malevolent | √pad 3 ya (go, step) |
 | -citto | noun | masc.nom.sg | a mind | √cit 8 \*e (think, intend) |
 | viharati | verb | pr.3rd.sg | dwells; abides | √har 1 a (live) |
 | sabbapāṇabhūtahit'ānukampī | adj | masc.nom.sg | compassionate for the well-being of all living beings | catutthī tappurisa |
@@ -22,7 +22,7 @@
 | sabba-- | pron | masc | all | |
 | --pāṇabhūtānaṃ | noun | masc.dat.pl (or nt.) | for living beings (lit. for breathing beings) | kammadhāraya |
 | pāṇa--- | noun | masc | breath; life | √an 1 a (breathe, blow) |
-| ---bhūtānaṃ | noun (pp) | nt.dat.pl | for living beings; for beings | √bhū 1 a (be, become) |
+| ---bhūtānaṃ | noun | nt.dat.pl | for living beings; for beings | √bhū 1 a (be, become) |
 | -hita- | adj (as noun) | | welfare (of); good (of); benefit (of); blessing | √dhā 1 a (place, support) |
 | -anukampī | adj | masc.nom.sg | compassionate | √kamp 1 a (shake, tremble) |
 
@@ -87,7 +87,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yo | pron | masc.nom.sg | whichever; who | |
-| pana | ind | | but | |
+| pana | ind | conj | but | |
 | bhikkhu | noun | masc.nom.sg | monk | |
 | jānaṃ | prp | masc.nom.sg | knowingly | |
 | yathādhammaṃ | ind | adv | fairly; correctly (lit. according to the law) | abyayībhāva |
@@ -126,7 +126,7 @@
 | vītarāgesu | adj | masc.loc.pl | in saints; holy men; [those who are] free from desires | kammadhāraya > bahubbīhi |
 | vīta- | pp (as adj) | | without; free from | √i 1 a (come, go) |
 | -rāgesu | noun | masc.loc.pl | in desires; passions | |
-| dinnaṃ | noun (pp) | nt.nom.sg (+loc or dat) | an offering (to) | |
+| dinnaṃ | noun | nt.nom.sg (+loc or dat) | an offering (to) | |
 | hoti | verb | pr.3rd.sg | is | |
 | mahapphalaṃ | adj | nt.nom.sg | of great fruit | kammadhāraya > bahubbīhi |
 | mahanta- | adj | | great | |
@@ -151,7 +151,7 @@
 | pāṇaṃ- | noun | masc.acc.sg | living being | |
 | -atipātī | adj | masc.nom.sg | attacking; harming; killing | |
 | adinn'ādāyī | adj | masc.nom.sg | who takes what is not given | dutiyā tappurisa |
-| adinnaṃ- | noun (pp) | nt.acc.sg | (what has not been) offered | kammadhāraya |
+| adinnaṃ- | noun | nt.acc.sg | (what has not been) offered | kammadhāraya |
 | na-- | prefix | neg | not | |
 | --dinnaṃ | pp | nt.acc.sg | offered; given | √dā 1 a (give) |
 | -ādāyī | adj | masc.nom.sg | taking | √ādā 3 ya (take, seize) |
@@ -218,7 +218,7 @@
 
 **piṇḍapātapaṭikkanta < piṇḍapātasmā + paṭikkanta (pañcamī tappurisa)**
 
-8. [DN22.18](https://s.dhamma.gift/dn/dn22/index.html)
+8. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
    savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati
 
 | | | | | |
@@ -229,7 +229,7 @@
 | vivekasmā- | noun | masc.abl.sg | from separation | √vic 1 a (separate) |
 | -jaṃ | adj | nt.acc.sg | born | √jan 3 ya (be born, produce) |
 | pītisukhaṃ | noun | nt.acc.sg | joy and happiness | dvanda > bahubbīhi |
-| pīti- [ca] | noun | fem | joy | √pī 5 nā (love, please) |
+| pīti- [ca] | noun | fem | joy [and] | √pī 5 nā (love, please) |
 | -sukhaṃ [ca] | noun | nt.acc.sg | happiness | √sukh 1 a (please, be comfortable) |
 | paṭhamaṃ | ordin | nt.acc.sg | first | |
 | jhānaṃ | noun | nt.acc.sg | stage of meditation | √jhā 3 ya (think, meditate) |
@@ -320,6 +320,9 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | seyyathā'pi | sandhi | | just like | |
+| se- (taṃ) | pron | nt.nom.sg | it; that | |
+| -yathā- | ind | adv | as | |
+| -api | ind | emph | just | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | uparipabbate | noun | masc.loc.sg | on top of the mountain | |
 | upari- | ind | prep | top | |
@@ -454,7 +457,7 @@
 **passaddhakāya < passaddha + kāya (kammadhāraya > bahubbīhi)**
 
 14. [AN10.176](https://s.dhamma.gift/an/an10/index.html#an10.176)
-    brāhmaṇā, bhante, pacchābhūmakā kamaṇḍalukā sevālamālikā aggiparicārikā udakorohakā soceyyāni paññapenti, tes'āhaṃ soceyyāni rocemī'ti
+    brāhmaṇā, bhante, pacchābhūmakā kamaṇḍalukā sevālamālikā aggiparicārikā udak'orohakā soceyyāni paññapenti, tes'āhaṃ soceyyāni rocemī'ti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -470,7 +473,7 @@
 | aggiparicārikā | adj | masc.nom.pl | who look after the sacred fire | dutiyā tappurisa > bahubbīhi |
 | aggiṃ- | noun | masc.acc.sg | fire | √agg 1 a (move crookedly) |
 | -paricārikā | noun | masc.nom.pl | attendants | √car 1 a (move, walk) |
-| udakorohakā | noun | masc.nom.pl | bathers; ritual bathers; lit. who descend into water | |
+| udak'orohakā | noun | masc.nom.pl | bathers; ritual bathers; lit. who descend into water | |
 | udake- | noun | nt.loc.sg | in water | √ud 2 ṃa (be wet) |
 | -orohakā | noun | masc.nom.pl | who descend | √ruh 1 \*a (ascend, grow) |
 | soceyyāni | noun | nt.acc.pl | purification rites | √suc 1 a (be pure, be bright) |
@@ -491,11 +494,11 @@
 
 **aggiparicārika < aggiṃ + paricārika (dutiyā tappurisa > bahubbīhi)**
 
-**udakorohaka < udake + orohaka (sattamī tappurisa > bahubbīhi)**
+**udak'orohaka < udake + orohaka (sattamī tappurisa > bahubbīhi)**
 
 ## Class 20 Extra Examples
 
-1. [DN22.18](https://s.dhamma.gift/dn/dn22/index.html)
+1. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
    sukhassa ca pahānā dukkhassa ca pahānā, pubb'eva somanassadomanassānaṃ atthaṅ'gamā, adukkham'asukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati.
 
 | | | | | |
@@ -511,7 +514,7 @@
 | -eva | ind | emph | just; only | |
 | somanassadomanassānaṃ | noun | nt.gen.pl | of satisfaction and displeasure | dvanda |
 | somanassa- [ca] | noun | nt | mental pleasure; satisfaction of mind, joy [and] | √man 3 ya (think) |
-| -domanassānaṃ [ca] | noun | nt.gen.pl | of displeasure [and] | √man 3 ya (think) |
+| -domanassānaṃ [ca] | noun | nt.gen.pl | of displeasure | √man 3 ya (think) |
 | atthaṅ'gamā | noun | masc.abl.sg (+gen)[^41] | from the passing away (of); with the disappearance (of) | alutta dutiyā tappurisa |
 | atthaṃ- | noun | masc.acc.sg | home; rest | |
 | -gamā | adj | masc.abl.sg | going | √gam 1 a (go) |
@@ -572,7 +575,7 @@
 | --- | --- | --- | --- | --- |
 | tena | pron | masc.instr.sg | with that | |
 | kho | ind | emph | indeed | |
-| pana | ind | | now | |
+| pana | ind | conj | now | |
 | samayena | noun | masc.instr.sg | with the occasion | |
 | satta | card | x.nom.pl | seven | |
 | ca | ind | conj | and | |
@@ -598,7 +601,7 @@
 | -kacchanakhalomā | noun | masc.nom.pl | armpit hair, finger nails, and body hair | dvanda |
 | kaccha-- [ca] | noun | masc | armpit hair [and] | |
 | --nakha-- [ca] | noun | masc | finger nails [and] | |
-| --lomā [ca] | noun | masc.nom.pl | body hair [and] | |
+| --lomā [ca] | noun | masc.nom.pl | body hair | |
 | khārivividham'ādāya | sandhi | | carrying bundles of personal belongings on a pole | |
 | khārivividhaṃ- | noun | nt.acc.sg | bundles of personal belongings on a pole | kammadhāraya |
 | khāri-- | noun | fem | goods carried on a pole across the shoulders; lit. khāri measure | |
@@ -614,12 +617,12 @@
 [^42]: As bahubbīhi qual. jhānaṃ.
 
 4. [MN12](https://s.dhamma.gift/mn/mn12/index.html)
-   assosi kho āyasmā sāriputto sunakkhattassa licchaviputtassa vesāliyaṃ parisati evaṃ vācaṃ bhāsamānassa - n'atthi samaṇassa gotamassa uttarimanussadhammā alamariyañāṇadassanaviseso.
+   assosi kho āyasmā sāriputto sunakkhattassa licchaviputtassa vesāliyaṃ parisati evaṃ vācaṃ bhāsamānassa - n'atthi samaṇassa gotamassa uttarimanussadhammā alam'ariyañāṇadassanaviseso.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | assosi | verb | aor.3rd.sg | he heard | √su 4 ṇā (hear) |
-| kho | ind | | truly | |
+| kho | ind | emph | truly | |
 | āyasmā | noun | masc.nom.sg | venerable | √i 1 a (come, go) |
 | sāriputto | noun | masc.nom.sg | Son of Sāri | |
 | sunakkhattassa | noun | masc.gen.sg (gen abs) | when Lucky Star | |
@@ -641,13 +644,13 @@
 | -manussadhammā | noun | masc.abl.sg | human state | chaṭṭhī tappurisa |
 | manussassa-- | noun | masc.gen.sg | of human | |
 | --dhammā | noun | masc.abl.sg | state | √dhar 1 a (hold, carry, endure) |
-| alamariyañāṇadassanaviseso | noun | masc.nom.sg | distinction of knowledge and vision worthy of the noble ones | |
-| alamariya- | adj | | suitable for a noble person | catutthī tappurisa |
+| alam'ariyañāṇadassanaviseso | noun | masc.nom.sg | distinction of knowledge and vision worthy of the noble ones | |
+| alam'ariya- | adj | | suitable for a noble person | catutthī tappurisa |
 | alaṃ-- | ind | emph (+dat) | suitable | |
 | --ariyānaṃ | noun | masc.dat.pl | for noble persons | |
 | -ñāṇadassanaviseso | noun | masc.nom.sg | distinction in knowledge and vision | chaṭṭhī tappurisa |
 | ñāṇadassanassa-- | noun | nt.gen.sg | knowledge and vision | |
-| ñāṇa--- [ca] | noun | nt | knowledge | √ñā 5 nā (know) |
+| ñāṇa--- [ca] | noun | nt | knowledge [and] | √ñā 5 nā (know) |
 | ---dassanassa [ca] | noun | nt.gen.sg | vision | √dis 1 a (see) |
 | --viseso | noun | masc.nom.sg | distinction | √sis 8 \*e (remain, distinguish) |
 
@@ -667,6 +670,6 @@
 
 **ñāṇadassanavisesa < ñāṇadassanassa + visesa (chaṭṭhī tappurisa)**
 
-**alamariya < alaṃ + ariya (catutthī tappurisa)**
+**alam'ariya < alaṃ + ariya (catutthī tappurisa)**
 
-**alamariyañāṇadassanavisesa < alamariya + ñāṇadassanavisesa (kammadhāraya)**
+**alam'ariyañāṇadassanavisesa < alam'ariya + ñāṇadassanavisesa (kammadhāraya)**

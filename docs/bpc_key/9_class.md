@@ -57,7 +57,7 @@
 | n'ālaṃ | ind | neg | not possible; not able | |
 | vimuccituṃ | verb | inf | to become free; to be liberated | √muc 2 ya (release, free) |
 
-**An uneducated common person [is] not able to become disenchanted, [is] not able to become dispassionate, [is] not able to become free.**
+**An uneducated common person is not able to become disenchanted, is not able to become dispassionate, is not able to become free.**
 
 4. [AN3.112](https://s.dhamma.gift/an/an3/index.html#an3.111)
    tīṇi imāni, bhikkhave, nidānāni kammānaṃ samudayāya.
@@ -327,16 +327,16 @@ etaṃ mama, eso'ham'asmi, eso me attā'ti?
 | | | | | |
 | --- | --- | --- | --- | --- |
 | ghānasmiṃ | noun | nt.loc.sg | with regard to the nose | √ghā 3 ya (smell) |
-| api | ind | ind | also | |
+| api | ind | emph | also | |
 | nibbindati | verb | pr.3rd.sg (+loc) | is disenchanted | √vid 2 ṃa (feel, like) |
 | gandhesu | noun | masc.loc.pl | with regard to smell; scent | √ghā 3 ya (smell) |
-| api | ind | ind | also | |
+| api | ind | emph | also | |
 | nibbindati | verb | pr.3rd.sg | is disenchanted | √vid 2 ṃa (feel, like) |
 | ghānaviññāṇe | noun | nt.loc.sg | with regard to nose consciousness | |
-| api | ind | ind | as well | |
+| api | ind | emph | as well | |
 | nibbindati | verb | pr.3rd.sg | is disenchanted | √vid 2 ṃa (feel, like) |
 | ghānasamphasse | noun | masc.loc.sg | with regard to contact with the nose; olfactory impression | √ghā 3 ya (smell) |
-| api | ind | ind | also | |
+| api | ind | emph | also | |
 | nibbindati | verb | pr.3rd.sg | is disenchanted | √vid 2 ṃa (feel, like) |
 
 **He is disenchanted with regard to the nose, also with regard to smell, he is disenchanted with regard to nose consciousness as well, he is also disenchanted with regard to nose contact.**
@@ -444,22 +444,22 @@ etaṃ mama, eso'ham'asmi, eso me attā'ti?
 **"Am I? Am I not? What am I? How am I? From where has this living being come? Where will he be heading?"**
 
 23. [SN12.63](https://s.dhamma.gift/sn/sn12/index.html#sn12.63)
-    atha puriso āgaccheyya jīvitukāmo amaritukāmo sukhakāmo dukkhappaṭikūlo
+    atha puriso āgaccheyya jīvitu'kāmo amaritu'kāmo sukhakāmo dukkhappaṭikūlo
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | atha | ind | adv | then | |
 | puriso | noun | masc.nom.sg | a man; a person | |
 | āgaccheyya | verb | opt.3rd.sg | could/would come along | √gam 1 a (go) |
-| jīvitukāmo | adj | masc.nom.sg | wishing to live; wishing to stay alive | |
-| amaritukāmo | adj | masc.nom.sg | not wishing to die | |
+| jīvitu'kāmo | adj | masc.nom.sg | wishing to live; wishing to stay alive | |
+| amaritu'kāmo | adj | masc.nom.sg | not wishing to die | |
 | sukhakāmo | adj | masc.nom.sg | wishing for ease | |
 | dukkhappaṭikūlo | adj | masc.nom.sg | averse to suffering | |
 
 **Then a man would come along, wishing to live, not wishing to die, wishing for ease, averse to suffering.**
 
 24. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
-    taṃ kiṃ maññasi, brāhmaṇa, idha puriso āgaccheyya rājagahaṃ gantukāmo. so taṃ upasaṅkamitvā evaṃ vadeyya, "icchāmi ahaṃ, bhante, rājagahaṃ gantuṃ, tassa me rājagahassa maggaṃ upadisā'ti.
+    taṃ kiṃ maññasi, brāhmaṇa, idha puriso āgaccheyya rājagahaṃ gantu'kāmo. so taṃ upasaṅkamitvā evaṃ vadeyya, "icchāmi ahaṃ, bhante, rājagahaṃ gantuṃ, tassa me rājagahassa maggaṃ upadisā'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -471,7 +471,7 @@ etaṃ mama, eso'ham'asmi, eso me attā'ti?
 | puriso | noun | masc.nom.sg | a man | |
 | āgaccheyya | verb | opt.3rd.sg | would come along | √gam 1 a (go) |
 | rājagahaṃ | noun | nt.acc.sg | Rājagaha | |
-| gantukāmo | adj | masc.nom.sg (+acc) | wishing to go to | |
+| gantu'kāmo | adj | masc.nom.sg (+acc) | wishing to go to | |
 | so | pron | masc.nom.sg | he | |
 | taṃ | pron | 2nd.acc.sg | you (object) | |
 | upasaṅkamitvā | verb | abs | having approached | √kam 1 a (go) |
@@ -524,7 +524,7 @@ etaṃ mama, eso'ham'asmi, eso me attā'ti?
 | no | ind | neg | not | |
 | gahaṇ'atthāya | noun | masc.dat.sg [dat of purpose] | for the purpose of holding onto; grasping | |
 
-**In the same way, monks, the Dhamma explained by me [is] similar to a raft, for the purpose of crossing over, not for the purpose of holding onto.**
+**In the same way, monks, the Dhamma explained by me is similar to a raft, for the purpose of crossing over, not for the purpose of holding onto.**
 
 ## Class 9 Extra
 
@@ -570,7 +570,7 @@ etaṃ mama, eso'ham'asmi, eso me attā'ti?
 | idha | ind | adv | here [i.e. in this world] | |
 | adhigacchati | verb | pr.3rd.sg | gets to; finds; attains | √gam 1 a (go) |
 | abyositattā | noun | nt.abl.sg | from the state of not being perfected; of not being accomplished | |
-| hi | ind | emph | because; for | |
+| hi | ind | conj | because; for | |
 | bhav'ābhavesu | noun | masc.loc.pl | in existences or non-existences; any states of existence | |
 | pāpāni | adj | nt.acc.pl | evil | |
 | kammāni | noun | nt.acc.pl | actions; deeds | √kar 7 o (do, make) |
@@ -633,7 +633,7 @@ etaṃ mama, eso'ham'asmi, eso me attā'ti?
 | aparikkamane | adj | nt.loc.sg | on not accessible; not approachable; not having a surrounding space | √kam 1 a (go) |
 | saññācikāya | noun | fem.instr.sg | by one's own begging | |
 | kuṭiṃ | noun | fem.acc.sg | a hut | √kuṭ 1 a (be crooked, be bent) |
-| kāreyya | verb.caus | opt.3rd.sg | should build | √kar 7 \*e (do, make) |
+| kāreyya | verb | opt.caus.3rd.sg | should build | √kar 7 \*e (do, make) |
 | bhikkhū | noun | masc.acc.pl | monks | √bhikkh 1 a (beg) |
 | vā | ind | conj | or | |
 | anabhineyya | verb | opt.3rd.sg | should not invite; bring | √nī 1 a (lead, carry) |
@@ -697,7 +697,7 @@ etaṃ mama, eso'ham'asmi, eso me attā'ti?
 | ekādasannaṃ | card | x.gen.pl | of eleven | |
 | amatadvārānaṃ | noun | nt.gen.pl | of doors to the deathless state | |
 | ekam'ekena | adj | nt.instr.sg | by a single one; by each one | |
-| api | ind | ind | even | |
+| api | ind | emph | even | |
 | amatadvārena | noun | nt.instr.sg | by means of the door to the deathless state | |
 | sakkuṇissāmi | verb | fut.1st.sg | I will be able to | √sak 4 uṇā (be able, be powerful) |
 | attānaṃ | noun | masc.acc.sg | myself | |

@@ -166,14 +166,14 @@
 | |
 
 12.  [AN4.42](https://s.dhamma.gift/an/an4/index.html#an4.42)
-    atthi bhikkhave pañho **ekaṃsabyākaraṇīyo**, atthi bhikkhave pañho **vibhajjabyākaraṇīyo …** atthi bhikkhave pañho **ṭhapanīyo**
+    atthi bhikkhave pañho **ek'aṃsabyākaraṇīyo**, atthi bhikkhave pañho **vibhajjabyākaraṇīyo …** atthi bhikkhave pañho **ṭhapanīyo**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | atthi | | | | |
 | bhikkhave | | | | |
 | pañho | | | | |
-| ekaṃsa | | | | |
+| ek'aṃsa | | | | |
 | byākaraṇīyo | | | | |
 | atthi | | | | |
 | bhikkhave | | | | |

@@ -28,7 +28,6 @@ Next free number: 04-22
 | --- | --- | --- | --- | --- | --- |
 | 04-14 F | bpc_ex/4_class.md:126, 225, 241, 352 | `\| iti \| ind \| \| “” \|` / `\| iti \| ind \| \| (end of quote) \|` | Two glosses of one word and no grammar; later exercises and the IPC keys have `quotation mark` in the grammar cell | `\| iti \| ind \| quotation mark \| "" \|` four times | 7 |
 | 04-15 F | bpc_ex/4_class.md:201 | `\| dukkhassa \| noun \| nt \| \|` | The other prompts have a dot after a gender that stands alone (`nt.`, `fem.`) (Decision 2026-12-25: a stem tag takes no full stop; settle which form the prompts take.) | `nt.` | 7 |
-| 04-21 D | bpc_ex/4_class.md:355 | `[^8]: Originally byādhidhammo'mhi` | No full stop; the next footnote has one | `[^8]: Originally byādhidhammo'mhi.` | — |
 
 ## One change in many lines
 

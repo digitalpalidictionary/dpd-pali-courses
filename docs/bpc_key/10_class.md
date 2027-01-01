@@ -179,15 +179,15 @@
 **not perturbed, he just personally attains final liberation.**
 
 9. [VIN PAT PC 22](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm7)
-   sammato api ce bhikkhu atthaṅgate suriye bhikkhuniyo ovadeyya, pācittiyaṃ.
+   sammato api ce bhikkhu atthaṅ'gate suriye bhikkhuniyo ovadeyya, pācittiyaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | sammato | pp | masc.nom.sg | authorised | √man 3 ya (think) |
-| api | ind | ind | even | |
+| api | ind | emph | even | |
 | ce | ind | cond | if | |
 | bhikkhu | noun | masc.nom.sg | a monk | √bhikkh 1 a (beg) |
-| atthaṅgate | pp | masc.loc.sg (loc abs) | has set; has vanished (lit. has gone home) | |
+| atthaṅ'gate | pp | masc.loc.sg (loc abs) | has set; has vanished (lit. has gone home) | |
 | suriye | noun | masc.loc.sg | the sun | |
 | bhikkhuniyo | noun | fem.acc.pl | the nuns | √bhikkh 1 a (beg) |
 | ovadeyya | verb | opt.3rd.sg | should exhort; should instruct | √vad 1 a (say, speak) |
@@ -277,7 +277,7 @@
 | gāthaṃ | noun | fem.acc.sg | a verse | √gā 3 ya (sing) |
 | bhāsanti | verb | pr.3rd.pl | they speak; they recite | √bhās 1 a (speak) |
 
-**Wandering ascetics who belong to other sects [are] blind, visionless, not knowing freedom from disease, not seeing total emancipation, and yet they say this verse.**
+**Wandering ascetics who belong to other sects are blind, visionless, not knowing freedom from disease, not seeing total emancipation, and yet they say this verse.**
 
 15. [VIN PAT NP 16](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm6)
     paṭiggahetvā tiyojanaparamaṃ sahatthā haritabbāni asante hārake.
@@ -287,7 +287,7 @@
 | paṭiggahetvā | verb | abs | having accepted | √gah 6 ṇhā (grasp) |
 | tiyojanaparamaṃ | ind | adv | for three units of linear measure (yojanas) at the most | |
 | sahatthā | ind | adv | by oneself; with own hand | |
-| haritabbāni | ptp | nt.nom.pl | it can be carried | √har 1 a (carry) |
+| haritabbāni | ptp | nt.nom.pl | they can be carried | √har 1 a (carry) |
 | asante | prp | masc.loc.sg (loc abs) | (when) … not present | |
 | hārake | noun | masc.loc.sg | one [who] can carry | |
 
@@ -386,9 +386,9 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | na | ind | neg | not | |
-| pacchato | ind | adv | behind | |
+| pacchato | ind | prep | behind | |
 | gacchanto | prp | masc.nom.sg | going; walking | √gam 1 a (go) |
-| purato | ind | adv | in front | |
+| purato | ind | prep | in front | |
 | gacchantassa | prp | masc.dat.sg | to one going; walking | √gam 1 a (go) |
 | agilānassa | adj | masc.dat.sg | to not ill; not sick | √gilā 3 ya (be sick, be tired) |
 | dhammaṃ | noun | masc.acc.sg | the doctrine; the Dhamma | √dhar 1 a (hold, carry, endure) |
@@ -428,7 +428,7 @@
 | evaṃ | ind | adv | thus | |
 | passato | prp | masc.gen.sg / or / masc.dat.sg | who sees / or / for one seeing | √dis 1 a (see) |
 | kām'āsavā | noun | masc.abl.sg | from the effluent of sensual pleasure | |
-| api | ind | ind | too; also; as well | |
+| api | ind | emph | too; also; as well | |
 | cittaṃ | noun | nt.nom.sg | [his] mind | √cit 8 \*e (think, intend) |
 | vimuccati | verb | pr.3rd.sg | is released | √muc 2 ya (release, free) |
 
@@ -489,7 +489,7 @@
 | adinnaṃ | noun | nt.acc.sg | what is not given | √dā 1 a (give) |
 | ādiyamāno | prp | masc.nom.sg (+acc) | taking; stealing | √ādā 3 ya (take, seize) |
 | ayaṃ | pron | masc.nom.sg | this | |
-| api | ind | ind | also | |
+| api | ind | emph | also | |
 | pārājiko | adj | masc.nom.sg | defeated | √ji 1 a (conquer) |
 | hoti | verb | pr.3rd.sg | is | √hū 1 a (be) |
 | asaṃvāso | adj | masc.nom.sg | expelled; not in communion | √vas 1 a (live) |
@@ -522,7 +522,7 @@
 | --- | --- | --- | --- | --- |
 | taṃ | pron | masc.acc.sg | it | |
 | pakkamanto | prp | masc.nom.sg | going away; departing; leaving | √kam 1 a (go) |
-| n'eva | ind | ind+neg | not; neither | |
+| n'eva | ind | neg+emph | not; neither | |
 | uddhareyya | verb | opt.3rd.sg | should remove; take away | √dhar 1 a (hold, carry, endure) |
 | na | ind | neg | not; nor | |
 | uddharāpeyya | verb | opt.3rd.sg | should cause removing; make to take away; cause to pack up | √dhar 1 \*āpe (hold, carry, endure) |
@@ -598,7 +598,7 @@
 **For one seeing himself purified from all these evil, unwholesome states, gladness arises.**
 
 32. [MN19](https://s.dhamma.gift/mn/mn19/index.html)
-    etāni, bhikkhave, rukkhamūlāni, etāni suññāgārāni.
+    etāni, bhikkhave, rukkhamūlāni, etāni suññ'āgārāni.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -606,9 +606,9 @@
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | rukkhamūlāni | noun | nt.nom.pl | roots of trees | |
 | etāni | pron | nt.nom.pl | these | |
-| suññāgārāni | noun | nt.nom.pl | empty dwellings | |
+| suññ'āgārāni | noun | nt.nom.pl | empty dwellings | |
 
-**Monks, these [are] roots of trees, these [are] empty dwellings.**
+**Monks, these are roots of trees, these are empty dwellings.**
 
 33. [SN22.85](https://s.dhamma.gift/sn/sn22/index.html#sn22.85)
     yato kho te bhikkhū n'āsakkhiṃsu āyasmantaṃ yamakaṃ etasmā pāpakā diṭṭhigatā vivecetuṃ
@@ -823,6 +823,6 @@
 | jāti | noun | fem.nom.sg | birth | √jan 3 ya (be born, produce) |
 | punappunaṃ | ind | adv | repeatedly; again and again | |
 
-**With many births I wandered in cyclic existence, not finding, seeking the house-builder. Birth again and again [is] suffering.**
+**With many births I wandered in cyclic existence, not finding, seeking the house-builder. Birth again and again is suffering.**
 
 [^6]: Originally a compound: anekajātisaṃsāraṃ – transmigration through many births; cyclical existence having multiple rebirths (lit. many births wandering on).

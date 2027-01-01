@@ -37,7 +37,7 @@
 | |
 
 4. [AN8.53](https://s.dhamma.gift/an/an8/index.html#an8.53)
-   ekaṃ samayaṃ bhagavā vesāliyaṃ viharati mahāvane kūṭāgāra-**sālāyaṃ**
+   ekaṃ samayaṃ bhagavā vesāliyaṃ viharati mahāvane kūṭ'āgāra-**sālāyaṃ**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -46,7 +46,7 @@
 | vesāliyaṃ | | | | (name) |
 | viharati | | | | |
 | mahāvane | | | | (name) |
-| kūṭāgāra-sālāyaṃ | | | | (name) |
+| kūṭ'āgāra-sālāyaṃ | | | | (name) |
 | |
 
 5. [DN22](https://s.dhamma.gift/dn/dn22/index.html)

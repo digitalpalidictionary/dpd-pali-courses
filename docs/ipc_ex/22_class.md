@@ -319,8 +319,7 @@
 
 | Pāḷi | POS | Grammar | English | Root |
 | --- | --- | --- | --- | --- |
-| atha | | | | |
-| kho | | | | |
+| atha kho | | | | |
 | tā | | | | |
 | devatāyo | | | | |
 | bhiyyosomattāya | | | | |

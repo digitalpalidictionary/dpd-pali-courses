@@ -88,7 +88,7 @@ ime kho, bhikkhave, pañca caṅkame ānisaṃsā'ti.
 | caṅkame | noun | masc.loc.sg | in walking meditation (in regard to…) | √kam 1 a (go) |
 | ānisaṃsā'ti | noun | masc.nom.pl | profits; merits; good results; benefits | √saṃs 1 a (proclaim, praise) |
 
-**Monks, these [are], indeed, the five benefits of walking meditation."**
+**Monks, these are, indeed, the five benefits of walking meditation."**
 
 2\. [AN3.4](https://s.dhamma.gift/an/an3/index.html#an3.4) accaya-suttaṃ (paragraph 4)
 
@@ -183,9 +183,9 @@ pañcahi, bhikkhave, aṅgehi samannāgatā vācā subhāsitā hoti, no dubbhās
 | hoti | verb | pr.3rd.sg | it is | √hū 1 a (be) |
 | no | ind | neg | not | |
 | dubbhāsitā | adj | fem.nom.sg | ill-spoken; badly spoken | √bhās 1 a (speak) |
-| anavajjā | adj (<ptp) | fem.nom.sg | faultless; blameless; irreproachable | √vad 8 \*e (salute, praise) |
+| anavajjā | ptp (as adj) | fem.nom.sg | faultless; blameless; irreproachable | √vad 8 \*e (salute, praise) |
 | ca | ind | conj | and | |
-| ananuvajjā | adj (<ptp) | fem.nom.sg | not to be blamed; not censurable; not blameworthy | √vad 1 a (say, speak) |
+| ananuvajjā | ptp (as adj) | fem.nom.sg | not to be blamed; not censurable; not blameworthy | √vad 1 a (say, speak) |
 | ca | ind | conj | and | |
 | viññūnaṃ | noun | masc.gen.pl | of wise people | √ñā 5 nā (know) |
 
@@ -244,9 +244,9 @@ imehi kho, bhikkhave, pañcahi aṅgehi samannāgatā vācā subhāsitā hoti, n
 | hoti | verb | pr.3rd.sg | is | √hū 1 a (be) |
 | no | ind | neg | not | |
 | dubbhāsitā | adj | fem.nom.sg | ill-spoken; badly spoken | √bhās 1 a (speak) |
-| anavajjā | adj (<ptp) | fem.nom.sg | faultless; blameless; irreproachable | √vad 8 \*e (salute, praise) |
+| anavajjā | ptp (as adj) | fem.nom.sg | faultless; blameless; irreproachable | √vad 8 \*e (salute, praise) |
 | ca | ind | conj | and | |
-| ananuvajjā | adj (<ptp) | fem.nom.sg | not to be blamed; not censurable; not blameworthy | √vad 1 a (say, speak) |
+| ananuvajjā | ptp (as adj) | fem.nom.sg | not to be blamed; not censurable; not blameworthy | √vad 1 a (say, speak) |
 | ca | ind | conj | and | |
 | viññūnan'ti | noun | masc.gen.pl | of wise people | √ñā 5 nā (know) |
 
@@ -256,7 +256,7 @@ imehi kho, bhikkhave, pañcahi aṅgehi samannāgatā vācā subhāsitā hoti, n
 
 'sammādiṭṭhi sammādiṭṭhī'ti, bhante, vuccati. kittāvatā nu kho, bhante, sammādiṭṭhi hotī'ti?
 
-"dvayanissito khvāyaṃ (kho + ayaṃ), kaccāna, loko yebhuyyena — atthitañceva (atthitaṃ + ca + eva) natthitañca (n'atthitaṃ + ca). lokasamudayaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke n'atthitā sā na hoti. lokanirodhaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke atthitā sā na hoti. upayupādānābhinivesavinibandho khvāyaṃ (kho + ayaṃ), kaccāna, loko yebhuyyena. tañcāyaṃ (taṃ + ca + ayaṃ) upayupādānaṃ cetaso adhiṭṭhānaṃ abhinivesānusayaṃ (abhinivesa + anusayaṃ) na upeti na upādiyati nādhiṭṭhāti (na + adhiṭṭhāti) — 'attā me'ti. 'dukkhameva (dukkhaṃ + eva) uppajjamānaṃ uppajjati, dukkhaṃ nirujjhamānaṃ nirujjhatī'ti na kaṅkhati na vicikicchati aparapaccayā ñāṇamevassa (ñāṇaṃ + eva + assa) ettha hoti. ettāvatā kho, kaccāna, sammādiṭṭhi hoti.
+"dvayanissito khvāyaṃ (kho + ayaṃ), kaccāna, loko yebhuyyena — atthitañceva (atthitaṃ + ca + eva) natthitañca (n'atthitaṃ + ca). lokasamudayaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke n'atthitā sā na hoti. lokanirodhaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke atthitā sā na hoti. upay'upādān'ābhinivesavinibandho khvāyaṃ (kho + ayaṃ), kaccāna, loko yebhuyyena. tañcāyaṃ (taṃ + ca + ayaṃ) upay'upādānaṃ cetaso adhiṭṭhānaṃ abhinivesānusayaṃ (abhinivesa + anusayaṃ) na upeti na upādiyati nādhiṭṭhāti (na + adhiṭṭhāti) — 'attā me'ti. 'dukkhameva (dukkhaṃ + eva) uppajjamānaṃ uppajjati, dukkhaṃ nirujjhamānaṃ nirujjhatī'ti na kaṅkhati na vicikicchati aparapaccayā ñāṇamevassa (ñāṇaṃ + eva + assa) ettha hoti. ettāvatā kho, kaccāna, sammādiṭṭhi hoti.
 
 "'sabbamatthī'ti (sabbaṃ + atthī'ti) kho, kaccāna, ayameko (ayaṃ + eko) anto. 'sabbaṃ n'atthī'ti ayaṃ dutiyo anto. ete te, kaccāna, ubho ante anupagamma majjhena tathāgato dhammaṃ deseti.
 
@@ -267,7 +267,7 @@ imehi kho, bhikkhave, pañcahi aṅgehi samannāgatā vācā subhāsitā hoti, n
 | sammādiṭṭhi | noun | fem.nom.sg | right view | |
 | sammādiṭṭhī'ti | noun | fem.nom.sg | right view | |
 | bhante | noun | masc.voc.sg | Venerable Sir | √bhū 1 a (be, become) |
-| vuccati | verb.pass | pr.3rd.sg | is called; is said to be | √vac 1 ya (say, speak) |
+| vuccati | verb | pr.pass.3rd.sg | is called; is said to be | √vac 1 ya (say, speak) |
 | kittāvatā | ind | adv+interr | to what extent | |
 | nu | ind | interr | ? | |
 | kho | ind | emph | indeed; truly | |
@@ -293,7 +293,7 @@ imehi kho, bhikkhave, pañcahi aṅgehi samannāgatā vācā subhāsitā hoti, n
 | n'atthitaṃ | noun | fem.acc.sg | the idea of non-existence (lit. there is not state) | |
 | ca | ind | conj | and | |
 
-**This world, Kaccāna, for the most part [is] dependent on a duality: on the idea of existence as well as the idea of non-existence.**
+**This world, Kaccāna, for the most part is dependent on a duality: on the idea of existence as well as the idea of non-existence.**
 
 lokasamudayaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke n'atthitā sā na hoti.
 
@@ -333,11 +333,11 @@ lokanirodhaṃ kho, kaccāna, yathābhūtaṃ sammappaññāya passato yā loke 
 
 **Indeed, Kaccāna, for one seeing the cessation of the world as it really is with perfect wisdom, there is not that idea of existence in regard to the world.**
 
-upayupādānābhinivesavinibandho kho ayaṃ, kaccāna, loko yebhuyyena.
+upay'upādān'ābhinivesavinibandho kho ayaṃ, kaccāna, loko yebhuyyena.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| upayupādānābhinivesavinibandho | adj | masc.nom.sg | attached to engaging, grasping, and clinging | |
+| upay'upādān'ābhinivesavinibandho | adj | masc.nom.sg | attached to engaging, grasping, and clinging | |
 | kho | ind | emph | certainly | |
 | ayaṃ | pron | masc.nom.sg | this | |
 | kaccāna | noun | masc.voc.sg | Kaccāna | |
@@ -346,14 +346,14 @@ upayupādānābhinivesavinibandho kho ayaṃ, kaccāna, loko yebhuyyena.
 
 **Certainly, Kaccāna, this world is for the most part attached to engaging, grasping, and clinging.**
 
-taṃ ca ayaṃ upayupādānaṃ cetaso adhiṭṭhānaṃ abhinives'ānusayaṃ na upeti na upādiyati n'ādhiṭṭhāti — 'attā me'ti.
+taṃ ca ayaṃ upay'upādānaṃ cetaso adhiṭṭhānaṃ abhinives'ānusayaṃ na upeti na upādiyati n'ādhiṭṭhāti — 'attā me'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | taṃ | pron | nt.acc.sg | that | |
 | ca | ind | conj | but | |
 | ayaṃ | pron | masc.nom.sg | this (person) | |
-| upayupādānaṃ | noun | nt.acc.sg | engagement and grasping | |
+| upay'upādānaṃ | noun | nt.acc.sg | engagement and grasping | |
 | cetaso | noun | masc.gen.sg | of the mind | |
 | adhiṭṭhānaṃ | noun | nt.acc.sg | standpoint; prejudice; bias; preconception | |
 | abhinives'ānusayaṃ | noun | masc.acc.sg | adherence and underlying tendency | |
@@ -376,8 +376,8 @@ taṃ ca ayaṃ upayupādānaṃ cetaso adhiṭṭhānaṃ abhinives'ānusayaṃ
 | uppajjamānaṃ | prp | nt.nom.sg | arising | √pad 3 ya (go, step) |
 | uppajjati | verb | pr.3rd.sg | arises | √pad 3 ya (go, step) |
 | dukkhaṃ | noun | nt.nom.sg | suffering | √dukkh 1 a (be painful) |
-| nirujjhamānaṃ | prp.pass | nt.nom.sg | ceasing | √rudh 2 ya (obstruct) |
-| nirujjhatī'ti | verb.pass | pr.3rd.sg | ceases | √rudh 2 ya (obstruct) |
+| nirujjhamānaṃ | prp pass | nt.nom.sg | ceasing | √rudh 2 ya (obstruct) |
+| nirujjhatī'ti | verb | pr.pass.3rd.sg | ceases | √rudh 2 ya (obstruct) |
 
 **[What] arises is only suffering arising; [what] ceases is only suffering ceasing.**
 
@@ -441,7 +441,7 @@ ete te, kaccāna, ubho ante anupagamma majjhena tathāgato dhammaṃ deseti.
 | ete | pron | masc.acc.pl | these | |
 | te | pron | masc.acc.pl | them; those | |
 | kaccāna | noun | masc.voc.sg | Kaccāna | |
-| ubho | pron | masc.acc.dual | both | |
+| ubho | pron | masc.acc.pl | both | |
 | ante | noun | masc.acc.pl | extremes | |
 | anupagamma | verb | ger (+acc) | avoiding; not adopting | √gam 1 a (go) |
 | majjhena | adj | masc.instr.sg | by means of the middle | |

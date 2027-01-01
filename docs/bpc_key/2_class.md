@@ -104,7 +104,7 @@
 | buddho | noun | masc.nom.sg | the Awakened One |
 | bhagavā'ti | noun | masc.nom.sg | the Blessed One |
 
-**It is so (thus) "He [is] the Blessed One, the Worthy One, the fully Enlightened One, endowed with knowledge and conduct, Fortunate One, knower of the world, incomparable leader of persons to be tamed, teacher of gods and humans, the Awakened One, the Blessed One."**
+**It is so (thus) "He is the Blessed One, the Worthy One, the fully Enlightened One, endowed with knowledge and conduct, Fortunate One, knower of the world, incomparable leader of persons to be tamed, teacher of gods and humans, the Awakened One, the Blessed One."**
 
 8. kāyassa bhedā
 

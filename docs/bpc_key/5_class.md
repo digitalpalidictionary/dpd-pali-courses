@@ -68,7 +68,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| n'eva | ind | ind+neg | neither; not | |
+| n'eva | ind | neg+emph | neither; not | |
 | davāya | noun | masc.dat.sg | for fun; for play | √dū 1 a (go, run) |
 | na | ind | neg | nor | |
 | madāya | noun | masc.dat.sg | for intoxication | √mad 3 ya (be mad, be intoxicated) |
@@ -490,7 +490,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| n'eva | ind | ind+neg | neither; not | |
+| n'eva | ind | neg+emph | neither; not | |
 | tasmiṃ | pron | masc.loc.sg | at that | |
 | samaye | noun | masc.loc.sg | at time | |
 | dukkhaṃ | adj | fem.acc.sg | painful; unsatisfactory | √dukkh 1 a (be painful) |
@@ -510,7 +510,7 @@
 | --- | --- | --- | --- | --- |
 | āyasmā | noun | masc.nom.sg | venerable | √i 1 a (come, go) |
 | raṭṭhapālo | noun | masc.nom.sg | Raṭṭhapāla | |
-| n'eva | ind | ind+neg | neither; not | |
+| n'eva | ind | neg+emph | neither; not | |
 | dānaṃ | noun | nt.acc.sg | alms | √dā 1 a (give) |
 | alattha | verb | aor.3rd.sg | he obtained | √labh 1 a (get) |
 | na | ind | neg | not | |
@@ -612,7 +612,7 @@
 | amhākaṃ | pron | 1st.gen.pl | (royal plural) my (lit. our) | |
 | anusāsanī | noun | fem.nom.sg | advice; instruction | √sās 1 a (order, instruct) |
 
-**Meditate, monks! You must not be negligent, do not have remorse afterwards! This [is] my advice for you.**
+**Meditate, monks! You must not be negligent, do not have remorse afterwards! This is my advice for you.**
 
 4. [SNP31](https://s.dhamma.gift/kn/snp/index.html#snp3.5) (simpl)
    tuvaṃ hi no brahmasamo asi saccaṃ

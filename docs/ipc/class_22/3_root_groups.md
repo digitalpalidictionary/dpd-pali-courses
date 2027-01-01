@@ -53,7 +53,7 @@ These roots **end in a vowel**. Sometimes the vowel undergoes **guṇa**.
 
 **Group 1.3**
 
-These roots **end in i ī u ū** and, when they take the conjugational sign **-a-**, they are transformed to **ay/āy** and **av/āv** according to **guṇa**.
+These roots **end in i ī u ū** and, when they take the conjugational sign **-a-**, they are transformed to **ay** and **av** (**guṇa**), or to **āy** and **āv** (**vuddhi**).
 
 | | | | | |
 | --- | --- | --- | --- | --- |

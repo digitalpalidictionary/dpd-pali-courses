@@ -21,17 +21,14 @@ Next free number: 12-46
 | No. | Location | Current | Problem | Suggested | Conf. |
 | --- | --- | --- | --- | --- | --- |
 | 12-09 F | bpc_key/12_class.md:4 | `anussarāmi, seyyathidaṃ - ekam'pi jātiṃ` | Hyphen as a dash; also in the exercise | `anussarāmi, seyyathidaṃ – ekam'pi jātiṃ` | 7 |
-| 12-44 F | bpc_key/12_class.md:109, 256, 267, 474, 478, 488, 492, 496, 499 | `\| 'pi \| ind \| ind \| even \| \|` / `\| api \| ind \| ind \| too; also \| \|` / `\| api \| ind \| ind \| even \| \|` | `api` meaning 'even, also, just, too' is tagged `emph`, not `ind` (S12); line 245 is row 12-20 | `\| 'pi \| ind \| emph \| even \| \|` / `\| api \| ind \| emph \| too; also \| \|` / `\| api \| ind \| emph \| even \| \|` | 9 |
 | 12-13 F | bpc_key/12_class.md:146, 298, 597 | `these four noble truths` / `with regard to the Four Noble Truths` / `Noble Truths` | Capitals differ | One form, e.g. `four noble truths` | 5 |
 | 12-17 C | bpc_key/12_class.md:214 | `**He dwells/abides having pervaded one direction` | Slash in the translation | `**He dwells having pervaded one direction` | 7 |
 | 12-18 A | bpc_key/12_class.md:223 | `\| catutthaṃ \| ordin \| nt.acc.sg \| the fourth (direction) \|` | It goes with `disaṃ` (fem.); the lesson has fem. acc. `catutthiṃ` | Keep the form; add a footnote that `catutthaṃ` stands here for the feminine | 5 |
-| 12-20 F | bpc_key/12_class.md:245 | `\| api (pi) \| ind \| ind \| too; also \| \|` | The sentence has only `api`; 256 and 267 too. The label of `api` "too; also" is `emph` (Many classes, 2026-12-27, small words) | `\| api \| ind \| emph \| too; also \| \|` | 9 |
 | 12-24 B | bpc_key/12_class.md:335 | `\| upādāya \| verb \| abs \| dependent on; derived from \|` | With this meaning DPD has it as an indeclinable (adverb), with this very example | `\| upādāya \| ind \| adv \| dependent on; derived from \|` | 6 |
 | 12-27 A | bpc_key/12_class.md:439, 441 | `\| tīhi \| card \| fem.instr.pl \| with three \| \|` / `\| satehi \| card \| nt.instr.pl \| with one hundred \| \|` | "three hundred spears": `tīhi` counts `satehi` (neuter), not `sattīhi`; `satehi` is plural | `\| tīhi \| card \| nt.instr.pl \| with three \| \|`; `with hundreds` | 7 |
 | 12-28 C | bpc_key/12_class.md:498 | `\| bhiyyo \| ind \| adv \| more than \| \|` | Adverb without a following word | `more` | 6 |
 | 12-32 C | bpc_key/12_class.md:658, 664 | `\| paramaṃ \| adj \| masc.acc.sg \| ultimate; highest; superior \|` / `**For the highest benefit.**` | The table connects `paramaṃ` with the teaching, the translation with `hitāya` | Owner's choice: `**[the] highest, for [their] benefit.**`, or a note at `paramaṃ` | 5 |
 | 12-33 C | bpc_key/12_class.md:706 | `\| brūhi \| verb \| imp.2nd.sg \| may say; tell \|` | Imperative, not optative; the translation has "Tell [us]" | `tell!; say!` | 7 |
-| 12-45 F | bpc_key/12_class.md:711, 711 | `this [is] the ninth downfall` / `what [is] the cause` | The copula of a "this is that" sentence takes no brackets (`kamma/edits/common.md`, Supplied words) | `this is the ninth downfall` / `what is the cause` | 9 |
 
 ## Exercise only
 

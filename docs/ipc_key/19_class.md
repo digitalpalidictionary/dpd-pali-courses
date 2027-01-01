@@ -42,7 +42,7 @@
 
 **Break up all the sandhis and compounds in the following sentences. Underneath the translation, demonstrate how each compound is formed and name the type of compound.**
 
-1. [DN2.19](https://s.dhamma.gift/dn/dn2/index.html)
+1. [DN2](https://s.dhamma.gift/dn/dn2/index.html)
    seyyathā'pi, mahārāja, puriso iṇaṃ ādāya kamm'ante payojeyya. tassa te kamm'antā samijjheyyuṃ.
 
 | | | | | |
@@ -50,7 +50,7 @@
 | seyyathā'pi | sandhi | | just like; as if; imagine if | |
 | se- (taṃ) | pron | nt.nom.sg | it; that | |
 | -yathā- | ind | adv | as | |
-| -api | ind | | just | |
+| -api | ind | emph | just | |
 | mahārāja | noun | masc.voc.sg | O great king! | kammadhāraya |
 | mahanta- | adj | | great | |
 | -rāja | noun | masc.voc.sg | king | √rāj 1 a (rule, shine) |
@@ -217,12 +217,12 @@
 
 [^30]: Can be simply a regular sandhi of sukhassa+āhāro.
 
-7. [MN10.3](https://s.dhamma.gift/mn/mn10/index.html)
-   samudayadhammānupassī vā kāyasmiṃ viharati, vayadhammānupassī vā kāyasmiṃ viharati, samudayavayadhammānupassī vā kāyasmiṃ viharati.
+7. [MN10](https://s.dhamma.gift/mn/mn10/index.html)
+   samudayadhamm'ānupassī vā kāyasmiṃ viharati, vayadhamm'ānupassī vā kāyasmiṃ viharati, samudayavayadhamm'ānupassī vā kāyasmiṃ viharati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| samudayadhammānupassī | adj | masc.nom.sg | seeing the arising of phenomena; (or) contemplating the nature of arising | dutiyā tappurisa |
+| samudayadhamm'ānupassī | adj | masc.nom.sg | seeing the arising of phenomena; (or) contemplating the nature of arising | dutiyā tappurisa |
 | samudayadhamme- | adj | masc.acc.pl | of the nature to arise | kammadhāraya |
 | samudaya-- | noun | masc | source; arising; origin | √i 1 a (come, go) |
 | --dhamme | noun | masc.acc.pl | phenomena | √dhar 1 a (hold, carry, endure) |
@@ -230,7 +230,7 @@
 | vā | ind | conj | or | |
 | kāyasmiṃ | noun | masc.loc.sg | in the body / or / in regard to the body | √ci 5 nā (gather, accumulate) |
 | viharati | verb | pr.3rd.sg | he lives, remains | √har 1 a (live) |
-| vayadhammānupassī | adj | masc.nom.sg | seeing the disappearance of phenomena; (or) contemplating the nature of disappearance | dutiyā tappurisa |
+| vayadhamm'ānupassī | adj | masc.nom.sg | seeing the disappearance of phenomena; (or) contemplating the nature of disappearance | dutiyā tappurisa |
 | vayadhamme- | adj | masc.acc.pl | of the nature to disappear | kammadhāraya |
 | vaya-- | noun | masc | disintegration; decay; disappearance | √i 1 a (come, go) |
 | --dhamme | noun | masc.acc.pl | phenomena | √dhar 1 a (hold, carry, endure) |
@@ -238,10 +238,10 @@
 | vā | ind | conj | or | |
 | kāyasmiṃ | noun | masc.loc.sg | in the body / or / in regard to the body | √ci 5 nā (gather, accumulate) |
 | viharati | verb | pr.3rd.sg | he lives, remains, dwells | √har 1 a (live) |
-| samudayavayadhammānupassī | adj | masc.nom.sg | seeing the arising and disappearance of phenomena; (or) contemplating the nature of arising and disappearance | dutiyā tappurisa |
+| samudayavayadhamm'ānupassī | adj | masc.nom.sg | seeing the arising and disappearance of phenomena; (or) contemplating the nature of arising and disappearance | dutiyā tappurisa |
 | samudayavayadhamme- | adj | masc.acc.pl | of the nature to appear and disappear | kammadhāraya |
 | samudayavaya-- | noun | masc | rising and disappearing | dvanda |
-| samudaya---[^31] [ca] | noun | masc | rising, origin | √i 1 a (come, go) |
+| samudaya---[^31] [ca] | noun | masc | rising, origin [and] | √i 1 a (come, go) |
 | ---vaya [ca] | noun | masc | decay | √i 1 a (come, go) |
 | --dhamme | noun | masc.acc.pl | phenomena | √dhar 1 a (hold, carry, endure) |
 | -anupassī | adj | masc.nom.sg | looking (at); observing; following | √dis 1 a (see) |
@@ -255,22 +255,22 @@
 
 **samudayadhamma < samudaya + dhamma (kammadhāraya)**
 
-**samudayadhammānupassī < samudayadhamme + anupassī (dutiyā tappurisa)**
+**samudayadhamm'ānupassī < samudayadhamme + anupassī (dutiyā tappurisa)**
 
 **vayadhamma < vaya + dhamma (kammadhāraya)**
 
-**vayadhammānupassī < vayadhamme + anupassī (dutiyā tappurisa)**
+**vayadhamm'ānupassī < vayadhamme + anupassī (dutiyā tappurisa)**
 
 **samudayavaya < samudaya ca vaya ca (dvanda)**
 
 **samudayavayadhamma < samudayavaya + dhamma (kammadhāraya)**
 
-**samudayavayadhammānupassī < samudayavayadhamme + anupassī (dutiyā tappurisa)**
+**samudayavayadhamm'ānupassī < samudayavayadhamme + anupassī (dutiyā tappurisa)**
 
 [^31]: Three hyphens mark the parts of the two-hyphen row above.
 
 8. [MN33](https://s.dhamma.gift/mn/mn33/index.html)
-   idha, bhikkhave, bhikkhu tathāgatappavedite dhammavinaye desiyamāne na labhati atthavedaṃ, na labhati dhammavedaṃ, na labhati dhammūpasaṃhitaṃ pāmojjaṃ.
+   idha, bhikkhave, bhikkhu tathāgatappavedite dhammavinaye desiyamāne na labhati atthavedaṃ, na labhati dhammavedaṃ, na labhati dhamm'ūpasaṃhitaṃ pāmojjaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -281,7 +281,7 @@
 | tathāgatena- | noun | masc.instr.sg | (by) the Realised One | |
 | -pavedite | pp | masc.loc.sg | declared | √vid 1 \*e (know) |
 | dhammavinaye | noun | masc.loc.sg (loc abs) | when doctrine and discipline | dvanda |
-| dhamma- [ca] | noun | masc | (in) doctrine, teaching | √dhar 1 a (hold, carry, endure) |
+| dhamma- [ca] | noun | masc | (in) doctrine, teaching [and] | √dhar 1 a (hold, carry, endure) |
 | -vinaye [ca] | noun | masc.loc.sg | (in) discipline, training | √nī 1 a (lead, carry) |
 | desiyamāne | prp pass | masc.loc.sg (loc abs) | when being preached | √dis 1 \*e + iya (point out, explain) |
 | na | ind | neg | not | |
@@ -296,7 +296,7 @@
 | -vedaṃ | noun | masc.acc.sg | feeling, emotion, inspiration | √vid 1 a (know) |
 | na | ind | neg | not | |
 | labhati | verb | pr.3rd.sg | he gets | √labh 1 a (get) |
-| dhammūpasaṃhitaṃ | adj | nt.acc.sg | connected with the teaching | tatiyā tappurisa |
+| dhamm'ūpasaṃhitaṃ | adj | nt.acc.sg | connected with the teaching | tatiyā tappurisa |
 | dhammena- | noun | masc.instr.sg | (with) the teaching | √dhar 1 a (hold, carry, endure) |
 | -upasaṃhitaṃ | pp | nt.acc.sg | connected, accompanied | √dhā 1 a (place, support) |
 | pāmojjaṃ | noun | nt.acc.sg | joy; happiness; gladness | √mud 1 a (be soft, be happy) |
@@ -311,10 +311,10 @@
 
 **dhammaveda < dhammasmā + veda (pañcamī tappurisa)**
 
-**dhammūpasaṃhita < dhammena + upasaṃhita (tatiyā tappurisa)**
+**dhamm'ūpasaṃhita < dhammena + upasaṃhita (tatiyā tappurisa)**
 
 9. [SN20.7](https://s.dhamma.gift/sn/sn20/index.html#sn20.7)
-   ye te suttantā tathāgatabhāsitā gambhīrā gambhīratthā lokuttarā suññatāpaṭisaṃyuttā tesu bhaññamānesu na sussūsanti.
+   ye te suttantā tathāgatabhāsitā gambhīrā gambhīr'atthā lok'uttarā suññatāpaṭisaṃyuttā tesu bhaññamānesu na sussūsanti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -327,10 +327,10 @@
 | tathāgatena- | noun | masc.instr.sg | (by) the Realised One | |
 | -bhāsitā | pp | masc.nom.pl | preached | √bhās 1 a (speak) |
 | gambhīrā | adj | masc.nom.pl | deep, profound | |
-| gambhīratthā | adj | masc.nom.pl | with deep meaning; profound in implication; whose meaning is profound | kammadhāraya > bahubbīhi |
+| gambhīr'atthā | adj | masc.nom.pl | with deep meaning; profound in implication; whose meaning is profound | kammadhāraya > bahubbīhi |
 | gambhīra- | adj | | profound | |
 | -atthā | noun | masc.nom.pl | meaning | √ar 1 a (move, attain) |
-| lokuttarā | adj | masc.nom.pl | transcendental | sattamī tappurisa |
+| lok'uttarā | adj | masc.nom.pl | transcendental | sattamī tappurisa |
 | loke- | noun | masc.loc.sg | in the world | √lok 8 \*e (look) |
 | -uttarā | adj | masc.nom.pl | beyond | √tar 1 a (cross) |
 | suññatāpaṭisaṃyuttā | adj | masc.nom.pl | concerning emptiness | tatiyā tappurisa |
@@ -345,9 +345,9 @@
 
 **tathāgatabhāsita < tathāgatena + bhāsita (tatiyā tappurisa)**
 
-**gambhīrattha < gambhīra + attha (kammadhāraya) > bahubbīhi**
+**gambhīr'attha < gambhīra + attha (kammadhāraya) > bahubbīhi**
 
-**lokuttara < loke + uttara (sattamī tappurisa)**
+**lok'uttara < loke + uttara (sattamī tappurisa)**
 
 **suññatāpaṭisaṃyutta < suññatāya + paṭisaṃyutta (tatiyā tappurisa)**
 
@@ -359,7 +359,7 @@
 | imasmiñ'ca | sandhi | | and when this | |
 | imasmiṃ- | pron | nt.loc.sg (loc abs) | when this | |
 | -ca | ind | conj | and | |
-| pana | ind | | now | |
+| pana | ind | conj | now | |
 | veyyākaraṇasmiṃ | noun | nt.loc.sg (loc abs) | when explanation | √kar 7 o (do, make) |
 | bhaññamāne | prp pass | nt.loc.sg (loc abs) | when being spoken | √bhaṇ 1 ya (talk, speak) |
 | sahassī | adj | fem.nom.sg | having one thousand | |
@@ -411,10 +411,13 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| seyyathā'pi | ind | | just like | |
+| seyyathā'pi | sandhi | | just like | |
+| se- (taṃ) | pron | nt.nom.sg | it; that | |
+| -yathā- | ind | adv | as | |
+| -api | ind | emph | just | |
 | vā | ind | conj | or | |
 | pan'ānanda | sandhi | | and Ānanda | |
-| pana- | ind | | and, what's more | |
+| pana- | ind | conj | and, what's more | |
 | -ānanda | noun | masc.voc.sg | Ānanda | √nand 1 a (delight, enjoy) |
 | rattiyā | noun | fem.gen.sg | of the night | |
 | paccūsasamayaṃ | ind | adv | at dawn time | kammadhāraya |
@@ -441,14 +444,14 @@
 **andhakāra < andhaṃ + kāra (dutiyā tappurisa)**
 
 13. [UD45](https://s.dhamma.gift/kn/ud/index.html#ud5.5)
-    tatiyam'pi kho āyasmā ānando abhikkantāya rattiyā, nikkhante pacchime yāme, uddhaste aruṇe, nandimukhiyā rattiyā uṭṭhāy'āsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā yena bhagavā ten'añjaliṃ paṇāmetvā bhagavantaṃ etad'avoca.
+    tatiyam'pi kho āyasmā ānando abhikkantāya rattiyā, nikkhante pacchime yāme, uddhaste aruṇe, nandimukhiyā rattiyā uṭṭhāy'āsanā ek'aṃsaṃ uttar'āsaṅgaṃ karitvā yena bhagavā ten'añjaliṃ paṇāmetvā bhagavantaṃ etad'avoca.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | tatiyam'pi | sandhi | | just for the third time | |
 | tatiyaṃ- | ind | adv | for the third time | |
-| -api | ind | | just | |
-| kho | ind | | indeed | |
+| -api | ind | emph | just | |
+| kho | ind | emph | indeed | |
 | āyasmā | noun | masc.nom.sg | venerable | |
 | ānando | noun | masc.nom.sg | Ānanda | √nand 1 a (delight, enjoy) |
 | abhikkantāya | pp (as adj) | fem.loc.sg (loc abs) | progressing; moving on; advanced, passed | √kam 1 a (go) |
@@ -465,10 +468,10 @@
 | uṭṭhāy'āsanā | sandhi | | arising from (his) seat | |
 | uṭṭhāya- | verb | ger | having arisen, having stood up | √ṭhā 1 a (stand) |
 | -āsanā | noun | nt.abl.sg | from (his) seat | √ās 1 a (sit) |
-| ekaṃsaṃ | adj | masc.acc.sg | on one shoulder | |
+| ek'aṃsaṃ | adj | masc.acc.sg | on one shoulder | |
 | eka- | adj | | one | |
 | -aṃsaṃ | noun | masc.acc.sg | shoulder | √aṃs 8 \*e (divide, distribute) |
-| uttarāsaṅgaṃ | noun | masc.acc.sg | outer robe | kammadhāraya |
+| uttar'āsaṅgaṃ | noun | masc.acc.sg | outer robe | kammadhāraya |
 | uttara- | adj | | upper | |
 | -āsaṅgaṃ | noun | masc.acc.sg | robe, garment | √sañj 1 a (clasp, embrace) |
 | karitvā | verb | abs | having made | √kar 7 o (do, make) |
@@ -487,7 +490,7 @@
 
 **nandimukhī < nandi + mukhī (kammadhāraya)**
 
-**uttarāsaṅga < uttara + āsaṅga (kammadhāraya)**
+**uttar'āsaṅga < uttara + āsaṅga (kammadhāraya)**
 
 ## Class 19 Extra Examples
 
@@ -503,7 +506,7 @@
 | ekaṃ- | card | masc.acc.sg | to one | |
 | -antaṃ | noun | masc.acc.sg | to…side | |
 | ṭhitā | pp | fem.nom.sg | standing; lit. stood | √ṭhā 1 a (stand) |
-| kho | ind | | indeed; then | |
+| kho | ind | emph | indeed; then | |
 | sā | pron | fem.nom.sg | that | |
 | devatā | noun | fem.nom.sg | deity | √div 3 ya (shine) |
 | bhagavato | noun | masc.gen.sg | of the Blessed One | √bhaj 1 a (divide, distribute) |
@@ -529,7 +532,7 @@
 | -vimutti | noun | fem.nom.sg | liberation; emancipation | √muc 2 ṃa (release, free) |
 | etad'attham'idaṃ | sandhi | | this is that goal | |
 | etadatthaṃ- | noun (as adj) | nt.nom.sg | (with) that [as] purpose | kammadhāraya > bahubbīhi |
-| etad-- [iti] | pron | nt.nom.sg | this | |
+| eta-- [iti] | pron | nt | this | |
 | --atthaṃ | noun | nt.nom.sg | purpose, goal | |
 | -idaṃ | pron | nt.nom.sg | this | |
 | brāhmaṇa | noun | masc.voc.sg | O brahmin! | √brah 1 a (increase) |
@@ -560,7 +563,7 @@
 | imamhā | pron | masc.abl.sg | from this | |
 | dhammavinayā | noun | masc.abl.sg | from the doctrine and discipline | dvanda |
 | dhamma- [ca] | noun | masc | the teaching; doctrine [and] | √dhar 1 a (hold, carry, endure) |
-| -vinayā [ca] | noun | masc.abl.sg | from the training; discipline [and] | √nī 1 a (lead, carry) |
+| -vinayā [ca] | noun | masc.abl.sg | from the training; discipline | √nī 1 a (lead, carry) |
 
 **Monks, just how far are these foolish men who have departed from this doctrine and discipline?**
 
@@ -591,14 +594,14 @@
 [^35]: Bahubbīhi based on kammadhāraya: "Whose wishes are few, who have few wishes." Te bhikkhū yesaṃ icchā appā hontīti bhikkhū appicchā. Bh. Bodhi puts it nicely: "The bahubbīhi is not a different kind of compound but a compound of any of the preceding types used as an adjective to describe a noun external to itself."
 [^36]: As bahubbīhi.
 
-5. [DN22.18](https://s.dhamma.gift/dn/dn22/index.html)
+5. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
    vitakkavicārānaṃ vūpasamā ajjhattaṃ sampasādanaṃ cetaso ekodibhāvaṃ avitakkaṃ avicāraṃ samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ upasampajja viharati.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | vitakkavicārānaṃ | noun | masc.gen.pl | of thinking and examining | dvanda |
 | vitakka- [ca] | noun | masc | thinking [and] | √takk 8 \*e (think) |
-| -vicārānaṃ [ca] | noun | masc.gen.pl | of examining [and] | √car 1 \*e (move, walk) |
+| -vicārānaṃ [ca] | noun | masc.gen.pl | of examining | √car 1 \*e (move, walk) |
 | vūpasamā | noun | masc.abl.sg (+gen) | from the subsiding (of); settling (of) | √sam 3 ya (be calm, be tired) |
 | ajjhattaṃ | ind | adv | internally | abyayībhāva |
 | adhi- | prefix | | towards | |
@@ -619,7 +622,7 @@
 | -jaṃ | adj | nt.acc.sg | born | √jan 3 ya (be born, produce) |
 | pītisukhaṃ | adj | nt.acc.sg | with joy and happiness | dvanda > bahubbīhi |
 | pīti- [ca] | noun | fem | joy; delight [and] | √pī 5 nā (love, please) |
-| -sukhaṃ [ca] | noun | nt.acc.sg | happiness; pleasure [and] | √sukh 1 a (please, be comfortable) |
+| -sukhaṃ [ca] | noun | nt.acc.sg | happiness; pleasure | √sukh 1 a (please, be comfortable) |
 | dutiyaṃ | ordin | nt.acc.sg | second | |
 | jhānaṃ | noun | nt.acc.sg | stage of meditation | √jhā 3 ya (think, meditate) |
 | upasampajja | verb | ger | reaching; attaining | √pad 3 ya (go, step) |
@@ -628,7 +631,7 @@
 **With the settling of thinking and examining, [by gaining] settled assurance internally and singleness of mind, and having entered the second stage of meditation, [which is] free from thinking, free from examining, with joy and happiness born from being collected, he dwells.**
 
 6. [MN18](https://s.dhamma.gift/mn/mn18/index.html)
-   yaṃ papañceti tatonidānaṃ purisaṃ papañcasaññāsaṅkhā samudācaranti atītānāgatapaccuppannesu cakkhuviññeyyesu rūpesu.
+   yaṃ papañceti tatonidānaṃ purisaṃ papañcasaññāsaṅkhā samudācaranti atīt'ānāgatapaccuppannesu cakkhuviññeyyesu rūpesu.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -643,10 +646,10 @@
 | -saññā- | noun | fem | perceptions | √ñā 5 nā (know) |
 | -saṅkhā | noun | fem.nom.pl | definition; classification; concept; category | √khā 1 a (tell, announce) |
 | samudācaranti | verb | pr.3rd.pl | they overwhelm, assail | √car 1 a (act, behave) |
-| atītānāgatapaccuppannesu | adj | nt.loc.pl | among past, future and present | dvanda |
-| atīta- | adj | | past | √i 1 a (come, go) |
-| -anāgata- | adj | | future | √gam 1 a (go) |
-| -paccuppannesu | adj | nt.loc.pl | present | √pad 3 ya (go, step) |
+| atīt'ānāgatapaccuppannesu | adj | nt.loc.pl | among past, future and present | dvanda |
+| atīta- [ca] | adj | | past [and] | √i 1 a (come, go) |
+| -anāgata- [ca] | adj | | future [and] | √gam 1 a (go) |
+| -paccuppannesu [ca] | adj | nt.loc.pl | present | √pad 3 ya (go, step) |
 | cakkhuviññeyyesu | adj | nt.loc.pl | regarding what is perceivable by the eye | tatiyā tappurisa |
 | cakkhunā- | noun | nt.instr.sg | (by) the eye | √cakkh 1 a (see) |
 | -viññeyyesu | ptp | nt.loc.pl | perceivable, could be perceived | √ñā 5 nā (know) |
@@ -666,6 +669,6 @@
 
 **papañcasaññāsaṅkhā < papañcasaññāya + saṅkhā (chaṭṭhī tappurisa)**
 
-**atītānāgatapaccuppanna < atīta ca anāgata ca paccuppanna ca (dvanda)**
+**atīt'ānāgatapaccuppanna < atīta ca anāgata ca paccuppanna ca (dvanda)**
 
 **cakkhuviññeyya < cakkhunā + viññeyya (tatiyā tappurisa)**

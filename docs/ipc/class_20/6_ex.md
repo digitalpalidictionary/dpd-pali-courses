@@ -12,8 +12,8 @@
 
 sāvikā bhavissanti … **dhammānudhammappaṭipannā**
 
-— [DN16.20](https://s.dhamma.gift/dn/dn16/index.html)
+— [DN16](https://s.dhamma.gift/dn/dn16/index.html)
 
 taṇhāya **asesavirāganirodho** cāgo paṭinissaggo mutti anālayo
 
-— [DN22.17](https://s.dhamma.gift/dn/dn22/index.html)
+— [DN22](https://s.dhamma.gift/dn/dn22/index.html)

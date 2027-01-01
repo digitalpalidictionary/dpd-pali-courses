@@ -352,7 +352,7 @@
 | iti | ind | | (end of quote) |
 | |
 
-[^8]: Originally byādhidhammo'mhi
+[^8]: Originally byādhidhammo'mhi.
 [^9]: Originally amhā'ti.
 
 ## Class 4 Extra

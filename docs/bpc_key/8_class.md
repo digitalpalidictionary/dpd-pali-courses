@@ -121,12 +121,12 @@
 **The senior nun grabbed a bowl and threw it into the sky. The bowl remained there.**
 
 8. [DN22](https://s.dhamma.gift/dn/dn22/index.html)
-   dhammesu dhammānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ
+   dhammesu dhamm'ānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | dhammesu | noun | masc.loc.pl | among phenomena; in phenomena | √dhar 1 a (hold, carry, endure) |
-| dhammānupassī | adj | masc.nom.sg | who observes phenomena | |
+| dhamm'ānupassī | adj | masc.nom.sg | who observes phenomena | |
 | viharati | verb | pr.3rd.sg | he remains; lives; dwells | √har 1 a (live) |
 
 **One who observes phenomena dwells among the phenomena.**
@@ -148,7 +148,7 @@
 **Removing craving and displeasure towards the world.**
 
 9. [UD45](https://s.dhamma.gift/kn/ud/index.html#ud5.5)
-   āyasmā ānando uṭṭhāya āsanā ekaṃsaṃ uttarāsaṅgaṃ karitvā yena bhagavā ten'añjaliṃ paṇāmetvā bhagavantaṃ etad'avoca.
+   āyasmā ānando uṭṭhāya āsanā ek'aṃsaṃ uttar'āsaṅgaṃ karitvā yena bhagavā ten'añjaliṃ paṇāmetvā bhagavantaṃ etad'avoca.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -156,8 +156,8 @@
 | ānando | noun | masc.nom.sg | Ānanda | √nand 1 a (delight, enjoy) |
 | uṭṭhāya | verb | ger | rising; getting up | √ṭhā 1 a (stand) |
 | āsanā | noun | nt.abl.sg | from seat | √ās 1 a (sit) |
-| ekaṃsaṃ | ind | adv | on one shoulder | |
-| uttarāsaṅgaṃ | noun | masc.acc.sg | upper robe; outer robe | |
+| ek'aṃsaṃ | ind | adv | on one shoulder | |
+| uttar'āsaṅgaṃ | noun | masc.acc.sg | upper robe; outer robe | |
 | karitvā | verb | abs | having made | √kar 7 o (do, make) |
 | yena | ind | adv | where | |
 | bhagavā | noun | masc.nom.sg | the Blessed One | √bhaj 1 a (divide, distribute) |
@@ -421,7 +421,7 @@
 | atha kho | ind | adv | and then | |
 | pajjunnassa | noun | masc.gen.sg | of the god of rain | |
 | dhītā | noun | fem.nom.sg | the daughter | |
-| abhikkantāya | adj (pp) | fem.loc.sg | in progressed | √kam 1 a (go) |
+| abhikkantāya | pp (as adj) | fem.loc.sg | in progressed | √kam 1 a (go) |
 | rattiyā | noun | fem.loc.sg | in the night | |
 | abhikkantavaṇṇā | adj | fem.nom.sg | stunningly beautiful | |
 | kevalakappaṃ | adj | nt.acc.sg | entire | |
@@ -465,7 +465,7 @@
 | mātu | noun | fem.gen.sg | of mother | |
 | ayaṃ | pron | fem.nom.sg | this | |
 | mātā'ti | noun | fem.nom.sg | mother | |
-| apariyādinnā | adj (pp) | fem.nom.pl | not used up; not exhausted | |
+| apariyādinnā | pp (as adj) | fem.nom.pl | not used up; not exhausted | |
 | eva | ind | emph | even; only | |
 | bhikkhave | noun | masc.voc.pl | monks | √bhikkh 1 a (beg) |
 | tassa | pron | masc.gen.sg | of that | |
@@ -473,7 +473,7 @@
 | mātumātaro | noun | fem.nom.pl | mothers' mothers | |
 | assu | verb | opt.3rd.pl | they may be; they would be | √as 1 a (be) |
 
-**"This [is] my mother, this [is] the mother of my mother"; [the sequence] of that man's mothers' mothers would not even be exhausted, monks.**
+**"This is my mother, this is the mother of my mother"; [the sequence] of that man's mothers' mothers would not even be exhausted, monks.**
 
 25. [VIN1.3.1](https://s.dhamma.gift/vin/tv/pli-tv-bu-vb-as/index.html)
     mātugāmo nāma manuss'itthī, na yakkhī na petī na tiracchānagatā. antamaso tad'ahujātā api dārikā, pag'eva mahattarī.
@@ -491,12 +491,12 @@
 | tiracchānagatā | noun | fem.nom.sg | female animal | |
 | antamaso | ind | adv | even so much as; even down to | |
 | tad'ahujātā | adj | fem.nom.sg | born that very day | |
-| api | ind | ind | even | |
+| api | ind | emph | even | |
 | dārikā | noun | fem.nom.sg | a girl | |
 | pag'eva | idiom | ind | to say nothing of | |
 | mahattarī | adj | fem.nom.sg | older | |
 
-**[What] is called a woman [is] a human female, not a female demon, not a female ghost, not a female animal, even a girl born that very day, to say nothing of [one] older.**
+**[What] is called a woman is a human female, not a female demon, not a female ghost, not a female animal, even a girl born that very day, to say nothing of [one] older.**
 
 26. [AN5.207](https://s.dhamma.gift/an/an5/index.html#an5.207)
     khuddaṃ paṭihanati, pipāsaṃ paṭivineti, vātaṃ anulometi, vatthiṃ sodheti, ām'āvasesaṃ pāceti. ime kho, bhikkhave, pañca ānisaṃsā yāguyā.
@@ -668,7 +668,7 @@
 | na | ind | neg | not | |
 | chijjati | verb | pr.3rd.sg | is cut off; is severed | √chid 2 ya (cut, divide) |
 | aṇumatto | adj | masc.nom.sg | smallest | |
-| api | ind | ind | even | |
+| api | ind | emph | even | |
 | narassa | noun | masc.gen.sg | of a man | |
 | nārisu | noun | fem.loc.pl | with regard to women | |
 | paṭibaddhamano | adj | masc.nom.sg | enamoured; infatuated | |

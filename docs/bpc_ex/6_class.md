@@ -454,12 +454,12 @@ na bāhuṃ pacālakaṃ antaraghare nisīdissāmi
 
 31. **[SN21.10](https://s.dhamma.gift/sn/sn21/index.html#sn21.10) (simpl)**
 
-sabbābhibhuṃ sabbaviduṃ sumedhaṃ,
+sabb'ābhibhuṃ sabbaviduṃ sumedhaṃ,
 taṃ naraṃ ekavihārī iti ahaṃ brūmi
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| sabbābhibhuṃ | | | | |
+| sabb'ābhibhuṃ | | | | |
 | sabbaviduṃ | | | | |
 | sumedhaṃ | adj | | | |
 | taṃ | pron | masc. | | |

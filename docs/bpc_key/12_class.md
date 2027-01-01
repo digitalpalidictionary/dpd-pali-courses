@@ -106,7 +106,7 @@
 | aññaṃ | adj | masc.acc.sg | another | |
 | eka- | card | masc | one | |
 | -dhammam | noun | masc.acc.sg | thing | √dhar 1 a (hold, carry, endure) |
-| 'pi | ind | ind | even | |
+| 'pi | ind | emph | even | |
 | samanupassāmi | verb | pr.1st.sg | I see | √dis 1 a (see) |
 
 **I don't see even one single other thing, monks,**
@@ -242,7 +242,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | aṭṭhārasa | card | x.nom.pl | eighteen | |
-| api (pi) | ind | ind | too; also | |
+| api | ind | emph | too; also | |
 | mayā | pron | 1st.instr.sg | by me | |
 | vedanā | noun | fem.nom.pl | feelings | √vid 8 \*e (know, sense, feel) |
 | vuttā | pp | fem.nom.pl | spoken; said; mentioned | √vac 1 a (say, speak) |
@@ -253,7 +253,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | chattiṃsa | card | fem.nom.sg | thirty-six | |
-| api | ind | ind | too; also | |
+| api | ind | emph | too; also | |
 | mayā | pron | 1st.instr.sg | by me | |
 | vedanā | noun | fem.nom.pl | feelings | √vid 8 \*e (know, sense, feel) |
 | vuttā | pp | fem.nom.pl | spoken; mentioned | √vac 1 a (say, speak) |
@@ -264,7 +264,7 @@
 | | | | | |
 | --- | --- | --- | --- | --- |
 | aṭṭhasataṃ | card | nt.nom.sg | one hundred and eight | |
-| api | ind | ind | too; also | |
+| api | ind | emph | too; also | |
 | mayā | pron | 1st.instr.sg | by me | |
 | vedanā | noun | fem.nom.pl | feelings | √vid 8 \*e (know, sense, feel) |
 | vuttā | pp | fem.nom.pl | spoken | √vac 1 a (say, speak) |
@@ -471,11 +471,11 @@
 | cātumahābhūtiko | adj | masc.nom.sg | made of the four great elements | |
 | kāyo | noun | masc.nom.sg | body | √ci 5 nā (gather, accumulate) |
 | ekaṃ | card | nt.acc.sg | one | |
-| api | ind | ind | even | |
+| api | ind | emph | even | |
 | vassaṃ | noun | nt.acc.sg | year | √vass 1 a (rain) |
 | tiṭṭhamāno | prp | masc.nom.sg | remaining; standing | √ṭhā 1 a (stand) |
 | dve | card | x.acc.pl | two | |
-| api | ind | ind | even | |
+| api | ind | emph | even | |
 | vassāni | noun | nt.acc.pl | years | √vass 1 a (rain) |
 | tiṭṭhamāno | prp | masc.nom.sg | remaining; standing | √ṭhā 1 a (stand) |
 | tīṇi | card | nt.acc.pl | three | |
@@ -485,18 +485,18 @@
 | vīsatiṃ | card | fem.acc.sg | twenty | |
 | tiṃsaṃ | card | fem.acc.sg | thirty | |
 | cattārīsaṃ | card | fem.acc.sg | forty | |
-| api | ind | ind | even | |
+| api | ind | emph | even | |
 | vassāni | noun | nt.acc.pl | years | √vass 1 a (rain) |
 | tiṭṭhamāno | prp | masc.nom.sg | remaining; standing | √ṭhā 1 a (stand) |
 | paññāsaṃ | card | fem.acc.sg | fifty | |
-| api | ind | ind | even | |
+| api | ind | emph | even | |
 | vassāni | noun | nt.acc.pl | years | √vass 1 a (rain) |
 | tiṭṭhamāno | prp | masc.nom.sg | remaining; standing | √ṭhā 1 a (stand) |
 | vassasataṃ | noun | nt.acc.sg | one hundred years | |
-| api | ind | ind | even | |
+| api | ind | emph | even | |
 | tiṭṭhamāno | prp | masc.nom.sg | remaining | √ṭhā 1 a (stand) |
 | bhiyyo | ind | adv | more than | |
-| api | ind | ind | even | |
+| api | ind | emph | even | |
 | tiṭṭhamāno | prp | masc.nom.sg | remaining; standing | √ṭhā 1 a (stand) |
 
 **It is observed, monks, [that] this body, composed of the four great elements, is standing even one year, [or] even two years, … three … four … five … ten … twenty … thirty … forty … fifty [or] remaining one hundred years [or] even remaining more than [that].**
@@ -708,4 +708,4 @@
 | parābhavato | prp | masc.gen.sg | of one who is declining | √bhū 1 a (be, become) |
 | mukhaṃ | noun | nt.nom.sg | the cause | |
 
-**Indeed this we understand, [that] this [is] the ninth downfall. Tell [us] the tenth, Blessed One: what [is] the cause of one who is declining?**
+**Indeed this we understand, [that] this is the ninth downfall. Tell [us] the tenth, Blessed One: what is the cause of one who is declining?**
