@@ -4,3 +4,4 @@ Shared by the `edit-all` and `audit` skills in dpd-pali-courses and study-tools.
 
 - 2026-12-27 · courses · the stop at a conflicting decision (Step 3, "Decisions checked") was seen only in a dry run; at the first real conflict, check that the edit stops and gives the three choices, then delete this line · `kamma/edits/common.md` → Steps
 - 2026-12-29 · study-tools · the apply modes of the `audit` skill were not tried there; at the first apply, check that they work with the unit files, then delete this line · `kamma/audit/guide.md`
+- 2027-01-01, courses: `sbs_sync.py check` does not read a translation line that follows a Pāḷi line without a table, so a correct card is listed as TRANS (`docs/bpc_key/9_class.md`, SN22.59).

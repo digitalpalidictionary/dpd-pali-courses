@@ -32,7 +32,7 @@ disvāna taṇhaṃ aratiṃ ragañ'ca,
 | ragaṃ- | noun | fem.acc.sg | lit. lust; passion | |
 | -ca | ind | conj | and | |
 
-**Having seen craving, non-delight, and desire (the three daughters of Māra)**
+**Having seen craving, non-delight, and desire (the three daughters of Māra),**
 
 n'āhosi chando api methunasmiṃ.
 
@@ -45,7 +45,7 @@ n'āhosi chando api methunasmiṃ.
 | api | ind | | even; any | |
 | methunasmiṃ | noun | nt.loc.sg | sexual intercourse | |
 
-**There was not any desire for sexual intercourse**
+**There was not any desire for sexual intercourse.**
 
 kim'ev'idaṃ muttakarīsapuṇṇaṃ,
 
@@ -235,7 +235,7 @@ te ve munī brūsi anuggahāya.
 | brūsi | verb | pr.2nd.sg | you say | √brū + a + si |
 | anuggahāya | verb | ger | not grasping; not taking up | na + ud + √gah + ṇhā + ya |
 
-**Indeed, Sage, you speak of not grasping them,**
+**"Indeed, Sage, you speak of not grasping them,**
 
 ajjhattasantī'ti yam'etam'atthaṃ,
 
@@ -251,7 +251,7 @@ ajjhattasantī'ti yam'etam'atthaṃ,
 | -etaṃ- | pron | nt.nom.sg | this | |
 | -atthaṃ | noun | nt.nom.sg | matter | |
 
-**"Inner peace", whatever this means**
+**'Inner peace', whatever this means,**
 
 kathaṃ nu dhīrehi paveditaṃ taṃ.
 

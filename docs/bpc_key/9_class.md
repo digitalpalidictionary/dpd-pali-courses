@@ -83,7 +83,7 @@
 | dukkhaṃ | adj | nt.nom.sg | unsatisfactory | √dukkh 1 a (be painful) |
 | vipariṇāma- / dhammaṃ | adj | nt.nom.sg | changing-nature; subject to change | |
 
-**Whatever is impermanent, unsatisfactory, subject to change**
+**Whatever is impermanent, unsatisfactory, subject to change,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -139,7 +139,7 @@ etaṃ mama, eso'ham'asmi, eso me attā'ti?
 | etad | pron | nt.nom.sg | this | |
 | ahosi | verb | aor.3rd.sg | it was (this thought occurred to) | √hū 1 a (be) |
 
-**And then, this [thought] occurred to those monks**
+**And then, this [thought] occurred to those monks:**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -148,7 +148,7 @@ etaṃ mama, eso'ham'asmi, eso me attā'ti?
 | piṇḍāya | noun | masc.dat.sg | for alms | √piṇḍ 8 \*e (collect) |
 | carituṃ | verb | inf (+loc) | to walk | √car 1 a (move, walk) |
 
-**It's too early to walk for alms in Sāvatthī**
+**It's too early to walk for alms in Sāvatthī.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |

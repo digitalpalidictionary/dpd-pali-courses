@@ -182,6 +182,8 @@ Only when the owner asks: Āgama, Chinese and Sanskrit parallels; a check of all
 
 One approval per edit: the proposal table (Step 3) covers both the file changes and the SBS commands. Wait for explicit approval before touching the files or the DB. Exception: audit rows that need no approval (`kamma/audit/audit-guide.md` → English fixes; Sure E, F and G rows); their approval covers the database too, after a backup.
 
+**English fixes need no approval (owner rule).** The rule is the same for audit and edit: `kamma/audit/audit-guide.md` → English fixes need no approval. Read it before the proposal (Step 3): sure English fixes do not go into the table.
+
 Approval of a change covers the write of the same text to the database (SBS) and to other synced data named in the local guide, also where the question showed only the text: do not ask again after the dry run; back up first and show what was written.
 
 If anything turns up that goes beyond the approved text (a different value, a dry run that differs from it, another file to change), stop and ask again before doing it.

@@ -204,9 +204,12 @@ Nobody may look at a D row after the audit, so the auditor decides: yes or no, n
 
 ## English fixes need no approval (owner rule)
 
-The owner does not review English fixes (category D), so nobody checks them after the model. What counts as English, when a fix is sure, and how the row is written: → English rows (category D).
+This rule is the same for both skills, audit and edit. The owner does not review English fixes (category D), so nobody checks them after the model. What counts as English and when a fix is sure: → English rows (category D), items 1 and 2.
 
-- **Apply:** look at the source again and decide yes or no, also for an older D row with a confidence number (ignore the number). Yes: apply it without asking. No: delete the row. Tell the owner only how many were applied. Nothing goes to the decisions file.
+- **Apply:** look at the source again and decide yes or no. Yes: apply it without asking, in the text and in the database (back up first). No: leave the text as it is.
+- **Audit:** this also holds for an older D row with a confidence number (ignore the number). No: delete the row.
+- **Edit:** the same holds for stray words on a card, and for bringing the translation on a card in line with the text. Ask when a whole translation would be added or dropped.
+- **Tell the owner** only how many were applied. An English fix does not go to the decisions file, also when the owner approved it in a list, because it was not discussed in detail. Only an English wording that the owner discussed on its own is recorded (`kamma/edits/common.md` → Record of decisions).
 
 ## Sure E, F and G rows need no approval (owner rule)
 

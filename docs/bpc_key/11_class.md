@@ -188,7 +188,7 @@
 | brāhmaṇā | noun | masc.nom.pl | brahmins; priests | √brah 1 a (increase) |
 | vā | ind | conj | or | |
 
-**Ascetics or priests**
+**Ascetics or priests,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -197,7 +197,7 @@
 | piyarūpaṃ | adj | nt.nom.sg | agreeable; enticing | |
 | sātarūpaṃ | adj | nt.nom.sg | pleasant; beautiful | |
 
-**Whatever in the world is agreeable and pleasant**
+**Whatever in the world is agreeable and pleasant,**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -213,7 +213,7 @@
 | bhayato | ind | adv | as fearful | √bhī 1 a (fear) |
 | dakkhissanti | verb | fut.3rd.pl | they will see | √dis 1 a (see) |
 
-**They will see that as impermanent, as painful, as not-self, as a disease, as fearful**
+**They will see that as impermanent, as painful, as not-self, as a disease, as fearful.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |

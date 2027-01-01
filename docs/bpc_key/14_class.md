@@ -794,7 +794,7 @@
 | bhikkhuno | noun | masc.dat.sg | to the monk | √bhikkh 1 a (beg) |
 | padātabbo | ptp | masc.nom.sg / (+dat) | should be given (to); should be offered (to) | √dā 1 a (give) |
 
-**That [bowl] should be given to that monk**
+**That [bowl] should be given to that monk:**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
