@@ -567,7 +567,7 @@ def generate_reference_pdfs(
                     f'{page_break}<div class="pdf-topic-page">{html_fragment}</div>'
                 )
 
-            full_html = f"<!doctype html><html lang='en'><head><meta charset='utf-8'><title>Vocabulary</title><meta name='author' content='{license_notice.AUTHORS}'></head><body>{license_notice.HTML}{post_process_html(combined_html)}</body></html>"
+            full_html = f"<!doctype html><html lang='en'><head><meta charset='utf-8'><title>Vocabulary</title><meta name='author' content='{license_notice.AUTHORS}'></head><body class='vocab'>{license_notice.HTML}<div class='content'>{post_process_html(combined_html)}</div></body></html>"
             try:
                 HTML(string=full_html, base_url=os.path.abspath(".")).write_pdf(
                     os.path.join(output_dir, "vocab.pdf"),

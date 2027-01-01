@@ -73,3 +73,4 @@
 - 2026-12-31 [POSITIVE] planting a fault in a copy showed that a new test could not fail (it cited a line the code never reached); do this for every test that is written after the code
 - 2026-12-31 [POSITIVE] comparing each new guide sentence with a small trial found two statements that the finished, tested patches had wrong
 - 2027-01-01 [BEHAVIOR] a new decision reversed a style, but two open audit rows still suggested the old one; rows were searched only by the question number and the old citation, so search their suggested text too (found by review)
+- 2027-01-01 [WORKFLOW] vocab.pdf: looking at page images at small size missed a table running into the margin; measure the right-most text position against the margin, not only against the page edge

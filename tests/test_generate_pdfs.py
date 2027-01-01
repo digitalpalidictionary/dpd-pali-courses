@@ -277,6 +277,46 @@ class TestGeneratePDFs(unittest.TestCase):
             if os.path.exists(tmp_path):
                 os.remove(tmp_path)
 
+    def test_vocab_pdf_keeps_wide_table_inside_the_page(self):
+        """Long words in all seven columns must not push a column into the margin."""
+        from pdfminer.high_level import extract_pages
+        from scripts.generate_pdfs import generate_reference_pdfs
+        from scripts.verify_pdf_content import iter_chars
+
+        # Long words from docs/generated/vocab.
+        cells = [
+            "samaṇabrāhmaṇakapaṇaddhikavanibbakayācakā",
+            "sandhi",
+            "questions-and-answers;",
+            "(distinguish)",
+            "saṃvara + saṃvuta",
+            "karoti",
+            "10",
+        ]
+        table = (
+            "| Pāḷi | POS | Meaning | Root | Construction | Pattern | cl. |\n"
+            "| --- | --- | --- | --- | --- | --- | --- |\n"
+            f"| {' | '.join(cells)} |\n"
+        )
+        css_paths = [
+            "identity/dpd-pdf-fonts.css",
+            "identity/dpd-variables.css",
+            "identity/dpd.css",
+            "identity/extra.css",
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            vocab_dir = os.path.join(tmp, "generated", "vocab")
+            os.makedirs(vocab_dir)
+            path = os.path.join(vocab_dir, "class-02.md")
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(table)
+            generate_reference_pdfs(tmp, tmp, css_paths, target="vocab")
+            page = next(iter(extract_pages(os.path.join(tmp, "vocab.pdf"))))
+
+        right_margin = 10 * 72 / 25.4  # @page margin-right in extra.css
+        text_end = max(c.x1 for c in iter_chars(page) if not c.get_text().isspace())
+        self.assertLessEqual(text_end, page.width - right_margin + 1)
+
     def test_missing_font_file_stops_with_its_name(self):
         """A font named in the CSS but absent on disk stops the run, naming the file."""
         from scripts.generate_pdfs import check_font_files

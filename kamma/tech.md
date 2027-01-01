@@ -63,7 +63,7 @@ The six English course folders hold plain Markdown only: no raw `<br>` and no kr
 - A `manual-list-start` marker before each item keeps the source number after a table or other block. The PDF needs both `start` and `counter-reset`.
 
 **PDF and DOCX layout**
-- PDF tables: 7 or more columns get a smaller font (`cols-7` to `cols-10`). In lessons only tables with more than 12 rows may split over pages; in exercises and keys all may. Exercise tables get equal column widths.
+- PDF tables: 7 or more columns get a smaller font (`cols-7` to `cols-10`). In lessons only tables with more than 12 rows may split over pages; in exercises and keys all may. Exercise tables get equal column widths. These rules hang on `<div class='content'>`; `vocab.pdf` has it too, and `body.vocab` gives its Pāḷi column a fixed share in which very long words wrap.
 - Headings: lesson PDFs move topic headings one level down and drop a repeated `# Class N`; exercises and keys keep their levels. On the web `baselevel: 2` moves all headings down and `extra.css` hides the `h1`.
 - Table of contents: lesson PDFs use `docs/bpc/index.md` or `docs/ipc/index.md`; exercise and key PDFs collect it from the headings. In DOCX, lessons use Pandoc's; exercises and keys use `build_manual_toc`, where `make_heading_slug` must give the same ids as Pandoc.
 - DOCX exercises: page break before every `## ` heading; a last table row with only one filled cell is merged into one cell.
