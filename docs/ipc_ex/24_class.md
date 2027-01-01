@@ -394,6 +394,7 @@
 | gaṇheyya | | | | |
 | te | | | | |
 | **palujjeyyuṃ** | | | | |
+| so | | | | |
 | tatonidānaṃ | | | | |
 | anayabyasanaṃ | | | | |
 | āpajjeyya | | | | |
@@ -468,7 +469,7 @@
 | cāhāro | | | | |
 | ayonisomanasikārassa | | | | |
 | assaddhiyantissa | | | | |
-| vacanīyaṃ. | | | | |
+| vacanīyaṃ | | | | |
 | assaddhiyampāhaṃ | | | | |
 | bhikkhave | | | | |
 | sāhāraṃ | | | | |

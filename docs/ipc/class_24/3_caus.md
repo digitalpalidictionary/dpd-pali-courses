@@ -44,7 +44,7 @@ rājā **purisena** **rukkhaṃ** chindāpeti
 
 3\. di-transitive verbs may become multi-transitive (in theory anyway)
 
-Please remember a whole family of related words can be built from one causal base, e.g. √bhū + \*e \> bhāve
+Please remember a whole family of related words can be built from one causative base, e.g. √bhū + \*e \> bhāve
 
 | | | |
 | --- | --- | --- |

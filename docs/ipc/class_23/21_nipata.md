@@ -65,7 +65,7 @@ A few adverbs are used very much in the same way as the verbal prefixes, but the
 | | | | |
 | --- | --- | --- | --- |
 | √kar | khata | purakkhata | preferred |
-| √dhā | hita | purohita | lit. placed in front |
+| √dhā | hita | purohita | chief priest; lit. placed in front |
 
 ## sacchi-
 

@@ -80,17 +80,17 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | bhagavantaṃ | noun | masc.acc.sg | the Blessed One | |
 | **abbhācikkhi** | verb | aor.2nd.sg | misrepresented; slandered | abhi + ā + √cikkh + i |
 | na | ind | neg | not | |
-| hi | ind | | for; because | |
+| hi | ind | conj | for; because | |
 | sādhu | adj | nt.nom.sg | good | |
 | bhagavato | noun | masc.gen.sg | of the Blessed One | |
 | **abbhakkhānaṃ** | noun | nt.nom.sg | misrepresenting | abhi + ā + √khā + ana |
 | na | ind | neg | not | |
-| hi | ind | | for | |
+| hi | ind | conj | for | |
 | bhagavā | noun | masc.nom.sg | the Blessed One | |
 | evaṃ | ind | adv | thus; like this; in the same manner | |
 | vadeyya | verb | opt.3rd.sg | would say | √vad + a + eyya |
 
-**Venerable, do not say so. Do not misrepresent the Blessed One. Misrepresenting the Blessed One [is] not good. The Blessed One would not speak in this way.**
+**Venerable, do not say so. Do not misrepresent the Blessed One. Misrepresenting the Blessed One is not good. The Blessed One would not speak in this way.**
 
 [^60]: The copula (hoti) is unexpressed, but syntactically this is predicative.
 
@@ -107,18 +107,18 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | ariyassa- | noun | masc.gen.sg | of the noble one | |
 | -sāvako | noun | masc.nom.sg | a disciple | |
 | **vigata**malamaccherena | adj | masc.instr.sg | without the stain of stinginess | kammadhāraya > bahubbīhi |
-| **vigata-** | pp (as adj) | masc. | free from; without | vi + √gam + ta |
-| -malamaccherena | noun | nt.instr.sg | with the stain of stinginess | kammadhāraya |
-| mala-- [eva] | noun | nt. | dirt; impurity; stain [just] | |
+| **vigata-** | pp (as adj) | | free from; without | vi + √gam + ta |
+| -malamacchera | noun | | with the stain of stinginess | kammadhāraya |
+| mala-- [eva] | noun | nt | dirt; impurity; stain [just] | |
 | --maccherena | noun | nt.instr.sg | with stinginess | |
 | cetasā | noun | masc.instr.sg | with the mind; with the intention | |
 | agāraṃ | noun | nt.acc.sg | the household life | |
 | **ajjhāvasati** | verb | pr.3rd.sg | inhabits; lives | adhi + ā + √vas + a + ti |
 | muttacāgo | adj | masc.nom.sg | giving freely; generous | kammadhāraya > bahubbīhi |
-| mutto- | pp | masc.nom.sg | released; liberated | √muc + ta |
+| mutta- | pp | | released; liberated | √muc + ta |
 | -cāgo | noun | masc.nom.sg | generosity; sharing | |
 | **payata**pāṇi | adj | masc.nom.sg | open-handed; freely giving (lit. stretched-out hand) | kammadhāraya > bahubbīhi |
-| **payata-** | pp (as adj) | masc. | generous; liberal | pa + √yam + ta |
+| **payata-** | pp (as adj) | | generous; liberal | pa + √yam + ta |
 | -pāṇi | noun | masc.nom.sg | hand | |
 | **vossagga**rato | adj | masc.nom.sg | delighting in generosity | sattamī tappurisa |
 | **vossaggasmiṃ-** | noun | masc.loc.sg | generosity; donation; giving; lit. relinquishment | vi + ava + √sajj + a |
@@ -128,8 +128,8 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | -yogo | noun | masc.nom.sg | yoke; bond; devotion to | |
 | dāna**saṃvibhāga**rato | adj | masc.nom.sg | who delights in giving and sharing | sattamī tappurisa |
 | dānasaṃvibhāge- | noun | masc.loc.sg | in giving and sharing | dvanda |
-| dāna-- [ca] | noun | nt. | giving [and] | |
-| --saṃvibhāge | noun | masc.loc.sg | in sharing | saṃ + vi + √bhaj + \*a |
+| dāna-- [ca] | noun | nt | giving [and] | |
+| --saṃvibhāge [ca] | noun | masc.loc.sg | in sharing | saṃ + vi + √bhaj + \*a |
 | -rato | adj | masc.nom.sg | delighting in; taking pleasure in | |
 | ayaṃ | pron | fem.nom.sg | this | |
 | vuccati | verb | pr.pass.3rd.sg | is called; is said to be | √vac + ya + ti |
@@ -152,10 +152,10 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | **amataṃ** | noun | nt.acc.sg | deathless state; immortality | na + √mar + ta |
 | **paṇītaṃ** | adj | nt.acc.sg | fine; superior | pa + √nī + ta |
 | yad'**ajjhagā** | sandhi | | which [he] attained | |
-| yad- | pron | nt.acc.sg | whichever; whatever | |
+| yaṃ- | pron | nt.acc.sg | whichever; whatever | |
 | **-ajjhagā** | verb | imperf.3rd.sg | obtained; achieved | adhi + a + √gam + ā |
 | sakyamunī | noun | masc.nom.sg | the Sakyan sage | kammadhāraya |
-| sakya- | adj | masc. | of the Sakyan family | |
+| sakya- | adj | | of the Sakyan family | |
 | -munī | noun | masc.nom.sg | sage | |
 | **samāhito** | pp (as adj) | masc.nom.sg | composed; concentrated | saṃ + ā + √dhā + ita |
 | na | ind | neg | not | |
@@ -164,7 +164,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | sam'atthi | sandhi | | there is equal (to); there is comparable (to) | |
 | samaṃ- | adj | nt.nom.sg (+instr) | like; equal | |
 | -atthi | verb | pr.3rd.sg | there is | |
-| kiñci | ind | | anything | |
+| kiñci | pron | nt.nom.sg | anything | |
 
 **Wearing away, dispassion, the superior deathless state – whatever the Sakyan sage, concentrated, obtained; there is not anything equal to that doctrine.**
 
@@ -186,12 +186,12 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | ariyañ'c'aṭṭh'aṅgikaṃ | sandhi | | and the noble eightfold | |
 | ariyaṃ- | adj | masc.acc.sg | noble | |
 | -ca- | ind | conj | and | |
-| -aṭṭhaṅgikaṃ | adj | masc.acc.sg | eightfold | digu |
+| -aṭṭh'aṅgikaṃ | adj | masc.acc.sg | eightfold | digu |
 | aṭṭha-- | card | x. | eight | |
 | --aṅgikaṃ | adj | masc.acc.sg | consisting of x parts | |
 | maggaṃ | noun | masc.acc.sg | path | |
 | dukkh'**ūpasama**gāminaṃ | adj | masc.acc.sg | leading to release from suffering | dutiyā tappurisa |
-| dukkhūpasamaṃ- | noun | masc.acc.sg | calming of suffering; relief from suffering | chaṭṭhī tappurisa |
+| dukkh'ūpasamaṃ- | noun | masc.acc.sg | calming of suffering; relief from suffering | chaṭṭhī tappurisa |
 | dukkhassa-- | noun | nt.gen.sg | of suffering | |
 | --upasamaṃ | noun | masc.acc.sg | calmness; peace | upa + √sam + a |
 | -gāminaṃ | adj | masc.acc.sg | leading to | |
@@ -211,25 +211,25 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | **subharo** | adj | masc.nom.sg | easy to support | su + √bhar + a |
 | ca | ind | conj | and | |
 | appakicco | adj | masc.nom.sg | unencumbered; with few obligations (lit. little to be done) | kammadhāraya > bahubbīhi |
-| appa- | adj | masc. | few; not many | |
-| -kicco | noun (ptp) | masc.nom.sg | obligation (for); duty (for); work (for) | √kar + tya |
+| appa- | adj | | few; not many | |
+| -kicca | noun | | obligation (for); duty (for); work (for) | √kar + tya |
 | ca | ind | conj | and | |
 | **sallahuka**vutti | adj | masc.nom.sg | of frugal livelihood; living lightly | kammadhāraya > bahubbīhi |
-| **sallahuka-** | adj | masc. | frugal; light | saṃ + lahu + ka |
-| -vutti | noun | fem.nom.sg | livelihood | |
+| **sallahuka-** | adj | | frugal; light | saṃ + lahu + ka |
+| -vutti | noun | | livelihood | |
 | sant'indriyo | adj | masc.nom.sg | calm; at peace (lit. with calm faculties) | kammadhāraya > bahubbīhi |
 | santa- | adj | | calm | |
-| -indriyo | noun | masc.nom.sg | senses; mental faculties | |
+| -indriya | noun | | senses; mental faculties | |
 | ca | ind | conj | and | |
 | nipako | adj | masc.nom.sg | wise; discerning | |
 | ca | ind | conj | and | |
 | **appagabbho** | adj | masc.nom.sg | not cheeky; courteous; respectful; unassuming | na + pa + √gabbh + a |
 | kulesu | noun | nt.loc.pl | among families; supporters | |
-| **ananugiddho** | adj (pp) | masc.nom.sg | not greedy | na + anu + √gidh + ta |
+| **ananugiddho** | pp (as adj) | masc.nom.sg | not greedy | na + anu + √gidh + ta |
 
 **One who is satisfied and easy to support, with few obligations and whose livelihood is frugal; one whose (mental) faculties are calm and who is discerning, courteous among families and not greedy.**
 
-[^61]: All nominatives here belong to the Subject of assa, "one should be".
+[^61]: All nominatives here belong to the subject of assa, "one should be".
 
 7. [TH257](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
    araññe rukkhamūlesu,
@@ -251,13 +251,13 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | **-anubrūhantā** | prp | masc.nom.pl | fostering; developing (lit. causing to increase) | anu + √brūh + a + nta |
 | **vihaṃsu** | verb | aor.3rd.pl | they lived | vi + √har > ha + ṃsu |
 | tap**parāyaṇā** | adj | masc.nom.pl | with that as final goal (lit. culminating in that) | kammadhāraya > bahubbīhi |
-| tad- | pron | nt. | that | |
+| ta- | pron | nt | that | |
 | **-parāyaṇā** | adj | masc.nom.pl | destined for; culminating in | parā + √i + \*ana |
 
 **In the forest, at the bases of trees, in grottoes and in caves, fostering seclusion, they lived with that as [their] final goal.**
 
 8. [SN12.22](https://s.dhamma.gift/sn/sn12/index.html#sn12.22)
-   dukkhaṃ, bhikkhave, **kusīto** ^^viharati^^ **vokiṇṇo** pāpakehi akusalehi dhammehi, *mahantañ*'ca *sadatthaṃ* ^^parihāpeti^^.
+   dukkhaṃ, bhikkhave, **kusīto** ^^viharati^^ **vokiṇṇo** pāpakehi akusalehi dhammehi, *mahantañ*'ca *sa'd'atthaṃ* ^^parihāpeti^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -272,15 +272,15 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | mahantañ'ca | sandhi | | and great; large | |
 | mahantaṃ- | adj (or as adv) | masc.acc.sg | great (greatly) | |
 | -ca | ind | conj | and | |
-| **sadatthaṃ**[^62] | noun | masc.acc.sg | his own benefit | sa + [d] + attha |
+| **sa'd'atthaṃ**[^62] | noun | masc.acc.sg | his own benefit | sa + [d] + attha |
 | **parihāpeti** | verb | pr.caus.3rd.sg | causes to dwindle; neglects | pari + √hā + āpe + ti |
 
 **He [who is] lazy dwells in suffering, mingled with evil and unskilful things, and great is the personal benefit that he neglects.**
 
 [^62]: sa + [d] + attha.
 
-9. [VIN5.4.7](https://s.dhamma.gift/vin/tv/pli-tv-kd14/index.html) tiṇavatthārakaṃ
-   yadi saṅghassa **pattakallaṃ**, **saṅgho** *imaṃ adhikaraṇaṃ* tiṇavatthārakena ^^vūpasameyya^^, ^^ṭhapetvā^^ *thullavajjaṃ*, ^^ṭhapetvā^^ *gihippaṭisaṃyuttan*'ti.
+9. [VIN5.4.7](https://s.dhamma.gift/vin/tv/pli-tv-kd14/index.html) tiṇ'avatthārakaṃ
+   yadi saṅghassa **pattakallaṃ**, **saṅgho** *imaṃ adhikaraṇaṃ* tiṇ'avatthārakena ^^vūpasameyya^^, ^^ṭhapetvā^^ *thullavajjaṃ*, ^^ṭhapetvā^^ *gihippaṭisaṃyuttan*'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -292,13 +292,13 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | saṅgho | noun | masc.nom.sg | the community | |
 | imaṃ | pron | nt.acc.sg | this | |
 | adhikaraṇaṃ | noun | nt.acc.sg | legal case, dispute | |
-| tiṇavatthārakena | noun | masc.instr.sg | by covering with grass | tatiyā tappurisa |
+| tiṇ'avatthārakena | noun | masc.instr.sg | by covering with grass | tatiyā tappurisa |
 | tiṇena- | noun | nt.instr.sg | with grass | |
 | -avatthārakena | noun | masc.instr.sg | by covering over | |
 | vūpasameyya | verb | opt.3rd.sg | it could settle | √sam 3 \*e (be calm, be tired) |
 | ṭhapetvā | verb | abs | having set aside, apart from | √ṭhā 1 \*āpe (stand) |
 | thullavajjaṃ | noun | nt.acc.sg | serious offences | kammadhāraya |
-| thulla- | adj | nt. | coarse, gross; strong | |
+| thulla- | adj | | coarse, gross; strong | |
 | -vajjaṃ | noun | nt.acc.sg | offence | |
 | ṭhapetvā | verb | abs | having set aside, apart from | √ṭhā 1 \*āpe (stand) |
 | gihippaṭisaṃyuttan'ti | sandhi | | (offences) concerning lay people | |
@@ -337,7 +337,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | bhikkhū | noun | masc.acc.pl | monks | |
 | apasādenti | verb | pr.3rd.pl | they disparage, put down, belittle | |
 | ime | pron | masc.nom.pl | these | |
-| pana | ind | | and, but | |
+| pana | ind | conj | and, but | |
 | jhāyino'mhā | sandhi | | we are meditators | |
 | jhāyino- | noun | masc.nom.pl | meditators | |
 | -amhā | verb | pr.1st.pl | we are | |
@@ -403,21 +403,21 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 **He does not sorrow, he is not anxious,**
 **[He has] cut the stream, [he is] free.**
 
-12. [DN16.27](https://s.dhamma.gift/dn/dn16/index.html)
+12. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
     **sabbaphāliphullā** kho, ānanda, **yamakasālā** akālapupphehi. **te** tathāgatassa *sarīraṃ* ^^okiranti ajjhokiranti abhippakiranti^^ tathāgatassa pūjāya.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | sabbaphāliphullā | adj | masc.nom.pl | all in full blossom | kammadhāraya |
-| sabba- | pron | masc. | all | |
+| sabba- | pron | masc | all | |
 | -phāliphullā | adj | masc.nom.pl | flowering | |
-| kho | ind | | indeed | |
+| kho | ind | emph | indeed | |
 | ānanda | noun | masc.voc.sg | Ānanda | |
-| yamakasālā | noun | masc.nom.pl | pair of Sal trees | kammadhāraya |
-| yamaka- | adj | masc. | pair | |
-| -sālā | noun | masc.nom.pl | sal trees | |
+| yamakasālā | noun | masc.nom.pl | pair of sāl trees | kammadhāraya |
+| yamaka- | adj | | pair | |
+| -sālā | noun | masc.nom.pl | sāl trees | |
 | akālapupphehi | noun | nt.instr.pl | with out-of-season flowers | kammadhāraya |
-| akāla- | noun | masc. | out of season | |
+| akāla- | noun | masc | out of season | |
 | -pupphehi | noun | nt.instr.pl | with flowers | |
 | te | pron | masc.nom.pl | they | |
 | tathāgatassa | noun | masc.gen.sg | of the Realised One | |
@@ -438,10 +438,10 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 **√kir 1 a (scatter, sprinkle) > kira. abhi + pa + kira + nti**
 
-**Ānanda, this pair of Sal trees is in full blossom with out of season flowers. They rain down, scatter down, completely cover the body of the Realised One, in worship of the Realised One.**
+**Ānanda, this pair of sāl trees is in full blossom with out-of-season flowers. They rain down, scatter down, completely cover the body of the Realised One, in worship of the Realised One.**
 
 13. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
-    cakkhunā *rūpaṃ* ^^disvā^^ mā **nimittaggāhino** ^^ahuvattha^^, mā **anubyañjanaggāhino**. yatv'ādhikaraṇam'enaṃ cakkhundriyaṃ *asaṃvutaṃ viharantaṃ* **abhijjhādomanassā pāpakā akusalā dhammā** ^^anvāssaveyyuṃ^^.
+    cakkhunā *rūpaṃ* ^^disvā^^ mā **nimittaggāhino** ^^ahuvattha^^, mā **anubyañjanaggāhino**. yatv'ādhikaraṇam'enaṃ cakkhu'ndriyaṃ *asaṃvutaṃ viharantaṃ* **abhijjhādomanassā pāpakā akusalā dhammā** ^^anvāssaveyyuṃ^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -459,16 +459,16 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | -gāhino | adj | masc.nom.pl | grasping after; grabbing hold | |
 | yatv'ādhikaraṇam'enaṃ | sandhi | | on account of which this | |
 | yato- | ind | adv | because; lit. from which | |
-| -adhikaraṇaṃ- | noun | nt. | reason | |
+| -adhikaraṇaṃ- | noun | nt.acc.sg | reason | |
 | -enaṃ | pron | masc.acc.sg | him, her, it, this | |
-| cakkhundriyaṃ | noun | nt.acc.sg | eye faculty | kammadhāraya |
-| cakkhu- | noun | nt. | eye | |
+| cakkhu'ndriyaṃ | noun | nt.acc.sg | eye faculty | kammadhāraya |
+| cakkhu- | noun | nt | eye | |
 | -indriyaṃ | noun | nt.acc.sg | faculty | |
 | asaṃvutaṃ | adj | nt.acc.sg | unrestrained | |
 | viharantaṃ | prp | masc.acc.sg | living; remaining | |
 | abhijjhādomanassā | noun | masc.nom.pl | covetousness and displeasure | dvanda |
-| abhijjhā- [ca] | noun | fem. | greed, covetousness | |
-| -domanassa [ca] | noun | nt. | displeasure | |
+| abhijjhā- [ca] | noun | fem | greed, covetousness [and] | |
+| -domanassa [ca] | noun | nt | displeasure | |
 | pāpakā | adj | masc.nom.pl | evil | |
 | akusalā | adj | masc.nom.pl | unhealthy | |
 | dhammā | noun | masc.nom.pl | mental states | |
@@ -500,26 +500,26 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | | | | | |
 | --- | --- | --- | --- | --- |
 | so | pron | masc.nom.sg | he | |
-| sace | ind | | if | |
+| sace | ind | cond | if | |
 | ākaṅkhati | verb | pr.3rd.sg | he wishes | |
 | anekavihitaṃ | adj | fem.acc.sg | various types | kammadhāraya |
-| aneka- | adj | fem. | various | |
+| aneka- | adj | | various | |
 | -vihitaṃ | pp | fem.acc.sg | arranged; prepared | |
 | iddhividhaṃ | noun | fem.acc.sg | kinds of psychic power | chaṭṭhī tappurisa |
-| iddhi- | noun | fem. | psychic power | |
-| -vidhaṃ | noun | fem.acc.sg | of the kind | |
+| iddhiyā- | noun | fem.gen.sg | of psychic power | |
+| -vidhaṃ | noun | fem.acc.sg | kind; sort | |
 | paccanubhaveyyaṃ | verb | opt.reflx.1st.sg | I could manifest | |
 | eko'pi | sandhi | | just one | |
-| eko- | adj | masc.nom.sg | one | |
+| eko- | card | masc.nom.sg | one | |
 | -api | ind | emph | even; just | |
 | hutvā | verb | abs | having been | |
 | bahudhā | ind | adv | in many forms | |
 | assaṃ | verb | opt.1st.sg | I could be; I could become | |
 | bahudhā'pi | sandhi | | just in many forms | |
 | bahudhā- | ind | adv | in many ways; in many forms | |
-| -api | ind | | just | |
+| -api | ind | emph | just | |
 | hutvā | verb | abs | having been | |
-| eko | adj | masc.nom.sg | one | |
+| eko | card | masc.nom.sg | one | |
 | assaṃ | verb | opt.1st.sg | I could be | |
 | āvibhāvaṃ | noun | masc.acc.sg | appearance | kammadhāraya |
 | āvi- | ind | adv | openly; in full view | |
@@ -545,23 +545,23 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 **If he wishes, "I could manifest various kinds of psychic power. Having been one I could become many, having been many I could become one. [I could] appear and disappear."**
 
 15. [MN61](https://s.dhamma.gift/mn/mn61/index.html)
-    sace **tvaṃ**, rāhula, **paccavekkhamāno** evaṃ ^^jāneyyāsi^^, yaṃ kho **ahaṃ** *idaṃ* kāyena *kammaṃ* **kattukāmo** **idaṃ** me **kāyakammaṃ** *attabyābādhāya*'pi ^^saṃvatteyya^^
+    sace **tvaṃ**, rāhula, **paccavekkhamāno** evaṃ ^^jāneyyāsi^^, yaṃ kho **ahaṃ** *idaṃ* kāyena *kammaṃ* **kattu'kāmo** **idaṃ** me **kāyakammaṃ** *attabyābādhāya*'pi ^^saṃvatteyya^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| sace | ind | | if | |
+| sace | ind | cond | if | |
 | tvaṃ | pron | 2nd.nom.sg | you | |
 | rāhula | noun | masc.voc.sg | Rāhula | |
 | paccavekkhamāno | prp | masc.nom.sg | reflecting, reviewing | |
 | evaṃ | ind | adv | thus, like this | |
 | jāneyyāsi | verb | opt.2nd.sg | you may know | |
 | yaṃ | pron | nt.acc.sg | whichever | |
-| kho | ind | | indeed | |
+| kho | ind | emph | indeed | |
 | ahaṃ | pron | 1st.nom.sg | I | |
 | idaṃ | pron | nt.acc.sg | this (whichever) | |
 | kāyena | noun | masc.instr.sg | with the body, by body | |
 | kammaṃ | noun | nt.acc.sg | action, deed | |
-| kattukāmo | adj | masc.nom.sg | wanting to do | tuṃpaccaya tappurisa > bahubbīhi |
+| kattu'kāmo | adj | masc.nom.sg | wanting to do | tuṃpaccaya tappurisa > bahubbīhi |
 | kattuṃ- | verb | inf | to do | |
 | -kāmo | adj | masc.nom.sg | wanting; wishing | |
 | idaṃ | pron | nt.nom.sg | this | |
@@ -573,7 +573,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | attabyābādhāya- | noun | masc.dat.sg | hurting oneself; harm to oneself | catutthī tappurisa |
 | attano-- | noun | masc.dat.sg | to oneself | |
 | --byābādhāya | noun | masc.dat.sg | injury; harm | |
-| -api | ind | | also; even | |
+| -api | ind | emph | also; even | |
 | saṃvatteyya | verb | opt.3rd.sg | it could lead | |
 
 **√ikkh 1 a (see, mark) > ikkha. pati + ava + ikkha + māno**
@@ -584,7 +584,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 **√vatt 1 a (be, proceed) > vatta. saṃ + vatta + eyya**
 
-**Rāhula, if you know this while reflecting, "Whichever action that I wish to do by body, that physical action could lead to harm to myself" ...**
+**Rāhula, if you know this while reflecting, "Whichever action that I wish to do by body, that physical action could lead to harm to myself" …**
 
 ## Class 23 Extra Examples
 
@@ -596,7 +596,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | seyyathā'pi | sandhi | | just like; just as; imagine if | |
 | se- | pron | nt.nom.sg | that; it | |
 | -yathā- | ind | adv | like; how | |
-| -api | ind | | only; just | |
+| -api | ind | emph | only; just | |
 | bhikkhave | noun | masc.voc.pl | monks | |
 | balavā | adj | masc.nom.sg | powerful | |
 | puriso | noun | masc.nom.sg | a man; person | |
@@ -613,7 +613,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | **abhinippīḷeyya** | verb | opt.3rd.sg | would completely crush down | abhi + ni + √pīḷ + \*e + eyya |
 | **abhisantāpeyya** | verb | opt.3rd.sg | would torture; torment (lit. cause to burn extremely) | abhi + saṃ + √tap + \*e + eyya |
 
-**Just as a powerful man, having seized a weaker man on the head or neck or shoulder, might firmly grab hold of [him] [and] completely crush [him] down, [and] torture [him]....**
+**Just as a powerful man, having seized a weaker man on the head or neck or shoulder, might firmly grab hold of [him] [and] completely crush [him] down, [and] torture [him]…**
 
 2. [TH251](https://s.dhamma.gift/kn/thag/index.html#thag16.1)
    ^^passāmi^^ loke *sadhane manusse*,
@@ -632,7 +632,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | na | ind | neg | not | |
 | dadanti | verb | pr.3rd.pl | they give; they donate | √dā + a + nti |
 | mohā | noun | masc.abl.sg | because of delusion | |
-| luddhā | adj (pp) | masc.nom.pl | who are greedy, who want | √lubh + ta |
+| luddhā | pp (as adj) | masc.nom.pl | who are greedy, who want | √lubh + ta |
 | dhanaṃ | noun | nt.acc.sg | wealth | |
 | **sannicayaṃ** | noun | masc.acc.sg | a hoard; a pile; a stockpile | saṃ + ni + √ci + \*a |
 | karonti | verb | pr.3rd.pl | they make | |
@@ -642,7 +642,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | kāme | noun | masc.acc.pl | sensual pleasures | |
 | **abhipatthayanti** | verb | pr.3rd.pl | they long for; crave for | abhi + pa + √atth + \*aya + nti |
 
-**I see wealthy persons in the world; having obtained wealth, they do not donate [it], because of delusion. The greedy make a stockpile of wealth; they crave even more sensual pleasures**
+**I see wealthy persons in the world; having obtained wealth, they do not donate [it], because of delusion. The greedy make a stockpile of wealth; they crave even more sensual pleasures.**
 
 3. [SN46.3](https://s.dhamma.gift/sn/sn46/index.html#sn46.3)
    *savanam*'p'**āhaṃ**, bhikkhave, tesaṃ bhikkhūnaṃ[^63] *bahukāraṃ* ^^vadāmi^^; *upasaṅkamanam*'p'**āhaṃ** … *payirupāsanam*'p'**āhaṃ** … *anussatim*'p'**āhaṃ** … *anupabbajjam*'p'**āhaṃ**
@@ -651,30 +651,30 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | --- | --- | --- | --- | --- |
 | savanam'p'āhaṃ | sandhi | | even hearing, I | |
 | savanaṃ- | noun | nt.acc.sg | hearing (of); listening (to) | |
-| -api- | ind | | even; just | |
+| -api- | ind | emph | even; just | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
 | bhikkhave | noun | masc.voc.pl | monks | |
 | tesaṃ | pron | masc.gen.pl | of them; of those | |
 | bhikkhūnaṃ | noun | masc.gen.pl | of the monks | |
 | bahukāraṃ | adj | nt.acc.sg | extremely useful; very helpful | kammadhāraya |
-| bahu- | adj | masc. | much | |
+| bahu- | adj | | much | |
 | -kāraṃ | noun | masc.acc.sg | action; service | |
 | vadāmi | verb | pr.1st.sg | I say | √vad + a + mi |
 | upasaṅkamanam'p'āhaṃ | sandhi | | even approaching, I | |
 | upasaṅkamanaṃ- | noun | nt.acc.sg | approaching; visiting | |
-| -api- | ind | | just; only | |
+| -api- | ind | emph | just; only | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
 | payirupāsanam'p'āhaṃ | sandhi | | even attending closely, I | |
 | payirupāsanaṃ- | noun | fem.acc.sg | attending closely | |
-| -api- | ind | | just; only | |
+| -api- | ind | emph | just; only | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
 | anussatim'p'āhaṃ | sandhi | | even recollection, I | |
 | anussatiṃ- | noun | fem.acc.sg | memory (of); recollection (of) | |
-| -api- | ind | | just; only | |
+| -api- | ind | emph | just; only | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
 | anupabbajjam'p'āhaṃ | sandhi | | even following into the monastic life, I | |
 | anupabbajjaṃ- | noun | fem.acc.sg | following into the monastic life | |
-| -api- | ind | | just | |
+| -api- | ind | emph | just | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
 
 **Just hearing of those monks, just approaching [them], just attending closely to [them], just recollecting [them], just following [them] into the monastic life, is very helpful I say.**
@@ -689,19 +689,19 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | seyyathā'pi | sandhi | | just as | |
 | se- | pron | nt.nom.sg | that; it | |
 | -yathā- | ind | adv | like; as | |
-| -api | ind | | just | |
+| -api | ind | emph | just | |
 | rañño | noun | masc.gen.sg | of a king | |
 | **paccantime** | adj | nt.loc.sg | border; frontier | pati + anta + ima |
 | nagare | noun | nt.loc.sg | town; fortress | |
 | **anupariyāya**patho | noun | masc.nom.sg | encircling path; road | kammadhāraya |
-| **anupariyāya-** | adj | masc. | going around; encircling | anu + pari + √yā + a |
+| **anupariyāya-** | adj | | going around; encircling | anu + pari + √yā + a |
 | -patho | noun | masc.nom.sg | path; road | |
 | hoti | verb | pr.3rd.sg | there is | |
 | **ucco** | adj | masc.nom.sg | high; tall | ud + ya |
 | c'eva | sandhi | | and even | |
 | ca- | ind | conj | and | |
 | -eva | ind | emph | even | |
-| **vitthato** | adj (pp) | masc.nom.sg | wide; broad | vi + √thar + ta |
+| **vitthato** | pp (as adj) | masc.nom.sg | wide; broad | vi + √thar + ta |
 | ca | ind | conj | and | |
 | evam'evaṃ | sandhi | | similarly; in exactly the same way | |
 | evaṃ- | ind | adv | thus | |
@@ -739,10 +739,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | --aññaṃ | pron | masc.acc.sg | another | |
 | **-abhigijjhanti** | verb | pr.3rd.pl (+acc) | envy; begrudge | abhi + √gidh + ya + nti |
 | kāmesu | noun | masc.loc.pl | in regard to sensual pleasures | |
-| **analaṅ'katā** | adj | masc.nom.pl (+loc) | with insatiable appetite (for) (lit. not made enough) | kammadhāraya |
-| na- | prefix | neg | not | |
-| -alaṃ- | ind | emph | enough | |
-| -katā | pp | masc.nom.pl | made | √kar + ta |
+| **analaṅ'katā** | adj | masc.nom.pl (+loc) | with insatiable appetite (for) (lit. not made enough) | na > an + alaṃ + √kar + ta |
 
 **They are jealous of each other; they are insatiable in regard to sensual pleasures.**
 
@@ -772,10 +769,10 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | bhavantu | verb | imp.3rd.pl | may they be | √bhū + a + ntu |
 | atho'pi | sandhi | | and too; and even | |
 | atho- | ind | | and then | |
-| -api | ind | | even then | |
+| -api | ind | emph | even then | |
 | **sakkacca** | ind | adv (ger of sakkaroti) | respectfully; reverentially | sat + kacca |
 | suṇantu | verb | imp.3rd.pl (+acc) | let them listen | √su + ṇā + ntu |
-| bhāsitaṃ | noun or / pp | nt.acc.sg | utterance; saying / what is said | |
+| bhāsitaṃ | noun | nt.acc.sg | utterance; saying; what is said | |
 
 **Whichever living beings gathered here, earthly or in the sky: may all living beings be happy and then let them respectfully listen to what is said ([this] utterance).**
 
@@ -814,7 +811,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | taṇhaṃ- | noun | fem.acc.sg | craving | |
 | **-abbuyha** | verb | ger | pulling out | ā + √buh + ya |
 | **nicchāto** | adj | masc.nom.sg | satisfied; desireless (lit. without hunger) | nir + √chā + ta |
-| **parinibbuto**'ti | sandhi | | "...completely quenched; entirely liberated" | |
+| **parinibbuto**'ti | sandhi | | "…completely quenched; entirely liberated" | |
 | **parinibbuto-** | pp | masc.nom.sg | completely quenched; entirely liberated | pari + nī + √vā + ta |
 | -iti | ind | quotation mark | "" | |
 
@@ -825,14 +822,14 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| atha kho | ind | | and then | |
+| atha kho | ind | adv | and then | |
 | so | pron | masc.nom.sg | that | |
 | bhikkhave | noun | masc.voc.pl | monks | |
 | mudumūsi | noun | masc.nom.sg | soft and tender mouse | kammadhāraya |
-| mudu- | adj | masc. | soft | |
+| mudu- | adj | | soft | |
 | -mūsi | noun | masc.nom.sg | mouse | |
 | gocarāya | noun | masc.dat.sg | for food; fodder; lit. where the cow walks (for grazing) | kammadhāraya |
-| go- | noun | masc. | cow; cattle | |
+| go- | noun | masc | cow; cattle | |
 | -carāya | adj | masc.dat.sg | for walking | |
 | pakkāmi | verb | aor.3rd.sg | he set off, went out | |
 | tam'enaṃ | sandhi | | that very (mouse) | |
@@ -852,9 +849,9 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | khādi | verb | aor.3rd.sg | it ate | |
 | antaguṇam'pi | sandhi | | mesentery, small intestine | |
 | antaguṇaṃ- | noun | nt.acc.sg | mesentery (lit. intestine string) | kammadhāraya |
-| anta-- | noun | nt. | intestines | |
+| anta-- | noun | nt | intestines | |
 | --guṇaṃ | noun | masc.acc.sg | string | |
-| -api | ind | | as well; even | |
+| -api | ind | emph | as well; even | |
 | khādi | verb | aor.3rd.sg | it ate | |
 
 **√kam 1 a (go). pa + a + √kam + i**
@@ -870,7 +867,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 **Then, monks, that soft mouse set out for food. A cat grabbed it, and quickly swallowed it without chewing. That soft mouse ate the cat's intestines and its mesentery.**
 
 10. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
-    cakkhunā *rūpaṃ* ^^disvā^^ mā **nimittaggāhino** ^^ahuvattha^^, mā **anubyañjanaggāhino**. yatv'ādhikaraṇam'enaṃ cakkhundriyaṃ *asaṃvutaṃ viharantaṃ* **abhijjhādomanassā pāpakā akusalā dhammā** ^^anvāssaveyyuṃ^^.
+    cakkhunā *rūpaṃ* ^^disvā^^ mā **nimittaggāhino** ^^ahuvattha^^, mā **anubyañjanaggāhino**. yatv'ādhikaraṇam'enaṃ cakkhu'ndriyaṃ *asaṃvutaṃ viharantaṃ* **abhijjhādomanassā pāpakā akusalā dhammā** ^^anvāssaveyyuṃ^^.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -888,16 +885,16 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | -gāhino | adj | masc.nom.pl | grasping after; grabbing hold | |
 | yatv'ādhikaraṇam'enaṃ | sandhi | | on account of which this | |
 | yato- | ind | adv | because; lit. from which | |
-| -adhikaraṇaṃ- | noun | nt. | reason | |
+| -adhikaraṇaṃ- | noun | nt.acc.sg | reason | |
 | -enaṃ | pron | masc.acc.sg | him, her, it, this | |
-| cakkhundriyaṃ | noun | nt.acc.sg | eye faculty | kammadhāraya |
-| cakkhu- | noun | nt. | eye | |
+| cakkhu'ndriyaṃ | noun | nt.acc.sg | eye faculty | kammadhāraya |
+| cakkhu- | noun | nt | eye | |
 | -indriyaṃ | noun | nt.acc.sg | faculty | |
 | asaṃvutaṃ | adj | nt.acc.sg | unrestrained | |
 | viharantaṃ | prp | masc.acc.sg | living; remaining | |
 | abhijjhādomanassā | noun | masc.nom.pl | covetousness and displeasure | dvanda |
-| abhijjhā- [ca] | noun | fem. | greed, covetousness | |
-| -domanassa [ca] | noun | nt. | displeasure | |
+| abhijjhā- [ca] | noun | fem | greed, covetousness [and] | |
+| -domanassa [ca] | noun | nt | displeasure | |
 | pāpakā | adj | masc.nom.pl | evil | |
 | akusalā | adj | masc.nom.pl | unhealthy | |
 | dhammā | noun | masc.nom.pl | mental states | |
@@ -924,11 +921,11 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 **Having seen a form with the eye, do not grasp at [its] signs and features. Since, if you were to leave the eye-faculty unguarded, evil unwholesome states of covetousness and displeasure might invade you.**
 
 11. [SN22.26](https://s.dhamma.gift/sn/sn22/index.html#sn22.26)
-    yāvakīvañ'c'**āhaṃ**, bhikkhave, imesaṃ pañcannaṃ upādānakkhandhānaṃ evaṃ *assādañ*'ca assādato *ādīnavañ*'ca ādīnavato *nissaraṇañ*'ca nissaraṇato yathābhūtaṃ n'^^ābbhaññāsiṃ^^, n'eva tāv'**āhaṃ**, bhikkhave ... anuttaraṃ *sammāsambodhiṃ* abhisambuddho'ti ^^paccaññāsiṃ^^
+    yāvakīvañ'c'**āhaṃ**, bhikkhave, imesaṃ pañcannaṃ upādānakkhandhānaṃ evaṃ *assādañ*'ca assādato *ādīnavañ*'ca ādīnavato *nissaraṇañ*'ca nissaraṇato yathābhūtaṃ n'^^ābbhaññāsiṃ^^, n'eva tāv'**āhaṃ**, bhikkhave … anuttaraṃ *sammāsambodhiṃ* abhisambuddho'ti ^^paccaññāsiṃ^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| yāvakīvañ'c'āhaṃ | sandhi | | and as long as I, lit. how long - that long – and - I | |
+| yāvakīvañ'c'āhaṃ | sandhi | | and as long as I, lit. how long – that long – and – I | |
 | yāvakīvaṃ- | ind | | as long as | |
 | -ca- | ind | conj | and | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
@@ -936,7 +933,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | imesaṃ | pron | masc.gen.pl | of these | |
 | pañcannaṃ | card | x.gen.pl | of five | |
 | upādānakkhandhānaṃ | noun | masc.gen.pl | of the grasping aggregates | chaṭṭhī tappurisa |
-| upādāna- | noun | nt. | grasping; clinging; fuel | |
+| upādāna- | noun | nt | grasping; clinging; fuel | |
 | -khandhānaṃ | noun | masc.gen.pl | aggregates | |
 | evaṃ | ind | adv | thus, like this | |
 | assādañ'ca | sandhi | | and the satisfaction, enjoyment | |
@@ -965,7 +962,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | -ahaṃ | pron | 1st.nom.sg | I | |
 | bhikkhave | noun | masc.voc.pl | monks | |
 | anuttaraṃ | adj | fem.acc.sg | incomparable, unsurpassed | |
-| sammāsambodhiṃ | noun | fem.acc.sg | the highest enlightenment | |
+| sammāsambodhiṃ | noun | fem.acc.sg | the perfect enlightenment | kammadhāraya |
 | sammā- | ind | adv | rightly; perfectly | |
 | -sambodhiṃ | noun | fem.acc.sg | enlightenment | |
 | abhisambuddho'ti | sandhi | | "…realised" | |
@@ -991,4 +988,4 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 **√ñā 5 nā (know). pati + a + √ñā + si**
 
-**Monks, as long as I did not directly know as it truly is, the satisfaction as satisfaction, the danger as the danger, and the escape as the escape of these five grasping aggregates ... I did not claim to have awakened to the unsurpassed perfect enlightenment.**
+**Monks, as long as I did not directly know, as it truly is, the satisfaction as satisfaction, the danger as the danger, and the escape as the escape of these five grasping aggregates … I did not claim to have awakened to the unsurpassed perfect enlightenment.**

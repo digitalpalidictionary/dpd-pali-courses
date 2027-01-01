@@ -17,7 +17,11 @@ The open rows of the earlier key audit (now in `kamma/archive/audit/ipc-key-audi
 
 ## Decisions for the owner
 
-No question is open. A new question that concerns many classes gets the next free number, 20, in a table `No. | Question | Where | My proposal`. Answered questions are in `kamma/audit/decisions.md` → Many classes or, where they became a rule, in `kamma/edits/common.md`.
+A new question that concerns many classes gets the next free number, 21.
+
+| No. | Question | Where | My proposal |
+| --- | --- | --- | --- |
+| 20 | Seven SBS words now have another part of speech in the key than their DPD headword: `akāla` (DN16), `buddha` (DHP422), `aho vata re` and `tevijjaka` (DN3), `yathāpaṭipanna` (DN9), `kiñci` (SNP51), `ambuja` (SNP47) | ipc_key 23, 24, 25, 27, 28, 29; `sbs_sync.py check` → POS | Keep the key tags (course convention) and leave the SBS headwords; go through them one by one if a card looks wrong | Answered questions are in `kamma/audit/decisions.md` → Many classes or, where they became a rule, in `kamma/edits/common.md`.
 
 
 ## Classes
@@ -48,13 +52,13 @@ Open rows per class: `grep -c '^| [0-9][0-9]-' kamma/audit/classes/class_*.md`.
 | [20](class_20.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
 | [21](class_21.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
 | [22](class_22.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2026-12-26 |
-| [23](class_23.md) | 2026-12-25, model not recorded, 4bb9bf97 | — |
-| [24](class_24.md) | 2026-12-25, model not recorded, 4bb9bf97 | — |
-| [25](class_25.md) | 2026-12-25, model not recorded, 4bb9bf97 | — |
-| [26](class_26.md) | 2026-12-25, model not recorded, 4bb9bf97 | — |
-| [27](class_27.md) | 2026-12-25, model not recorded, 4bb9bf97 | — |
-| [28](class_28.md) | 2026-12-25, model not recorded, 4bb9bf97 | — |
-| [29](class_29.md) | 2026-12-25, model not recorded, 4bb9bf97 | — |
+| [23](class_23.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [24](class_24.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [25](class_25.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [26](class_26.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [27](class_27.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [28](class_28.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
+| [29](class_29.md) | 2026-12-25, model not recorded, 4bb9bf97 | 2027-01-01 |
 
 ## What was checked, and what was not
 

@@ -110,7 +110,7 @@ What do you notice about these words?
 | √mar | + aṇiya | mār**aṇiya** | to be killed |
 | nī + √sar | + aṇiya | nissar**aṇiya** | to be escaped |
 
-Please note the small spelling differences that are present in the canon
+Please note the small spelling differences that are present in the canon.
 
 ## \*ya (ptp)
 

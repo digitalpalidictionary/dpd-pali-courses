@@ -19,7 +19,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | mahanta-- | adj | | great; powerful | |
 | --rāja | noun | | King | |
 | devānaṃ | noun | masc.gen.pl | of deities | |
-| saddaṃ | noun | masc.acc.sg | sound, noise | |
+| saddaṃ | noun | masc.acc.sg | sound; noise | |
 | sutvā | verb | abs | having heard | |
 | **tāvatiṃsā** | adj | masc.nom.pl | belonging to the (Heaven of the) Thirty Three | *tayo > tāva + tiṃsa + \*a* |
 | devā | noun | masc.nom.pl | deities | |
@@ -40,9 +40,9 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | tato | ind | | therefore (com: tasmā) | |
 | **pāsādikaṃ** | adj | nt.nom.sg | pleasing; inspiring confidence | pa + √sad + \*e + a + ika |
 | āsi | verb | aor.3rd.sg | was | √as 1 a (be) |
-| gataṃ | pp (as noun) | nt.nom.sg | going; walking | |
-| bhuttaṃ | pp (as noun) | nt.nom.sg | eating | |
-| nisevitaṃ | pp (as noun) | nt.nom.sg | resorting to; practice | |
+| gataṃ | noun | nt.nom.sg | going; walking | |
+| bhuttaṃ | noun | nt.nom.sg | eating | |
+| nisevitaṃ | noun | nt.nom.sg | resorting to; practice | |
 | siniddhā | adj | fem.nom.sg | smooth, soft | |
 | **tela**dhārā'va | sandhi | | like the stream of oil | |
 | teladhārā- | noun | fem.nom.sg | stream of oil | chaṭṭhī tappurisa |
@@ -51,10 +51,10 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | -iva | ind | | like, as | |
 | ahosi | verb | aor.3rd.sg | was | √hū 1 a (be) + a > ho |
 | iriyāpatho | noun | masc.nom.sg | movement; mode of behaviour, deportment | chaṭṭhī tappurisa |
-| iriyāya- | noun | fem.gen.sg | conduct, deportment | |
+| iriyāya- | noun | fem.gen.sg | of conduct; of deportment | |
 | -patho | noun | masc.nom.sg | way | |
 
-**Therefore [their] walking, eating and practice was inspiring confidence, [their] deportment was as smooth as a stream of oil.**
+**Therefore [their] walking, eating and practice inspired confidence; [their] deportment was as smooth as a stream of oil.**
 
 3. [MN51](https://s.dhamma.gift/mn/mn51/index.html)
    **yā sā vācā nelā kaṇṇasukhā pemanīyā hadayaṅ'gamā porī bahujanakantā bahujanamanāpā** *tathārūpiṃ vācaṃ* **bhāsitā** ^^hoti^^
@@ -69,18 +69,18 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | kaṇṇānaṃ- | noun | masc.dat.pl | for/to the ears | |
 | -sukhā | adj | fem.nom.sg | pleasant, easy | |
 | **pemanīyā** | adj | fem.nom.sg | endearing; friendly | √pī + \*ma + anīya |
-| hadayaṅgamā | adj | fem.nom.sg | heart warming; from the heart; touching the heart | alutta dutiyā tappurisa |
+| hadayaṅ'gamā | adj | fem.nom.sg | heart warming; from the heart; touching the heart | alutta dutiyā tappurisa |
 | **hadayaṃ-** | noun | nt.acc.sg | to the heart | hada + ya |
 | -gamā | adj | fem.nom.sg | going; able to go | √gam + a |
 | **porī** | adj | fem.nom.sg | urbane; polite | |
 | bahujanakantā | adj | fem.nom.sg | pleasing to many people | catutthī (dat) tappurisa |
 | bahujanassa- | noun | masc.dat.sg | to/for many people | kammadhāraya |
-| bahu-- | adj | masc. | many | |
+| bahu-- | adj | | many | |
 | --janassa | noun | masc.dat.sg | to/for the people | |
 | -kantā | adj | fem.nom.sg | pleasing | |
 | bahujanamanāpā | adj | fem.nom.sg | charming to many people | catutthī (dat) tappurisa |
 | bahujanassa- | noun | masc.dat.sg | to/for many people | kammadhāraya |
-| bahu-- | adj | masc. | many | |
+| bahu-- | adj | | many | |
 | --janassa | noun | masc.dat.sg | to/for the people | |
 | -manāpā | adj | fem.nom.sg | pleasant; likeable | |
 | tathārūpiṃ | adj | fem.acc.sg | such; such kind | kammadhāraya > bahubbīhi |
@@ -107,7 +107,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | ajjhupagato'ti | sandhi | | "I am come to; I have arrived at" | |
 | ajjhupagato- | pp | masc.nom.sg | arrived (at); reached; come to | |
 | -iti | ind | quotation mark | thus; "" | |
-| pabbajitena | pp (as noun) | masc.instr.sg | by a monk; monastic; renunciant | |
+| pabbajitena | noun | masc.instr.sg | by a monk; monastic; renunciant | |
 | abhiṇhaṃ | ind | adv | constantly; frequently | |
 | paccavekkhitabbaṃ | ptp | nt.nom.sg | should be contemplated; should be reflected (on) | |
 
@@ -141,7 +141,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 **Monks, [when] one has heard the doctrine from (lit. of) monks of such quality, he dwells in seclusion, withdrawn by means of two ways: bodily seclusion and mental seclusion.**
 
 [^71]: The syntax of the sentence is a little tricky. The (content of the) ti-clause is the grammatical subject for the ptp, which stands in the position of the predicate. The logical subject or agent is pabbajita in the instr. Cf. Māgadhabhāsā, p. 128: "The future passive participle can also function as a verb, with the same syntactical function as a finite verb (Oberlies, 2019: 571, f.n. 1); in fact, as "a rule it is employed as a sentence verb," perhaps there being "a tendency to use tabba with the gerundive [i.e. future passive participle] functioning as sentence verb and anīya in other cases" (Hendriksen, 1944: 11–2)."
-[^72]: The DPD understands an adj. rūpa, which has not been seen elsewhere. PED and MW take rūpa here ifc. Cf. PED and MW s.v. The adjectival function of the compound is due to the bahubbīhi. MW: "rūpa n. (perhaps connected with varpa, varpas; ifc. f.(ā), rarely (ī)) any outward appearance or phenomenon or colour (often pl.), form, shape, figure, RV. \&c. \&c. (rūpeṇa ifc. in the form of ; rūpam-√kṛ or √bhū, to assume a form; often ifc. = 'having the form or appearance or colour of', 'formed or composed of', 'consisting of', 'like to'; sometimes used after an adj. or p.p. to emphasise its meaning or almost redundantly cf. ghora-r°; or connected with a verb, e.g. pacati-rūpam, he cooks very well cf. Pāṇ. viii, 1, 57)".
+[^72]: The DPD understands an adj. rūpa, which has not been seen elsewhere. PED and MW take rūpa here ifc. Cf. PED and MW s.v. The adjectival function of the compound is due to the bahubbīhi. MW: "rūpa n. (perhaps connected with varpa, varpas; ifc. f.(ā), rarely (ī)) any outward appearance or phenomenon or colour (often pl.), form, shape, figure, RV. \&c. \&c. (rūpeṇa ifc. in the form of; rūpam-√kṛ or √bhū, to assume a form; often ifc. = 'having the form or appearance or colour of', 'formed or composed of', 'consisting of', 'like to'; sometimes used after an adj. or p.p. to emphasise its meaning or almost redundantly cf. ghora-r°; or connected with a verb, e.g. pacati-rūpam, he cooks very well cf. Pāṇ. viii, 1, 57)".
 
 6. [DN17](https://s.dhamma.gift/dn/dn17/index.html)
    kusāvatiyā, ānanda, rājadhāniyā catunnaṃ vaṇṇānaṃ **dvārāni** ^^ahesuṃ^^. **ekaṃ dvāraṃ sovaṇṇamayaṃ**, **ekaṃ rūpiyamayaṃ**, **ekaṃ veḷuriyamayaṃ**, **ekaṃ phalikamayaṃ**.
@@ -157,14 +157,14 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | vaṇṇānaṃ | noun | masc.gen.pl | of colours | |
 | dvārāni | noun | nt.nom.pl | doors | |
 | ahesuṃ | verb | aor.3rd.pl | there were | |
-| ekaṃ | adj | nt.nom.sg | one | |
-| dvāraṃ | noun | nt.nom.sg | door, gate | |
+| ekaṃ | card | nt.nom.sg | one | |
+| dvāraṃ | noun | nt.nom.sg | door; gate | |
 | sovaṇṇamayaṃ | adj | nt.nom.sg | made of gold | |
-| ekaṃ | adj | nt.nom.sg | one | |
+| ekaṃ | card | nt.nom.sg | one | |
 | rūpiyamayaṃ | adj | nt.nom.sg | made of silver | |
-| ekaṃ | adj | nt.nom.sg | one | |
+| ekaṃ | card | nt.nom.sg | one | |
 | veḷuriyamayaṃ | adj | nt.nom.sg | made of cat's eye | |
-| ekaṃ | adj | nt.nom.sg | one | |
+| ekaṃ | card | nt.nom.sg | one | |
 | phalikamayaṃ | adj | nt.nom.sg | made of crystal | |
 
 **suvaṇṇa + \*a**
@@ -179,7 +179,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 **Ānanda, in Kusāvatī the royal capital, there were gates of four colours, one made of gold, another of silver, another of cat's eye and another of crystal.**
 
-7. [DN16.11](https://s.dhamma.gift/dn/dn16/index.html)
+7. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
    dhamme aveccappasādena **samannāgato** ^^hoti^^, **svākkhāto** bhagavatā **dhammo sandiṭṭhiko akāliko ehipassiko opanayiko** paccattaṃ **veditabbo** viññūhī'ti
 
 | | | | | |
@@ -188,7 +188,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | aveccappasādena | noun | masc.instr.sg | with perfect clarity; absolute faith | syntactical compound |
 | avecca- | ind | ger | perfectly; absolutely; lit. going into | |
 | -pasādena | noun | masc.instr.sg | with inspiration; faith; trust | |
-| samannāgato | pp | masc.nom.sg | having, endowed with | |
+| samannāgato | pp | masc.nom.sg | having; endowed with | |
 | hoti | verb | pr.3rd.sg | he is | |
 | svākkhāto | pp | masc.nom.sg | well taught | |
 | bhagavatā | noun | masc.instr.sg | by the Blessed One | |
@@ -197,7 +197,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | akāliko | adj | masc.nom.sg | timeless | |
 | ehipassiko | adj | masc.nom.sg | come-and-see-able | |
 | opanayiko | adj | masc.nom.sg | pragmatic; applicable; relevant | |
-| paccattaṃ | ind | adv | internally, personally | |
+| paccattaṃ | ind | adv | internally; personally | |
 | veditabbo | ptp | masc.nom.sg | to be experienced | |
 | viññūhī'ti | sandhi | | by wise people | |
 | viññūhi- | noun | masc.instr.pl | by the wise | |
@@ -219,25 +219,25 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | | | | | |
 | --- | --- | --- | --- | --- |
 | samit'āssa | sandhi | | calmed his | |
-| samitā- | pp | masc.nom.pl | calmed, settled | |
+| samitā- | pp | masc.nom.pl | calmed; settled | |
 | -assa | pron | masc.gen.sg | his | |
 | honti | verb | pr.3rd.pl | they are | |
 | pāpakā | adj | masc.nom.pl | evil | |
 | akusalā | adj | masc.nom.pl | unwholesome | |
 | dhammā | noun | masc.nom.pl | mental states | |
-| saṃkilesikā | adj | masc.nom.pl | corrupting, defiling, dirtying | |
+| saṃkilesikā | adj | masc.nom.pl | corrupting; defiling; dirtying | |
 | ponobbhavikā | adj | masc.nom.pl | leading to rebirth | |
 | puna- | ind | adv | again | |
-| -bhava | noun | masc. | existence; becoming | |
+| -bhava | noun | masc | existence; becoming | |
 | sadarā | adj | masc.nom.pl | troublesome | |
 | dukkhavipākā | adj | masc.nom.pl | with painful results | kammadhāraya > bahubbīhi |
-| dukkha- | noun | nt. | suffering | |
+| dukkha- | noun | nt | suffering | |
 | -vipākā | noun | masc.nom.pl | results | |
 | āyatiṃ | ind | adv | in future | |
 | jātijarāmaraṇiyā | adj | masc.nom.pl | leading to birth old age and death | |
-| jāti ca- | noun | fem. | birth and | |
-| -jarā ca- | noun | fem. | old age and | |
-| -maraṇa ca | noun | nt. | death | |
+| jāti- [ca] | noun | fem | birth [and] | |
+| -jarā- [ca] | noun | fem | old age [and] | |
+| -maraṇa [ca] | noun | nt | death | |
 
 **pāpa + ka**
 
@@ -256,7 +256,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | --- | --- | --- | --- | --- |
 | tassa | pron | masc.dat.sg | to him | |
 | bhavanti | verb | pr.3rd.pl | there are | |
-| vattāro | noun | masc.nom.pl | those who say, speakers | |
+| vattāro | noun | masc.nom.pl | those who say; speakers | |
 | iṅgha | ind | | come now! please! | |
 | tāva | ind | adv | at least | |
 | āyasmā | noun | masc.voc.sg | Venerable | |
@@ -267,8 +267,8 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | iti'ssa | sandhi | | thus to him | |
 | iti- | ind | quotation mark | "" | |
 | -assa | pron | masc.dat.sg | to him | |
-| bhavanti | verb | pr.3rd.pl | there are, there will be | |
-| vattāro | noun | masc.nom.pl | those who say, speakers | |
+| bhavanti | verb | pr.3rd.pl | there are; there will be | |
+| vattāro | noun | masc.nom.pl | those who say; speakers | |
 
 **vacas + \*ika**
 
@@ -279,11 +279,11 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| viggāhikāya | adj | fem.loc.sg (loc abs) | when quarrelsome, argumentative | |
+| viggāhikāya | adj | fem.loc.sg (loc abs) | when quarrelsome; argumentative | |
 | moggallāna | noun | masc.voc.sg | Moggallāna | |
 | kathāya | noun | fem.loc.sg (loc abs) | when speech | |
 | sati | prp | fem.loc.sg (loc abs) | when exists | |
-| kathābāhullaṃ | noun | nt.nom.sg | excess, abundance of talk | chaṭṭhī tappurisa |
+| kathābāhullaṃ | noun | nt.nom.sg | excess; abundance of talk | chaṭṭhī tappurisa |
 | kathāya- | noun | fem.gen.sg | of talk | |
 | -bāhullaṃ | noun | nt.nom.sg | excess; abundance | |
 | pāṭikaṅkhaṃ | ptp | nt.nom.sg | to be expected | |
@@ -297,7 +297,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| atha kho | ind | | and then | |
+| atha kho | ind | adv | and then | |
 | āyasmā | noun | masc.nom.sg | venerable | |
 | mahākassapo | noun | masc.nom.sg | great Kassapa | |
 | āyasmantaṃ | noun | masc.acc.sg | venerable | |
@@ -366,33 +366,33 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | | | | | |
 | --- | --- | --- | --- | --- |
 | evam'eva kho | sandhi | | in the same way | |
-| evaṃ- | ind | | thus | |
-| -eva | ind | | just | |
+| evaṃ- | ind | adv | thus | |
+| -eva | ind | emph | just | |
 | bhikkhave | noun | masc.voc.pl | monks | |
-| sace | ind | | if | |
+| sace | ind | cond | if | |
 | tumhe'pi | sandhi | | you all too | |
 | tumhe- | pron | 2nd.nom.pl | you all | |
-| -api | ind | | too | |
+| -api | ind | emph | too | |
 | na | ind | neg | not | |
 | orimaṃ | adj | nt.acc.sg | nearest | |
 | tīraṃ | noun | nt.acc.sg | bank | |
-| upagacchatha | verb | pr.2nd.pl | you all approach, veer to | |
+| upagacchatha | verb | pr.2nd.pl | you all approach; veer to | |
 | na | ind | neg | not | |
-| pārimaṃ | adj | nt.acc.sg | far shore | |
+| pārimaṃ | adj | nt.acc.sg | furthest; far | |
 | tīraṃ | noun | nt.acc.sg | bank | |
-| upagacchatha | verb | pr.2nd.pl | you all approach, veer towards | |
+| upagacchatha | verb | pr.2nd.pl | you all approach; veer towards | |
 | na | ind | neg | not | |
 | majjhe | noun | masc.loc.sg | in the middle | |
 | saṃsīdissatha | verb | fut.2nd.pl | you all will sink down | |
 | na | ind | neg | not | |
 | thale | noun | nt.loc.sg | on dry ground | |
-| ussīdissatha | verb | fut.2nd.pl | you all will wash up, run aground | |
+| ussīdissatha | verb | fut.2nd.pl | you all will wash up; run aground | |
 
 **ora + ima**
 
 **parā + ima**
 
-**Similarly, monks, if you don't veer towards the near bank, nor veer towards the far bank, nor sink down in the middle, nor wash up on dry land ...**
+**Similarly, monks, if you don't veer towards the near bank, nor veer towards the far bank, nor sink down in the middle, nor wash up on dry land…**
 
 ## Class 25 Extra Examples
 
@@ -402,38 +402,38 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yo | pron | masc.nom.sg | who(ever); which(ever) | |
-| pana | ind | | and; further; moreover | |
+| pana | ind | conj | and; further; moreover | |
 | bhikkhu | noun | masc.nom.sg | monk; fully ordained monk; mendicant | |
 | bhikkhussa | noun | masc.dat.sg | to a monk | |
-| vā | ind | | or | |
+| vā | ind | conj | or | |
 | bhikkhuniyā | noun | fem.dat.sg | to a nun | |
-| vā | ind | | or | |
-| sikkhamānāya | noun (from prp) | fem.dat.sg | to a nun-in-training, female probationer | |
-| vā | ind | | or | |
-| **sāmaṇerassa** | noun | masc.dat.sg | to a novice, to an apprentice monk | *samaṇa + \*era* |
-| vā | ind | | or | |
+| vā | ind | conj | or | |
+| sikkhamānāya | noun (from prp) | fem.dat.sg | to a nun-in-training; female probationer | |
+| vā | ind | conj | or | |
+| **sāmaṇerassa** | noun | masc.dat.sg | to a novice; to an apprentice monk | *samaṇa + \*era* |
+| vā | ind | conj | or | |
 | **sāmaṇeriyā** | noun | fem.dat.sg | to a female novice | samaṇera + ī |
-| vā | ind | | or | |
+| vā | ind | conj | or | |
 | sāmaṃ | ind | adv (masc./nt.acc.sg) | himself; by himself | |
-| cīvaraṃ | noun | nt.acc.sg | robe; cloth, robe-cloth | |
+| cīvaraṃ | noun | nt.acc.sg | robe; cloth; robe-cloth | |
 | vikappetvā | verb | abs | having assigned ownership | |
 | appaccuddhāraṇaṃ | ind | adv (nt.acc.sg) | without withdrawing (the assignment) | |
-| paribhuñjeyya | verb | opt.3rd.sg | should/would use, make use of | |
+| paribhuñjeyya | verb | opt.3rd.sg | should/would use; make use of | |
 | pācittiyaṃ | noun | nt.nom.sg | an offence requiring confession | |
 
-**Whatever monk, having himself assigned a robe to a monk, a nun, a female probationer, a male novice or a female novice, should use [it] without withdrawing [the assignment], there is an offence requiring confession.**
+**If any monk, having himself assigned a robe to a monk, a nun, a female probationer, a male novice or a female novice, should use [it] without withdrawing [the assignment], there is an offence requiring confession.**
 
 2. [AN6.17](https://s.dhamma.gift/an/an6/index.html#an6.17)
-   indriyesu **guttadvārā** ^^bhavissāma^^, bhojane **mattaññuno**, jāgariyaṃ **anuyuttā**, **vipassakā** kusalānaṃ dhammānaṃ, pubbaratt'āpararattaṃ bodhipakkhiyānaṃ dhammānaṃ, *bhāvanā'nuyogam*'**anuyuttā** ^^viharissāmā^^'ti.
+   indriyesu **guttadvārā** ^^bhavissāma^^, bhojane **mattaññuno**, jāgariyaṃ **anuyuttā**, **vipassakā** kusalānaṃ dhammānaṃ, pubbaratt'āpararattaṃ bodhipakkhiyānaṃ dhammānaṃ *bhāvan'ānuyogam*'**anuyuttā** ^^viharissāmā^^'ti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | **indriyesu** | noun | nt.loc.pl | regarding the senses | *indra + iya* |
-| guttadvārā | adj | masc.nom.pl | with the doors guarded, protected | kammadhāraya > bahubbīhi |
-| gutta- | pp | nt. | guarded; protected | |
-| -dvārāni | noun | nt.nom.pl | doors; entrances; gates | |
+| guttadvārā | adj | masc.nom.pl | with the doors guarded; protected | kammadhāraya > bahubbīhi |
+| gutta- | pp | | guarded; protected | |
+| -dvāra | noun | | doors; entrances; gates | |
 | bhavissāma | verb | fut.1st.pl | we will be | |
-| bhojane | noun | nt.loc.sg | in regard to food, to the meal | |
+| bhojane | noun | nt.loc.sg | in regard to food; to the meal | |
 | mattaññuno | adj | masc.nom.pl | knowing the (correct) measure (in); knowing the limit (in); moderate (in) | dutiyā tappurisa (upapada) |
 | mattaṃ- | noun | fem.acc.sg | measure | |
 | -ñū | noun | masc.nom.pl | knower; who understands | |
@@ -444,17 +444,17 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | dhammānaṃ | noun | masc.gen.pl | qualities | |
 | pubbaratt'āpararattaṃ | sandhi | | in the first and last part of the night; in the late evening and early morning | |
 | pubbarattaṃ- | ind | adv | earlier part of the night; first third of the night; 6pm to 10pm | kammadhāraya |
-| pubbaṃ-- | adj | nt.acc.sg | previous | |
+| pubba-- | adj | | previous | |
 | --rattaṃ | noun | nt.acc.sg | night | |
 | -apararattaṃ | ind | adv | later part of the night; last third of the night; 2am to 6am | kammadhāraya |
-| aparaṃ-- | adj | nt.acc.sg | further; next | |
+| apara-- | adj | | further; next | |
 | --rattaṃ | noun | nt.acc.sg | night | |
 | **bodhipakkhiyānaṃ** | adj | masc.gen.pl | related to awakening; leading to enlightenment | bodhi + pakkha + iya |
-| bodhi- | noun | fem. | awakening, enlightenment | |
-| -pakkhiyānaṃ | adj | masc. | associated with; connected to | |
+| bodhi- | noun | fem | awakening, enlightenment | |
+| -pakkhiyānaṃ | adj | masc.gen.pl | associated with; connected to | |
 | dhammānaṃ | noun | masc.gen.pl | qualities | |
-| bhāvanā'nuyogam'anuyuttā | sandhi | | engaged in mental cultivation; devoted to meditation practice | alutta dutiyā tappurisa |
-| bhāvanā'nuyogam- | noun | masc.acc.sg | meditation practice (lit. devotion to development) | chaṭṭhī tappurisa |
+| bhāvan'ānuyogam'anuyuttā | sandhi | | engaged in mental cultivation; devoted to meditation practice | alutta dutiyā tappurisa |
+| bhāvan'ānuyogaṃ- | noun | masc.acc.sg | meditation practice (lit. devotion to development) | chaṭṭhī tappurisa |
 | bhāvanāya-- | noun | fem.gen.sg | developing; cultivating | |
 | --anuyogaṃ | noun | masc.acc.sg (+gen) | pursuit of; devotion to | |
 | -anuyuttā | pp | masc.nom.pl | engaged in; applied oneself to | anu + √yuj + ta |
@@ -490,24 +490,23 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | so | pron | masc.nom.sg | he; that | |
 | me | pron | 1st.gen.sg | my | |
 | tvaṃ | pron | 2nd.nom.sg | you | |
-| **bhāgineyyo** | noun | masc.nom.sg | nephew; sister's son | √bhaj + inī + \*eyya |
+| **bhāgineyyo** | noun | masc.nom.sg | nephew; sister's son | bhaginī + \*eyya |
 | ahosi | verb | aor.2nd.sg | were | |
 
-**Formerly, evil one, I was Māra (Death), by the name of Dūsī (corrupter), [and] I had a sister by the name of Kāḷī. You [were] her son, you were my nephew.**
+**Formerly, evil one, I was Māra (Death), by the name of Dūsī (corrupter), [and] I had a sister by the name of Kāḷī. You were her son, you were my nephew.**
 
 4. [MN51](https://s.dhamma.gift/mn/mn51/index.html)
    atha kho **pesso** ca **hatth'ārohaputto kandarako** ca **paribbājako** yena bhagavā ten'^^upasaṅkamiṃsu^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| atha | ind | | after; then | |
-| kho | ind | emph | indeed | |
+| atha kho | ind | adv | and then | |
 | pesso | noun | masc.nom.sg | Pessa; name of a layman | |
 | ca | ind | conj | and | |
 | **hatth**'ārohaputto | noun | masc.nom.sg | son of an elephant rider | chaṭṭhī tappurisa |
-| hatthārohassa- | noun | masc.gen.sg | of an elephant rider | chaṭṭhī tappurisa |
+| hatth'ārohassa- | noun | masc.gen.sg | of an elephant rider | chaṭṭhī tappurisa |
 | hatthino-- | noun | masc.gen.sg | of an elephant | hattha + ī |
-| --āroha | noun | masc. | rider | |
+| --ārohassa | noun | masc.gen.sg | of a rider | |
 | -putto | noun | masc.nom.sg | son | |
 | **kandarako** | noun | masc.nom.sg | Kandaraka | √kand + ara + ka |
 | ca | ind | conj | and | |
@@ -518,11 +517,11 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | tena- | ind | adv | there | |
 | -upasaṅkamiṃsu | verb | aor.3rd.pl | approached | upa + saṃ + √kam + iṃsu |
 
-**After that, Pessa, the son of an elephant rider, and Kandaraka, a wandering ascetic, approached the Blessed One.**
+**Then Pessa, the son of an elephant rider, and Kandaraka, a wandering ascetic, approached the Blessed One.**
 
 [^73]: Kammadhāraya.
 
-5. [DN3.13](https://s.dhamma.gift/dn/dn3/index.html)
+5. [DN3](https://s.dhamma.gift/dn/dn3/index.html)
    aho vata re amhākaṃ paṇḍitaka, aho vata re amhākaṃ bahussutaka, aho vata re amhākaṃ tevijjaka
 
 | | | | | |
@@ -541,7 +540,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | amhākaṃ | pron | 1st.gen.pl | our | |
 | tevijjaka | noun | masc.voc.sg | master of three vedas | |
 | te- | card | | three | |
-| -vijjā | noun | fem. | knowledge | |
+| -vijjā | noun | fem | knowledge | |
 
 **paṇḍita + ka**
 
@@ -565,14 +564,14 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | rājāno | noun | masc.acc.pl | kings | |
 | dve | card | x.acc.pl | two | |
 | ca | ind | conj | and | |
-| sotthiye | noun | masc.acc.pl | brahmin, learned man | |
-| veyagghapañcamaṃ | adj | masc.acc.sg | having a tiger as the fifth | bahubbīhi |
-| veyaggha- | adj | masc. | belonging to a tiger | |
+| sotthiye | noun | masc.acc.pl | learned brahmins; learned men | |
+| veyagghapañcamaṃ | adj | masc.acc.sg | having a tiger as the fifth | kammadhāraya > bahubbīhi |
+| veyaggha- | adj | | belonging to a tiger | |
 | -pañcamaṃ | adj | masc.acc.sg | fifth | |
 | hantvā | verb | abs | having killed | |
-| anīgho | adj | masc.nom.sg | untroubled, undisturbed | |
+| anīgho | adj | masc.nom.sg | untroubled; undisturbed | |
 | yāti | verb | pr.3rd.sg | he goes | |
-| brāhmaṇo | noun | masc.nom.sg | Brahman | |
+| brāhmaṇo | noun | masc.nom.sg | brahmin | |
 
 **suti + \*iya**
 
@@ -581,4 +580,4 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 **Having killed mother and father,**
 **Two learned kings,**
 **And a tiger as the fifth,**
-**The Brahman wanders untroubled.**
+**The brahmin wanders untroubled.**

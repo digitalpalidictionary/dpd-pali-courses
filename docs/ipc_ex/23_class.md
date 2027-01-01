@@ -4,7 +4,7 @@
 
 | Pāḷi | POS | Grammar | English |
 | --- | --- | --- | --- |
-| eg. patiggaṇhāti | | | pati + √gah + ṇhā + ti / or classical: / √gah 6 (grasp) + ṇhā > gaṇhā / pati + gaṇhā + ti |
+| e.g. paṭiggaṇhāti | | | pati + √gah + ṇhā + ti / or classical: / √gah 6 (grasp) + ṇhā > gaṇhā / pati + gaṇhā + ti |
 | mamaccayena | | | |
 | accagamā | | | |
 | ajjhabhāsi | | | |
@@ -46,7 +46,7 @@
 
 **vi + √ñā 5 nā (know) + aṇa + aṃ**
 
-**extra task: identify the subject, *object(s),* and \*predicate\* of the sentences**
+**extra task: identify the subject, object(s), and predicate of the sentences**
 
 1. [AN4.198](https://s.dhamma.gift/an/an4/index.html#an4.198)
    so puratthimena nagarassa navaṃ santhāgāraṃ kārāpetvā kesamassuṃ **ohāretvā** kharājinaṃ **nivāsetvā** sappitelena kāyaṃ **abbhañjitvā** magavisāṇena piṭṭhiṃ kaṇḍuvamāno navaṃ santhāgāraṃ **pavisati**, saddhiṃ mahesiyā brāhmaṇena ca **purohitena**.
@@ -270,7 +270,7 @@
 | abandhano | | | | |
 | |
 
-12. [DN16.27](https://s.dhamma.gift/dn/dn16/index.html)
+12. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
     sabbaphāliphullā kho, ānanda, yamakasālā **akālapupphehi**. te tathāgatassa sarīraṃ **okiranti** **ajjhokiranti** **abhippakiranti** tathāgatassa pūjāya.
 
 | | | | | |
@@ -328,7 +328,7 @@
 | ekopi | | | | |
 | hutvā | | | | |
 | bahudhā | | | | |
-| assaṃ, | | | | |
+| assaṃ | | | | |
 | bahudhāpi | | | | |
 | hutvā | | | | |
 | eko | | | | |
@@ -600,7 +600,7 @@
 | |
 
 11. [SN22.26](https://s.dhamma.gift/sn/sn22/index.html#sn22.26)
-    yāvakīvañcāhaṃ, bhikkhave, imesaṃ pañcannaṃ **upādānakkhandhānaṃ** evaṃ **assādañca** assādato **ādīnavañca** ādīnavato **nissaraṇañca** nissaraṇato yathābhūtaṃ nābbhaññāsiṃ, neva tāvāhaṃ, bhikkhave ... **anuttaraṃ** **sammāsambodhiṃ** **abhisambuddhoti** **paccaññāsiṃ**
+    yāvakīvañcāhaṃ, bhikkhave, imesaṃ pañcannaṃ **upādānakkhandhānaṃ** evaṃ **assādañca** assādato **ādīnavañca** ādīnavato **nissaraṇañca** nissaraṇato yathābhūtaṃ nābbhaññāsiṃ, neva tāvāhaṃ, bhikkhave … **anuttaraṃ** **sammāsambodhiṃ** **abhisambuddhoti** **paccaññāsiṃ**
 
 | | | | | |
 | --- | --- | --- | --- | --- |

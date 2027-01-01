@@ -48,7 +48,7 @@ Hopefully there would be a change of mind for (them) being verbally abused, insu
 | √ṭhā + \*āpe | ṭhāpe | uṭṭhāpeti | he makes stand up |
 | √ṭhā + \*āpe + iya | ṭhāpiya | uṭṭhāpiyati | is caused to stand up |
 
-ambho purisa, na tvaṃ addasa manussesu itthiṃ vā purisaṃ vā ābādhikaṃ dukkhitaṃ bāḷhagilānaṃ, sake muttakarīse palipannaṃ semānaṃ, aññehi **vuṭṭhāpiyamānaṃ**, aññehi **saṃvesiyamānanti**? ([AN3.36](https://s.dhamma.gift/an/an3/index.html#an3.36) devadūtasuttaṃ)
+ambho purisa, na tvaṃ addasa manussesu itthiṃ vā purisaṃ vā ābādhikaṃ dukkhitaṃ bāḷhagilānaṃ, sake muttakarīse palipannaṃ semānaṃ, aññehi **vuṭṭhāpiyamānaṃ**, aññehi **saṃvesiyamānan**'ti? ([AN3.36](https://s.dhamma.gift/an/an3/index.html#an3.36) devadūtasuttaṃ)
 
 My good man, did you not see among men, a man or a woman very ill, suffering, extremely sick, sleeping immersed in their own urine and excrement, **being made to stand up** and **being put to bed (being caused to enter)** by others?
 

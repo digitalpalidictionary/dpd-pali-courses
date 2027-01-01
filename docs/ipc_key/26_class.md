@@ -55,7 +55,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | **paṭibhānakaṃ** | noun | nt.acc.sg | understanding; intelligence | pati + √bhaṇ + \*a + ka |
 | dīgh'āyu | adj | masc.nom.sg | with long life | kammadhāraya > bahubbīhi |
 | dīgha- | adj | | long | |
-| -āyu | noun | nt.nom.sg | life | |
+| -āyu | noun | | life | |
 | **yasavā** | adj | masc.nom.sg | famous; renowned (lit. having fame quality) | yasas + vant |
 | hoti | verb | pr.3rd.sg | he is; he becomes | |
 | **yattha** | ind | adv | wherever | ya + ttha |
@@ -80,12 +80,12 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | jātiyā | noun | fem.abl.sg | from birth | |
 | jiṇṇaṃ | adj | masc.acc.sg | worn out; spent; old; decayed | |
 | gopānasivaṅkaṃ | adj | masc.acc.sg | as crooked as a rafter | kammadhāraya |
-| gopānasī- [viya] | noun | fem. | rafter; beam | |
-| -vaṅka | adj | masc. | bent; crooked | |
+| gopānasī- [viya] | noun | fem | rafter; beam | |
+| -vaṅkaṃ | adj | masc.acc.sg | bent; crooked | |
 | bhoggaṃ | adj | masc.acc.sg | bent; crooked | |
 | daṇḍaparāyaṇaṃ | adj | masc.acc.sg | leaning on a stick; supported by a staff | sattamī tappurisa |
-| daṇḍa- | noun | masc. | stick; staff | |
-| -parāyaṇaṃ | adj | masc. | supported (by); leaning (on) | |
+| daṇḍa- | noun | masc | stick; staff | |
+| -parāyaṇaṃ | adj | masc.acc.sg | supported (by); leaning (on) | |
 | pavedhamānaṃ | prp | masc.acc.sg | trembling; quivering | pa + √vedh + a + māna |
 | gacchantaṃ | prp | masc.acc.sg | going; walking | √gam + a + nta |
 
@@ -101,14 +101,14 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | ca- | ind | conj | and | |
 | -ayaṃ | pron | masc.nom.sg | this | |
 | atta**kilamath**'ānuyogo | noun | masc.nom.sg | practice of self-mortification | chaṭṭhī tappurisa |
-| atta**kilamath**assa- | noun | masc.gen.sg | self-mortification | dutiyā tappurisa |
-| attānaṃ-- | noun | masc.acc.sg | self | |
-| --kilamathaṃ | noun | masc.acc.sg | mortification; fatigue; weariness | kilama + tha |
+| atta**kilamath**assa- | noun | masc.gen.sg | of self-mortification | chaṭṭhī tappurisa |
+| attano-- | noun | masc.gen.sg | of oneself | |
+| --kilamathassa | noun | masc.gen.sg | mortification; fatigue; weariness | kilama + tha |
 | -anuyogo | noun | masc.nom.sg | practice (of); devotion to | |
 | dukkho | adj | masc.nom.sg | unpleasant; painful | |
 | anariyo | adj | masc.nom.sg | ignoble; coarse | |
-| anatthasañhito | adj | masc.nom.sg | unprofitable; unbeneficial | kammadhāraya |
-| anattha- | noun | masc. | harm; misfortune; damage | |
+| anatthasañhito | adj | masc.nom.sg | unprofitable; unbeneficial | tatiyā tappurisa |
+| anatthena- | noun | masc.instr.sg | harm; misfortune; damage | |
 | -sañhito | pp | masc.nom.sg | connected with; concerning | saṃ + √dhā + ita |
 
 **…and this practice of self-mortification, which is painful, ignoble, [and] unbeneficial.**
@@ -129,9 +129,9 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yo | pron | masc.nom.sg | he; who | |
-| pana | ind | | moreover; and so | |
+| pana | ind | conj | moreover; and so | |
 | bhikkhu | noun | masc.nom.sg | a monk | |
-| **aññātikāya** | adj | fem.gen.sg | of a not blood-related | na + √ñā + ta + ka + ikā |
+| **aññātikāya** | adj | fem.gen.sg | of one not related by blood | na + √ñā + ta + ka + ikā |
 | **bhikkhuniyā** | noun | fem.gen.sg | of a nun (bhikkhunī) | √bhikkh + u + nī |
 | **hatthato** | noun | masc.abl.sg (+gen) | from the hand (of) | hattha + to |
 | cīvaraṃ | noun | nt.acc.sg | a robe | |
@@ -156,16 +156,16 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | ca- | ind | conj | and | |
 | -eva | ind | emph | just | |
 | khādeyyuṃ | verb | opt.3rd.pl | they would eat; devour | √khād + a + eyyuṃ |
-| ure | noun | masc.loc.sg | breast; heart | |
+| ure | noun | masc.loc.sg | on the breast | |
 | ca | ind | conj | and | |
 | paṭipiseyyuṃ | verb | opt.3rd.pl (+acc) | they would beat against | pati + √pis + ṃa + eyyuṃ |
 | **kahaṃ** | ind | adv | where | ka + haṃ |
 | ekaputtaka | noun | masc.voc.sg | only young son | digu |
-| eka- | adj | masc. | only | |
+| eka- | adj | | only | |
 | **-puttaka** | noun | masc.voc.sg | young son | putta + ka |
 | kahaṃ | ind | adv | where | |
-| ekaputtakā'ti | sandhi | | "...only young son" | |
-| eka- | adj | masc. | only; one | |
+| ekaputtakā'ti | sandhi | | "…only young son" | |
+| eka- | adj | | only; one | |
 | -puttaka- | noun | masc.voc.sg | young son | putta + ka |
 | -iti | ind | quotation mark | "" | |
 
@@ -187,7 +187,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | sammanti- | verb | pr.pass.3rd.pl | is (lit. are) calmed; is (are) appeased | √sam + ya + nti |
 | -idha | ind | adv | here; in this world; now | |
 | **kudācanaṃ** | ind | adv | at some time; at any time; ever | ka + dā + canaṃ |
-| averena | noun | nt.instr.sg | by not hatred; by non-ill-will | |
+| averena | noun | nt.instr.sg | by non-hatred; by non-ill-will | |
 | ca | ind | conj | and; but | |
 | sammanti | verb | pr.pass.3rd.pl | they are calmed, appeased | |
 | esa | pron | masc.nom.sg | this | |
@@ -205,17 +205,17 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | | | | | |
 | --- | --- | --- | --- | --- |
 | saddhādhanaṃ | noun | nt.nom.sg | wealth of faith; value of confidence | kammadhāraya |
-| saddhā- (eva) | noun | fem. | faith; trust | |
+| saddhā- [eva] | noun | fem | faith; trust | |
 | -dhanaṃ | noun | nt.nom.sg | wealth; value | |
 | sīladhanaṃ | noun | nt.nom.sg | value of good behaviour; treasure of conduct | kammadhāraya |
-| sīla- (eva) | noun | nt. | ethical conduct | |
+| sīla- [eva] | noun | nt | ethical conduct | |
 | -dhanaṃ | noun | nt.nom.sg | wealth; value | |
 | hirī | noun | fem.nom.sg | conscience | |
 | ottappiyaṃ | noun | nt.nom.sg | shame in wrongdoing | |
 | dhanaṃ | noun | nt.nom.sg | wealth; value | |
 | sutadhanañ'ca | sandhi | | and the value of learning | |
 | sutadhanaṃ- | noun | nt.nom.sg | value of learning; treasure of knowledge | kammadhāraya |
-| suta-- (eva) | noun | nt. | learning; knowledge | |
+| suta-- [eva] | noun | nt | learning; knowledge | |
 | --dhanaṃ | noun | nt.nom.sg | wealth | |
 | -ca | ind | conj | and | |
 | cāgo | noun | masc.nom.sg | generosity | |
@@ -238,9 +238,9 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | ābādhiko | adj | masc.nom.sg | sick | taddhita |
 | ahosiṃ | verb | aor.1st.sg | I was | |
 | dukkhito | adj | masc.nom.sg | suffering | |
-| bāḷhagilāno | adj | masc.nom.sg | extremely ill | |
+| bāḷhagilāno | adj | masc.nom.sg | extremely ill | kammadhāraya |
 | bāḷha- | adj | | extreme | |
-| -gilāno | adj | | ill | |
+| -gilāno | adj | masc.nom.sg | ill | |
 | bhattañ'ca | sandhi | | and food | |
 | bhattaṃ- | noun | nt.nom.sg | food | |
 | -ca | ind | conj | and | |
@@ -251,16 +251,16 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | me | pron | 1st.gen.sg | my | |
 | āsi | verb | aor.3rd.sg | there was | |
 | kāye | noun | masc.loc.sg | in body | |
-| balamattā | noun | fem.nom.sg | some strength | |
-| bala- | noun | nt. | strength | |
-| -mattā | noun | fem. | measure; amount | |
+| balamattā | noun | fem.nom.sg | some strength | chaṭṭhī tappurisa |
+| balassa- | noun | nt.gen.sg | of strength | |
+| -mattā | noun | fem.nom.sg | measure; amount | |
 
 **ābādha + ika**
 
 **Previously I was truly sick, suffering, extremely ill. Food did not please me and there was no strength in my body.**
 
 11. [SN25.1](https://s.dhamma.gift/sn/sn25/index.html#sn25.1)
-    **yo**, bhikkhave, *ime dhamme* evaṃ ^^saddahati adhimuccati^^, **ayaṃ** ^^vuccati^^ **saddhānusārī**, okkanto sammattaniyāmaṃ, sappurisabhūmiṃ okkanto, vītivatto puthujjanabhūmiṃ.
+    **yo**, bhikkhave, *ime dhamme* evaṃ ^^saddahati adhimuccati^^, **ayaṃ** ^^vuccati^^ **saddh'ānusārī**, okkanto sammattaniyāmaṃ, sappurisabhūmiṃ okkanto, vītivatto puthujjanabhūmiṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -273,24 +273,24 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | adhimuccati | verb | pr.3rd.sg | he is settled (on) | |
 | ayaṃ | pron | masc.nom.sg | he, this person | |
 | vuccati | verb | pr.pass.3rd.sg | is called | |
-| saddhānusārī | noun | masc.nom.sg | faith follower | |
-| saddhā- | noun | fem. | faith | |
+| saddh'ānusārī | noun | masc.nom.sg | faith follower | dutiyā tappurisa |
+| saddhaṃ- | noun | fem.acc.sg | faith | |
 | -anusārī | adj | masc.nom.sg | follower | |
 | okkanto | pp | masc.nom.sg | entered | |
-| sammattaniyāmaṃ | noun | masc.acc.sg | fixed correct course | |
-| sammatta- | noun | nt. | rightness | taddhita |
+| sammattaniyāmaṃ | noun | masc.acc.sg | fixed correct course | kammadhāraya |
+| sammatta- | noun | nt | rightness | taddhita |
 | -niyāmaṃ | noun | masc.acc.sg | fixed course; certainty | |
 | sappurisabhūmiṃ | noun | fem.acc.sg | level of the honourable man | chaṭṭhī tappurisa |
 | sappurisānaṃ- | noun | masc.gen.pl | of honourable men | kammadhāraya |
 | sat-- | ind | | good; right; true | |
 | --purisānaṃ | noun | masc.gen.pl | of men | |
-| -bhūmiṃ | noun | fem. | plane; level; stage; sphere | |
+| -bhūmiṃ | noun | fem.acc.sg | plane; level; stage; sphere | |
 | okkanto | pp | masc.nom.sg | entered | |
 | vītivatto | pp | masc.nom.sg | transcended | |
 | puthujjanabhūmiṃ | noun | fem.acc.sg | level of common man | chaṭṭhī tappurisa |
 | puthujjanassa- | noun | masc.gen.sg | of the common man | kammadhāraya |
 | puthu-- | adj | | many; separate | |
-| --jana | noun | masc. | person; man | |
+| --janassa | noun | masc.gen.sg | of the person; of the man | |
 | -bhūmiṃ | noun | fem.acc.sg | level; plane | |
 
 **sammā + tta**
@@ -349,9 +349,9 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | | | | | |
 | --- | --- | --- | --- | --- |
 | imesaṃ | pron | masc.gen.pl | of these | |
-| kho | ind | | indeed | |
+| kho | ind | emph | indeed | |
 | potaliya | noun | masc.voc.sg | Potaliya | |
-| catunnaṃ | adj | masc.gen.pl | of four | |
+| catunnaṃ | card | masc.gen.pl | of four | |
 | puggalānaṃ | noun | masc.gen.pl | of people | |
 | katamo | pron | masc.nom.sg | which? | taddhita |
 | te | pron | 2nd.dat.sg | for you | |
@@ -377,10 +377,10 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| avitakko'mhi | sandhi | | I am without thought | |
-| avitakko- | adj | masc.nom.sg | without thought | kammadhāraya > bahubbīhi |
+| avitakko'mhi | sandhi | | I am free from thinking | |
+| avitakko- | adj | masc.nom.sg | free from thinking | na + vitakka |
 | -amhi | verb | pr.1st.sg | I am | |
-| avicāro | adj | masc.nom.sg | free from discursive thought | kammadhāraya > bahubbīhi |
+| avicāro | adj | masc.nom.sg | free from examining | na + vicāra |
 | ajjhattaṃ | ind | adv | internally | |
 | satimā | adj | masc.nom.sg | mindful, aware | taddhita |
 | sukham'asmī'ti | sandhi | | I am comfortable, at ease "" | |
@@ -391,7 +391,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 **sati + mant**
 
-**He knows, "I am free from discursive thought, internally mindful and comfortable."**
+**He knows, "I am free from thinking, free from examining, internally mindful and comfortable."**
 
 15. [SNP7](https://s.dhamma.gift/kn/snp/index.html#snp1.7)
     **kodhano upanāhī** ca,
@@ -404,15 +404,15 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | kodhano | adj | masc.nom.sg | irritable | |
 | upanāhī | adj | masc.nom.sg | resentful | |
 | ca | ind | conj | and | |
-| pāpamakkhī | adj | masc.nom.sg | who slanders badly | |
-| pāpa- | adj | nt. | bad; evil | |
+| pāpamakkhī | adj | masc.nom.sg | who slanders badly | kammadhāraya |
+| pāpa- | adj | | bad; evil | |
 | -makkhī | adj | masc.nom.sg | slanderer | |
 | ca | ind | conj | and | |
 | yo | pron | masc.nom.sg | whoever | |
 | naro | noun | masc.nom.sg | man | |
 | vipannadiṭṭhi | adj | masc.nom.sg | who has wrong view; with perverted belief | kammadhāraya > bahubbīhi |
-| vipanna- | pp | masc. | perverted; wrong | |
-| -diṭṭhi | noun | fem. | view | |
+| vipanna- | pp | | perverted; wrong | |
+| -diṭṭhi | noun | | view | |
 | māyāvī | adj | masc.nom.sg | deceitful | taddhita |
 | taṃ | pron | masc.acc.sg | that person | |
 | jaññā | verb | opt.3rd.sg | one should know | |
@@ -431,10 +431,10 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yo | pron | masc.nom.sg | who, whoever | |
-| hi | ind | | indeed | |
+| hi | ind | emph | indeed | |
 | gahapati | noun | masc.voc.sg | householder | chaṭṭhī tappurisa |
 | gahassa- | noun | nt.gen.sg | of the house | |
-| -pati | noun | masc. | lord; master | |
+| -pati | noun | masc.voc.sg | lord; master | |
 | imaṃ | pron | masc.acc.sg | this | |
 | kāyaṃ | noun | masc.acc.sg | body | |
 | pariharanto | prp | masc.nom.sg | carrying around, taking care of | |
@@ -464,7 +464,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yāni | pron | nt.nom.pl | whichever | |
-| kho | ind | | indeed | |
+| kho | ind | emph | indeed | |
 | pan'assa | sandhi | | and his | |
 | pana- | ind | conj | and; but | |
 | -assa | pron | masc.gen.sg | his | |
@@ -491,7 +491,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 **vaṅka + eyya**
 
-**And whatever his treachery, crookedness, subterfuge and dishonesty there are, he is one who openly reveals those things as they are to the teacher or wise fellow monks.**
+**And whatever treachery, crookedness, subterfuge and dishonesty he has, he is one who openly reveals those things as they are to the teacher or to wise fellow monks.**
 
 ## Class 26 Extra Examples
 
@@ -501,42 +501,42 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | | | | | |
 | --- | --- | --- | --- | --- |
 | **ambil**'aggehi'pi | sandhi | | just predominantly sour | |
-| ambilaggehi- | adj | masc.instr/abl.pl | predominantly sour | kammadhāraya |
+| ambil'aggehi- | adj | masc.instr.pl | predominantly sour | kammadhāraya |
 | ambila-- | adj | | sour | amba + ila |
 | --aggehi | adj | masc.instr.pl | extremely; most | |
-| -api | ind | | just; only | |
+| -api | ind | emph | just; only | |
 | **tittak**'aggehi'pi | sandhi | | just predominantly bitter | |
-| **tittak**aggehi- | adj | masc.instr.pl | predominantly bitter | kammadhāraya |
+| **tittak**'aggehi- | adj | masc.instr.pl | predominantly bitter | kammadhāraya |
 | **tittaka--** | adj | | bitter | √tij + ta + ka |
 | --aggehi | adj | masc.instr.pl | extremely; most | |
-| -api | ind | | just | |
+| -api | ind | emph | just | |
 | **kaṭuk**'aggehi'pi | sandhi | | just predominantly pungent | |
-| **kaṭuk**aggehi- | adj | masc.instr.pl | predominantly pungent | |
+| **kaṭuk**'aggehi- | adj | masc.instr.pl | predominantly pungent | kammadhāraya |
 | **kaṭuka--** | adj | | pungent; acerbic | kaṭu + ka |
 | --aggehi | adj | masc.instr.pl | extremely; most | |
-| -api | ind | | just | |
+| -api | ind | emph | just | |
 | **madhur**'aggehi'pi | sandhi | | just predominantly sweet | |
-| **madhur**aggehi- | adj | masc.instr.pl | predominantly sweet | kammadhāraya |
+| **madhur**'aggehi- | adj | masc.instr.pl | predominantly sweet | kammadhāraya |
 | **madhura--** | adj | | sweet | madhu + ra |
 | --aggehi | adj | masc.instr.pl | extremely; most | |
-| -api | ind | | just | |
+| -api | ind | emph | just | |
 | **khārikehi**'pi | sandhi | | even hot | |
 | **khārikehi-** | adj | masc.instr.pl | hot; alkaline; caustic | khāra + ika |
-| -api | ind | | just | |
+| -api | ind | emph | just | |
 | akhārikehi'pi | sandhi | | even not hot | |
 | akhārikehi- | adj | masc.instr.pl | not hot; not alkaline; not caustic | |
-| -api | ind | | just | |
+| -api | ind | emph | just | |
 | **loṇikehi**'pi | sandhi | | even salty | |
 | **loṇikehi-** | adj | masc.instr.pl | salty | loṇa + ika |
-| -api | ind | | just | |
+| -api | ind | emph | just | |
 | aloṇikehi'pi | sandhi | | even not salty | |
 | aloṇikehi- | adj | masc.instr.pl | not salty | |
-| -api | ind | | just | |
+| -api | ind | emph | just | |
 
 **[Bhikkhus, suppose a foolish, incompetent, unskilful cook were to present a king or royal minister with various kinds of curries:] [ones] predominantly sour, predominantly bitter, predominantly pungent, predominantly sweet, alkaline, not alkaline, salty, not salty.**
 
 2. [SN20.3](https://s.dhamma.gift/sn/sn20/index.html#sn20.3)
-   seyyathā'pi, bhikkhave, **yāni kānici kulāni bahutthikāni appapurisāni tāni suppadhaṃsiyāni** ^^honti^^ corehi kumbhatthenakehi.
+   seyyathā'pi, bhikkhave, **yāni kānici kulāni bahu'tthikāni appapurisāni tāni suppadhaṃsiyāni** ^^honti^^ corehi kumbhatthenakehi.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -547,14 +547,14 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | yāni | pron | nt.nom.pl | whichever | |
 | kānici | pron | nt.nom.pl | any whatsoever | taddhita |
 | kulāni | noun | nt.nom.pl | families | |
-| bahutthikāni | adj | nt.nom.pl | with many women | kammadhāraya > bahubbīhi |
+| bahu'tthikāni | adj | nt.nom.pl | with many women | kammadhāraya > bahubbīhi |
 | appapurisāni | adj | nt.nom.pl | with few men | kammadhāraya > bahubbīhi |
 | tāni | pron | nt.nom.pl | those | |
-| suppadhaṃsiyāni | adj | nt.nom.pl | easily overcome | |
+| suppadhaṃsiyāni | adj | nt.nom.pl | easily overcome | su + pa + √dhaṃs + iya |
 | honti | verb | pr.3rd.pl | they are | |
 | corehi | noun | masc.instr.pl | by thieves | |
-| kumbhatthenakehi | noun | masc.instr.pl | by burglars | |
-| kumbha- | noun | masc. | pot; jar | |
+| kumbhatthenakehi | noun | masc.instr.pl | by burglars | kammadhāraya |
+| kumbha- | noun | masc | pot; jar | |
 | -thenakehi | noun | masc.instr.pl | by thieves | |
 
 **bahu + itthi + ka (taddhita)**
@@ -563,7 +563,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 **kāni + ci**
 
-**Just like, monks, whichever families with many women and few men are easily overcome by robbers and burglars ...**
+**Just as, monks, whichever families have many women and few men are easily overcome by robbers and burglars…**
 
 3. [SNP13](https://s.dhamma.gift/kn/snp/index.html#snp2.1)
    kiñ'c'āpi **so** *kamma* ^^karoti^^ pāpakaṃ,
@@ -590,14 +590,14 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | vā | ind | conj | or | |
 | abhabba | ptp | masc.nom.sg (+inf or +dat) | incapable | |
 | so | pron | masc.nom.sg | he | |
-| tassa | pron | masc.gen.sg | of that | |
+| tassa | pron | nt.gen.sg | of that | |
 | paṭicchadāya | noun | masc.dat.sg | to cover, to conceal | |
 | abhabbatā | noun | fem.nom.sg | impossibility, inability | taddhita |
 | diṭṭhapadassa | adj | masc.dat.sg | for (one who has) seen the path | dutiyā tappurisa > bahubbīhi |
-| diṭṭha- | pp | masc. | seen | |
+| diṭṭha- | pp | | seen | |
 | -padaṃ | noun | nt.acc.sg | path; state | |
 | vuttā | pp | fem.nom.sg | is said | |
-| idam'pi | sandhi | | this | |
+| idam'pi | sandhi | | this too | |
 | idaṃ- | pron | nt.nom.sg | this | |
 | -api | ind | emph | too; also | |
 | saṅghe | noun | masc.loc.sg | in the community | |
@@ -614,4 +614,4 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 **sat + ya**
 
-**Although he may do an evil deed by body speech or mind, he is unable to hide that, it is said [to be] an impossibility for one who has seen the path – this sublime jewel also exists in the community, by the truth of this statement, may you be well!**
+**Although he may do an evil deed by body, speech or mind, he is unable to hide that; it is said [to be] an impossibility for one who has seen the path – this sublime jewel also exists in the community; by the truth of this statement, may you be well!**

@@ -592,13 +592,13 @@ Suffix **tta** is used to form a few **adjectives** and **neuter nouns**, and a 
 | --- | --- | --- | --- | --- |
 | √hu | pour, offer as oblation | **+ tta** | hu**tta** | sacrifice; offering |
 | √ñā | know | **+ tta** | ña**tta** | knowledge; learning |
+| ni √mā | measure | **+ tta** | nimi**tta** | mark; sign |
 
 **+ tta masculine nouns**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | √as | be | **+ tta** | sa**tta** | being |
-| ni √mā | measure | **+ tta** | nimi**tta** | mark; sign |
 
 ## \*tta
 

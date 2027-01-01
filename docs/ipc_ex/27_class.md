@@ -91,7 +91,7 @@
 | nisīdiṃsu | | | | |
 | |
 
-5. [DN9.7](https://s.dhamma.gift/dn/dn9/index.html)
+5. [DN9](https://s.dhamma.gift/dn/dn9/index.html)
    oḷārikassapi kho ahaṃ, poṭṭhapāda, attapaṭilābhassa pahānāya dhammaṃ desemi, yathāpaṭipannānaṃ vo saṃkilesikā dhammā pahīyissanti, vodāniyā dhammā abhivaḍḍhissanti
 
 | | | | | |
@@ -138,6 +138,7 @@
 | --- | --- | --- | --- | --- |
 | alajjitāye | | | | |
 | lajjanti | | | | |
+| lajjitāye | | | | |
 | na | | | | |
 | lajjare | | | | |
 | micchādiṭṭhisamādānā | | | | |

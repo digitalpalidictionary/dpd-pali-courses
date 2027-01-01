@@ -119,14 +119,13 @@
 | phalikamayaṃ | | | | |
 | |
 
-7. [DN16.11](https://s.dhamma.gift/dn/dn16/index.html)
+7. [DN16](https://s.dhamma.gift/dn/dn16/index.html)
    dhamme aveccappasādena samannāgato hoti, svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opanayiko paccattaṃ veditabbo viññūhīti
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | dhamme | | | | |
-| aveccappasā | | | | |
-| dena | | | | |
+| aveccappasādena | | | | |
 | samannāgato | | | | |
 | hoti | | | | |
 | svākkhāto | | | | |
@@ -300,7 +299,7 @@
 | |
 
 2. [AN6.17](https://s.dhamma.gift/an/an6/index.html#an6.17)
-   indriyesu guttadvārā bhavissāma, bhojane mattaññuno, jāgariyaṁ anuyuttā, vipassakā kusalānaṁ dhammānaṁ, pubbarattāpararattaṁ bodhipakkhiyānaṁ dhammānaṁ, bhāvanānuyogamanuyuttā viharissāmāti.
+   indriyesu guttadvārā bhavissāma, bhojane mattaññuno, jāgariyaṃ anuyuttā, vipassakā kusalānaṃ dhammānaṃ, pubbarattāpararattaṃ bodhipakkhiyānaṃ dhammānaṃ bhāvanānuyogamanuyuttā viharissāmāti.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -309,14 +308,14 @@
 | bhavissāma | | | | |
 | bhojane | | | | |
 | mattaññuno | | | | |
-| jāgariyaṁ | | | | |
+| jāgariyaṃ | | | | |
 | anuyuttā | | | | |
 | vipassakā | | | | |
-| kusalānaṁ | | | | |
-| dhammānaṁ | | | | |
-| pubbarattāpararattaṁ | | | | |
-| bodhipakkhiyānaṁ | | | | |
-| dhammānaṁ | | | | |
+| kusalānaṃ | | | | |
+| dhammānaṃ | | | | |
+| pubbarattāpararattaṃ | | | | |
+| bodhipakkhiyānaṃ | | | | |
+| dhammānaṃ | | | | |
 | bhāvanānuyogamanuyuttā | | | | |
 | viharissāmāti | | | | |
 | |
@@ -365,7 +364,7 @@
 | tenupasaṅkamiṃsu | | | | |
 | |
 
-5. [DN3.13](https://s.dhamma.gift/dn/dn3/index.html)
+5. [DN3](https://s.dhamma.gift/dn/dn3/index.html)
    aho vata re amhākaṃ paṇḍitaka, aho vata re amhākaṃ bahussutaka, aho vata re amhākaṃ tevijjaka
 
 | | | | | |
@@ -403,7 +402,7 @@
 | ca | | | | |
 | sotthiye | | | | |
 | veyagghapañcamaṃ | | | | |
-| hantvā, | | | | |
+| hantvā | | | | |
 | anīgho | | | | |
 | yāti | | | | |
 | brāhmaṇo | | | | |

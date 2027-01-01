@@ -24,13 +24,13 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | yena | pron | nt.instr.sg | by which | |
 | **jāyetha** | verb | opt.pass.reflx.3rd.sg | one oneself could be born | √jan + ya + etha |
 | **ajāyamāno** | prp pass | masc.nom.sg | not being born; not coming into being | na + √jan + ya + māna |
-| kiṃ | ind | adv | how? | |
+| kiṃ | ind | interr | how? | |
 | **jīyissati** | verb | fut.3rd.sg | will get old; will age | √jī + ya + issa + ti |
 | **ajīyamāno** | prp | masc.nom.sg | not getting old; not ageing | na + √jī + ya + māna |
-| kiṃ | ind | adv | how? | |
+| kiṃ | ind | interr | how? | |
 | **mīyissati** | verb | fut.pass.3rd.sg | will be killed; will die | √mar + īya + issa + ti |
 | **amīyamāno** | prp pass | masc.nom.sg | not dying; not being killed | na + √mar + īya + māna |
-| kiṃ | ind | adv | how? | |
+| kiṃ | ind | interr | how? | |
 | **kuppissati** | verb | fut.pass.3rd.sg | will be disturbed; will be agitated | √kup + ya + issa + ti |
 | **akuppamāno** | prp pass | masc.nom.sg | not being disturbed; not being agitated | na + √kup + ya + māna |
 | kissa | pron | masc.dat.sg | for which; for what | |
@@ -47,14 +47,14 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | | | | | |
 | --- | --- | --- | --- | --- |
 | kumbh'ūpamaṃ | adj | masc.acc.sg | like a clay pot | kammadhāraya > bahubbīhi |
-| kumbha- | noun | masc. | clay pot | |
+| kumbha- | noun | masc | clay pot | |
 | -upamaṃ | adj | masc.acc.sg | like; as | |
 | kāyam'imaṃ | sandhi | | this body | |
 | kāyaṃ- | noun | masc.acc.sg | body | |
 | -imaṃ | pron | masc.acc.sg | this[^65] (here) | |
 | viditvā | verb | abs | having perceived; having understood | √vid + itvā |
 | nagar'ūpamaṃ | adj | nt.acc.sg | like a town; fortress | kammadhāraya > bahubbīhi |
-| nagara- | noun | nt. | a town; a fortress | |
+| nagara- | noun | nt | a town; a fortress | |
 | -upamaṃ | adj | nt.acc.sg | like; as | |
 | cittam'idaṃ | sandhi | | this mind | |
 | cittaṃ- | noun | nt.acc.sg | mind | |
@@ -62,11 +62,11 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | **ṭhapetvā** | verb | abs (caus) | having set up; having strengthened | √ṭhā + \*āpe + tvā |
 | **yodhetha** | verb | opt.reflx.3rd.sg | one would/should fight (against) by oneself; engage in battle (with) by himself | √yudh + \*e + etha |
 | māraṃ | noun | masc.acc.sg | death | |
-| paññ'āvudhena | noun | nt.instr.sg | weapon of wisdom; sword of understanding | chaṭṭhī tappurisa[^66] |
+| paññ'āvudhena | noun | nt.instr.sg | with the weapon of wisdom; with the sword of understanding | chaṭṭhī tappurisa[^66] |
 | paññāya- | noun | fem.gen.sg | of understanding | |
 | -āvudhena | noun | nt.instr.sg | with the weapon | |
 | jitañ'ca | sandhi | | and conquest; victory | |
-| jitaṃ- | pp (as noun) | nt.acc.sg | victory (lit. what has been won) | |
+| jitaṃ- | noun | nt.acc.sg | victory (lit. what has been won) | |
 | -ca | ind | conj | and | |
 | rakkhe | verb | opt.3rd.sg | one should protect; guard | |
 | anivesano | adj | masc.nom.sg | without attaching; without clinging (lit. homeless) | na + ni + √vis + \*ana |
@@ -89,7 +89,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | **vijitāvinaṃ** | adj (app) | masc.acc.sg | who has conquered; who has vanquished | vi + √ji + tāvī |
 | anejaṃ | adj | masc.acc.sg | unperturbed; unmoved | na + √ej + a |
 | nhātakaṃ | adj | masc.acc.sg | perfected; purified (lit. one who has bathed) | |
-| buddhaṃ | pp | masc.acc.sg | the awakened one | √budh + ta |
+| buddhaṃ | noun | masc.acc.sg | the awakened one | √budh + ta |
 | tam'ahaṃ | sandhi | | him I; that I | |
 | taṃ- | pron | masc.acc.sg | him; that | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
@@ -112,15 +112,15 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | tīṇi | card | nt.nom.pl | three | |
 | anaññātaññassāmī't'indriyaṃ | sandhi | | the faculty that senses "I will know the unknown" | kammadhāraya |
 | anaññātaññassāmī'ti- | sandhi | | "I will know the unknown" | |
-| anaññāta-- | pp | nt. | the unknown | |
+| anaññātaṃ-- | pp | nt.acc.sg | the unknown | |
 | --ñassāmi-- | verb | fut.1st.sg | I will know | √ñā + ssa + mi |
 | --iti | ind | quotation mark | "" | |
 | -indriyaṃ | noun | nt.nom.sg | faculty | |
 | aññ'indriyaṃ | noun | nt.nom.sg | faculty of enlightenment | chaṭṭhī tappurisa |
-| aññā- | noun | fem. | spiritual insight; enlightenment; final knowledge | |
+| aññāya- | noun | fem.gen.sg | of spiritual insight; of enlightenment; of final knowledge | |
 | -indriyaṃ | noun | nt.nom.sg | faculty | |
 | aññātāv'indriyaṃ | noun | nt.nom.sg | faculty of one who is enlightened | chaṭṭhī tappurisa |
-| **aññātāvī-** | adj (app) | | who is enlightened; who has understood | |
+| **aññātāvino-** | adj (app) | masc.gen.sg | of one who is enlightened; of one who has understood | |
 | -indriyaṃ | noun | nt.nom.sg | the faculty | |
 
 **Monks, [there are] these three mental faculties. Which three? The faculty [that senses] "I will know the unknown," the faculty of final knowledge, the faculty of one who has understood.**
@@ -151,7 +151,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | me | pron | 1st.instr.sg | by me | |
 | pariciṇṇo | pp | masc.nom.sg | served; attended; waited on | pari + √car + na |
 | bhavissati | verb | fut.3rd.sg | will be | |
-| mettāvatāyā'ti | sandhi | | "...with goodwill" | |
+| mettāvatāyā'ti | sandhi | | "…with goodwill" | |
 | mettāvatāya- | noun | fem.instr.sg | with goodwill | √mitt + \*ā + vant + tā |
 | -iti | ind | quotation mark | "" | |
 
@@ -163,12 +163,12 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yo | pron | masc.nom.sg | whoever; whichever | |
-| pana | ind | | moreover | |
+| pana | ind | conj | moreover | |
 | bhikkhu | noun | masc.nom.sg | a monk | |
 | **bhuttāvī** | adj (app) | masc.nom.sg | who has eaten (a meal) | √bhuj + tāvī |
 | pavārito | pp | masc.nom.sg | satisfied; fulfilled; lit. invited | pa + √var + \*e + ita |
 | anatirittaṃ | pp | nt.acc.sg | not left over | na + ati + √ric + ta |
-| khādanīyaṃ | ptp | nt.acc.sg | uncooked food; food to be chewed | √khād + anīya |
+| khādanīyaṃ | noun | nt.acc.sg | uncooked food; food to be chewed | √khād + anīya |
 | vā | ind | conj | or | |
 | bhojanīyaṃ | noun | nt.acc.sg | cooked food (lit. to be savoured) | √bhuj + anīya |
 | vā | ind | conj | or | |
@@ -191,7 +191,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | api | ind | interr | did? perhaps? maybe? | |
 | samaṇa | noun | masc.voc.sg | ascetic | |
 | balībadde | noun | masc.acc.pl | oxen | |
-| addasā'ti | sandhi | | "...you saw" | |
+| addasā'ti | sandhi | | "…you saw" | |
 | addasā- | verb | imperf.2nd.sg | you saw | √dis + a > disa > dasa (irreg) |
 | -iti | ind | quotation mark | "" | |
 
@@ -234,16 +234,16 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | nu kho | ind | | indeed? does? | |
 | imassa | pron | masc.gen.sg | of this | |
 | bhagavatā | noun | masc.instr.sg | by the Blessed One | |
-| saṃkhittena | ind | adv | in brief, concisely | saṃ + √khip + ta + ena |
-| uddesassa | noun | masc.gen.sg | of explanation, of statement | |
-| uddiṭṭhassa | pp | masc.gen.sg | explained, stated | ud + √dis + ta |
+| saṃkhittena | ind | adv | in brief; concisely | saṃ + √khip + ta + ena |
+| uddesassa | noun | masc.gen.sg | of explanation; of statement | |
+| uddiṭṭhassa | pp | masc.gen.sg | explained; stated | ud + √dis + ta |
 | vitthārena | ind | adv | in detail | vi + √thar > thār + \*a |
 | atthaṃ | noun | masc.acc.sg | meaning | |
-| avibhattassa | pp | masc.gen.sg | unexplained, unanalysed | na > a + vi + √bhaj + ta |
+| avibhattassa | pp | masc.gen.sg | unexplained; unanalysed | na > a + vi + √bhaj + ta |
 | vitthārena | ind | adv | in detail | vi + √thar > thār + \*a |
 | atthaṃ | noun | masc.acc.sg | meaning | |
-| vibhajeyyā'ti | sandhi | | he could analyse, dissect | |
-| vibhajeyya- | verb | opt.3rd.sg | he could analyse, dissect | vi + bhaja + eyya |
+| vibhajeyyā'ti | sandhi | | he could analyse; dissect | |
+| vibhajeyya- | verb | opt.3rd.sg | he could analyse; dissect | vi + bhaja + eyya |
 | -iti | ind | quotation mark | "" | |
 
 **Who, then, would expound in detail the meaning of this brief statement declared by the Blessed One, the meaning not [yet] analysed in detail?**
@@ -257,20 +257,20 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | | | | | |
 | --- | --- | --- | --- | --- |
 | kiṃsu | pron | nt.acc.sg | what? | |
-| chetvā | verb | abs | having cut off, severed | √chid > ched + \*tvā |
+| chetvā | verb | abs | having cut off; severed | √chid > ched + \*tvā |
 | sukhaṃ | ind | adv | comfortably | |
 | seti | verb | pr.3rd.sg | he sleeps | √sī + a > se |
 | kiṃsu | pron | nt.acc.sg | what? | |
-| chetvā | verb | abs | having cut off, severed | √chid > ched + \*tvā |
+| chetvā | verb | abs | having cut off; severed | √chid > ched + \*tvā |
 | na | ind | neg | not | |
 | socati | verb | pr.3rd.sg | he mourns | soca + ti |
 | kissa'ssu | sandhi | | of which? | |
 | kissa- | pron | masc.gen.sg | of which? | |
 | -ssu | ind | | certainly; definitely | |
 | ekadhammassa | noun | masc.gen.sg | of one thing | digu |
-| vadhaṃ | noun | masc.acc.sg | slaughter, murder, execution | |
+| vadhaṃ | noun | masc.acc.sg | slaughter; murder; execution | |
 | rocesi | verb | pr.caus.2nd.sg | you consent to | roce + si |
-| gotamā'ti | sandhi | | "...Gotama" | |
+| gotamā'ti | sandhi | | "…Gotama" | |
 | gotama- | noun | masc.voc.sg | Gotama | |
 | -iti | ind | quotation mark | "" | |
 
@@ -296,7 +296,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | disā | noun | fem.acc.pl | directions | |
 | sabbā | adj | fem.acc.pl | all | |
 | appamāṇasamādhinā | noun | masc.instr.sg | with boundless mental stability | kammadhāraya |
-| appamāṇa- | adj | masc. | measureless, boundless | na > a + pa + √mā + aṇa |
+| appamāṇa- | adj | | measureless; boundless | na > a + pa + √mā + aṇa |
 | -samādhinā | noun | masc.instr.sg | with mental stability | saṃ + ā + √dhā + i + nā |
 
 **As by day, so by night, as by night, so by day. Overcoming all directions with a boundless stable mind.**
@@ -315,17 +315,17 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| yathā | ind | adv | like, how | |
+| yathā | ind | adv | like; how | |
 | yath'āyaṃ | sandhi | | like, how this | |
 | yathā- | ind | adv | like | |
 | -ayaṃ | pron | masc.nom.sg | this | |
 | puriso | noun | masc.nom.sg | man | |
-| kammaṃ | noun | nt.acc.sg | action, deed | |
+| kammaṃ | noun | nt.acc.sg | action; deed | |
 | karoti | verb | pr.3rd.sg | he does | karo + ti |
 | tathā | ind | adv | like that | |
 | tathā | ind | adv | like that | |
 | taṃ | pron | nt.acc.sg | that | |
-| paṭisaṃvediyatī'ti | sandhi | | "...he experiences" | |
+| paṭisaṃvediyatī'ti | sandhi | | "…he experiences" | |
 | paṭisaṃvediyati- | verb | pr.3rd.sg | he experiences | √vid 8 \*aya (know, sense, feel) |
 | -iti | ind | quotation mark | "" | |
 
@@ -341,10 +341,10 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | hoti | verb | pr.3rd.sg | there is | ho + ti |
 | okāso | noun | masc.nom.sg | opportunity, chance, lit. space | |
 | na | ind | neg | not | |
-| paññāyati | verb | pr.pass.3rd.sg | is evident, is clear | pa + ñāya + ti |
-| sammā | ind | | completely | |
+| paññāyati | verb | pr.pass.3rd.sg | is evident; is clear | pa + ñāya + ti |
+| sammā | ind | adv | completely | |
 | dukkhassa | noun | nt.gen.sg | of suffering | |
-| antakiriyāya | noun | fem.dat.sg | for ending, for relief | dutiyā tappurisa |
+| antakiriyāya | noun | fem.dat.sg | for ending; for relief | dutiyā tappurisa |
 
 **This being the case, monks, there is no living the holy life, no opportunity is evident for the complete ending of suffering.**
 
@@ -354,17 +354,17 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | | | | | |
 | --- | --- | --- | --- | --- |
 | seyyathā'pi | sandhi | | just like | |
-| se- | pron | nt.nom.sg | it, that | |
+| se- | pron | nt.nom.sg | it; that | |
 | -yathā- | ind | adv | as | |
-| -api | ind | | just | |
+| -api | ind | emph | just | |
 | bhikkhave | noun | masc.voc.pl | monks | |
-| ādittacelo | noun | masc.nom.sg | whose clothes are on fire | bahubbīhi |
+| ādittacelo | adj | masc.nom.sg | whose clothes are on fire | kammadhāraya > bahubbīhi |
 | āditta- | pp | | on fire | |
-| -celo | noun | | clothes | |
+| -cela | noun | | clothes | |
 | vā | ind | conj | or | |
-| ādittasīso | noun | masc.nom.sg | whose head [is] on fire | bahubbīhi |
+| ādittasīso | noun | masc.nom.sg | whose head [is] on fire | kammadhāraya > bahubbīhi |
 | āditta- | pp | | on fire | |
-| -sīso | noun | | head | |
+| -sīsa | noun | | head | |
 | vā | ind | conj | or | |
 
 **Imagine if, monks, someone's clothes or head was on fire.**
@@ -373,21 +373,21 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | --- | --- | --- | --- | --- |
 | tass'eva | sandhi | | of that very; of that exact; of the same | |
 | tassa- | pron | nt.gen.sg | of that; his | |
-| -eva | ind | | just | |
+| -eva | ind | emph | just | |
 | celassa | noun | nt.gen.sg | of clothes | |
 | vā | ind | conj | or | |
 | sīsassa | noun | nt.gen.sg | of head | |
 | vā | ind | conj | or | |
-| nibbāpanāya | noun | nt.dat.sg | for putting out, extinguishing | |
+| nibbāpanāya | noun | nt.dat.sg | for putting out; extinguishing | |
 | adhimattaṃ | adj | masc.acc.sg | extreme | adhi + √mā + ta |
-| chandañ'ca | sandhi | | and intention, resolution, desire | |
-| chandaṃ- | noun | masc.acc.sg | intention, resolution, desire | |
+| chandañ'ca | sandhi | | and intention; resolution; desire | |
+| chandaṃ- | noun | masc.acc.sg | intention; resolution; desire | |
 | -ca | ind | conj | and | |
-| vāyāmañ'ca | sandhi | | and effort, striving | |
-| vāyāmaṃ- | noun | masc.acc.sg | effort, striving | |
+| vāyāmañ'ca | sandhi | | and effort; striving | |
+| vāyāmaṃ- | noun | masc.acc.sg | effort; striving | |
 | -ca | ind | conj | and | |
-| ussāhañ'ca | sandhi | | and energy, effort | |
-| ussāhaṃ- | noun | masc.acc.sg | energy, effort | |
+| ussāhañ'ca | sandhi | | and energy; effort | |
+| ussāhaṃ- | noun | masc.acc.sg | energy; effort | |
 | -ca | ind | conj | and | |
 | ussoḷhiñ'ca | sandhi | | and endurance; exertion | |
 | ussoḷhiṃ- | noun | fem.acc.sg | endurance; exertion | |
@@ -410,13 +410,13 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| atha kho | ind | | and then | |
+| atha kho | ind | adv | and then | |
 | te | pron | masc.nom.pl | those | |
 | bhikkhū | noun | masc.nom.pl | monks | |
 | tesaṃ | pron | masc.gen.pl | of those | |
-| aññatitthiyānaṃ | adj | masc.gen.pl | of another religion | kammadhāraya (as bahubbīhi) |
+| aññatitthiyānaṃ | adj | masc.gen.pl | of another religion | kammadhāraya > bahubbīhi |
 | paribbājakānaṃ | noun | masc.gen.pl | of wandering ascetics | pari + √vaj > baj > bāj + \*aka |
-| bhāsitaṃ | pp (as noun) | nt.acc.sg | speech, statement | |
+| bhāsitaṃ | noun | nt.acc.sg | speech; statement | |
 | n'eva | sandhi | | neither | |
 | na- | ind | neg | not | |
 | -eva | ind | emph | just | |
@@ -430,7 +430,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | anabhinanditvā | verb | abs | having not approved of | na > an + abhi + √nand + itvā |
 | appaṭikkositvā | verb | abs | having not rejected | na > a + pati + kosa + itvā |
 | uṭṭhāy'āsanā | sandhi | | having risen from the seat | |
-| uṭṭhāya- | ind | abs | having arisen | √ṭhā 1 a (stand) |
+| uṭṭhāya- | verb | ger | having arisen | ud + √ṭhā + ya |
 | -āsanā | noun | nt.abl.sg | from the seat | √ās 1 a (sit) |
 | pakkamiṃsu | verb | aor.3rd.pl | they left | pa + √kam + iṃsu |
 
@@ -441,9 +441,9 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | bhagavato | noun | masc.gen.sg | of the Blessed One | |
 | santike | ind | adv (nt.loc.sg) | in the presence | |
 | etassa | pron | nt.gen.sg | of this | |
-| bhāsitassa | pp (as noun) | nt.gen.sg | of statement | |
+| bhāsitassa | noun | nt.gen.sg | of statement | |
 | atthaṃ | noun | masc.acc.sg | meaning | |
-| ājānissāmā'ti | sandhi | | we will learn, understand | |
+| ājānissāmā'ti | sandhi | | we will learn; understand | |
 | ājānissāma- | verb | fut.1st.pl | we will learn; understand | ā + jānā + issa + ma |
 | -iti | ind | quotation mark | "" | |
 
@@ -465,26 +465,26 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| paṭisaṅkhā | verb | abs | reflecting, considering | |
+| paṭisaṅkhā | verb | ger | reflecting; considering | |
 | yoniso | ind | adv (fem.abl.sg) | deeply, lit. to the source | |
 | āhāraṃ | noun | masc.acc.sg | food | ā + √har > hār + \*a |
 | āhāreyyāsi | verb | opt.2nd.sg | you should eat | ā + hāre + eyyāsi |
 | n'eva | sandhi | | neither | |
 | na- | ind | neg | not | |
 | -eva | ind | emph | just | |
-| davāya | noun | masc.dat.sg | for fun, sport, play | |
-| na | ind | neg | not, nor | |
+| davāya | noun | masc.dat.sg | for fun; sport; play | |
+| na | ind | neg | not; nor | |
 | madāya | noun | masc.dat.sg | for intoxication | |
-| na | ind | neg | not, nor | |
-| maṇḍanāya | noun | nt.dat.sg | for adornment, embellishment | |
-| na | ind | neg | not, nor | |
-| vibhūsanāya | noun | nt.dat.sg | for adornment, beautification | vi + √bhūs + ana + āya |
+| na | ind | neg | not; nor | |
+| maṇḍanāya | noun | nt.dat.sg | for adornment; embellishment | |
+| na | ind | neg | not; nor | |
+| vibhūsanāya | noun | nt.dat.sg | for adornment; beautification | vi + √bhūs + ana + āya |
 
 **Reflecting deeply: you should not eat food for fun, nor for intoxication, nor for embellishment, nor for beautification.**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| yāvadeva | ind | adv | just as far as, only as much as | |
+| yāvadeva | ind | adv | just as far as; only as much as | |
 | imassa | pron | masc.gen.sg | of this | |
 | kāyassa | noun | masc.gen.sg | of body | |
 | ṭhitiyā | noun | fem.dat.sg | for continuance | |
@@ -500,8 +500,8 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | purāṇañ'ca | sandhi | | and old | |
 | purāṇaṃ- | adj | fem.acc.sg | old | |
 | -ca | ind | conj | and | |
-| vedanaṃ | noun | fem.acc.sg | feeling, sensation | |
-| paṭihaṅkhāmi | verb | fut.1st.sg | I will destroy | |
+| vedanaṃ | noun | fem.acc.sg | feeling; sensation | |
+| paṭihaṅkhāmi | verb | fut.1st.sg | I will destroy | pati + √han > haṅkha + mi (irreg) |
 | navañ'ca | sandhi | | and new | |
 | navaṃ- | adj | fem.acc.sg | new | |
 | -ca | ind | conj | and | |
@@ -517,10 +517,10 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | ca | ind | conj | and | |
 | no | pron | 1st.dat.pl | for us | |
 | bhavissati | verb | fut.3rd.sg | it will be | √bhū + a > bhava + issa + ti |
-| anavajjatā | noun | fem.nom.sg | blamelessness, faultlessness | na > an + ava + √vad + ya + tā |
+| anavajjatā | noun | fem.nom.sg | blamelessness; faultlessness | na > an + ava + √vad + ya + tā |
 | ca | ind | conj | and | |
-| phāsuvihāro | noun | masc.nom.sg | comfortable existence; easy living; living in comfort | |
-| phāsu- | adj | masc.nom.sg | comfortable | |
+| phāsuvihāro | noun | masc.nom.sg | comfortable existence; easy living; living in comfort | kammadhāraya |
+| phāsu- | adj | | comfortable | |
 | -vihāro | noun | masc.nom.sg | mode of life | |
 | cā'ti | sandhi | | and | |
 | ca- | ind | conj | and | |
@@ -542,15 +542,16 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | kāse | noun | masc.acc.pl | grass(es) growing along river banks | |
 | ce'pi | sandhi | | even if | |
 | ce- | ind | cond | if | |
-| -api | ind | | even | |
+| -api | ind | emph | even | |
 | gaṇheyya | verb | opt.3rd.sg | he would grab hold (of); seize | |
 | te | pron | masc.nom.pl | they | |
 | **palujjeyyuṃ** | verb | opt.3rd.pl | would break off | pa + √luj + ya + eyyuṃ |
+| so | pron | masc.nom.sg | he | |
 | tatonidānaṃ | sandhi | | because of that; for that reason (lit. from that reason) | |
 | tato- | ind | adv | from that | |
 | -nidānaṃ | noun | nt.acc.sg | reason; source | |
 | anayabyasanaṃ | noun | nt.acc.sg | misfortune and disaster | dvanda |
-| anaya- [ca] | noun | masc. | trouble; tragedy; misfortune; calamity | |
+| anaya- [ca] | noun | masc | trouble; tragedy; misfortune; calamity [and] | |
 | -byasanaṃ [ca] | noun | nt.acc.sg | disaster | |
 | āpajjeyya | verb | opt.3rd.sg | would experience; would get; lit. would come to[^67] | ā + √pad + ya + eyya |
 
@@ -564,7 +565,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | seyyathā'pi | sandhi | | just like; as if; imagine if | |
 | se- | pron | nt.nom.sg | it, that | |
 | -yathā- | ind | adv | as | |
-| -api | ind | | just | |
+| -api | ind | emph | just | |
 | bhikkhave | noun | masc.voc.pl | monks | |
 | māyākāro | noun | masc.nom.sg | magician; illusionist | dutiyā tappurisa |
 | māyaṃ- | noun | fem.acc.sg | magic; illusion | |
@@ -578,7 +579,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | vā | ind | conj | or | |
 | catumahāpathe | noun | masc.loc.sg | at the meeting of four great roads; at a crossroads | digu |
 | cattāro- | card | | four | |
-| -mahāpathā | noun | masc. | main roads | kammadhāraya |
+| -mahāpathā | noun | masc.nom.pl | main roads | kammadhāraya |
 | mahanta-- | adj | | great; grand | |
 | --pathā | noun | masc.nom.pl | roads | |
 | māyaṃ | noun | fem.acc.sg | illusion | |
@@ -624,12 +625,12 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | seyyathā'pi | sandhi | | just as; imagine if; suppose | |
 | se- | pron | nt.nom.sg | it | |
 | -yathā- | ind | adv | as | |
-| -api | ind | | just | |
+| -api | ind | emph | just | |
 | bhikkhu | noun | masc.voc.sg | monk | |
 | purisassa | noun | masc.gen.sg[^70] | to a person (by a person) | |
 | kiṃsuko | noun | masc.nom.sg | parrot tree | |
 | adiṭṭhapubbo | adj | masc.nom.sg (+gen) | never seen before | kammadhāraya |
-| adiṭṭha- | pp | masc. | not seen | na + √dis + ta |
+| adiṭṭha- | pp | | not seen | na + √dis + ta |
 | -pubbo | adj | masc.nom.sg | before | |
 | assa | verb | opt.3rd.sg | there would be | |
 | so | pron | masc.nom.sg | he | |
@@ -643,7 +644,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | tena- | ind | adv | there | |
 | -upasaṅkameyya | verb | opt.3rd.sg | would approach | upa + saṃ + √kam + a + eyya |
 
-**Suppose there were (lit. would be) a man who had never seen a parrot tree before (lit. by whom a parrot tree had not been seen before); he would approach a certain person who has seen a parrot tree….**
+**Suppose there were (lit. would be) a man who had never seen a parrot tree before (lit. by whom a parrot tree had not been seen before); he would approach a certain person who has seen a parrot tree…**
 
 [^67]: "comes to, reaches; enters upon, falls into, is reduced to (a state or condition), is changed into; gets into trouble" Cf. Cone s.v.
 [^68]: [y] + eva.
@@ -662,7 +663,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | ca- | ind | conj | and | |
 | -āhāro | noun | masc.nom.sg | food, fuel, nutriment | |
 | ayonisomanasikārassa | noun | masc.gen.sg | of improper attention | kammadhāraya |
-| ayoniso- | ind | adv | improper | |
+| ayoniso- | ind | adv | improperly (lit. not from the source) | |
 | -manasikārassa | noun | masc.gen.sg | of attention | alutta tappurisa |
 | assaddhiyan'ti'ssa | sandhi | | "disbelief, lack of confidence" | |
 | assaddhiyaṃ- | noun | nt.nom.sg | disbelief, lack of confidence | na > a + sad + √dhā + ā + iya |
@@ -685,7 +686,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | assaddhiyassa | noun | nt.gen.sg | of disbelief, lack of confidence | na > a + sad + √dhā + ā + iya |
 | asaddhammassavanan'ti'ssa | sandhi | | "not hearing the pure teaching" | |
 | na- | prefix | neg | not | |
-| -saddhamma- | noun | masc. | true, good teaching | sat + dhamma |
+| -saddhamma- | noun | masc | true, good teaching | sat + dhamma |
 | -savanaṃ- | noun | nt.nom.sg | hearing | |
 | -iti- | ind | quotation mark | "" | |
 | -assa | pron | masc.dat/gen.sg | to this, of this | |

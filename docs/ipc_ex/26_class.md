@@ -336,7 +336,7 @@
 | sāṭheyyāni | | | | |
 | kūṭeyyāni | | | | |
 | jimheyyāni | | | | |
-| vaṅkeyyāni, | | | | |
+| vaṅkeyyāni | | | | |
 | tāni | | | | |
 | yathābhūtaṃ | | | | |
 | āvikattā | | | | |
@@ -386,8 +386,7 @@
 | bahutthikāni | | | | |
 | appapurisāni | | | | |
 | tāni | | | | |
-| suppadhaṃsi | | | | |
-| yāni | | | | |
+| suppadhaṃsiyāni | | | | |
 | honti | | | | |
 | corehi | | | | |
 | kumbhatthenakehi | | | | |

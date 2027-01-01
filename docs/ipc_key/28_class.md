@@ -30,7 +30,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | dhammaṃ- | noun | masc.acc.sg | the teaching | √dhar + ma |
 | -(s)savanaṃ | noun | nt.nom.sg | hearing | √su + \*ana |
 | etaṃ | pron | nt.nom.sg | this | |
-| **maṅgalam'uttamaṃ** | sandhi | | highest blessing | kammadhāraya |
+| **maṅgalam'uttamaṃ** | sandhi | | highest blessing | |
 | maṅgalaṃ- | noun | nt.nom.sg | blessing | √maṅg + ala |
 | -uttamaṃ | adj | nt.nom.sg | highest | ud + tama |
 
@@ -56,11 +56,11 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | ratanaṃ | noun | nt.nom.sg | jewel; gem | |
 | puññaṃ | noun | nt.nom.sg | merit | |
 | **corehi** | noun | masc.instr.pl | by thieves | √cur + \*a |
-| **dūharan**'ti | sandhi | | "...hard to steal" | |
+| **dūharan**'ti | sandhi | | "…hard to steal" | |
 | dūharaṃ- | adj | nt.nom.sg (+instr) | hard to steal (for) | dur + √har + a |
 | -iti | ind | quotation mark | "" | |
 
-**"Virtue up to old age [is] good; faith [that is] established [is] good; wisdom [is] the jewel of humans; merit [is] hard for thieves to steal."**
+**"Virtue up to old age is good; faith [that is] established is good; wisdom is the jewel of humans; merit is hard for thieves to steal."**
 
 3. [MN22](https://s.dhamma.gift/mn/mn22/index.html)
    idha, bhikkhave, **ekacce moghapurisā** *dhammaṃ* ^^pariyāpuṇanti^^, *suttaṃ*, *geyyaṃ*, *veyyākaraṇaṃ*, *gāthaṃ*, *udānaṃ*, *itivuttakaṃ*, *jātakaṃ*, *abbhutadhammaṃ*, *vedallaṃ*.
@@ -71,21 +71,21 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | bhikkhave | noun | masc.voc.pl | monks | |
 | **ekacce** | pron | masc.nom.pl | certain | eka + tya |
 | **mogha**purisā | noun | masc.nom.pl | foolish persons; stupid persons | kammadhāraya |
-| **mogha-** | adj | masc. | stupid; foolish (lit. empty) | √muh + \*gha |
+| **mogha-** | adj | | stupid; foolish (lit. empty) | √muh + \*gha |
 | -purisā | noun | masc.nom.pl | persons | |
 | dhammaṃ | noun | masc.acc.sg | the teaching | |
 | pariyāpuṇanti | verb | pr.3rd.pl | study well; learn thoroughly (lit. reach) | pari + ā + √ap + uṇā + nti |
 | **suttaṃ** | noun | nt.acc.sg | discourse (lit. thread) | √siv + ta |
-| **geyyaṃ** | noun (ptp) | nt.acc.sg | mixed verse (lit. to be sung) | √gā + eyya |
+| **geyyaṃ** | noun | nt.acc.sg | mixed verse (lit. to be sung) | √gā + eyya |
 | **veyyākaraṇaṃ** | noun | nt.acc.sg | a detailed exposition | vi + ā + √kar + aṇa + \*a |
 | **gāthaṃ** | noun | fem.acc.sg | verse; poem (lit. song) | √gā + thā |
 | **udānaṃ** | noun | masc.acc.sg | inspired saying; exclamation | ud + √an + \*a |
 | **itivuttakaṃ** | noun | nt.acc.sg | thus said; quotations | iti + vutta + ka |
 | **jātakaṃ** | noun | nt.acc.sg | stories of previous lives; birth stories (lit. about born) | √jan + ta + ka |
 | **abbhuta**dhammaṃ | noun | nt.acc.sg | marvellous accounts | kammadhāraya |
-| **abbhuta-** | adj | masc. | marvellous | abbhu + ta |
+| **abbhuta-** | adj | | marvellous | abbhu + ta |
 | -dhammaṃ | noun | masc.acc.sg | things | |
-| **vedallaṃ** | noun (ptp) | nt.acc.sg | questions-and-answers; catechism (lit. to be split) | vi + √dal + \*ya |
+| **vedallaṃ** | noun | nt.acc.sg | questions-and-answers; catechism (lit. to be split) | vi + √dal + \*ya |
 
 **Here, monks, some foolish persons study well the teaching – discourses, mixed verses, detailed expositions, poems, inspired sayings, quotations, birth stories, marvellous accounts, questions-and-answers…**
 
@@ -108,7 +108,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | **samuṭṭhitā** | pp (as adj) | masc.nom.pl (+instr) | laden (with); full (of) | saṃ + ud + √ṭhā + ita |
 | dumā | noun | masc.nom.pl | trees | |
 | paṭhama**vasanto** | noun | masc.nom.sg | first month of spring; early spring | kammadhāraya |
-| paṭhama- | ordin | masc. | first | pa + tama |
+| paṭhama- | ordin | | first | pa + tama |
 | **-vasanto** | noun | masc.nom.sg | spring | √vas + a + nta |
 | **sukho** | adj | masc.nom.sg | pleasant | √sukh + a |
 | utu | noun | masc.nom.sg | the season | |
@@ -140,7 +140,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 **One gives to a newcomer, one gives to a traveller, one gives to one who is ill, one gives during a famine.**
 
 6. [SN2.23](https://s.dhamma.gift/sn/sn2/index.html#sn2.23)
-   tassa mayhaṃ, bhante, catūsu dvāresu **dānaṃ** ^^dīyittha^^ *samaṇabrāhmaṇakapaṇaddhikavanibbakayācakānaṃ*.
+   tassa mayhaṃ, bhante, catūsu dvāresu **dānaṃ** ^^dīyittha^^ *samaṇabrāhmaṇakapaṇ'addhikavanibbakayācakānaṃ*.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -151,18 +151,18 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | **dvāresu** | noun | nt.loc.pl | doors; entrances; gates | √dvar + \*a |
 | dānaṃ | noun | nt.nom.sg | an offering; giving | |
 | dīyittha | verb | aor.pass.reflx.3rd.sg | was offered | √dā + īya + ittha |
-| samaṇabrāhmaṇakapaṇaddhikavanibbakayācakānaṃ | noun | masc.dat.pl | to ascetics, brahmins, tramps and travellers, mendicants and beggars | dvanda |
-| **samaṇa-** [ca] | noun | masc. | ascetics | √sam + aṇa |
-| **-brāhmaṇa-** [ca] | noun | masc. | brahmins | √brah + ma + \*aṇa |
-| **-kapaṇa-** [ca] | noun | masc. | tramps; beggars; paupers | √kap + aṇa |
-| **-addhika-** [ca] | noun | masc. | travellers | addha + ika |
-| -vanibbaka- [ca] | noun | masc. | mendicants | |
+| samaṇabrāhmaṇakapaṇ'addhikavanibbakayācakānaṃ | noun | masc.dat.pl | to ascetics, brahmins, tramps and travellers, mendicants and beggars | dvanda |
+| **samaṇa-** [ca] | noun | masc | ascetics [and] | √sam + aṇa |
+| **-brāhmaṇa-** [ca] | noun | masc | brahmins [and] | √brah + ma + \*aṇa |
+| **-kapaṇa-** [ca] | noun | masc | tramps; beggars; paupers [and] | √kap + aṇa |
+| **-addhika-** [ca] | noun | masc | travellers [and] | addha + ika |
+| -vanibbaka- [ca] | noun | masc | mendicants [and] | |
 | **-yācakānaṃ** [ca] | noun | masc.dat.pl | to beggars | √yāc + aka |
 
 **Thus, my gifts were offered at the four gates to ascetics, brahmins, tramps and travellers, mendicants and beggars.**
 
 7. [MN49](https://s.dhamma.gift/mn/mn49/index.html)
-   **eso** hi, bhikkhu, **brahmā mahābrahmā abhibhū anabhibhūto añña'd'atthudaso vasavattī issaro kattā nimmātā seṭṭho sajitā vasī pitā** bhūtabhabyānaṃ.
+   **eso** hi, bhikkhu, **brahmā mahābrahmā abhibhū anabhibhūto aññadatthudaso vasavattī issaro kattā nimmātā seṭṭho sajitā vasī pitā** bhūtabhabyānaṃ.
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -170,13 +170,13 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | hi | ind | emph | indeed | |
 | bhikkhu | noun | masc.voc.sg | monk | |
 | **brahmā** | noun | masc.nom.sg | Brahmā; god | √brah + ma |
-| mahābrahmā | noun | masc.nom.sg | great God almighty; supreme spirit | kammadhāraya |
-| mahanta- | adj | masc. | great | |
+| mahābrahmā | noun | masc.nom.sg | great god almighty; supreme spirit | kammadhāraya |
+| mahanta- | adj | | great | |
 | -brahmā | noun | masc.nom.sg | god | |
 | **abhibhū** | noun | masc.nom.sg | overlord; supreme being[^89] | abhi + √bhū + ū |
 | anabhibhūto | pp | masc.nom.sg | unconquered; unvanquished | na + abhi + √bhū + ta |
-| añña'd'atthu**daso** | adj | masc.nom.sg | all seeing | kammadhāraya |
-| añña'd'atthu- | ind | adv | only, exclusively, absolutely[^90] | |
+| aññadatthu**daso** | adj | masc.nom.sg | all seeing | kammadhāraya |
+| aññadatthu- | ind | adv | only, exclusively, absolutely[^90] | |
 | añña-- | pron | | something more | |
 | --atthu | verb | imp.3rd.sg | may it be!; may there be! | |
 | **-daso** | adj | masc.nom.sg | seeing | √dis + a + a |
@@ -191,7 +191,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | **vasī** | noun | masc.nom.sg | master; controller | √vas + a + ī |
 | pitā | noun | masc.nom.sg | father | |
 | **bhūtabhabyānaṃ** | adj | masc.gen.pl | of [those] who are and who will be | dvanda |
-| **bhūta-** [ca] | adj | masc. | existing | √bhū + ta |
+| **bhūta-** [ca] | adj | | existing [and] | √bhū + ta |
 | **-bhabyānaṃ** [ca] | adj | masc.dat/gen.pl | who will be | √bhū + \*ya |
 
 **Indeed, monk, this is Brahmā, great god almighty, supreme being, unvanquished, all seeing, wielding power, god, creator, designer, foremost assigner, master [and] father for those who are and who will be.**
@@ -212,7 +212,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | vā | ind | conj | or | |
 | na | ind | neg | not | |
 | tena | pron | masc.instr.sg | by that | |
-| **dakkhiṇā** | noun | fem.nom.sg | a gift; an offering | √dakkh + iṇa |
+| **dakkhiṇā** | noun | fem.nom.sg | a gift; an offering | √dakkh + iṇā |
 | ūnā | adj | fem.nom.sg (+instr) | [they are] deficient (in); lacking | |
 | te'pi | sandhi | | they too | |
 | te- | pron | masc.nom.pl | they | |
@@ -247,7 +247,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | **esanāpasuto** | adj | masc.nom.sg | engaged in seeking; devoted to the quest | sattamī tappurisa |
 | **esanāyaṃ-** | noun | fem.loc.sg | searching; seeking; quest | √es + anā |
 | **-pasuto** | pp (as adj) | masc.nom.sg (+loc) | engaged (in); pursuing; looking for | pa + √si + ta |
-| munī'ti | sandhi | | "... the sage" | |
+| munī'ti | sandhi | | "… the sage" | |
 | muni- | noun | masc.nom.sg | the sage | √mun + i |
 | -iti | ind | quotation mark | "" | |
 
@@ -263,8 +263,8 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | --- | --- | --- | --- | --- |
 | accayanti | verb | pr.3rd.pl | pass; fly past | ati + √i + a + nti |
 | aho**rattā** | noun | nt.nom.pl | days and nights | dvanda |
-| aha- [ca] | noun | nt. | days [and] | |
-| **-rattā [ca]** | noun | nt.nom.pl | nights [and] | ratti + a |
+| aha- [ca] | noun | nt | days [and] | |
+| **-rattā [ca]** | noun | nt.nom.pl | nights | ratti + a |
 | **jīvitaṃ** | noun | nt.nom.sg | life; existence | √jīv + ita |
 | uparujjhati | verb | pr.pass.3rd.sg | is ended; is finished | upa + √rudh + ya + ti |
 | **āyu** | noun | nt.nom.sg | the life | ā + √i + \*u |
@@ -291,15 +291,15 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | -ātāpiṃ | adj | masc.acc.sg | ardent; zealous; with continuous effort | ā + √tap + \*ī |
 | ahorattam'**atanditaṃ** | sandhi | | tireless throughout the day and night | |
 | ahorattaṃ- | ind | adv | day and night | dvanda |
-| aha-- | noun | nt. | day | |
-| --rattaṃ | noun | nt.acc.sg | night | |
+| aha-- [ca] | noun | nt | day [and] | |
+| --rattaṃ [ca] | noun | nt.acc.sg | night | |
 | **-atanditaṃ** | adj | masc.acc.sg | energetic; active (lit. not lazy) | na + √tand + ita |
 | taṃ | pron | masc.acc.sg | him (he) | |
 | ve | ind | emph | indeed; truly | |
-| **bhadd**'ekaratto'ti | sandhi | | "...having a single auspicious night" | |
+| **bhadd**'ekaratto'ti | sandhi | | "…having a single auspicious night" | |
 | **bhadd**'ekaratto- | adj | masc.nom.sg | having a single auspicious night (or) having an auspicious night alone | kammadhāraya > bahubbīhi |
-| bhadda-- | adj | masc. | excellent | √bhad + ra |
-| --ekaratto | noun (as adj) | masc.nom.sg | one night (or) night alone | digu |
+| bhadda-- | adj | | excellent | √bhad + ra |
+| --ekaratta | noun | | one night (or) night alone | digu |
 | eka--- | adj | | one (or) alone | |
 | ---ratta | noun | nt | night | |
 | -iti | ind | quotation mark | "" | |
@@ -307,7 +307,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | ācikkhate | verb | pr.reflx.3rd.sg | describes; shows | ā + √cikkh + a + te |
 | **muni** | noun | masc.nom.sg | the sage | √mun + i |
 
-**"Living thus ardently, tirelessly throughout the day and night, – it is, indeed, he, whom the peaceful sage describes as having a single auspicious night."**
+**"Living thus ardently, tirelessly throughout the day and night – it is, indeed, he, whom the peaceful sage describes as having a single auspicious night."**
 
 12. [SN46.3](https://s.dhamma.gift/sn/sn46/index.html#sn46.3)
     **samādhisambojjh'aṅgo** tasmiṃ samaye bhikkhuno *bhāvanāpāripūriṃ* ^^gacchati^^. **so** *tathāsamāhitaṃ cittaṃ* sādhukaṃ **ajjhupekkhitā** ^^hoti^^.
@@ -315,7 +315,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | | | | | |
 | --- | --- | --- | --- | --- |
 | **samādhisambojjh'aṅgo** | noun | masc.nom.sg | stability of mind (concentration) as a factor of enlightenment | kammadhāraya |
-| samādhi- (eva) | noun | masc. | stability of mind; stillness of mind | saṃ + ā + √dhā + i |
+| samādhi- [eva] | noun | masc | stability of mind; stillness of mind | saṃ + ā + √dhā + i |
 | **-sambojjh'aṅgo** | noun | masc.nom.sg | factor of enlightenment | chaṭṭhī tappurisa |
 | sambodhiyā-- | noun | fem.gen.sg | of enlightenment; of full awakening | saṃ + √budh + \*i |
 | --aṅga | noun | nt. | factor; element | √añj + a |
@@ -353,9 +353,9 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | **tato** | ind | adv | after that; then; next | ta + to |
 | tvaṃ | pron | 2nd.nom.sg | you | |
 | **moggallāna** | noun | masc.voc.sg | Moggallāna | muggala + \*yāna |
-| ubho | pron | nt.acc.dual | both | |
+| ubho | pron | nt.acc.pl | both | |
 | kaṇṇa**sotāni** | noun | nt.acc.pl | ear holes (lit. ear streams) or ear passage | chaṭṭhī tappurisa |
-| kaṇṇa- | noun | masc. | ear | |
+| kaṇṇa- | noun | masc | ear | |
 | **-sotāni** | noun | nt.acc.pl | passage, aperture | √su + \*ta |
 | āviñjeyyāsi | verb | opt.2nd.sg | you should pull | ā + vi + √iñj + a + eyyāsi |
 | pāṇinā | noun | masc.instr.sg | with your hand(s) | |
@@ -374,13 +374,13 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | --- | --- | --- | --- | --- |
 | sa | pron | masc.nom.sg | he | |
 | sabbadhammesu | noun | masc.loc.pl | (regarding) all things; all mental phenomena | kammadhāraya |
-| sabba- | pron | masc. | all | |
+| sabba- | pron | masc | all | |
 | -dhammesu | noun | masc.loc.pl | (regarding) things; mental phenomena | |
 | visenibhūto | adj | masc.nom.sg (+loc) | disassociated; not opposing | kammadhāraya |
-| viseniṃ- | noun | fem. | not opposing; disarming (lit. without association) | |
+| viseniṃ- | noun | fem | not opposing; disarming (lit. without association) | |
 | -bhūto | pp | masc.nom.sg | he has become | √bhū + ta |
 | yaṃ | pron | nt.nom.sg | whichever | |
-| kiñci | ind | | something; anything | |
+| kiñci | pron | nt.nom.sg | something; anything | |
 | **diṭṭhaṃ** | pp | nt.nom.sg | seen; visible | √dis + ta |
 | va | ind | conj | or | |
 | **sutaṃ** | pp | nt.nom.sg | heard | √su + ta |
@@ -388,7 +388,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | vā | ind | conj | or | |
 | sa | pron | masc.nom.sg | he; the | |
 | **pannabhāro** | adj | masc.nom.sg | who has laid down the load | kammadhāraya > bahubbīhi |
-| **panna-** | adj (pp) | masc. | lowered; put down | √pat + na |
+| **panna-** | pp (as adj) | | lowered; put down | √pat + na |
 | **-bhāro** | noun | masc.nom.sg | the load | √bhar + \*a |
 | muni | noun | masc.nom.sg | sage | |
 | **vippamutto** | pp | masc.nom.sg | freed; released | vi + pa + √muc + ta |
@@ -398,7 +398,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | na- | ind | neg | not | |
 | -uparato | pp | masc.nom.sg | restrained; stopped | upa + √ram + ta |
 | na | ind | neg | not | |
-| patthiyo'ti | sandhi | | "...desiring" | |
+| patthiyo'ti | sandhi | | "…desiring" | |
 | patthiyo- | adj | masc.nom.sg | desiring; wishing | pa + √atth + iya |
 | -iti | ind | quotation mark | "" | |
 
@@ -468,23 +468,23 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | cittaṃ- | noun | nt.nom.sg | mind | |
 | -acāri | verb | aor.3rd.sg | wandered around | a + √car + i |
 | **cārikaṃ** | noun | fem.acc.sg | walking tour; walking journey | √car + \*ikā |
-| yen'**icchakaṃ** | ind | | wherever it wants; according to desire | abyayībhāva |
+| yen'**icchakaṃ** | ind | adv | wherever it wants; according to desire | abyayībhāva |
 | yena- | ind | adv | where; wherever | |
 | **-icchakaṃ** | adj | nt.acc.sg | wanting; desiring | √is + a + ā + ka |
-| **yattha**kāmaṃ | ind | | as one wants; where one likes | abyayībhāva |
+| **yattha**kāmaṃ | ind | adv | as one wants; where one likes | abyayībhāva |
 | **yattha-** | ind | adv | wherever | ya + ttha |
 | -kāmaṃ | ind | adv | freely; according to one's wishes | |
-| yathāsukhaṃ | ind | | according to one's pleasure | abyayībhāva |
+| yathāsukhaṃ | ind | adv | according to one's pleasure | abyayībhāva |
 | yathā- | ind | adv | according to | |
 | -sukhaṃ | noun | nt.acc.sg | pleasure | |
 | tadajj'ahaṃ | sandhi | | that today I; that today now | |
-| tad- | pron | nt. | that | |
+| taṃ- | pron | nt.acc.sg | that | |
 | -ajja- | ind | adv | today; now | |
 | -ahaṃ | pron | 1st.nom.sg | I | |
 | niggahessāmi | verb | fut.1st.sg | will restrain; will hold back | ni + √gah + e + ssa + mi |
 | **yoniso** | ind | adv | thoroughly; carefully; intelligently (lit. from the source) | √yu + \*ni + so |
 | **hatthippabhinnaṃ** | adj | masc.acc.sg | elephant in rut | kammadhāraya |
-| **hatthī-** | noun | masc. | an elephant | hattha + ī |
+| **hatthī-** | noun | masc | an elephant | hattha + ī |
 | **-pabhinnaṃ** | adj | masc.acc.sg | with juices flowing | pa + √bhid + na |
 | viya | ind | | like; as | |
 | **aṅkusaggaho** | noun | masc.nom.sg | elephant driver (lit. holding a hooked pole) | dutiyā tappurisa |
@@ -504,7 +504,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | aṭṭha**padakatā** | adj | masc.nom.pl | arranged in eight parts; plaited eightfold | kammadhāraya |
 | aṭṭhapadaṃ- | adj | masc.acc.sg | in eight ways; eightfold | |
 | aṭṭha-- | card | x.nom.pl | eight | |
-| **--pada** | noun | nt. | way | √pad + a |
+| **--pada** | noun | nt | way | √pad + a |
 | **-katā** | pp | masc.nom.pl | done (made) | √kar + ta |
 | kesā | noun | masc.nom.pl | [head] hair(s) | |
 | **nettā** | noun | nt.nom.pl | eyes (lit. guides) | √nī + \*tta |
@@ -512,15 +512,15 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | **añjanena-** | noun | nt.instr.sg | with eye ointment | √añj + ana |
 | **-makkhitā** | pp | nt.nom.pl | smeared [with] | √makkh + ita |
 | alaṃ | ind | (+dat) | enough; it is enough (for) | |
-| bālassa | noun | masc.gen.sg | a fool | |
+| bālassa | noun | masc.gen.sg | of a fool | |
 | **mohāya** | noun | masc.dat.sg | for delusion | √muh + \*a |
 | no | ind | neg | not | |
 | ca | ind | conj | and; here: but | |
-| pāra**gavesino** | adj | masc.dat.sg | seeking salvation; who is looking for the beyond; lit. seeking the far shore | dutiyā tappurisa |
+| pāra**gavesino** | adj | masc.dat.sg | for one seeking salvation; who is looking for the beyond; lit. seeking the far shore | dutiyā tappurisa |
 | pāraṃ- | noun | nt.acc.sg | the far shore | |
-| **-gavesino** | adj | masc.dat.sg | those seeking | √gaves + ī |
+| **-gavesino** | adj | masc.dat.sg | for one seeking | √gaves + ī |
 
-**Head hair plaited eightfold, eyes with eyeliner. It is enough for the delusion of a fool, but not for those seeking the far shore.**
+**Head hair plaited eightfold, eyes with eyeliner. It is enough for the delusion of a fool, but not for one seeking the far shore.**
 
 [^88]: These are simple predicative sentences with the copula hoti being understood. The remaining part of each line is the predicate.
 [^89]: In connection with the following attribute, "conqueror, vanquisher" seems the more likely sense here.
