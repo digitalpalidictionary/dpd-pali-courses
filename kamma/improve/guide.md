@@ -53,7 +53,8 @@ is wrong, the owner corrects you; not a fault in a script under review), write i
 - Only what really happened in this run, no wishes. The one exception are lines from the other skill (see "Improve", step 7).
 - If it gave a wrong result or could destroy work, begin with `- serious, <date>, ...` and tell the owner at once.
 - If the same lesson stands there already, add `, again <date>` at its end.
-- Do not commit `lessons.md`: the next `improve` does that. Change the guide and the program only in `improve`.
+- Do not commit `lessons.md`: the next `improve` does that. Change the guide and the program only in `improve`, or when
+  the owner asks for it in another run: then steps 5 and 7 of "Improve" count for that change, too.
 
 ## Audit
 
@@ -214,7 +215,8 @@ Only in `dpd-pali-courses`, where the originals are committed: in another repo, 
    exactly as it stands here, and the status in both repos.
 6. **Commit.** Delete the lines of the lessons that are changed, done or dropped; those without an answer stay. Message:
    `docs(kamma): improve the pipeline-improvement skill (<n> lessons)`, and in its body the changes, the dropped lessons and why.
-7. **Does this help the other skill?** Ask this for each change. If yes, add one line to `../dpd-db/kamma/improve/lessons.md` (create it
+7. **Does this help the other skill?** Ask this for each change. Its files in `../dpd-db/kamma/improve/` are `pipeline.md`,
+   `audit.md`, `apply.md`, `project.md` and `improve.md`; there is no `guide.md`. If yes, add one line to `../dpd-db/kamma/improve/lessons.md` (create it
    if it is missing), with the commit of step 6:
 
    - `- <date>, from <repo> <commit>, copy: <what changed and why>` (take it almost as it is)
