@@ -133,3 +133,5 @@ These rules and the Kamma section of the global `AGENTS.md` win over the text ab
   - **Do:** a decisions file inside the thread is only a worksheet. A message that asks the owner to decide about the texts also shows the rows proposed for `kamma/audit/decisions.md` and says what will not be recorded.
   - **Review:** check the changes against these rules and decisions. The review fails if the plan has no decisions task, or if an owner's answer that counts as a decision has no row.
   - **Finalize, before archiving:** move new general rules to `common.md` or `guide.md`, and the owner's decisions to `kamma/audit/decisions.md` (what counts: `common.md` → Record of decisions). `uv run python kamma/edits/scripts/decisions.py check` must exit 0.
+- **Audit of our own scripts:** at the end of `/kamma:4-finalize`, run `uv run python kamma/improve/scripts/audit_status.py` and tell the owner the result in one line. It blocks nothing.
+  - Suggestions wait: `/pipeline-improvement`, on Sonnet (effort medium). Ten or more scripts wait: `/pipeline-improvement audit 5`, on Opus (effort max), in a new session.

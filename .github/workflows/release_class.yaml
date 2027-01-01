@@ -59,6 +59,7 @@ jobs:
       - name: Run tests
         run: >
           uv run pytest
+          tests/test_audit_status.py
           tests/test_check_frequencies.py
           tests/test_check_sutta_links.py
           tests/test_clean_markup.py

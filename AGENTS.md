@@ -57,6 +57,10 @@ All files placed in `scripts/cl/` MUST be made executable with `chmod +x` immedi
 - The guide links to rules in this file by name and section (guide → Rules in AGENTS.md): data preservation, clean Markdown, reserved ` / ` and `— `, no line numbers, key verification. When you rename, move, add or remove one of these rules, update those links.
 - Shared files: `kamma/edits/common.md` (rules and steps for both repos, record of decisions, maintenance), `improvements.md` and the gitignored `feedback.tsv` (suggestions from the forms) live here and are symlinked into study-tools (`../sasanarakkha/study-tools`); edit them here. `kamma/edits/guide.md` and the `edit-all` skill are local to each repo. When you improve this skill, check whether the sibling skill in study-tools needs the same change (see `common.md`).
 
+## Script improvement (`kamma/improve/`)
+- To review our own scripts or apply the saved suggestions, use the `pipeline-improvement` skill, i.e. follow `kamma/improve/guide.md`.
+- Shared files: `kamma/improve/guide.md`, `kamma/improve/lessons.md` and `kamma/improve/scripts/` live here and are symlinked into study-tools (`../sasanarakkha/study-tools`); edit them here. `kamma/improve/log.md`, `ideas.md`, `suggestions/` and the skill (`.claude/skills/pipeline-improvement/`) are local to each repo.
+
 ## Sutta Links
 - Sutta and Vinaya references: `kamma/edits/common.md` → Rules, Sutta links. The mapping from reference to link: `kamma/tech.md` → Sutta links.
 
@@ -67,7 +71,7 @@ The sibling repo `../sasanarakkha/study-tools` has its own versions of some scri
 - **Different name (courses ↔ study-tools):** `scripts/fixing_tables.py` ↔ `scripts/fix_pali_tables.py`; `scripts/compare_md_sources.py` ↔ `scripts/compare_pali_sources.py`; `kamma/edits/scripts/verify_key.py` ↔ `scripts/verify_key.py`
 - **Same hook, different folder scope:** `tools/markup_hook.py`
 - **Real file in both repos, home here:** `tools/clean_markup.py`, `tools/printer.py`, `scripts/fix_heading_hierarchy.py`, `scripts/verify_pdf_content.py`, `scripts/grammar_check.py`, `scripts/rewrite_english.py`. Edit them here; study-tools takes the committed version at its next commit, through its `scripts/sync_shared_files.py`.
-- **Shared by symlink, real file here:** `kamma/edits/scripts/` (dpd-db, `../dpd-db`, links it too), `kamma/audit/scripts/`
+- **Shared by symlink, real file here:** `kamma/edits/scripts/` (dpd-db, `../dpd-db`, links it too), `kamma/audit/scripts/`, `kamma/improve/scripts/`
 
 ## Useful Links
 - [GitHub Project](https://github.com/orgs/digitalpalidictionary/projects/2)

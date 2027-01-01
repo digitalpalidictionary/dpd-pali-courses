@@ -166,6 +166,11 @@ Pre-processing scripts run a series of checks and corrections before building th
 - **`download_all_materials.py`**: Downloads old source materials from Google Docs as a ZIP archive. Facilitates keeping Markdown source files in sync with original (old) sources if needed (for reference/backup purposes).
   - Usage: `uv run python scripts/download_all_materials.py`
 
+### Script Audit
+
+- **`audit_status.py`**: Shows which scripts of the repo wait for an audit and which saved suggestions wait for the owner. Read-only; used by the `/pipeline-improvement` skill (`kamma/improve/guide.md`) and linked into `study-tools`.
+  - Usage: `uv run python kamma/improve/scripts/audit_status.py [--next]`
+
 ### Course Audits
 
 Helper scripts for the read-only audits live in `kamma/audit/scripts/`; the process is described in `kamma/audit/audit-guide.md`. The guide and the scripts are symlinked into `study-tools` (so are `kamma/audit/decisions.md` and the two audit agents); the scripts hold no project paths, so run them from the root of the project being audited.
