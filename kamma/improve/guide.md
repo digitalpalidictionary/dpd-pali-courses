@@ -6,12 +6,12 @@ and are linked into study-tools. `log.md`, `ideas.md` and `suggestions/` belong 
 
 ## Overview
 
-| You type | What happens | Model and effort | Section |
+| You type | What happens | Model tier (suggested effort) | Section |
 | --- | --- | --- | --- |
-| `/pipeline-improvement` | shows the saved suggestions and applies the ones you approve | Sonnet, medium | Apply |
-| `/pipeline-improvement audit 5` | reviews five scripts without questions and saves suggestions; without a number, all that wait | Opus, max | Audit |
-| `/pipeline-improvement project` | checks how all scripts of this repo work together and gives you a short list | Opus, max | Project |
-| `/pipeline-improvement improve` | improves this skill from its lessons, with your approval; only in `dpd-pali-courses` | Opus, medium | Improve |
+| `/pipeline-improvement` | shows the saved suggestions and applies the ones you approve | Fast: Sonnet (medium) | Apply |
+| `/pipeline-improvement audit 5` | reviews five scripts without questions and saves suggestions; without a number, all that wait | Pro: Opus (max) | Audit |
+| `/pipeline-improvement project` | checks how all scripts of this repo work together and gives you a short list | Pro: Opus (max) | Project |
+| `/pipeline-improvement improve` | improves this skill from its lessons, with your approval; only in `dpd-pali-courses` | Pro: Opus (medium) | Improve |
 
 Start every run with the status, from the root of the repo:
 
@@ -20,8 +20,8 @@ uv run python kamma/improve/scripts/audit_status.py
 ```
 
 Without an argument, show the owner the first three columns of the table, the status, and which row you recommend. In every run,
-say which model you are. If the section needs Opus and you are a weaker model, say so and stop. If only the effort is lower, or
-you cannot see it, name the right one and go on. Never recommend Fable: the owner does not have it.
+say which model you are. The rule is the tier: if the section needs a Pro tier model and you are a weaker one, say so and stop.
+The effort is only a suggestion: go on with the one that is set. Never recommend Fable: the owner does not have it.
 
 Then follow the section that the table names, and "Rules for every run". If nothing is saved, "Apply" has only its steps 1 and 6.
 
