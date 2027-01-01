@@ -636,7 +636,7 @@
 | na | ind | neg | not | |
 | tena | pron | nt.instr.sg | with that, by that | |
 
-**"Therefore, Bāhiya, you [won't be] with that;**
+**"Therefore, Bāhiya, you won't be with that;**
 
 | | | | | |
 | --- | --- | --- | --- | --- |
