@@ -3,6 +3,7 @@
 Version: 8126680665
 Kind: change
 Summary: The check of the keys against the exercises reads every sentence (today it skips 31, in classes 6 and 15) and drops 44 false reports out of 80.
+Approved: 2027-01-01
 Behaviour: Footnote marks and an apostrophe beside the reference no longer count as a difference; the last line lists the sentences that have another number of lines in the key than in the exercise (today two, both in class 12).
 Live run: none
 
