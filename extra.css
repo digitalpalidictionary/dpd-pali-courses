@@ -361,6 +361,12 @@ img[src*="pacman"], img[src*="sandhi-"] {
         padding: 3px 2px !important;
     }
 
+    /* vocab.pdf: let a very long Pāḷi word wrap, so the table stays inside the margins */
+    body.vocab .content table td:first-child {
+        overflow-wrap: anywhere !important;
+        width: 18%;
+    }
+
     /* Keep headings with the content that follows */
     h1, h2, h3, h4, h5, h6 {
         break-after: avoid;
