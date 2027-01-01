@@ -28,9 +28,14 @@ Then follow the section that the table names, and "Rules for every run". If noth
 ## Rules for every run
 
 - Commands run from the root of the repo. Read its `AGENTS.md` first: its rules count here, too.
-- Other sessions work in the same folder. Leave their changes alone, and name every file in a commit: `git add <files>`, then, as
-  a command of its own, `git commit -m "<message>" -- <files>`. Nothing is pushed. Leave files that `git rm` has deleted out of
-  `git add`, where they are an error, but name them in `git commit`.
+- Other sessions work in the same folder. Leave their changes alone, and name every file in a commit. Nothing is pushed. Three
+  commands, each on its own:
+  1. `uv run pre-commit run --files <files>`. If it fails, look at the output. If a check has changed one of your files, or only
+     says "files were modified by this hook" because another session saved a file, run it again. Any other failure is real: do not
+     commit.
+  2. `git add <files>`, without files that `git rm` has deleted: they are an error there.
+  3. `git commit --no-verify -m "<message>" -- <files>`, with the deleted files. Only directly after step 1 has passed: a plain
+     `git commit` takes the unstaged changes of all sessions away while the checks run, and what they save then can be lost.
 - A script waits while its committed version stands in no line of `kamma/improve/log.md` and no valid suggestion for it is saved.
   So new scripts and later changes come up by themselves.
 - A log line goes to the end of `log.md`: `<date> | <path> | <result> | <note> | <version>`. The results are `passed`, `changed`,
@@ -154,8 +159,7 @@ The thinking is done: apply what is saved and invent nothing.
       Delete the suggestion: `git rm -q -f -- <suggestion file>`.
    7. **Commit** `<files>`, `log.md` and the suggestion file together, `fix: ...` if a fault is repaired, otherwise `refactor: ...`. If a
       live run was left out, the message says so. Then the version in the log must be the committed one (the command of step 1).
-      If a hook changes a file, it has refused the commit, and that is no failure: write the new version into the log line,
-      `git add` the files again, and repeat the commit.
+      If a check changes a file, write the new version into the log line and begin again with the first of the three commands.
 
    **`Kind: archive`:** look as in step 1, and repeat the searches. Delete the files with `git rm`, remove the lines, run the tests of
    the files that had them, add the log line `archived` with the summary as its note, and delete the suggestion. One commit: `chore: remove <path>`, with the reason.
