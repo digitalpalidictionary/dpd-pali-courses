@@ -23,19 +23,24 @@ Without an argument, show the owner the first three columns of the table, the st
 say which model you are. The rule is the tier: if the section needs a Pro tier model and you are a weaker one, say so and stop.
 The effort is only a suggestion: go on with the one that is set. Never recommend Fable: the owner does not have it.
 
+If the status says "Not passed on to the other skill: <commit>", a change of this skill was forgotten. Do step 7 of "Improve" for it
+before this run ends, without asking, and name it in the next commit of the run: `Sibling: sent, also <commit>`, or
+`Sibling: nothing for <commit>, <why>`. "Waiting in the other skill" needs nothing here: the next `improve` there handles it.
+
 Then follow the section that the table names, and "Rules for every run". If nothing is saved, "Apply" has only its steps 1 and 6.
 
 ## Rules for every run
 
 - Commands run from the root of the repo. Read its `AGENTS.md` first: its rules count here, too.
-- Other sessions work in the same folder. Leave their changes alone, and name every file in a commit. Nothing is pushed. Three
-  commands, each on its own:
-  1. `uv run pre-commit run --files <files>`. If it fails, look at the output. If a check has changed one of your files, or only
-     says "files were modified by this hook" because another session saved a file, run it again. Any other failure is real: do not
-     commit.
-  2. `git add <files>`, without files that `git rm` has deleted: they are an error there.
-  3. `git commit --no-verify -m "<message>" -- <files>`, with the deleted files. Only directly after step 1 has passed: a plain
-     `git commit` takes the unstaged changes of all sessions away while the checks run, and what they save then can be lost.
+- Other sessions work in the same folder. Leave their changes alone, and name every file in a commit. Nothing is pushed. Two
+  commands, each on its own, never with `--no-verify`:
+  1. `git add <files>`, without files that `git rm` has deleted: they are an error there.
+  2. `git commit -m "<message>" -- <files>`, with the deleted files. It runs the checks itself. If it fails, look at the output. If a
+     check has changed one of your files, or only says "files were modified by this hook" because another session saved a file, begin
+     again with `git add`. Any other failure is real: do not commit.
+
+  In study-tools, the check "shared scripts are up to date" may update a file from `dpd-pali-courses`. It then fails every time until
+  that file is committed: commit it alone first, `chore: update <file> from dpd-pali-courses`, then yours.
 - A script waits while its committed version stands in no line of `kamma/improve/log.md` and no valid suggestion for it is saved.
   So new scripts and later changes come up by themselves.
 - A log line goes to the end of `log.md`: `<date> | <path> | <result> | <note> | <version>`. The results are `passed`, `changed`,
@@ -50,11 +55,14 @@ is wrong, the owner corrects you; not a fault in a script under review), write i
 
 `- <date>, <repo>, <section>, <step>: <what happened>. Better: <what should change>`
 
-- Only what really happened in this run, no wishes. The one exception are lines from the other skill (see "Improve", step 7).
+- Only what really happened in this run, no wishes of your own. Two exceptions: lines from the other skill (see "Improve", step 7),
+  and lines with `wish` from the owner (last point).
 - If it gave a wrong result or could destroy work, begin with `- serious, <date>, ...` and tell the owner at once.
 - If the same lesson stands there already, add `, again <date>` at its end.
-- Do not commit `lessons.md`: the next `improve` does that. Change the guide and the program only in `improve`, or when
-  the owner asks for it in another run: then steps 5 and 7 of "Improve" count for that change, too.
+- Do not commit `lessons.md`: the next `improve` does that. Change the guide and the program only in `improve`. If the owner asks for
+  such a change in another run, remind them of this, because the system is easy to forget: first suggest to save it for the next
+  `improve`, as `- <date>, wish, <file>: <what the owner wants, and why>`. Only if they then clearly say "do it now", change it at once.
+  Then steps 5 and 7 of "Improve" count for that change, too, and its commit has the line `Sibling:` of step 6.
 
 ## Audit
 
@@ -160,7 +168,7 @@ The thinking is done: apply what is saved and invent nothing.
       Delete the suggestion: `git rm -q -f -- <suggestion file>`.
    7. **Commit** `<files>`, `log.md` and the suggestion file together, `fix: ...` if a fault is repaired, otherwise `refactor: ...`. If a
       live run was left out, the message says so. Then the version in the log must be the committed one (the command of step 1).
-      If a check changes a file, write the new version into the log line and begin again with the first of the three commands.
+      If a check changes a file, write the new version into the log line and begin again with `git add`.
 
    **`Kind: archive`:** look as in step 1, and repeat the searches. Delete the files with `git rm`, remove the lines, run the tests of
    the files that had them, add the log line `archived` with the summary as its note, and delete the suggestion. One commit: `chore: remove <path>`, with the reason.
@@ -209,18 +217,25 @@ Only in `dpd-pali-courses`, where the originals are committed: in another repo, 
    or **drop** (the guide was clear, or the change costs more than it helps).
    A line with `from <repo> <commit>` is a proposal of the other skill: `copy` is taken almost as it is, `adapt` needs thought. Read
    that commit there (`git -C ../dpd-db show <commit>`), and test the change here like any other.
+   A line with `answer to <commit>` says that the other skill dropped or changed a proposal of ours, and why. If the reason counts
+   here, too, it is a change like any other. If not, each skill keeps its own way, and the lesson is done. If both cannot be right, ask
+   the owner in step 4.
 4. **Show** a numbered list: what went wrong and how often, the exact change, what gets better; below it, what is done or dropped, and
    why. An approval covers the changes, their tests and one commit, without a push. Wait.
 5. **Change.** For the program, first a test that fails without the change, then the five checks of `AGENTS.md`. Run every changed command
    exactly as it stands here, and the status in both repos.
-6. **Commit.** Delete the lines of the lessons that are changed, done or dropped; those without an answer stay. Message:
-   `docs(kamma): improve the pipeline-improvement skill (<n> lessons)`, and in its body the changes, the dropped lessons and why.
-7. **Does this help the other skill?** Ask this for each change. Its files in `../dpd-db/kamma/improve/` are `pipeline.md`,
-   `audit.md`, `apply.md`, `project.md` and `improve.md`; there is no `guide.md`. If yes, add one line to `../dpd-db/kamma/improve/lessons.md` (create it
-   if it is missing), with the commit of step 6:
+6. **Commit.** Decide first what step 7 will send. Delete the lines of the lessons that are changed, done or dropped; those without an answer stay. Message:
+   `docs(kamma): improve the pipeline-improvement skill (<n> lessons)`, and in its body the changes, the dropped lessons and why,
+   and as a paragraph of its own the line `Sibling: sent` or `Sibling: nothing, <why>`. Every commit that changes the skill needs this
+   line, also outside `improve`: the status in `dpd-pali-courses` names a commit without it.
+7. **Tell the other skill**, without being asked. For each change: does it help there? For each proposal from there that was dropped or
+   solved in another way: it must learn why. Its files in `../dpd-db/kamma/improve/` are `pipeline.md`, `audit.md`, `apply.md`,
+   `project.md` and `improve.md`; there is no `guide.md`. Add one line for each to `../dpd-db/kamma/improve/lessons.md` (create it if it
+   is missing), with the commit of step 6:
 
-   - `- <date>, from <repo> <commit>, copy: <what changed and why>` (take it almost as it is)
-   - `- <date>, from <repo> <commit>, adapt: <what changed and why>` (it needs thought)
+   - `- <date>, from dpd-pali-courses <commit>, copy: <what changed and why>` (take it almost as it is)
+   - `- <date>, from dpd-pali-courses <commit>, adapt: <what changed and why>` (it needs thought)
+   - `- <date>, from dpd-pali-courses <commit>, answer to <their commit>: dropped, <why>` (or `changed, <how and why>`)
 
-   Change nothing else there, and do not commit it: the next `improve` there tests it and asks the owner. What came from there is not
-   sent back. Name the line in the report, then show the status and stop.
+   Change nothing else there, and do not commit it: the next `improve` there tests it and asks the owner. A proposal that was taken as
+   it is needs no line, and an answer gets no answer. Name the lines in the report, then show the status and stop.

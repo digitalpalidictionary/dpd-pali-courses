@@ -16,6 +16,7 @@ from kamma.improve.scripts.audit_status import (
     SUGGESTIONS,
     next_lines,
     read_state,
+    sibling_lines,
     status_lines,
 )
 
@@ -43,11 +44,11 @@ def write(root: Path, path: str, text: str) -> None:
     file.write_text(text, encoding="utf-8")
 
 
-def commit(root: Path, files: dict[str, str]) -> None:
+def commit(root: Path, files: dict[str, str], message: str = "files") -> None:
     for path, text in files.items():
         write(root, path, text)
     git(root, "add", "--all")
-    git(root, "commit", "-q", "-m", "files")
+    git(root, "commit", "-q", "-m", message)
 
 
 def make_repo(root: Path, files: dict[str, str]) -> Path:
@@ -216,6 +217,55 @@ def test_counting_the_lessons(tmp_path: Path) -> None:
     assert "1 serious (recommended" in lessons("- **Serious:** lost a file\n")
 
 
+GUIDE = "kamma/improve/guide.md"
+SENT = "improve\n\nSibling: sent"
+
+
+def change(root: Path, path: str, message: str) -> str:
+    """Commit a change of this file; return the short name of the commit."""
+    old = (root / path).read_text(encoding="utf-8") if (root / path).is_file() else ""
+    commit(root, {path: f"{old}more\n"}, message)
+    return git(root, "rev-parse", "--short", "HEAD").strip()
+
+
+def test_forgotten_changes_of_the_skill_are_named(tmp_path: Path) -> None:
+    root = make_repo(tmp_path / "repo", {GUIDE: "before the rule\n"})
+    assert sibling_lines(root) == []
+    change(root, GUIDE, SENT)
+    change(root, GUIDE, "improve\n\nSibling: nothing, only for this repo")
+    for path in (LOG, IDEAS, LESSONS, f"{SUGGESTIONS}/a.py.md", "a.py"):
+        change(root, path, "no change of the skill")
+    assert sibling_lines(root) == []
+    first = change(root, GUIDE, "forgotten guide")
+    second = change(root, ".claude/skills/pipeline-improvement/SKILL.md", "its start")
+    assert sibling_lines(root) == [
+        f"Not passed on to the other skill: {first} forgotten guide",
+        f"Not passed on to the other skill: {second} its start",
+    ]
+    change(root, LOG, f"audit\n\nSibling: sent, also {first}")
+    assert sibling_lines(root) == [
+        f"Not passed on to the other skill: {second} its start"
+    ]
+
+
+def test_what_waits_in_the_other_skill(tmp_path: Path) -> None:
+    root = make_repo(tmp_path / "courses", {GUIDE: "text\n"})
+    change(root, GUIDE, SENT)
+    late = change(root, GUIDE, "passed on, not recorded yet")
+    write(
+        root,
+        audit_status.OTHER_LESSONS,
+        "# Lessons\n\n- 2027-01-05, apply.md, step 3: its own lesson\n"
+        f"- 2027-01-05, from courses {late}, adapt: one\n"
+        "- 2027-01-05, from courses 1234567, answer to 89abcde: dropped, two\n",
+    )
+    assert sibling_lines(root) == ["Waiting in the other skill: 2"]
+    write(root, audit_status.OTHER_LESSONS, "# Lessons\n")
+    assert sibling_lines(root) == [
+        f"Not passed on to the other skill: {late} passed on, not recorded yet"
+    ]
+
+
 def test_started_through_a_folder_link(tmp_path: Path) -> None:
     scripts = "kamma/improve/scripts"
     home = make_repo(
@@ -232,9 +282,9 @@ def test_started_through_a_folder_link(tmp_path: Path) -> None:
     (sibling / scripts).symlink_to(home / scripts)
     commit(sibling, {})
 
-    def start(root: Path) -> str:
+    def start(root: Path, *args: str) -> str:
         return subprocess.run(
-            [sys.executable, str(root / scripts / PROGRAM.name), "--next"],
+            [sys.executable, str(root / scripts / PROGRAM.name), *args],
             cwd=root,
             stdout=subprocess.PIPE,
             text=True,
@@ -242,5 +292,9 @@ def test_started_through_a_folder_link(tmp_path: Path) -> None:
         ).stdout
 
     assert waiting(sibling, home) == ["own.py", "tools/differs.py"]
-    assert "Script: own.py\n" in start(sibling)
-    assert f"Script: {scripts}/{PROGRAM.name}\n" in start(home)
+    assert "Script: own.py\n" in start(sibling, "--next")
+    assert f"Script: {scripts}/{PROGRAM.name}\n" in start(home, "--next")
+    change(home, GUIDE, SENT)
+    change(home, GUIDE, "forgotten")
+    assert "Not passed on" in start(home)
+    assert "Not passed on" not in start(sibling)
