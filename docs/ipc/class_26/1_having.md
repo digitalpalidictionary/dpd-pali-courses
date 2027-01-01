@@ -28,10 +28,10 @@ Today we will look at the other categories of secondary derivatives, starting wi
 
 | | | | |
 | --- | --- | --- | --- |
-| kumbha | + ila | kumbh**īla**[^109] | crocodile; lit. having a pot (belly) |
+| kumbha | + ila | kumbh**īla**[^110] | crocodile; lit. having a pot (belly) |
 | pheṇa | + ila | pheṇ**ila** | soap plant |
 
-[^109]: In **kumbhīla** the **i** of the suffix is lengthened.
+[^110]: In **kumbhīla** the **i** of the suffix is lengthened.
 
 ### ī (having, possessing)
 

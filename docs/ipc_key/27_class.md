@@ -35,10 +35,10 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | -purisaṃ | noun | masc.acc.sg | man | |
 | vadāmi | verb | pr.1st.sg (+acc) | I say (to); I tell (to) | √vad + a + mi |
 | yo | pron | masc.nom.sg | who; he | |
-| ariyasaccāni | noun | nt.acc.pl | noble truths | kammadhāraya[^74] |
+| ariyasaccāni | noun | nt.acc.pl | noble truths | kammadhāraya[^76] |
 | ariya- | adj | | noble | |
 | -saccāni | noun | nt.acc.pl | truths | |
-| avecca | ind | ger | perfectly; absolutely (lit. going into)[^75] | ava + √i + a + tya |
+| avecca | ind | ger | perfectly; absolutely (lit. going into)[^77] | ava + √i + a + tya |
 | passati | verb | pr.3rd.sg | sees; understands | √dis + a + ti |
 
 **Like Inda's column [that] would be planted [firmly] in the earth, unshakeable by the four winds, similar to that, I say [is] a virtuous man who perfectly understands the noble truths.**
@@ -100,7 +100,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 **In this regard, Venerable Sir, whichever of us returns first from the village for the purpose of collecting alms food prepares the seats, sets out the drinking water, and water for rinsing, [and] sets out the bowl for leftovers.**
 
 4. [SN46.53](https://s.dhamma.gift/sn/sn46/index.html#sn46.53)
-   *sammodanīyaṃ kathaṃ sāraṇīyaṃ* ^^vītisāretvā^^ ekam'antaṃ[^76] ^^nisīdiṃsu^^
+   *sammodanīyaṃ kathaṃ sāraṇīyaṃ* ^^vītisāretvā^^ ekam'antaṃ[^78] ^^nisīdiṃsu^^
 
 | | | | | |
 | --- | --- | --- | --- | --- |
@@ -216,7 +216,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | vā | ind | conj | or | |
 | pabbājetuṃ | verb | inf | to banish | pa + √vaj + \*e + tuṃ |
 
-**What do you think, Aggivessana, would a noble, head-anointed king[^77] wield power in his own realm, to execute one worthy to be executed, or fine one worthy to be fined, or banish one worthy to be banished?**
+**What do you think, Aggivessana, would a noble, head-anointed king[^79] wield power in his own realm, to execute one worthy to be executed, or fine one worthy to be fined, or banish one worthy to be banished?**
 
 9. [VIN PAT AN 1](https://s.dhamma.gift/vin/tv/pli-tv-bu-pm/index.html#pli-tv-bu-pm5)
    nisajjaṃ **bhikkhu paṭijānamāno** tiṇṇaṃ dhammānaṃ aññatarena ^^kāretabbo^^ pārājikena vā saṅghādisesena vā pācittiyena vā
@@ -227,7 +227,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | bhikkhu | noun | masc.nom.sg | a monk | |
 | **paṭijānamāno** | prp | masc.nom.sg | admitting | pati + √ñā + nā + māna |
 | tiṇṇaṃ | card | masc.gen.pl | of three | |
-| dhammānaṃ | noun | masc.gen.pl | of laws; cases; rules[^78] | |
+| dhammānaṃ | noun | masc.gen.pl | of laws; cases; rules[^80] | |
 | aññatarena | pron | masc.instr.sg | with one (of); either one (of) | |
 | **kāretabbo** | ptp | masc.nom.sg | should be made to do; should be dealt with | √kar + \*e + tabba |
 | pārājikena | noun | nt.instr.sg | [what is] according to [a case] involving disqualification | |
@@ -237,7 +237,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | pācittiyena | noun | nt.instr.sg | [what is] according to [a case] involving confession | |
 | vā | ind | conj | or | |
 
-**The monk admitting the sitting down should be made to do by one of three rules[^79]: [what is] according to [a case] involving disqualification or [what is] according to [a case] involving the community from start to finish or [what is] according to a case involving confession.**
+**The monk admitting the sitting down should be made to do by one of three rules[^81]: [what is] according to [a case] involving disqualification or [what is] according to [a case] involving the community from start to finish or [what is] according to a case involving confession.**
 
 10. [SN22.3](https://s.dhamma.gift/sn/sn22/index.html#sn22.3)
     *okaṃ* ^^pahāya^^ **aniketasārī**,
@@ -281,7 +281,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | ūno | adj | masc.nom.sg | deficient; lacking | |
 | vīsatigaṇo | adj | masc.nom.sg | with a quorum of twenty | digu > bahubbīhi |
 | vīsati- | card | fem.nom.sg | twenty | |
-| -gaṇo | noun | masc.nom.sg | group[^80] | |
+| -gaṇo | noun | masc.nom.sg | group[^82] | |
 | bhikkhusaṅgho | noun | masc.nom.sg | community of monks | chaṭṭhī tappurisa |
 | bhikkhūnaṃ- | noun | masc.gen.pl | of monks | |
 | -saṅgho | noun | masc.nom.sg | community | |
@@ -325,13 +325,13 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 **When the robe(-cloth) is finished by a monk, [and] when the Kathina [privileges] have been withdrawn, [then] excess robe-cloth is to be kept for ten days at the most. For [one] exceeding [the ten days], this is an offence requiring confession and forfeiture.**
 
-[^74]: Or chaṭṭhī tappurisa.
-[^75]: Cf. Cone s.v. and add: "understanding, having penetrated", cf. DN-a: "ñatvā".
-[^76]: This is to be understood as an (adverbial) acc. of direction rather than of the direct object.
-[^77]: The agent in the expression vaso vatteti stands in the genitive, cf. PED s.v. vattati: "(vatteti te tasmiṃ vaso 'have you power over that?')" "What do you think, Aggivessana, would a noble, head-anointed king in his own realm have the power to execute one worthy to be executed, or fine one worthy to be fined, or banish one worthy to be banished?"
-[^78]: Here: "for the saṃgha: a rule; the offence against that rule; the punishment or reparation for that offence; a procedure", cf. Cone II, p. 465, s.v. dhamma.
-[^79]: "Should be dealt with by way of a certain of three rules."
-[^80]: Here in special sense of "a group within a Buddhist saṅgha; an assemblage of bhikkhus for carrying out formal acts, a quorum".
+[^76]: Or chaṭṭhī tappurisa.
+[^77]: Cf. Cone s.v. and add: "understanding, having penetrated", cf. DN-a: "ñatvā".
+[^78]: This is to be understood as an (adverbial) acc. of direction rather than of the direct object.
+[^79]: The agent in the expression vaso vatteti stands in the genitive, cf. PED s.v. vattati: "(vatteti te tasmiṃ vaso 'have you power over that?')" "What do you think, Aggivessana, would a noble, head-anointed king in his own realm have the power to execute one worthy to be executed, or fine one worthy to be fined, or banish one worthy to be banished?"
+[^80]: Here: "for the saṃgha: a rule; the offence against that rule; the punishment or reparation for that offence; a procedure", cf. Cone II, p. 465, s.v. dhamma.
+[^81]: "Should be dealt with by way of a certain of three rules."
+[^82]: Here in special sense of "a group within a Buddhist saṅgha; an assemblage of bhikkhus for carrying out formal acts, a quorum".
 
 ## Class 27 Extra Examples
 
@@ -375,12 +375,12 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | -āvuso | ind | voc.sg | friend | |
 | āyusaṅkhārā | noun | masc.nom.pl | conditions for life; life force(s) | |
 | āyu- | noun | nt | life | |
-| -saṅkhārā | noun | masc.nom.pl | conditioned things; condition; fabrication[^81] | |
+| -saṅkhārā | noun | masc.nom.pl | conditioned things; condition; fabrication[^83] | |
 | abhaviṃsu | verb | aor.3rd.pl | they were | a + √bhū + a + iṃsu |
 | te | pron | masc.nom.pl | those | |
 | **vedaniyā** | ptp | masc.nom.pl | could be felt; could be experienced (lit. to be felt) | √vid + \*aniya |
 | dhammā | noun | masc.nom.pl | mental states | |
-| na'y'idaṃ | sandhi | | not this[^82] | |
+| na'y'idaṃ | sandhi | | not this[^84] | |
 | na- | ind | neg | not | |
 | -idaṃ | pron | nt.nom.sg | this | |
 | saññā**vedayita**nirodhaṃ | noun | masc.acc.sg | cessation of perception and feeling | chaṭṭhī tappurisa |
@@ -443,18 +443,18 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | n'esa | sandhi | | this is not | |
 | na- | ind | neg | not | |
 | -esa | pron | masc.nom.sg | this | |
-| dhammo | noun | masc.nom.sg | principle[^83] | |
+| dhammo | noun | masc.nom.sg | principle[^85] | |
 | gāth'ābhigītaṃ | adj | nt.acc.sg | chanted over with verses | |
 | panudanti | verb | pr.3rd.pl | dispel; drive out; reject | pa + √nud + a + nti |
 | buddhā | noun | masc.nom.pl | the Awakened Ones | |
 | dhamme | noun | masc.loc.sg (loc abs) | when [their] principle | |
 | satī | prp | masc.loc.sg (loc abs) | when being; existing | with metrically lengthened ī |
 | brāhmaṇa | noun | masc.voc.sg | brahmin | |
-| vutti'r'esā | sandhi | | this is [their] way of life[^84] | |
+| vutti'r'esā | sandhi | | this is [their] way of life[^86] | |
 | vutti- | noun | fem.nom.sg | way of life | |
 | -esā | pron | fem.nom.sg | this | |
 
-**[Food] chanted over with verses is not fit for me to eat; this is not the principle of those[^85] who are seeing, brahmin. The Awakened Ones reject [things] chanted over with verses; [that] being [their] principle[^86], brahmin, this is [their] way of life.**
+**[Food] chanted over with verses is not fit for me to eat; this is not the principle of those[^87] who are seeing, brahmin. The Awakened Ones reject [things] chanted over with verses; [that] being [their] principle[^88], brahmin, this is [their] way of life.**
 
 5. [SNP42](https://s.dhamma.gift/kn/snp/index.html#snp4.4)
    diṭṭhena ce **suddhi** narassa ^^hoti^^,
@@ -478,7 +478,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | so | pron | masc.nom.sg | he | |
 | sujjhati | verb | pr.pass.3rd.sg | is purified | √sudh + ya + ti |
 | sopadhīko | adj | masc.nom.sg | who has attachments | sa + upa + √dhā + i + ika |
-| diṭṭhī[^87] | noun | masc.nom.sg | who has a view; who has the opinion | |
+| diṭṭhī[^89] | noun | masc.nom.sg | who has a view; who has the opinion | |
 | hi | ind | emph | indeed; certainly | |
 | naṃ | pron | masc.acc.sg | that, him | |
 | pāva | verb | perf.3rd.sg | revealed, told of | √vad + a + a |
@@ -490,10 +490,10 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 **Then he is purified by another, being with attachments.**
 **The one with view revealed him as one who asserts thus.**
 
-[^81]: Although Cone has not reached the letter s yet, under previous lemmata she suggests "motive force(s)" for saṅkhāra, which seems to be fitting here as well.
-[^82]: na + [y] + idaṃ.
-[^83]: Here "the way things ought to be; the way one should act (depending on who one is); right, appropriate conduct; duty; what is right", cf. Cone II, p. 466, s.v. dhamma, who cites this passage.
-[^84]: vutti + [r] + esā.
-[^85]: Alt. "the right way for those who are seeing".
-[^86]: Alt. "as that is/that being the right way".
-[^87]: Norman reads diṭṭhī as fem.nom.sg: "his view [is what] proclaims him". The masc. reading "who has a view" taken here leaves the following pāva without a subject.
+[^83]: Although Cone has not reached the letter s yet, under previous lemmata she suggests "motive force(s)" for saṅkhāra, which seems to be fitting here as well.
+[^84]: na + [y] + idaṃ.
+[^85]: Here "the way things ought to be; the way one should act (depending on who one is); right, appropriate conduct; duty; what is right", cf. Cone II, p. 466, s.v. dhamma, who cites this passage.
+[^86]: vutti + [r] + esā.
+[^87]: Alt. "the right way for those who are seeing".
+[^88]: Alt. "as that is/that being the right way".
+[^89]: Norman reads diṭṭhī as fem.nom.sg: "his view [is what] proclaims him". The masc. reading "who has a view" taken here leaves the following pāva without a subject.

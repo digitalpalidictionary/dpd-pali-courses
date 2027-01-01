@@ -1,6 +1,6 @@
 # dur, su, nir, etc.
 
-Three otherwise common prefixes, **dur-** **su- nir-** as well as **sa- kā- kad- ku-** are not used with verbs, only with **nouns** and **adjectives**.
+Three otherwise common prefixes, **dur-**, **su-**, **nir-**, as well as **sa-**, **kā-**, **kad-**, **ku-** are not used with verbs, only with **nouns** and **adjectives**.
 
 ## dur-
 
@@ -40,7 +40,7 @@ Three otherwise common prefixes, **dur-** **su- nir-** as well as **sa- kā- kad
 
 | | | | |
 | --- | --- | --- | --- |
-| √van | like, desire | nibbana (adj)[^98] | without craving |
+| √van | like, desire | nibbana (adj)[^99] | without craving |
 | √chā | be hungry | nicchāta | satisfied, not hungry |
 | √dar | fear | niddara | carefree, fearless |
 | √ghus | shout, make noise | nigghosa | silent |
@@ -54,20 +54,20 @@ Three otherwise common prefixes, **dur-** **su- nir-** as well as **sa- kā- kad
 
 | | | | |
 | --- | --- | --- | --- |
-| kā | lavaṇa | kālavaṇa[^99] | pinch of salt |
+| kā | lavaṇa | kālavaṇa[^100] | pinch of salt |
 | kā | purisa | kāpurisa | evil man |
 | kad | ariya | kadariya | miserly, stingy |
 | kad | anna | kadanna | rotten food |
-| kad | asana | kadasana[^100] | little food |
+| kad | asana | kadasana[^101] | little food |
 | ku | √sad + ya | kosajja | laziness, inactivity |
 | ku | √kar + ta + ya | kukkucca | misbehaviour, remorse |
 | ku | magga | kummagga | wrong road, bad way |
 | ku | nadī | kunnadī | small stream |
 | ku | sobbha | kusobbha | small pool |
 
-[^99]: Not a textual example
-
 [^100]: Not a textual example
+
+[^101]: Not a textual example
 
 ## sa-
 
@@ -80,4 +80,4 @@ Three otherwise common prefixes, **dur-** **su- nir-** as well as **sa- kā- kad
 | bala | strength | sabala | with strength; having power |
 | dukkha | pain | sadukkha | afflicted; with pain |
 
-[^98]: It is not a typo for **Nibbāna** ;)
+[^99]: It is not a typo for **Nibbāna** ;)

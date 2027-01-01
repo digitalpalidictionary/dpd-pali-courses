@@ -58,7 +58,7 @@
 | |
 
 3. [AN3.36](https://s.dhamma.gift/an/an3/index.html#an3.36)
-   āsītikaṃ vā nāvutikaṃ vā vassasatikaṃ vā jātiyā jiṇṇaṃ gopānasivaṅkaṃ bhoggaṃ daṇḍaparāyaṇaṃ pavedhamānaṃ gacchantaṃ
+   (addasa) āsītikaṃ vā nāvutikaṃ vā vassasatikaṃ vā jātiyā jiṇṇaṃ gopānasivaṅkaṃ bhoggaṃ daṇḍaparāyaṇaṃ pavedhamānaṃ gacchantaṃ
 
 | | | | | |
 | --- | --- | --- | --- | --- |

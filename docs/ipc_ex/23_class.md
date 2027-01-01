@@ -30,7 +30,7 @@
 
 **e.g. paṭiggaṇhāmi:**
 
-**pati + √gah + ṇhā + ti**
+**pati + √gah + ṇhā + mi**
 
 **or the classic way:**
 
@@ -40,7 +40,7 @@
 
 **And other words with prefixes**
 
-**e.g. viññāṇaṃ : vi + √ñā + aṇa**
+**e.g. viññāṇaṃ: vi + √ñā + aṇa**
 
 **or the classic way:**
 
@@ -131,7 +131,7 @@
 | |
 
 5. [DHP191](https://s.dhamma.gift/kn/dhp/index.html#dhp179)
-   dukkhaṃ **dukkhasamuppādaṃ**,
+   (passati) dukkhaṃ **dukkhasamuppādaṃ**,
    dukkhassa ca **atikkamaṃ**,
    ariyañcaṭṭhaṅgikaṃ maggaṃ,
    **dukkhūpasamagāminaṃ**.
@@ -290,7 +290,7 @@
 | pūjāya | | | | |
 | |
 
-13. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
+13. [SN35.240](https://s.dhamma.gift/sn/sn35/index.html#sn35.240)
     cakkhunā rūpaṃ disvā mā **nimittaggāhino** **ahuvattha**, mā **anubyañjanaggāhino**. **yatvādhikaraṇamenaṃ** cakkhundriyaṃ **asaṃvutaṃ** **viharantaṃ** **abhijjhādomanassā** pāpakā akusalā dhammā **anvāssaveyyuṃ**.
 
 | | | | | |
@@ -368,7 +368,7 @@
 
 **e.g. paṭiggaṇhāmi:**
 
-**pati + √gah + ṇhā + ti**
+**pati + √gah + ṇhā + mi**
 
 **or the classic way:**
 
@@ -378,7 +378,7 @@
 
 **And other words with prefixes**
 
-**e.g. viññāṇaṃ : vi + √ñā + aṇa**
+**e.g. viññāṇaṃ: vi + √ñā + aṇa**
 
 **or the classic way:**
 
@@ -503,7 +503,7 @@
 | bhummāni | | | | |
 | vā | | | | |
 | yāni | | | | |
-| vā | | | | |
+| va | | | | |
 | **antalikkhe** | | | | |
 | sabbeva | | | | |
 | bhūtā | | | | |
@@ -553,8 +553,7 @@
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| atha | | | | |
-| kho | | | | |
+| atha kho | | | | |
 | so | | | | |
 | bhikkhave | | | | |
 | mudumūsi | | | | |
@@ -575,31 +574,7 @@
 | khādi | | | | |
 | |
 
-10. [MN107](https://s.dhamma.gift/mn/mn107/index.html)
-    cakkhunā rūpaṃ disvā mā **nimittaggāhino** **ahuvattha**, mā **anubyañjanaggāhino**. **yatvādhikaraṇamenaṃ** cakkhundriyaṃ **asaṃvutaṃ** **viharantaṃ** **abhijjhādomanassā** pāpakā akusalā dhammā **anvāssaveyyuṃ**.
-
-| | | | | |
-| --- | --- | --- | --- | --- |
-| cakkhunā | | | | |
-| rūpaṃ | | | | |
-| disvā | | | | |
-| mā | | | | |
-| nimittaggāhino | | | | |
-| ahuvattha | | | | |
-| mā | | | | |
-| anubyañjanaggāhino | | | | |
-| yatvādhikaraṇamenaṃ | | | | |
-| cakkhundriyaṃ | | | | |
-| asaṃvutaṃ | | | | |
-| viharantaṃ | | | | |
-| abhijjhādomanassā | | | | |
-| pāpakā | | | | |
-| akusalā | | | | |
-| dhammā | | | | |
-| anvāssaveyyuṃ | | | | |
-| |
-
-11. [SN22.26](https://s.dhamma.gift/sn/sn22/index.html#sn22.26)
+10. [SN22.26](https://s.dhamma.gift/sn/sn22/index.html#sn22.26)
     yāvakīvañcāhaṃ, bhikkhave, imesaṃ pañcannaṃ **upādānakkhandhānaṃ** evaṃ **assādañca** assādato **ādīnavañca** ādīnavato **nissaraṇañca** nissaraṇato yathābhūtaṃ nābbhaññāsiṃ, neva tāvāhaṃ, bhikkhave … **anuttaraṃ** **sammāsambodhiṃ** **abhisambuddhoti** **paccaññāsiṃ**
 
 | | | | | |

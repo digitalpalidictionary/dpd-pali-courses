@@ -11,6 +11,8 @@ away from, off, **out**, removal
 | √kam | go | nikkhamati | goes forth; ordains |
 | √kam | go | nikkhāmeti | drives out; forces out |
 | √sar | go, flow | nissarati | escapes; gets free |
-| √su | flow | nissavati | washes away |
+| √su | flow | nissavati[^97] | washes away |
 | √tar | cross | nittharati | crosses over |
 | √yā | go | nīyati | departs; leaves |
+
+[^97]: Not a textual example

@@ -94,9 +94,9 @@ A few adverbs are used very much in the same way as the verbal prefixes, but the
 | | | | |
 | --- | --- | --- | --- |
 | √bhū | bhāva | vinābhāva | separation |
-| √kar | karoti | vinākaroti[^97] | separates |
+| √kar | karoti | vinākaroti[^98] | separates |
 
-[^97]: Not a textual example
+[^98]: Not a textual example
 
 ## Participle Used as a Prefix
 

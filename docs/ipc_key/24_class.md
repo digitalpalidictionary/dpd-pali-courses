@@ -51,7 +51,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | -upamaṃ | adj | masc.acc.sg | like; as | |
 | kāyam'imaṃ | sandhi | | this body | |
 | kāyaṃ- | noun | masc.acc.sg | body | |
-| -imaṃ | pron | masc.acc.sg | this[^65] (here) | |
+| -imaṃ | pron | masc.acc.sg | this[^67] (here) | |
 | viditvā | verb | abs | having perceived; having understood | √vid + itvā |
 | nagar'ūpamaṃ | adj | nt.acc.sg | like a town; fortress | kammadhāraya > bahubbīhi |
 | nagara- | noun | nt | a town; a fortress | |
@@ -62,7 +62,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | **ṭhapetvā** | verb | abs (caus) | having set up; having strengthened | √ṭhā + \*āpe + tvā |
 | **yodhetha** | verb | opt.reflx.3rd.sg | one would/should fight (against) by oneself; engage in battle (with) by himself | √yudh + \*e + etha |
 | māraṃ | noun | masc.acc.sg | death | |
-| paññ'āvudhena | noun | nt.instr.sg | with the weapon of wisdom; with the sword of understanding | chaṭṭhī tappurisa[^66] |
+| paññ'āvudhena | noun | nt.instr.sg | with the weapon of wisdom; with the sword of understanding | chaṭṭhī tappurisa[^68] |
 | paññāya- | noun | fem.gen.sg | of understanding | |
 | -āvudhena | noun | nt.instr.sg | with the weapon | |
 | jitañ'ca | sandhi | | and conquest; victory | |
@@ -180,8 +180,8 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 **If any monk who has eaten (a meal), who has been invited (to take more and refused), should chew uncooked food or consume food to be savoured, which is not left over, [this is a case] involving confession.**
 
-[^65]: This was not noted earlier, but it might be useful to take the deixis of the respective pronouns into account: ima designates what is nearest, accantasamīpa, either physically or in thought, "this here". Cf. Collins, p. 63.
-[^66]: Alt. kammadhāraya: paññā eva āvudhaṃ. "The weapon that is understanding."
+[^67]: This was not noted earlier, but it might be useful to take the deixis of the respective pronouns into account: ima designates what is nearest, accantasamīpa, either physically or in thought, "this here". Cf. Collins, p. 63.
+[^68]: Alt. kammadhāraya: paññā eva āvudhaṃ. "The weapon that is understanding."
 
 7. [SN4.19](https://s.dhamma.gift/sn/sn4/index.html#sn4.19)
    api, samaṇa, *balībadde* ^^addasā^^'ti?
@@ -553,7 +553,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | anayabyasanaṃ | noun | nt.acc.sg | misfortune and disaster | dvanda |
 | anaya- [ca] | noun | masc | trouble; tragedy; misfortune; calamity [and] | |
 | -byasanaṃ [ca] | noun | nt.acc.sg | disaster | |
-| āpajjeyya | verb | opt.3rd.sg | would experience; would get; lit. would come to[^67] | ā + √pad + ya + eyya |
+| āpajjeyya | verb | opt.3rd.sg | would experience; would get; lit. would come to[^69] | ā + √pad + ya + eyya |
 
 **A person being carried along by its (the river's) current, even if he grabbed hold of the grasses (growing along the bank), they would break off and because of that he would experience misfortune and disaster.**
 
@@ -599,7 +599,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | kāraṇaṃ | noun | nt.acc.sg | task | |
 | **kāriyamānassa** | prp pass | masc.gen.sg (gen abs) | being made to do | √kar + \*e + iya + māna |
 | honti | verb | pr.3rd.pl | there are | √hū + a + nti |
-| y'eva | sandhi | | only; just; merely; exclusively[^68] | |
+| y'eva | sandhi | | only; just; merely; exclusively[^70] | |
 | y- | consonant | | insertion of consonant between two vowels | |
 | -eva | ind | emph | only; just; indeed | |
 | visūkāyitāni | noun | nt.nom.pl | restlessness; twistings; wrigglings | |
@@ -615,7 +615,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | kāraṇaṃ | noun | nt.acc.sg | a task | |
 | **kāriyamānassa** | prp pass | masc.gen.sg (gen abs) | being made to do | |
 
-**While[^69] [the colt] is being made to do a task with the bit, there are just twistings, tricks, and vacillations in whichever way, [because] it is being made to do that task not previously done before.**
+**While[^71] [the colt] is being made to do a task with the bit, there are just twistings, tricks, and vacillations in whichever way, [because] it is being made to do that task not previously done before.**
 
 4. [SN35.245](https://s.dhamma.gift/sn/sn35/index.html#sn35.245)
    seyyathā'pi, bhikkhu, purisassa **kiṃsuko** adiṭṭhapubbo ^^assa^^. **so** yen'**aññataro puriso** kiṃsukassa **dassāvī** ten'^^upasaṅkameyya^^.
@@ -627,7 +627,7 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 | -yathā- | ind | adv | as | |
 | -api | ind | emph | just | |
 | bhikkhu | noun | masc.voc.sg | monk | |
-| purisassa | noun | masc.gen.sg[^70] | to a person (by a person) | |
+| purisassa | noun | masc.gen.sg[^72] | to a person (by a person) | |
 | kiṃsuko | noun | masc.nom.sg | parrot tree | |
 | adiṭṭhapubbo | adj | masc.nom.sg (+gen) | never seen before | kammadhāraya |
 | adiṭṭha- | pp | | not seen | na + √dis + ta |
@@ -646,10 +646,10 @@ Please pay attention to the syntax: identify the **subject**, *object(s)*, and ^
 
 **Suppose there were (lit. would be) a man who had never seen a parrot tree before (lit. by whom a parrot tree had not been seen before); he would approach a certain person who has seen a parrot tree…**
 
-[^67]: "comes to, reaches; enters upon, falls into, is reduced to (a state or condition), is changed into; gets into trouble" Cf. Cone s.v.
-[^68]: [y] + eva.
-[^69]: The genitive absolute often has an adversative sense, and can be translated as "although".
-[^70]: This is a subjective genitive.
+[^69]: "comes to, reaches; enters upon, falls into, is reduced to (a state or condition), is changed into; gets into trouble" Cf. Cone s.v.
+[^70]: [y] + eva.
+[^71]: The genitive absolute often has an adversative sense, and can be translated as "although".
+[^72]: This is a subjective genitive.
 
     **Cf. Syntax, p. 231: "The subjective Gen. can also be regarded as an extension of the possessive gen. (cp. KVG §559) since the verbal noun qualified represents some action of the person denoted by the noun in the gen. (vide §140). But more particularly it denotes agency as shown by the following examples where the action is expressed by a p.p.p. in -ta: imassa ca bhikkhuno duggahītaṃ D II.124 "also a misconception of this monk"; paresaṃ subhāsitaṃ D I.3 "good-speech (lit. well-spoken) of others". We may observe from these examples that the gen. in such instances is interchangeable with the inst. of agent (§88)."**
 

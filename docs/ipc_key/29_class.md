@@ -88,7 +88,7 @@ etādisaṃ ce ratanaṃ na icchasi,
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| etādisaṃ[^91] | adj | nt.acc.sg | such as this; of this type | kammadhāraya |
+| etādisaṃ[^93] | adj | nt.acc.sg | such as this; of this type | kammadhāraya |
 | eta- | pron | nt | this | |
 | -ādisaṃ | adj | nt.nom.sg | kind; quality | |
 | ce | ind | cond | if | |
@@ -136,14 +136,14 @@ bhav'ūpapattiñ'ca vadesi kīdisaṃ.
 | --upapattiṃ [ca] | noun | fem.acc.sg | rebirth; re-arising | |
 | -ca | ind | conj | and | |
 | vadesi | verb | pr.2nd.sg | you say; proclaim | √vad + a + si |
-| kīdisaṃ[^92] | adj | nt.acc.sg | of what kind? | kammadhāraya |
+| kīdisaṃ[^94] | adj | nt.acc.sg | of what kind? | kammadhāraya |
 | ka- | pron | nt | what? | |
 | -ādisaṃ | adj | nt.acc.sg | kind; quality | |
 
 **And re-arising into existence do you proclaim?"**
 
-[^91]: This is etad + disa (S. dṛśa), corresponding to S. etādṛśa, tādṛśa. An adjective \*ādisa (S. \*ādṛśa) is listed neither in PED, CPD nor Cone and is also unknown to MW, Apte and Böthlingk, so it seems this is a ghost word in DPD.
-[^92]: See kīdṛśa.
+[^93]: This is etad + disa (S. dṛśa), corresponding to S. etādṛśa, tādṛśa. An adjective \*ādisa (S. \*ādṛśa) is listed neither in PED, CPD nor Cone and is also unknown to MW, Apte and Böthlingk, so it seems this is a ghost word in DPD.
+[^94]: See kīdṛśa.
 
 *idaṃ* ^^vadāmī^^'ti na *tassa* ^^hoti^^, (māgaṇḍiyā'ti **bhagavā**)
 dhammesu ^^niccheyya^^ *samuggahītaṃ*.
@@ -215,7 +215,7 @@ vinicchayā yāni pakappitāni, (iti māgaṇḍiyo)
 
 | | | | | |
 | --- | --- | --- | --- | --- |
-| vinicchayā[^93] | noun | masc.nom.pl | evaluations | |
+| vinicchayā[^95] | noun | masc.nom.pl | evaluations | |
 | yāni | pron | nt.nom.pl | whichever (things) | |
 | pakappitāni | pp | nt.nom.pl | what have been imagined; fabricated; fashioned | pa + √kapp + ita |
 | iti | ind | quotation mark | "" | |
@@ -223,7 +223,7 @@ vinicchayā yāni pakappitāni, (iti māgaṇḍiyo)
 
 **"The evaluations, whatever things have been fashioned," ([said] Māgaṇḍiya),**
 
-[^93]: Most translators read vinicchayā as ablative singular, "fashioned from judgement", which fits pakappitāni (nt.pl). The nom.pl subject taken here does not agree with it.
+[^95]: Most translators read vinicchayā as ablative singular, "fashioned from judgement", which fits pakappitāni (nt.pl). The nom.pl subject taken here does not agree with it.
 
 te ve munī brūsi anuggahāya.
 
@@ -528,14 +528,14 @@ yo maññatī so vivadetha tena.
 | | | | | |
 | --- | --- | --- | --- | --- |
 | yo | pron | masc.nom.sg | who | |
-| maññatī | verb | pr.3rd.sg | thinks; imagines[^94] | √man + ya + ti |
+| maññatī | verb | pr.3rd.sg | thinks; imagines[^96] | √man + ya + ti |
 | so | pron | masc.nom.sg | he | |
 | vivadetha | verb | opt.reflx.3rd.sg (+instr) | might quarrel | vi + √vad + a + etha |
 | tena | pron | masc.instr.sg | because of that (lit. by means of that) | |
 
 **One who thinks [himself in those terms] might quarrel because of that.**
 
-[^94]: This is m.c. for maññati.
+[^96]: This is m.c. for maññati.
 
 tīsu vidhāsu avikampamāno,
 
