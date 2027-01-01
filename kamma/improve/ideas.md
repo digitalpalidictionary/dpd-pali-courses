@@ -1,0 +1,1 @@
+- 2027-01-01, kamma/edits/scripts/verify_key.py: `parse_doc` should also read a sentence that stands below a blank line, as `kamma/audit/scripts/key_vs_ex.py` does after its saved change. Today all 198 warnings "not in sentence" for class 15 are false, out of 467 warnings for the BPC. Gain: the real warnings can be seen.
